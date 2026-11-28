@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:59:43+05:30",
+  "updated_at": "2026-11-29T00:13:37+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
@@ -116,6 +116,13 @@
     ],
     "politics": [
       {
+        "title": "'अमेरिका में युद्ध छेड़ने की न क्षमता है, न हिम्मत', ड्रोन अटैक के दावे के बीच ईरान की US को खुली चुनौती",
+        "summary": "ईरान ने अमेरिका को जमीनी कार्रवाई की चुनौती दी है, दावा किया है कि दो तेल टैंकर समुद्री बारूदी सुरंगों की चपेट में आ गए और एक अमेरिकी ड्रोन को मार गिराया गया।",
+        "link": "https://www.jagran.com/news/national-america-has-neither-capability-nor-courage-to-wage-war-iran-throws-down-an-open-challenge-to-us-amidst-claims-of-drone-attack-40451804.html",
+        "source": "दैनिक जागरण",
+        "ts": 1795890685.0
+      },
+      {
         "title": "सभी सरकारों ने इस्तेमाल किया अनुच्छेद 356, इंदिरा गांधी के काल में सबसे ज्यादा",
         "summary": "केंद्र की लगभग सभी सरकारों ने राज्यों में राष्ट्रपति शासन लगाने के लिए इस प्रविधान का उपयोग किया है, लेकिन सबसे अधिक बार इसका प्रयोग पूर्व प्रधानमंत्री इंदिरा गांधी के शासनकाल में देखा गया।",
         "link": "https://www.jagran.com/news/national-article-356-was-used-by-all-governments-most-during-indira-gandhi-tenure-40451810.html",
@@ -128,13 +135,6 @@
         "link": "https://www.tv9hindi.com/sports/motogp-valencia-sprint-marc-marquez-bike-catches-fire-video-goes-viral-3977625.html",
         "source": "TV9 भारतवर्ष",
         "ts": 1795887033.0
-      },
-      {
-        "title": "1963 का वह डर जिसने दक्षिण के दलों को परिसीमन पर किया राजी, कैसे तय होंगी महिलाओं के लिए आरक्षित सीटें?",
-        "summary": "लोकसभा में पेश होने वाले परिसीमन विधेयक को दक्षिणी राज्यों का समर्थन मिल गया है, क्योंकि वे 1963 के परिसीमन जैसे सीट घटने के डर से चिंतित थे।",
-        "link": "https://www.jagran.com/news/national-lok-sabha-delimitation-bill-southern-states-womens-seats-news-in-hindi-40451665.html",
-        "source": "दैनिक जागरण",
-        "ts": 1795886894.0
       },
       {
         "title": "UP, बिहार, महाराष्ट्र... लोकसभा में सिर्फ 6 राज्यों से होंगी 400 से ज्यादा सीटें, परिसीमन से क्या बदलेगा",
