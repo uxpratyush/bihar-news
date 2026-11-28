@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:48:28+05:30",
+  "updated_at": "2026-11-28T23:59:43+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
@@ -34,7 +34,7 @@
       },
       {
         "title": "बिहार: माफिया भगत यादव पर EOU का शिकंजा, पत्नी-बेटे समेत हुआ गिरफ्तार",
-        "summary": "<p style=\"text-align: justify;\">बिहार में आर्थिक अपराध इकाई (EOU) ने माफिया भगत यादव और उसके गिरोह के खिलाफ बड़ी कार्रवाई की है. EOU की अलग-अलग टीमों ने बिहार और झारखंड में उसके करीब 10 ठिकानों पर छापेमारी की. शुक्रवार…",
+        "summary": "बिहार में आर्थिक अपराध इकाई (EOU) ने माफिया भगत यादव और उसके गिरोह के खिलाफ बड़ी कार्रवाई की है. EOU की अलग-अलग टीमों ने बिहार और झारखंड में उसके करीब 10 ठिकानों पर छापेमारी की. शुक्रवार से शुरू हुई यह कार्रवाई शनिवार…",
         "link": "https://www.abplive.com/states/bihar/mafia-bhagat-yadav-under-eou-scanner-cash-recovered-4-arrested-including-wife-and-son-ann-3220391",
         "source": "ABP लाइव",
         "ts": 1795837123.0
@@ -116,6 +116,13 @@
     ],
     "politics": [
       {
+        "title": "सभी सरकारों ने इस्तेमाल किया अनुच्छेद 356, इंदिरा गांधी के काल में सबसे ज्यादा",
+        "summary": "केंद्र की लगभग सभी सरकारों ने राज्यों में राष्ट्रपति शासन लगाने के लिए इस प्रविधान का उपयोग किया है, लेकिन सबसे अधिक बार इसका प्रयोग पूर्व प्रधानमंत्री इंदिरा गांधी के शासनकाल में देखा गया।",
+        "link": "https://www.jagran.com/news/national-article-356-was-used-by-all-governments-most-during-indira-gandhi-tenure-40451810.html",
+        "source": "दैनिक जागरण",
+        "ts": 1795890055.0
+      },
+      {
         "title": "MotoGP Valencia Sprint: बड़ा हादसा टला! स्टार्ट से ठीक पहले मार्क मार्केज की बाइक में लगी आग, Video",
         "summary": "Marc Marquez bike catches fire: मोटोजीपी वालेंसिया स्प्रिंट में एक बड़ा हादसा टल गया. मार्क मार्केज की बाइक में अचानक आग लग गई, ये घटना स्टार्टिंग लाइट्स समय पर बंद ना होने के कारण घटी.",
         "link": "https://www.tv9hindi.com/sports/motogp-valencia-sprint-marc-marquez-bike-catches-fire-video-goes-viral-3977625.html",
@@ -142,13 +149,6 @@
         "link": "https://www.tv9hindi.com/india/tirupparankundram-deepathoon-lamp-lit-on-hilltop-after-supreme-court-order-3977614.html",
         "source": "TV9 भारतवर्ष",
         "ts": 1795885346.0
-      },
-      {
-        "title": "मुजफ्फरपुर में दौड़ती बस बनी आग का गोला, जान बचाने के लिए खिड़कियों से कूदे 50 यात्री",
-        "summary": "बिहार में चलती बस में भीषण आग लग गई.",
-        "link": "https://ndtv.in/india/muzaffarpur-moving-bus-turned-into-fireball-50-passengers-jumped-out-windows-save-their-lives-12390148#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795883728.0
       }
     ]
   }
