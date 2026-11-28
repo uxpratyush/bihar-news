@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:19:31+05:30",
+  "updated_at": "2026-11-28T23:45:39+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
@@ -42,6 +42,13 @@
     ],
     "market": [
       {
+        "title": "500 रुपये से कम के यूपीआई लेनदेन पर अब नहीं मिलेगा SMS अलर्ट, एचडीएफसी बैंक का बड़ा फैसला",
+        "summary": "एचडीएफसी बैंक 1 जनवरी 2027 से 500 रुपये से कम के यूपीआई लेनदेन के लिए एसएमएस अलर्ट भेजना बंद कर देगा। यह निर्णय आरबीआई के संशोधित दिशानिर्देशों के तहत लिया गया है।",
+        "link": "https://www.jagran.com/news/national-hdfc-bank-to-stop-sms-alerts-for-upi-transactions-under-500-40451795.html",
+        "source": "दैनिक जागरण",
+        "ts": 1795889120.0
+      },
+      {
         "title": "बिहार की मोनिका श्रीवास्तव ने चुना जीवनसाथी, सगाई की तस्वीरें चर्चा में, UPSC में पाई AIR-16",
         "summary": "मोनिका श्रीवास्तव ने चुना हमसफर, शेयर की सगाई की तस्वीरें",
         "link": "https://ndtv.in/career/monika-srivastava-engaged-upsc-air-16-bihar-ias-success-story-12390204#publisher=newsstand",
@@ -68,13 +75,6 @@
         "link": "https://www.amarujala.com/bihar/good-news-agreement-reached-between-bihar-and-mp-for-300-mw-power-banking-the-deal-was-concluded-2026-11-28",
         "source": "अमर उजाला",
         "ts": 1795834620.0
-      },
-      {
-        "title": "बिहार: सोन नदी के पानी से बुझेगी औरंगाबाद, डेहरी और सासाराम की प्यास, 2051 तक 12 लाख लोगों को मिलेगा पानी",
-        "summary": "सोन नदी के पानी से औरंगाबाद, डेहरी और सासाराम में पेयजल आपूर्ति की योजना पर काम तेजी से चल रहा है। 2014.65 करोड़ रुपये की इस परियोजना से 2051 तक करीब 12 लाख लोगों को शुद्ध पेयजल उपलब्ध कराने का लक्ष्य है।",
-        "link": "https://www.amarujala.com/bihar/bihar-water-from-the-son-river-will-quench-the-thirst-of-aurangabad-dehri-and-sasaram-2026-11-28",
-        "source": "अमर उजाला",
-        "ts": 1795828815.0
       }
     ],
     "entertainment": [
