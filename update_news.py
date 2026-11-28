@@ -121,12 +121,19 @@ BIHAR_KEYWORDS = [
 # HELPERS
 # --------------------------------------------------------------------------- #
 TAG_RE = re.compile(r"<[^>]+>")
+UNCLOSED_TAG_RE = re.compile(r"</?[a-zA-Z][^>]*$")  # tag cut off by the feed mid-way
 WS_RE = re.compile(r"\s+")
 NORM_RE = re.compile(r"[^\w\u0900-\u097F]+")
 
 
 def clean_text(raw: str) -> str:
-    text = html.unescape(TAG_RE.sub(" ", raw or ""))
+    # Some feeds (e.g. ABP) double-encode markup as &lt;p ...&gt;, so decode FIRST,
+    # then strip tags; repeat once to catch doubly-encoded leftovers.
+    text = html.unescape(raw or "")
+    for _ in range(2):
+        text = TAG_RE.sub(" ", text)
+        text = UNCLOSED_TAG_RE.sub(" ", text)
+        text = html.unescape(text)
     return WS_RE.sub(" ", text).strip()
 
 
