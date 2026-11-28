@@ -50,7 +50,7 @@ st.set_page_config(page_title="बिहार समाचार", page_icon="�
 st.markdown(
     """
     <style>
-      .block-container {padding-top: 1.2rem; padding-bottom: 3rem; max-width: 820px;}
+      .block-container {padding-top: 3.5rem; padding-bottom: 3rem; max-width: 820px;}
       .stTabs [data-baseweb="tab-list"] {gap: 0.25rem; overflow-x: auto; flex-wrap: nowrap;}
       .stTabs [data-baseweb="tab"] {white-space: nowrap; padding: 0.5rem 0.75rem;}
       h1, h2, h3, h4 {line-height: 1.35;}
