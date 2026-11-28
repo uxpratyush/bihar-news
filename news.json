@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-11-28T22:46:16+05:30",
-  "sources_ok": 10,
+  "updated_at": "2026-11-28T23:19:05+05:30",
+  "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "कर्नाटक में मनोहर शेट्टी हत्याकांड मामले में एक्शन, फरार आरोपी राजेश आचार्य UAE से भारत वापस लाया गया",
+        "summary": "2002 के मनोहर शेट्टी हत्याकांड में वांछित फरार आरोपी राजेश केशव आचार्य को संयुक्त अरब अमीरात (यूएई) से भारत वापस लाया गया है। वह 27 नवंबर को मुंबई हवाई अड्डे पर पहुंचा।",
+        "link": "https://www.jagran.com/news/national-manohar-shetty-murder-accused-rajesh-acharya-extradited-from-uae-40451756.html",
+        "source": "दैनिक जागरण",
+        "ts": 1795886961.0
+      },
       {
         "title": "दरभंगा में रिश्तों का कत्ल! पिता ने की हसुआ से गला रेतकर 5 साल के बेटे की हत्या, पत्नी पर भी किया हमला",
         "summary": "दरभंगा में एक दिल दहला देने वाली घटना सामने आई है. सकतपुर थाना क्षेत्र में एक पिता ने अपने ही 5 साल के मासूम बेटे की हसुआ से गला रेतकर हत्या कर दी.",
@@ -31,22 +38,15 @@
         "link": "https://www.abplive.com/states/bihar/mafia-bhagat-yadav-under-eou-scanner-cash-recovered-4-arrested-including-wife-and-son-ann-3220391",
         "source": "ABP लाइव",
         "ts": 1795837123.0
-      },
-      {
-        "title": "बेगूसराय में गोलियों की तड़तड़ाहट से दहला इलाका, 17 साल के आदित्य की हत्या, दूसरे बच्चे की हालत नाजुक",
-        "summary": "Begusarai News: बेगूसराय में बेखौफ बदमाशों ने दो किशोरों को गोली मार दी. फुलवड़िया थाना क्षेत्र के निपनियां मध्य विद्यालय के पास हुई इस वारदात में 17 साल के आदित्य कुमार की मौत हो गई. जबकि सतीश कुमार गंभीर रूप से घायल…",
-        "link": "https://hindi.news18.com/news/bihar/begusarai-firing-two-teenagers-shot-aditya-kumar-dead-satish-injured-nipania-school-local18-11017848.html",
-        "source": "News18 बिहार",
-        "ts": 1795834532.0
       }
     ],
     "market": [
       {
-        "title": "अभिषेक बच्चन और करीना कपूर पर भड़क गए थे सूरज बड़जात्या, गुस्से में फेंक दिया था माइक",
-        "summary": "सूरज बड़जात्या अपनी पारिवारिक फिल्मों के लिए जाने जाते हैं. उनका स्वभाव भी काफी शांत है. लेकिन कम ही लोग जानते हैं कि सूरज बड़जात्या को एक बार काफी ज्यादा गुस्सा आ गया था.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/sooraj-barjatya-got-angry-at-abhishek-bachchan-and-kareena-kapoor-threw-microphone-3977503.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1795875694.0
+        "title": "बिहार की मोनिका श्रीवास्तव ने चुना जीवनसाथी, सगाई की तस्वीरें चर्चा में, UPSC में पाई AIR-16",
+        "summary": "मोनिका श्रीवास्तव ने चुना हमसफर, शेयर की सगाई की तस्वीरें",
+        "link": "https://ndtv.in/career/monika-srivastava-engaged-upsc-air-16-bihar-ias-success-story-12390204#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1795885018.0
       },
       {
         "title": "KGMU में रैगिंग पर बड़ी कार्रवाई, 38 MBBS छात्र 3 महीने के लिए निलंबित, 25,000 का जुर्माना भी लगा",
@@ -56,25 +56,25 @@
         "ts": 1795869453.0
       },
       {
-        "title": "10वीं पास युवा भी बनेंगे Startup Founder, बिजनेस आइडिया पर मिलेगी ₹10 लाख तक की मदद; जानें पूरी प्रक्रिया",
-        "summary": "Bihar Startup Scheme: सीतामढ़ी इंजीनियरिंग कॉलेज के स्टार्टअप सेल के माध्यम से दसवीं पास युवा भी अपने नए कारोबारी आइडिया के लिए 10 लाख तक की फंडिंग प्राप्त कर सकते हैं. योजना का लाभ उठाने के लिए आवेदक के पास समाज की…",
-        "link": "https://hindi.news18.com/news/bihar/sitamarhi-bihar-startup-scheme-10th-pass-youth-get-10-lakh-seed-fund-sitamarhi-application-process-local18-ws-l-11018773.html",
-        "source": "News18 बिहार",
-        "ts": 1795861726.0
-      },
-      {
-        "title": "खाद-बीज की दुकान खोलनी है तो कारोबारी से जानें पूरा गणित, कितनी पूंजी, कौन-सा लाइसेंस और कितनी पढ़ाई जरूरी?",
-        "summary": "Sitamarhi News: खाद, बीज और कीटनाशक की दुकान खोलकर युवा रोजगार शुरू कर सकते हैं. इसके लिए 3 से 5 लाख की पूंजी लग सकती है. इसके अलावा, तीन लाइसेंस, जीएसटी और कृषि या रसायन विज्ञान में डिग्री या डिप्लोमा होना जरूरी है…",
-        "link": "https://hindi.news18.com/news/agriculture/complete-guide-to-starting-a-fertilizer-and-seed-business-from-expert-local18-ws-l-11018951.html",
-        "source": "News18 बिहार",
-        "ts": 1795861406.0
-      },
-      {
         "title": "कौन हैं हाई कोर्ट के जस्टिस सुजीत नारायण प्रसाद? ईमानदारी पर उठे सवाल तो CJI ने दिए जांच के आदेश, जानें मामला?",
         "summary": "झारखंड हाईकोर्ट में जजों की नियुक्ति और कामकाज से जुड़ा एक मामला अब सुप्रीम कोर्ट तक पहुंच गया है। हाईकोर्ट के तत्कालीन चीफ जस्टिस एमएस सोनाक ने अपने ही कोर्ट के जस्टिस सुजीत नारायण प्रसाद को लेकर शिकायतें की थीं। इन",
         "link": "https://hindi.oneindia.com/news/india/who-is-justice-sujit-narayan-prasad-jharkhand-high-court-cji-surya-kant-complaints-integrity-inquiry-1693325.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1795848806.0
+      },
+      {
+        "title": "अच्छी खबर: बिहार और एमपी के बीच 300 मेगावाट पावर बैंकिंग पर करार, ऊर्जा मंत्रियों के सम्मेलन में हुआ समझौता",
+        "summary": "बिहार के ऊर्जा मंत्री शैलेश कुमार उर्फ बुलो मंडल नई दिल्ली में आयोजित ऊर्जा मंत्रियों के सम्मेलन में शामिल हुए। बैठक में ऊर्जा भंडारण, ट्रांसमिशन नेटवर्क और बिजली वितरण सुधार पर चर्चा हुई।",
+        "link": "https://www.amarujala.com/bihar/good-news-agreement-reached-between-bihar-and-mp-for-300-mw-power-banking-the-deal-was-concluded-2026-11-28",
+        "source": "अमर उजाला",
+        "ts": 1795834620.0
+      },
+      {
+        "title": "बिहार: सोन नदी के पानी से बुझेगी औरंगाबाद, डेहरी और सासाराम की प्यास, 2051 तक 12 लाख लोगों को मिलेगा पानी",
+        "summary": "सोन नदी के पानी से औरंगाबाद, डेहरी और सासाराम में पेयजल आपूर्ति की योजना पर काम तेजी से चल रहा है। 2014.65 करोड़ रुपये की इस परियोजना से 2051 तक करीब 12 लाख लोगों को शुद्ध पेयजल उपलब्ध कराने का लक्ष्य है।",
+        "link": "https://www.amarujala.com/bihar/bihar-water-from-the-son-river-will-quench-the-thirst-of-aurangabad-dehri-and-sasaram-2026-11-28",
+        "source": "अमर उजाला",
+        "ts": 1795828815.0
       }
     ],
     "entertainment": [
@@ -116,6 +116,27 @@
     ],
     "politics": [
       {
+        "title": "MotoGP Valencia Sprint: बड़ा हादसा टला! स्टार्ट से ठीक पहले मार्क मार्केज की बाइक में लगी आग, Video",
+        "summary": "Marc Marquez bike catches fire: मोटोजीपी वालेंसिया स्प्रिंट में एक बड़ा हादसा टल गया. मार्क मार्केज की बाइक में अचानक आग लग गई, ये घटना स्टार्टिंग लाइट्स समय पर बंद ना होने के कारण घटी.",
+        "link": "https://www.tv9hindi.com/sports/motogp-valencia-sprint-marc-marquez-bike-catches-fire-video-goes-viral-3977625.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1795887033.0
+      },
+      {
+        "title": "1963 का वह डर जिसने दक्षिण के दलों को परिसीमन पर किया राजी, कैसे तय होंगी महिलाओं के लिए आरक्षित सीटें?",
+        "summary": "लोकसभा में पेश होने वाले परिसीमन विधेयक को दक्षिणी राज्यों का समर्थन मिल गया है, क्योंकि वे 1963 के परिसीमन जैसे सीट घटने के डर से चिंतित थे।",
+        "link": "https://www.jagran.com/news/national-lok-sabha-delimitation-bill-southern-states-womens-seats-news-in-hindi-40451665.html",
+        "source": "दैनिक जागरण",
+        "ts": 1795886894.0
+      },
+      {
+        "title": "UP, बिहार, महाराष्ट्र... लोकसभा में सिर्फ 6 राज्यों से होंगी 400 से ज्यादा सीटें, परिसीमन से क्या बदलेगा",
+        "summary": "परिसीमन बिल के पास होने पर लोकसभा की सीटें कहां कितनी बढ़ेंगी.",
+        "link": "https://ndtv.in/india/delimitation-bill-state-wise-lok-sabha-seats-up-bihar-bengal-maharashtra-mp-tamil-nadu-12390292#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1795886727.0
+      },
+      {
         "title": "सुप्रीम कोर्ट के आदेश के बाद तिरुपरनकुंड्रम पहाड़ी पर जला दीपक, भक्तों ने मनाया जश्न",
         "summary": "तमिलनाडु के तिरुपरनकुंड्रम पहाड़ी पर सुप्रीम कोर्ट के आदेश के बाद दीपाथून के अवसर पर पत्थर के स्तंभ पर दीप प्रज्वलित किया गया. हालांकि भारी सुरक्षा के बीच केवल 50 श्रद्धालुओं को प्रवेश मिला.",
         "link": "https://www.tv9hindi.com/india/tirupparankundram-deepathoon-lamp-lit-on-hilltop-after-supreme-court-order-3977614.html",
@@ -128,27 +149,6 @@
         "link": "https://ndtv.in/india/muzaffarpur-moving-bus-turned-into-fireball-50-passengers-jumped-out-windows-save-their-lives-12390148#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1795883728.0
-      },
-      {
-        "title": "1963 का वह डर जिसने दक्षिण के दलों को परिसीमन पर किया राजी, कैसे तय होंगी महिलाओं के लिए आरक्षित सीटें?",
-        "summary": "लोकसभा में पेश होने वाले परिसीमन विधेयक को दक्षिणी राज्यों का समर्थन मिल गया है, क्योंकि वे 1963 के परिसीमन जैसे सीट घटने के डर से चिंतित थे।",
-        "link": "https://www.jagran.com/news/national-lok-sabha-delimitation-bill-southern-states-womens-seats-news-in-hindi-40451665.html",
-        "source": "दैनिक जागरण",
-        "ts": 1795883400.0
-      },
-      {
-        "title": "DMK का परिसीमन बिल को फुल सपोर्ट, अमित शाह से मिलकर कनिमोझी बोलीं- 'हमें वह मिल गया जो हम चाहते थे'",
-        "summary": "पीएम मोदी के साथ डीएमके सांसद कनिमोझी.",
-        "link": "https://ndtv.in/india/dmk-mp-kanimozhi-said-we-decided-to-support-delimitation-bill-after-meeting-with-amit-shah-12390107#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795883106.0
-      },
-      {
-        "title": "मुजफ्फरपुर में चलती बस में लगी आग, 30 यात्री थे सवार, टला बड़ा हादसा",
-        "summary": "सोचिए कि वाहन चल रहा हो और उसमें यात्री सवार हों और चलते वाहन में आग लग जाए तो यात्रियों की क्या हालत होगी. ऐसी ही एक घटना मुजफ्फरपुर में घट गई. यहां सीतामढ़ी से पटना जा रही बस में आग लग गई. जिस समय बस में आग लगी उस समय…",
-        "link": "https://hindi.news18.com/news/bihar/muzaffarpur-fire-in-moving-bus-in-muzaffarpur-passengers-safe-ws-l-11019483.html",
-        "source": "News18 बिहार",
-        "ts": 1795882353.0
       }
     ]
   }
