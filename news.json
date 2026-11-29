@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-11-29T14:48:04+05:30",
+  "updated_at": "2026-11-29T22:37:30+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "Ranchi Crime News: घरेलू विवाद में देवर बना हैवान, भाभी को कुल्हाड़ी से काट डाला",
+        "summary": "रांची के चान्हो में रिश्ते शर्मसार हुए. मामूली कहासुनी पर देवर ने अपनी भाभी सुनीता उरांव की कुल्हाड़ी से निर्मम हत्या कर दी. वारदात के बाद आरोपी पिंजरा उरांव गिरफ्तार हो गया.",
+        "link": "https://www.tv9hindi.com/state/jharkhand/ranchi-axe-attack-devar-kills-bhabhi-in-chanho-over-dispute-3978262.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1795961013.0
+      },
       {
         "title": "Ray-Ban Meta स्मार्ट ग्लास चुराने गया चोर, गलती से खुद ही रिकॉर्ड कर बैठा अपनी चोरी",
         "summary": "Ray-Ban Meta स्मार्ट ग्लास चुराने गया चोर, गलती से खुद ही रिकॉर्ड कर बैठा अपनी चोरी",
@@ -31,36 +38,22 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-dispute-could-be-resolved-elder-brother-stabbed-his-younger-brother-accused-fled-muzaffarpur-news-c-1-1-noi1376-4981817-2026-11-29",
         "source": "अमर उजाला",
         "ts": 1795931727.0
-      },
-      {
-        "title": "नालंदा: बेटे के साथ मिलकर मां ने इस वजह से की बेटी की हत्या! राजगीर घूमने के बहाने वारदात",
-        "summary": "बिहार के नालंदा में रिश्तों को शर्मसार कर देने वाली एक सनसनीखेज घटना सामने आई है. यहां शनिवार (28 नवंबर) को प्रेम प्रसंग से नाराज एक भाई और मां ने अपनी ही किशोरी बहन की हत्या कर दी और शव को खेत में फेंककर फरार होने की…",
-        "link": "https://www.abplive.com/states/bihar/nalanda-mother-killed-her-daughter-in-rajgir-bihar-police-arrested-two-accused-ann-3220652",
-        "source": "ABP लाइव",
-        "ts": 1795876168.0
       }
     ],
     "market": [
+      {
+        "title": "बिहार में 824 करोड़ का निवेश, बक्सर और बेगूसराय में वरुण बेवरेजेज की उत्पादन इकाइयों से 1,000 लोगों को रोजगाw",
+        "summary": "वरुण बेवरेजेस लिमिटेड ने बुक्सर और बेगूसराय में नई उत्पादन इकाइयां स्थापित करने के लिए फंड दिया है, जिससे लगभग 1,000 नौकरियों का सृजन होगा और बिहार के खाद्य प्रसंस्करण और पेय क्षेत्र को बढ़ावा मिलेगा।",
+        "link": "https://hindi.oneindia.com/news/india/varun-beverages-bihar-investment-buxar-begusarai-2024-012-1694115.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1795957277.0
+      },
       {
         "title": "सद्गुरु से मिलने पहुंची एक्ट्रेस तमन्ना भाटिया 65,500 रुपये की साड़ी पहन, स्टाइल वायरल हो गया सोशल मीडिया पर, देखें फोटो",
         "summary": "65,500 रुपये की फ्लोरल साड़ी में दिखीं तमन्ना",
         "link": "https://ndtv.in/lifestyle/tamannaah-bhatia-meets-sadhguru-in-a-rs-65-500-floral-lilies-and-parijat-printed-saree-fashion-look-12391084#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1795940586.0
-      },
-      {
-        "title": "बिहार में सुधा दूध 5 रुपये तक महंगा! 1 दिसंबर से सुधा गोल्‍ड 72 रुपये/लीटर, टोंड-शक्ति-काउ मिल्‍क का नया रेट चार्ट देख लें",
-        "summary": "बिहार में सुधा ने दूध के दाम बढ़ाए.",
-        "link": "https://ndtv.in/business-news/bihar-sudha-milk-prices-hike-by-5-rupees-per-liter-from-1-december-2026-see-here-new-rate-chart-sudha-toned-gold-cow-milk-price-12391497#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795930651.0
-      },
-      {
-        "title": "देश में तेजी से उभर रहा बिहार का कारोबारी माहौल, कंपनियों की ग्रोथ में सभी राज्यों से आगे",
-        "summary": "बिहार में कारोबार और उद्यमिता के क्षेत्र में तेजी से बदलाव देखने को मिल रहा है. राज्य में सक्रिय कंपनियों की संख्या बढ़ने की रफ्तार देश के प्रमुख राज्यों में सबसे अधिक है. जून 2026 तक के आंकड़ों के मुताबिक, बिहार में…",
-        "link": "https://www.abplive.com/states/bihar/bihar-records-highest-growth-in-active-companies-with-a-15-percent-cagr-3220507",
-        "source": "ABP लाइव",
-        "ts": 1795853976.0
       },
       {
         "title": "अच्छी खबर: बिहार और एमपी के बीच 300 मेगावाट पावर बैंकिंग पर करार, ऊर्जा मंत्रियों के सम्मेलन में हुआ समझौता",
@@ -75,80 +68,87 @@
         "link": "https://www.amarujala.com/bihar/bihar-water-from-the-son-river-will-quench-the-thirst-of-aurangabad-dehri-and-sasaram-2026-11-28",
         "source": "अमर उजाला",
         "ts": 1795828815.0
+      },
+      {
+        "title": "बिहार: खाद्य संरक्षा इकाई की छापेमारी, मीठापुर के मां जानकी स्टोर से 30 हजार रुपये का पैकेटबंद पेयजल जब्त",
+        "summary": "पटना में खाद्य संरक्षा इकाई ने शनिवार को दो प्रतिष्ठानों का निरीक्षण किया। मिठापुर के मां जानकी स्टोर से 30 हजार रुपये का पैकेटबंद पेयजल जब्त कर बिक्री पर रोक लगाई गई। दोनों प्रतिष्ठानों से जांच के लिए चार नमूने लिए गए।",
+        "link": "https://www.amarujala.com/bihar/bihar-food-safety-unit-conducts-raid-packaged-drinking-water-worth-30-000-seized-from-maa-janki-2026-11-28",
+        "source": "अमर उजाला",
+        "ts": 1795828473.0
       }
     ],
     "entertainment": [
       {
-        "title": "Anpadh Bahu Trailer: नई भोजपुरी फिल्म अनपढ़ बहू’ का ट्रेलर रिलीज, संजना पांडेय ने दिखाई परिवार की अनबन",
-        "summary": "Anpadh Bahu Trailer: संजना पांडे की नई भोजपुरी फिल्म अनपढ़ बहू का ट्रेलर रिलीज, फैमिली में अनबन की दिखी झलक",
-        "link": "https://ndtv.in/bhojpuri-cinema/anpadh-bahu-trailer-released-of-sanjana-pandey-new-bhojpuri-film-12391285#publisher=newsstand",
+        "title": "शिव भक्ति में डूबा ये गाना पहले हो गया था रिजेक्ट, कैलाश खेर की आवाज में बना अमर, IPL में 80 करोड़ लोगों ने गाया था 'बम लहरी'",
+        "summary": "शिव भक्ति में डूबा कैलाश खेर का गाना जो कर दिया गया था रिजेक्ट",
+        "link": "https://ndtv.in/bollywood/kailash-kher-bam-lahiri-song-was-rejected-then-became-cult-hit-12393253#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795941222.0
+        "ts": 1795967645.0
       },
       {
-        "title": "आम्रपाली दुबे की भोजपुरी फिल्म रोजा का नया गाना ओ पर्दा नशीन रिलीज, मुस्लिम रोल में जीता दिल, सुजीत गौतम की आवाज",
-        "summary": "आम्रपाली दुबे का नया भोजपुरी गाना ओ पर्दा नशीन रिलीज, रोजा फिल्म में दिखी मुस्लिम किरदार में",
-        "link": "https://ndtv.in/bhojpuri-cinema/o-pardanasheen-song-released-from-aamrapali-dubey-bhojpuri-film-roza-bhojpuri-video-song-12391928#publisher=newsstand",
+        "title": "शादी फंक्शन में लगेंगी हूर! भोजपुरी एक्ट्रेस अक्षरा सिंह से लें एथनिक वियर के आइडिया",
+        "summary": "अक्षरा सिंह फिल्म 'ईठा' में श्रद्धा कपूर के साथ स्क्रीन शेयर करती नजर आने वाली हैं. एक्ट्रेस अक्षरा के एथनिक लुक्स शानदार और ग्रेसफुल होते हैं. वेडिंग सीजन के लिए आप उनसे आइडिया ले सकती हैं.",
+        "link": "https://www.tv9hindi.com/photo-gallery/lifestyle-photos/akshara-singh-ethnic-looks-wedding-season-outfit-inspiration-3978177.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1795964434.0
+      },
+      {
+        "title": "Pakistani Web Series 'जो बचे हैं संग समेट लो' भारत में नहीं होगी रिलीज, नेटफ्लिक्स इंडिया से हटाया गया नाम",
+        "summary": "पाकिस्तानी वेब सीरीज 'जो बचे हैं संग समेट लो' भारत में नहीं होगी रिलीज",
+        "link": "https://ndtv.in/web-series/pakistani-web-series-jo-bachay-hain-sang-samait-lo-will-not-release-in-india-12393175#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795939976.0
+        "ts": 1795963934.0
       },
       {
-        "title": "'कौन सा बाप अपनी बेटी से ऐसा करवाता है', Salman Khan ने काजी तौकीर की लगाई क्लास, फूट-फूटकर रोईं लव गिल",
-        "summary": "Bigg Boss 20: बिग बॉस 20 के वीकेंड का वार में इस बार सलमान खान का गुस्सा कई घरवालों पर फूट पड़ा। शो में गुल्लू और स्काउट को खास तौर पर होस्ट सलमान खान के निशाने पर देखा गया। उन्होंने दोनों",
-        "link": "https://hindi.oneindia.com/news/entertainment/bigg-boss-20-salman-khan-angry-on-qazi-touqeer-said-which-father-makes-his-daughter-do-this-1693875.html",
+        "title": "कातिल मूव्स और दिलकश अदाएं! वायरल डांस वीडियो ने जीता सोशल मीडिया यूजर्स का दिल",
+        "summary": "सोशल मीडिया पर जींस पहने एक लड़की का शानदार डांस वीडियो तेजी से वायरल हो रहा है. उसके जबरदस्त मूव्स और दिलकश अदाओं ने लोगों का ध्यान खींच लिया है. वीडियो को इंस्टा पर शेयर किया गया है.",
+        "link": "https://www.tv9hindi.com/trending/girl-energetic-dance-in-jeans-goes-viral-on-social-media-sparks-buzz-among-users-3978280.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1795962480.0
+      },
+      {
+        "title": "'बर्दाश्त की सीमा पार हुई, हाथ जोड़ रहा हूं', पवन सिंह ने परिवार से तोड़ा रिश्ता? मां-बड़े भाई से क्या कहा?",
+        "summary": "Pawan Singh: भोजपुरी सिनेमा के चर्चित एक्टर और गायक पवन सिंह एक बार फिर अपनी निजी जिंदगी को लेकर सुर्खियों में आ गए हैं। आज यानी 29 नवंबर 2026 (रविवार) को उन्होंने फेसबुक और इंस्टाग्राम स्टोरी पर परिवार से जुड़ी तस्वीर",
+        "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-why-break-relation-with-entire-family-said-cross-limit-of-my-tolerance-but-not-maa-1694049.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1795929725.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 नवम्बर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795899636.0
-      },
-      {
-        "title": "Dhurandhar की सिंगर रेबल के साथ हुआ बड़ा हादसा, लाइव शो के बीच चेहरे पर लगा ड्रोन, मिनटों में वीडियो वायरल",
-        "summary": "Dhurandhar Singer Reble Accident: फिल्म 'धुरंधर' के गानों से सुर्खियां बटोर रहीं रैपर और सिंगर रेबल के साथ लाइव परफॉर्मेंस के दौरान एक बड़ा हादसा हो गया है। असम के गुवाहाटी में एक अवॉर्ड समारोह में स्टेज पर गाते वक्त…",
-        "link": "https://hindi.oneindia.com/news/entertainment/dhurandhar-singer-reble-accident-drone-struck-her-face-during-live-performance-video-viral-1693361.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1795853416.0
+        "ts": 1795951084.0
       }
     ],
     "politics": [
       {
-        "title": "परिसीमन बिल: आखिरी वक्त में पलटेगा खेल? स्टालिन को मनाने पहुंचे सोनिया-ममता समेत INDIA ब्लॉक के नेता",
-        "summary": "परिसीमन बिल पर DMK और NCP-SP के समर्थन से INDIA गठबंधन में मतभेद बढ़ गया है. सोनिया, राहुल और खरगे स्टालिन को मनाने चेन्नई पहुंचे हैं. संसद से बिल पास कराने में DMK की भूमिका अहम है.",
-        "link": "https://www.tv9hindi.com/india/delimitation-bill-stalin-support-sonia-rahul-gandhi-chennai-india-bloc-vote-math-3977974.html",
+        "title": "परिसीमन बिल पेश होने से पहले BJP खेमे में खुशखबरी, लोकसभा में बढ़ा एक और सांसद, स्पीकर ने दिलाई शपथ",
+        "summary": "महिला आरक्षण और परिसीमन विधेयक सोमवार को लोकसभा में पेश होंगे. इससे पहले नागांव के सांसद देबाशीष शर्मा ने शपथ ली. DMK और शरद पवार की पार्टी के समर्थन से वोटों का गणित बदल गया है.",
+        "link": "https://www.tv9hindi.com/india/women-reservation-delimitation-bills-bjp-gains-one-vote-ahead-lok-sabha-showdown-debashish-sharma-take-oath-3978337.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1795943652.0
+        "ts": 1795970924.0
       },
       {
-        "title": "झारखंड के रामगढ़ में भीषण सड़क हादसा, 4 बच्चों समेत 13 की मौत",
-        "summary": "झारखंड के रामगढ़ में रांची-पटना हाईवे पर भीषण सड़क हादसे में 13 लोगों की मौत हो गई. मृतकों में 4 बच्चे और 4 महिलाएं शामिल हैं. सभी रजरप्पा मंदिर जा रहे थे.",
-        "link": "https://www.tv9hindi.com/videos/jharkhand-13-dead-in-tragic-ramgarh-road-accident-on-ranchi-patna-highway-3977991.html",
+        "title": "सुनील गावस्कर को टीम इंडिया पर आया गुस्सा, क्राइस्टचर्च टेस्ट के बीच इस फैसले पर उठाए सवाल",
+        "summary": "टीम इंडिया मैनेजमेंट इस टेस्ट सीरीज में अपने कुछ फैसलों के कारण विवादों में रहा है, जिसमें प्लेइंग-11 का चयन सबसे अहम है. मगर टेस्ट मैच के तीसरे दिन भी एक ऐसा फैसला हुआ, जिस पर बवाल मच गया.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/sunil-gavaskar-questions-team-india-ignoring-siraj-concussion-substitute-ind-vs-new-zealand-3978320.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1795943386.0
+        "ts": 1795968614.0
       },
       {
-        "title": "'ज्ञानेश कुमार को दिया गया ब्लैंक चेक', SIR विवाद के बाद अब परिसीमन विधेयक को लेकर CEC क्यों हो रहे आलोचना के शिकार",
-        "summary": "राहुल गांधी और अन्य विपक्षी नेताओं ने मुख्य चुनाव आयुक्त ज्ञानेश कुमार की परिसीमन आयोग में प्रस्तावित भूमिका पर सवाल उठाए हैं।",
-        "link": "https://www.jagran.com/news/national-why-is-cec-gyanesh-kumar-facing-fresh-backlash-on-delimitation-bill-after-sir-row-40452045.html",
-        "source": "दैनिक जागरण",
-        "ts": 1795938641.0
-      },
-      {
-        "title": "Panchayat 5 Review: पहला एपिसोड देखने के बाद कैसा था दर्शकों का रिएक्शन, कहां और किसे दिखाया गया ये एपिसोड?",
-        "summary": "Panchayat 5 First Episode Review: पंचायत 5 का पहला एपिसोड देखने के बाद कुछ ऐसा था फैन्स का रिएक्शन",
-        "link": "https://ndtv.in/web-series/panchayat-5-review-audience-clapped-after-watching-first-episode-12388903#publisher=newsstand",
+        "title": "पटना में यूट्यूबर आर्यन केल्विन के प्रोग्राम में हंगामा, पुलिस पर पथराव, भाजपा-जदयू दफ्तर के पोस्टर फाड़े",
+        "summary": "पटना में यूट्यूबर आर्यन केल्विन के कार्यक्रम में भारी हंगामा हो गया.",
+        "link": "https://ndtv.in/bihar-news/youtuber-aryan-kelvin-patna-event-uproar-police-pelted-with-stones-bjp-jdu-posters-torn-down-12392891#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795937043.0
+        "ts": 1795965519.0
       },
       {
-        "title": "बिहार म्यूजियम पर फिदा हुए पीएम मोदी, 'मन की बात' में जमकर तारीफ; वडनगर का भी जिक्र",
-        "summary": "पीएम मोदी ने मन की बात कार्यक्रम में की बिहार और वडनगर म्यूजियम की तारीफ (फोटो:NDTV)",
-        "link": "https://ndtv.in/india/pm-modi-mann-ki-baat-140th-episode-bihar-museum-vadnagar-museum-red-dot-award-and-sanchar-saathi-app-12391697#publisher=newsstand",
+        "title": "बिहार की कोसी नदी में मिलीं 40 गंगा डॉल्फिन और 450 कछुए, दुर्लभ घड़ियाल भी दिखा",
+        "summary": "कोसी क्षेत्र में बिहार जैव विविधता सर्वेक्षण 40 किमी के दायरे में 40 गंगा नदी डॉल्फ़िन, 450 कछुए, एक युवा घड़ियाल और 16 जलपक्षी प्रजातियों को दर्ज करता है।",
+        "link": "https://hindi.oneindia.com/news/india/koshi-river-biodiversity-survey-dolphins-turtles-gharial-bihar-012-1694125.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1795959073.0
+      },
+      {
+        "title": "लड़ाकू विमानों के बाद अब पाकिस्तान ने सऊदी अरब में सैनिक तैनात किए",
+        "summary": "सऊदी अरब जाने वाले पाकिस्तानी सेना के जवानों के लिए एक विदाई समारोह भी आयोजित किया गया. 28 नवंबर, 2026 को आयोजित इस समारोह में संघीय रक्षा मंत्री ख्वाजा मुहम्मद आसिफ मुख्य अतिथि के रूप में शामिल हुए.",
+        "link": "https://ndtv.in/world-news/pakistan-has-now-deployed-troops-to-saudi-arabia-after-fighter-jets-12392440#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795935504.0
+        "ts": 1795950736.0
       }
     ]
   }
