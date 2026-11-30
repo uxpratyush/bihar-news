@@ -28,9 +28,9 @@ import requests
 OUTPUT_FILE = Path(__file__).parent / "news.json"
 IST = ZoneInfo("Asia/Kolkata")
 
-ITEMS_PER_CATEGORY = 5       # top N shown per section
-MAX_PER_SOURCE = 2           # soft cap so one outlet doesn't dominate a section
-MAX_AGE_DAYS = 7             # ignore stale items
+ITEMS_PER_CATEGORY = 10       # top N shown per section
+MAX_PER_SOURCE = 4           # soft cap so one outlet doesn't dominate a section
+MAX_AGE_DAYS = 4             # ignore stale items
 REQUEST_TIMEOUT = 15
 SUMMARY_MAX_CHARS = 220
 USER_AGENT = (
