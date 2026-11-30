@@ -1,59 +1,66 @@
 {
-  "updated_at": "2026-11-29T22:37:30+05:30",
+  "updated_at": "2026-11-30T12:54:15+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "Ranchi Crime News: घरेलू विवाद में देवर बना हैवान, भाभी को कुल्हाड़ी से काट डाला",
-        "summary": "रांची के चान्हो में रिश्ते शर्मसार हुए. मामूली कहासुनी पर देवर ने अपनी भाभी सुनीता उरांव की कुल्हाड़ी से निर्मम हत्या कर दी. वारदात के बाद आरोपी पिंजरा उरांव गिरफ्तार हो गया.",
-        "link": "https://www.tv9hindi.com/state/jharkhand/ranchi-axe-attack-devar-kills-bhabhi-in-chanho-over-dispute-3978262.html",
+        "title": "गया: पाकिस्तान के आतंकी से कनेक्शन का शक, ATS ने अलीगंज से युवक को हिरासत में लिया; पुलिस को नहीं लगी भनक",
+        "summary": "gaya-ats-raid-nishat-khurshid-detained-suspected-pakistan-terror-link",
+        "link": "https://www.amarujala.com/bihar/gaya/gaya-ats-raid-nishat-khurshid-detained-suspected-pakistan-terror-link-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796020556.0
+      },
+      {
+        "title": "लखनऊ: बुलिंग से परेशान 10वीं का छात्र पिता की पिस्टल लेकर स्कूल पहुंचा, छुट्टी के बाद की फायरिंग; 4 साल का बच्चा घायल",
+        "summary": "लखनऊ के कैंट इलाके में एक हाईस्कूल का छात्र अपने पिता की लाइसेंसी पिस्टल लेकर स्कूल पहुंच गया. छुट्टी के बाद उसने साथियों को डराने के लिए फायरिंग कर दी. इस दौरान गोली 4 साल के मासूम को लग गई.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/lucknow-school-student-firing-4-year-old-boy-injured-3978618.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1795961013.0
+        "ts": 1796019723.0
       },
       {
-        "title": "Ray-Ban Meta स्मार्ट ग्लास चुराने गया चोर, गलती से खुद ही रिकॉर्ड कर बैठा अपनी चोरी",
-        "summary": "Ray-Ban Meta स्मार्ट ग्लास चुराने गया चोर, गलती से खुद ही रिकॉर्ड कर बैठा अपनी चोरी",
-        "link": "https://ndtv.in/zara-hatke/ray-ban-meta-smart-glasses-thief-recorded-himself-canada-viral-12392057#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795942612.0
+        "title": "बिहार: कहां है BPSC टीचर शिवानी? ससुरालवालों पर हत्या कर डेड बॉडी गायब करने का आरोप, वैशाली में इसी साल हुई थी शादी",
+        "summary": "बिहार के वैशाली जिले में BPSC शिक्षिका शिवानी के रहस्यमयी तरीके से लापता होने से हड़कंप मच गया है.. परिजनों ने ससुराल वालों पर हत्या कर शव गायब करने का आरोप लगाया है",
+        "link": "https://www.tv9hindi.com/state/bihar/vaishali-bpsc-teacher-shivani-missing-family-alleges-murder-3978511.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796019493.0
       },
       {
-        "title": "हरदोई में बुद्ध कथा के चंदे को लेकर खूनी खेल, चाचा की फावड़े से काटकर हत्या, एक अन्य की हालत नाजुक",
-        "summary": "एएसपी पश्चिमी ने बताया कि हरपालपुर थाना क्षेत्र अंतर्गत ग्राम करणपुर मथनी में गांव में ही मूर्ति लगाए जाने के लिए चंदे की मांग को लेकर विवाद हो गया था, जिसमें छत्रसाल ने गांव के ही जयराम की फावड़े से मारकर हत्या कर दी…",
-        "link": "https://ndtv.in/uttar-pradesh-news/up-crime-murder-in-hardoi-over-donations-for-buddha-katha-12391943#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795940228.0
-      },
-      {
-        "title": "बिहार: शोरूम से 6.50 लाख की ज्वेलरी चोरी कर निकली, दूसरी जगह कैसे पकड़ी गई? कौन है वह",
-        "summary": "बक्सर के पीपी रोड स्थित किसना ज्वेलरी शोरूम से खरीदारी के बहाने तीन सोने की चेन चोरी होने का मामला सामने आया है। करीब 6.50 लाख रुपये की चेन चोरी के मामले में पुलिस ने सीसीटीवी फुटेज के आधार पर युवती को हिरासत में लिया…",
-        "link": "https://www.amarujala.com/bihar/patna/under-the-guise-of-shopping-jewellery-worth-rs-650-lakh-was-stolen-today-bihar-news-patna-news-c-1-1-noi1581-4981833-2026-11-29",
+        "title": "बिहार: तेज रफ्तार बुलेट की टक्कर से 60 वर्षीय अधेड़ की मौत, मुआवजे की मांग पर 3 घंटे एनएच-80 जाम",
+        "summary": "बिहार के मुंगेर में सफियासराय थाना क्षेत्र के जगदंबापुर फरदा में तेज रफ्तार बुलेट बाइक ने दो ग्रामीणों को टक्कर मार दी।",
+        "link": "https://www.amarujala.com/bihar/munger/man-dies-during-treatment-after-bullet-bike-collision-nh-80-blocked-over-compensation-demand-munger-news-c-1-1-noi1377-4984914-2026-11-30",
         "source": "अमर उजाला",
-        "ts": 1795936921.0
+        "ts": 1796017184.0
       },
       {
-        "title": "बिहार: 12 कट्ठा जमीन के लिए खूनी संघर्ष, बड़े भाई ने छोटे को चाकू से गोदा; पेट से आंत तक आई बाहर",
-        "summary": "मुजफ्फरपुर के मोतीपुर में 12 कट्ठा जमीन विवाद में बड़े भाई ने छोटे भाई नंदलाल भगत पर चाकू से कई वार किए। हमले में उनकी आंत बाहर आ गई। गंभीर हालत में अस्पताल में भर्ती नंदलाल का इलाज जारी है। आरोपी फरार है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-dispute-could-be-resolved-elder-brother-stabbed-his-younger-brother-accused-fled-muzaffarpur-news-c-1-1-noi1376-4981817-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795931727.0
+        "title": "विधवा से प्यार, यौन शोषण और फिर हत्या... सूरत में घटना का आरोपी यूपी के गाजीपुर से गिरफ्तार",
+        "summary": "हत्या के बाद बबूल राजभर अपना मोबाइल बंद कर उत्तर प्रदेश स्थित अपने गांव भाग गया था. पुलिस ने ह्यूमन इंटेलिजेंस और तकनीकी सर्विलांस की मदद से उसकी लोकेशन ट्रेस की. इसके बाद इच्छापुर पुलिस और क्राइम ब्रांच की टीम उत्तर…",
+        "link": "https://ndtv.in/crime-news/gujarat-crime-woman-murdered-gujarat-police-and-uttar-pradesh-police-arrest-the-accused-12394543#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796007972.0
       }
     ],
     "market": [
+      {
+        "title": "प्राइवेट नौकरी छोड़ गांव लौटा इंजीनियर, 8 एकड़ में मिर्च-टमाटर उगाकर हर महीने कमा रहा 10 लाख रुपये",
+        "summary": "उदय मिर्च और टमाटर की खेती करके महीने की 10 लाख की शुद्ध कमाई कर रहे हैं (फोटो- IANS, AI से क्लियर किया गया)",
+        "link": "https://ndtv.in/india/jharkhand-engineer-return-village-earn-10-lakhs-per-month-by-chilli-cultivation-modern-farming-success-story-youtube-training-12394372#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796020466.0
+      },
+      {
+        "title": "1959 में हुई थी शुरुआत, कभी शाम को बजता था म्यूजिक बैंड, आज भी शॉपिंग के लिए खास है पटना का ये बाजार",
+        "summary": "दिल्ली के सरोजनी नगर जैसा है पटना का हथुआ मार्केट",
+        "link": "https://ndtv.in/business-news/patna-hathwa-market-history-shopping-famous-market-12395159#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796020078.0
+      },
       {
         "title": "बिहार में 824 करोड़ का निवेश, बक्सर और बेगूसराय में वरुण बेवरेजेज की उत्पादन इकाइयों से 1,000 लोगों को रोजगाw",
         "summary": "वरुण बेवरेजेस लिमिटेड ने बुक्सर और बेगूसराय में नई उत्पादन इकाइयां स्थापित करने के लिए फंड दिया है, जिससे लगभग 1,000 नौकरियों का सृजन होगा और बिहार के खाद्य प्रसंस्करण और पेय क्षेत्र को बढ़ावा मिलेगा।",
         "link": "https://hindi.oneindia.com/news/india/varun-beverages-bihar-investment-buxar-begusarai-2024-012-1694115.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1795957277.0
-      },
-      {
-        "title": "सद्गुरु से मिलने पहुंची एक्ट्रेस तमन्ना भाटिया 65,500 रुपये की साड़ी पहन, स्टाइल वायरल हो गया सोशल मीडिया पर, देखें फोटो",
-        "summary": "65,500 रुपये की फ्लोरल साड़ी में दिखीं तमन्ना",
-        "link": "https://ndtv.in/lifestyle/tamannaah-bhatia-meets-sadhguru-in-a-rs-65-500-floral-lilies-and-parijat-printed-saree-fashion-look-12391084#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795940586.0
       },
       {
         "title": "अच्छी खबर: बिहार और एमपी के बीच 300 मेगावाट पावर बैंकिंग पर करार, ऊर्जा मंत्रियों के सम्मेलन में हुआ समझौता",
@@ -68,87 +75,80 @@
         "link": "https://www.amarujala.com/bihar/bihar-water-from-the-son-river-will-quench-the-thirst-of-aurangabad-dehri-and-sasaram-2026-11-28",
         "source": "अमर उजाला",
         "ts": 1795828815.0
-      },
-      {
-        "title": "बिहार: खाद्य संरक्षा इकाई की छापेमारी, मीठापुर के मां जानकी स्टोर से 30 हजार रुपये का पैकेटबंद पेयजल जब्त",
-        "summary": "पटना में खाद्य संरक्षा इकाई ने शनिवार को दो प्रतिष्ठानों का निरीक्षण किया। मिठापुर के मां जानकी स्टोर से 30 हजार रुपये का पैकेटबंद पेयजल जब्त कर बिक्री पर रोक लगाई गई। दोनों प्रतिष्ठानों से जांच के लिए चार नमूने लिए गए।",
-        "link": "https://www.amarujala.com/bihar/bihar-food-safety-unit-conducts-raid-packaged-drinking-water-worth-30-000-seized-from-maa-janki-2026-11-28",
-        "source": "अमर उजाला",
-        "ts": 1795828473.0
       }
     ],
     "entertainment": [
       {
-        "title": "शिव भक्ति में डूबा ये गाना पहले हो गया था रिजेक्ट, कैलाश खेर की आवाज में बना अमर, IPL में 80 करोड़ लोगों ने गाया था 'बम लहरी'",
-        "summary": "शिव भक्ति में डूबा कैलाश खेर का गाना जो कर दिया गया था रिजेक्ट",
-        "link": "https://ndtv.in/bollywood/kailash-kher-bam-lahiri-song-was-rejected-then-became-cult-hit-12393253#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1795967645.0
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 नवम्बर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796022046.0
       },
       {
-        "title": "शादी फंक्शन में लगेंगी हूर! भोजपुरी एक्ट्रेस अक्षरा सिंह से लें एथनिक वियर के आइडिया",
-        "summary": "अक्षरा सिंह फिल्म 'ईठा' में श्रद्धा कपूर के साथ स्क्रीन शेयर करती नजर आने वाली हैं. एक्ट्रेस अक्षरा के एथनिक लुक्स शानदार और ग्रेसफुल होते हैं. वेडिंग सीजन के लिए आप उनसे आइडिया ले सकती हैं.",
-        "link": "https://www.tv9hindi.com/photo-gallery/lifestyle-photos/akshara-singh-ethnic-looks-wedding-season-outfit-inspiration-3978177.html",
+        "title": "Bigg Boss 20: लव गिल बिग बॉस से बाहर हुईं या सीक्रेट रूम में भेजा गया? फैंस को सच पसंद नहीं आएगा",
+        "summary": "बिग बॉस 20 से लव गिल के एविक्शन के बाद सीक्रेट रूम की चर्चाएं चल रही हैं. सोशल मीडिया पर लोग कयास लगा रहे हैं कि उन्हें सीक्रेट रूम में भेजा गया होगा. पर क्या है इसकी सच्चाई. आइए जानते हैं.",
+        "link": "https://www.tv9hindi.com/entertainment/television/love-gill-evicted-from-salman-khan-bigg-boss-20-3978680.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1795964434.0
+        "ts": 1796019313.0
       },
       {
-        "title": "Pakistani Web Series 'जो बचे हैं संग समेट लो' भारत में नहीं होगी रिलीज, नेटफ्लिक्स इंडिया से हटाया गया नाम",
-        "summary": "पाकिस्तानी वेब सीरीज 'जो बचे हैं संग समेट लो' भारत में नहीं होगी रिलीज",
-        "link": "https://ndtv.in/web-series/pakistani-web-series-jo-bachay-hain-sang-samait-lo-will-not-release-in-india-12393175#publisher=newsstand",
+        "title": "Meri Pari Meri Beti Bhojpuri Song: भोजपुरी सॉन्ग 'मेरी परी मेरी बेटी' गाने ने छुआ दिल, माही श्रीवास्तव बनी दुल्हन तो भर आई पिता की आंखें",
+        "summary": "Meri Pari Meri Beti Bhojpuri Song: 'कन्यादान 2' का इमोशनल सॉन्ग 'मेरी परी मेरी बेटी' रिलीज, माही श्रीवास्तव का इमोशनल अंदाज",
+        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-meri-pari-meri-beti-mahi-shrivastava-father-daughter-emotional-bond-kanyadaan-2-song-12394829#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795963934.0
+        "ts": 1796017787.0
       },
       {
-        "title": "कातिल मूव्स और दिलकश अदाएं! वायरल डांस वीडियो ने जीता सोशल मीडिया यूजर्स का दिल",
-        "summary": "सोशल मीडिया पर जींस पहने एक लड़की का शानदार डांस वीडियो तेजी से वायरल हो रहा है. उसके जबरदस्त मूव्स और दिलकश अदाओं ने लोगों का ध्यान खींच लिया है. वीडियो को इंस्टा पर शेयर किया गया है.",
-        "link": "https://www.tv9hindi.com/trending/girl-energetic-dance-in-jeans-goes-viral-on-social-media-sparks-buzz-among-users-3978280.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1795962480.0
+        "title": "भोजपुरी एक्ट्रेस अक्षरा सिंह बनीं मराठी मुलगी, ईठा के मिर्च मसाला गाने में श्रद्धा कपूर को दी टक्कर, गदगद हुए फैंस",
+        "summary": "अक्षरा सिंह बनीं मराठी मुलगी, ईठा के गाने मिर्च मसाला पर लावणी से श्रद्धा कपूर को दी टक्कर",
+        "link": "https://ndtv.in/bollywood/bhojpuri-actress-akshara-singh-eetha-song-mirch-masala-gave-competition-to-shraddha-kapoor-as-marathi-mulgi-12394790#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796013099.0
       },
       {
-        "title": "'बर्दाश्त की सीमा पार हुई, हाथ जोड़ रहा हूं', पवन सिंह ने परिवार से तोड़ा रिश्ता? मां-बड़े भाई से क्या कहा?",
-        "summary": "Pawan Singh: भोजपुरी सिनेमा के चर्चित एक्टर और गायक पवन सिंह एक बार फिर अपनी निजी जिंदगी को लेकर सुर्खियों में आ गए हैं। आज यानी 29 नवंबर 2026 (रविवार) को उन्होंने फेसबुक और इंस्टाग्राम स्टोरी पर परिवार से जुड़ी तस्वीर",
-        "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-why-break-relation-with-entire-family-said-cross-limit-of-my-tolerance-but-not-maa-1694049.html",
+        "title": "Pawan Singh Affairs: 6 एक्ट्रेसेस के साथ था पवन सिंह का अफेयर? अब परिवार से तोड़ा नाता, क्या करेंगे तीसरी शादी",
+        "summary": "Pawan Singh Affairs: भोजपुरी इंडस्ट्री में पवन सिंह का नाम किसी पहचान का मोहताज नहीं है। उनके गाने और फिल्में दर्शकों के बीच खूब पसंद किए जाते हैं लेकिन प्रोफेशनल लाइफ के साथ उनकी पर्सनल लाइफ भी हमेशा सुर्खियों में रही",
+        "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-affairs-with-6-actresses-now-he-broke-relationship-with-his-family-do-third-marriage-1694133.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1795951084.0
+        "ts": 1795998913.0
       }
     ],
     "politics": [
       {
-        "title": "परिसीमन बिल पेश होने से पहले BJP खेमे में खुशखबरी, लोकसभा में बढ़ा एक और सांसद, स्पीकर ने दिलाई शपथ",
-        "summary": "महिला आरक्षण और परिसीमन विधेयक सोमवार को लोकसभा में पेश होंगे. इससे पहले नागांव के सांसद देबाशीष शर्मा ने शपथ ली. DMK और शरद पवार की पार्टी के समर्थन से वोटों का गणित बदल गया है.",
-        "link": "https://www.tv9hindi.com/india/women-reservation-delimitation-bills-bjp-gains-one-vote-ahead-lok-sabha-showdown-debashish-sharma-take-oath-3978337.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1795970924.0
-      },
-      {
-        "title": "सुनील गावस्कर को टीम इंडिया पर आया गुस्सा, क्राइस्टचर्च टेस्ट के बीच इस फैसले पर उठाए सवाल",
-        "summary": "टीम इंडिया मैनेजमेंट इस टेस्ट सीरीज में अपने कुछ फैसलों के कारण विवादों में रहा है, जिसमें प्लेइंग-11 का चयन सबसे अहम है. मगर टेस्ट मैच के तीसरे दिन भी एक ऐसा फैसला हुआ, जिस पर बवाल मच गया.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/sunil-gavaskar-questions-team-india-ignoring-siraj-concussion-substitute-ind-vs-new-zealand-3978320.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1795968614.0
-      },
-      {
-        "title": "पटना में यूट्यूबर आर्यन केल्विन के प्रोग्राम में हंगामा, पुलिस पर पथराव, भाजपा-जदयू दफ्तर के पोस्टर फाड़े",
-        "summary": "पटना में यूट्यूबर आर्यन केल्विन के कार्यक्रम में भारी हंगामा हो गया.",
-        "link": "https://ndtv.in/bihar-news/youtuber-aryan-kelvin-patna-event-uproar-police-pelted-with-stones-bjp-jdu-posters-torn-down-12392891#publisher=newsstand",
+        "title": "सरसों की चटनी कैसे बनाएं? बिहारी स्टाइल में घर पर बनाएं तीखी-चटपटी चटनी",
+        "summary": "Sarso ki Chutney : सरसों की चटनी कैसे बनाएं?",
+        "link": "https://ndtv.in/food/how-to-make-bihari-style-mustard-chutney-recipe-12392106#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795965519.0
+        "ts": 1796023451.348972
       },
       {
-        "title": "बिहार की कोसी नदी में मिलीं 40 गंगा डॉल्फिन और 450 कछुए, दुर्लभ घड़ियाल भी दिखा",
-        "summary": "कोसी क्षेत्र में बिहार जैव विविधता सर्वेक्षण 40 किमी के दायरे में 40 गंगा नदी डॉल्फ़िन, 450 कछुए, एक युवा घड़ियाल और 16 जलपक्षी प्रजातियों को दर्ज करता है।",
-        "link": "https://hindi.oneindia.com/news/india/koshi-river-biodiversity-survey-dolphins-turtles-gharial-bihar-012-1694125.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1795959073.0
+        "title": "मध्य प्रदेश के सतना में हादसा, बस-डंपर की भीषण टक्कर, 11 यात्रियों की मौत",
+        "summary": "बस के ऊपर डंपर पलटने से वाहन का बड़ा हिस्सा दब गया. बचावकर्मियों ने जेसीबी की मदद से मलबा हटाने का काम शुरू किया है. स्थानीय लोग भी प्रशासन की टीमों के साथ मदद में जुटे रहे.",
+        "link": "https://www.tv9hindi.com/state/madhya-pradesh/satna-bus-dumper-accident-people-dead-nagod-kachnar-mod-3978741.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796022843.0
       },
       {
-        "title": "लड़ाकू विमानों के बाद अब पाकिस्तान ने सऊदी अरब में सैनिक तैनात किए",
-        "summary": "सऊदी अरब जाने वाले पाकिस्तानी सेना के जवानों के लिए एक विदाई समारोह भी आयोजित किया गया. 28 नवंबर, 2026 को आयोजित इस समारोह में संघीय रक्षा मंत्री ख्वाजा मुहम्मद आसिफ मुख्य अतिथि के रूप में शामिल हुए.",
-        "link": "https://ndtv.in/world-news/pakistan-has-now-deployed-troops-to-saudi-arabia-after-fighter-jets-12392440#publisher=newsstand",
+        "title": "खतरे में शहबाज शरीफ की कुर्सी! कराची में राष्ट्रीय ध्वज उतारकर लहराया गया सिंध का झंडा",
+        "summary": "पाकिस्तान में सेना और सरकार के खिलाफ गुस्सा बढ़ रहा है, खासकर सिंध प्रांत में जहां क्षेत्रीय राष्ट्रवाद की आवाज बुलंद हो रही है. कराची में सिंधियों ने पाकिस्तानी झंडा उतारकर सिंध का झंडा फहराया.",
+        "link": "https://www.tv9hindi.com/world/pakistan-sindh-nationalists-anger-karachi-flag-incident-anti-govt-protests-3978697.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796022597.0
+      },
+      {
+        "title": "बतौर विधायक पहली पर सदन पहुंचे प्रशांत किशोर, परिसीमन बिल पर तमिलनाडु का फॉर्मूला बता जताई चिंता",
+        "summary": "प्रशांत किशोर बिहार विधानसभा की कार्यवाही में हुए शामिल",
+        "link": "https://ndtv.in/bihar-news/prashant-kishor-attend-bihar-vidhan-sabha-proceedings-today-raise-question-on-delimitation-bill-12395296#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1795950736.0
+        "ts": 1796020655.0
+      },
+      {
+        "title": "कौन थीं राजकुमारी?: दिवंगत राम विलास पासवान के परिवार में कौन-कौन? चिराग पासवान की 'बड़ी मां' का निधन",
+        "summary": "Ram Vilas Paswan Family Tree: भूतपूर्व केंद्रीय मंत्री और लोक जनशक्ति पार्टी के संस्थापक राम विलास पासवान के निधन के करीब छह साल बाद उनकी पहली पत्नी राजकुमारी देवी का सोमवार को निधन हो गया। केंद्रीय मंत्री चिराग पासवान…",
+        "link": "https://www.amarujala.com/jharkhand/go-throuhg-ram-vilas-paswan-family-tree-ram-vilas-paswan-wife-rajkumar-devi-passed-away-chirag-paswan-news-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796019750.0
       }
     ]
   }
