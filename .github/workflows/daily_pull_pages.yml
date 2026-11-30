@@ -7,7 +7,7 @@ on:
     - cron: "30 8 * * *"   # 14:00 IST
   push:
     branches: [main]
-    paths: ["index.html"]  # redeploy when you edit the page
+    paths: ["index.html", "banner.jpg"]  # redeploy when you edit the page
   workflow_dispatch:
 
 permissions:
@@ -55,7 +55,7 @@ jobs:
       - name: Assemble site folder
         run: |
           mkdir _site
-          cp index.html news.json _site/
+          cp index.html news.json banner.jpg _site/
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
