@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-11-30T13:52:21+05:30",
+  "updated_at": "2026-11-30T14:20:23+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "UP: क्या रेप के बाद हुई हत्या? गोंडा में 5 साल की बच्ची का शव मिला, पुलिस मुठभेड़ में आरोपी जख्मी",
+        "summary": "गोंडा के इस मामले में होटल दयाल पैलेस भी जांच के दायरे में आ गया है. होटल का संचालन हिरासत में लिए गए युवक के पिता रघुनाथ मिश्रा करते हैं.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/gonda-nawabganj-five-year-old-girl-death-accused-police-firing-3978822.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796027321.0
+      },
       {
         "title": "44वीं बार इस मंदिर में चोरी, आधी रात को घुसा चोर; देवी भुवनेश्वरी का आभूषण ले उड़ा",
         "summary": "तमिलनाडु के रानीपेट्टई जिले के वन्निवेदु श्री अगस्त्य स्वामी मंदिर में आधी रात को चोरी की घटना सामने आई है. चोर मंदिर के दरवाजे तोड़कर देवी भुवनेश्वरी के गले से सोने का मंगलसूत्र चुराकर फरार हो गया.",
@@ -54,11 +61,11 @@
         "ts": 1796006396.0
       },
       {
-        "title": "बिहार: कांग्रेस नेता हरिनारायण कुशवाहा को जान से मारने की धमकी, भाई के हत्याकांड में पैरवी रोकने का अल्टीमेटम",
-        "summary": "गोपालगंज के कुचायकोट विधानसभा क्षेत्र से कांग्रेस के पूर्व प्रत्याशी और उद्योगपति हरिनारायण सिंह कुशवाहा को अज्ञात व्यक्ति ने फोन कर जान से मारने की धमकी दी है।",
-        "link": "https://www.amarujala.com/bihar/saran/political-and-business-circles-in-gopalganj-former-congress-candidate-harinarayan-singh-receives-a-death-threat-bihar-news-saran-news-c-1-1-noi1232-4984933-2026-11-30",
+        "title": "बिहार: भाई-भाई के विवाद में घर में लगाई आग! सिलेंडर जलाने का आरोप, परिवार को अंदर बंद कर फरार हुआ भाई",
+        "summary": "बिहार के सीवान जिले के महाराजगंज थाना क्षेत्र के रामापाली गांव में भाइयों के बीच चल रहा घरेलू विवाद हिंसक मोड़ पर पहुंच गया। आरोप है कि एक भाई ने घर में रखे गैस सिलेंडर में आग लगा दी और अंदर मौजूद लोगों को बाहर से ताला…",
+        "link": "https://www.amarujala.com/bihar/saran/siwan-brother-dispute-house-fire-gas-cylinder-family-locked-inside-ramapali-village-2026-11-30",
         "source": "अमर उजाला",
-        "ts": 1795980815.0
+        "ts": 1795983863.0
       },
       {
         "title": "पटना: यूट्यूबर केल्विन का कार्यक्रम रद्द होने पर भीड़ बेकाबू , पथराव में पुलिसकर्मियों समेत कई जख्मी",
@@ -66,23 +73,9 @@
         "link": "https://www.abplive.com/states/bihar/patna-youtuber-aryan-kelvin-event-chaos-at-miller-school-ground-several-including-police-personnel-injured-in-stone-pelting-ann-3221067",
         "source": "ABP लाइव",
         "ts": 1795973254.0
-      },
-      {
-        "title": "बिहार: शोरूम से 6.50 लाख की ज्वेलरी चोरी कर निकली, दूसरी जगह कैसे पकड़ी गई? कौन है वह",
-        "summary": "बक्सर के पीपी रोड स्थित किसना ज्वेलरी शोरूम से खरीदारी के बहाने तीन सोने की चेन चोरी होने का मामला सामने आया है। करीब 6.50 लाख रुपये की चेन चोरी के मामले में पुलिस ने सीसीटीवी फुटेज के आधार पर युवती को हिरासत में लिया…",
-        "link": "https://www.amarujala.com/bihar/patna/under-the-guise-of-shopping-jewellery-worth-rs-650-lakh-was-stolen-today-bihar-news-patna-news-c-1-1-noi1581-4981833-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795936921.0
       }
     ],
     "market": [
-      {
-        "title": "Silver: चांदी के साथ भूलकर भी न पहनें शनि की ये धातु, वरना पाई-पाई के लिए हो जाएंगे मोहताज!",
-        "summary": "ज्योतिष शास्त्र में चांदी को बेहद शुभ धातु माना जाता है. इसका संबंध चंद्रमा और शुक्र ग्रह से बताया गया है. लेकिन क्या आप जानते हैं कि इसके साथ कुछ दूसरी धातुएं पहनना नुकसानदायक माना जाता है?",
-        "link": "https://www.tv9hindi.com/religion/which-metals-to-avoid-wearing-with-silver-know-astrology-rules-and-lucky-zodiac-signs-3978614.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796023807.0
-      },
       {
         "title": "प्राइवेट नौकरी छोड़ गांव लौटा इंजीनियर, 8 एकड़ में मिर्च-टमाटर उगाकर हर महीने कमा रहा 10 लाख रुपये",
         "summary": "उदय मिर्च और टमाटर की खेती करके महीने की 10 लाख की शुद्ध कमाई कर रहे हैं (फोटो- IANS, AI से क्लियर किया गया)",
@@ -174,7 +167,7 @@
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-11-30",
         "source": "अमर उजाला",
-        "ts": 1795982426.0
+        "ts": 1795984248.0
       },
       {
         "title": "'बर्दाश्त की सीमा पार हुई, हाथ जोड़ रहा हूं', पवन सिंह ने परिवार से तोड़ा रिश्ता? मां-बड़े भाई से क्या कहा?",
@@ -218,7 +211,14 @@
         "summary": "Sarso ki Chutney : सरसों की चटनी कैसे बनाएं?",
         "link": "https://ndtv.in/food/how-to-make-bihari-style-mustard-chutney-recipe-12392106#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796026938.627143
+        "ts": 1796028620.701219
+      },
+      {
+        "title": "चिराग पासवान की बड़ी मां राजकुमारी देवी का निधन, खगड़िया में होगा अंतिम संस्कार",
+        "summary": "लोक जनशक्ति पार्टी (रामविलास) के अध्यक्ष चिराग पासवान की बड़ी मां राजकुमारी देवी का खगड़िया में निधन हो गया है. लगभग 90 वर्ष की आयु में सांस लेने में तकलीफ के कारण उनका देहांत हुआ.",
+        "link": "https://www.tv9hindi.com/videos/chirag-paswan-elder-mother-rajkumari-devi-passes-away-khagaria-last-rites-updates-3978858.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796028239.0
       },
       {
         "title": "बिहार: नालंदा में 13 अर्थियां देख रो पड़े लोग, एक चिता पर पति-पत्नी का अंतिम संस्कार; 3 बच्चों के शव गंगा में बहाए, रामगढ़ हादसा दे गया जिंदगीभर का गम",
@@ -242,18 +242,18 @@
         "ts": 1796023886.0
       },
       {
-        "title": "मध्य प्रदेश के सतना में हादसा, बस-डंपर की भीषण टक्कर, 26 यात्रियों की मौत",
-        "summary": "बस के ऊपर डंपर पलटने से वाहन का बड़ा हिस्सा दब गया. बचावकर्मियों ने जेसीबी की मदद से मलबा हटाने का काम शुरू किया है. स्थानीय लोग भी प्रशासन की टीमों के साथ मदद में जुटे रहे.",
-        "link": "https://www.tv9hindi.com/state/madhya-pradesh/satna-bus-dumper-accident-people-dead-nagod-kachnar-mod-3978741.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796022843.0
-      },
-      {
         "title": "बतौर विधायक पहली पर सदन पहुंचे प्रशांत किशोर, परिसीमन बिल पर तमिलनाडु का फॉर्मूला बता जताई चिंता",
         "summary": "प्रशांत किशोर बिहार विधानसभा की कार्यवाही में हुए शामिल",
         "link": "https://ndtv.in/bihar-news/prashant-kishor-attend-bihar-vidhan-sabha-proceedings-today-raise-question-on-delimitation-bill-12395296#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1796020655.0
+      },
+      {
+        "title": "संसद का सत्र LIVE: लोकसभा की कार्यवाही शुरू, परिसीमन विधेयक पर चर्चा जारी",
+        "summary": "संसद का चार दिवसीय विशेष सत्र आज से शुरू हो गया है, जिसमें सरकार ने परिसीमन और महिला आरक्षण से जुड़े तीन संशोधित विधेयक पेश किए और चर्चा चल रही है।",
+        "link": "https://www.jagran.com/news/national-parliament-special-session-live-delimitation-and-women-reservation-bill-bjp-congress-pm-narendra-modi-lb-30000858.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796020432.0
       },
       {
         "title": "रैंक 947, कैटेगरी जनरल, फिर भी मिल गया IAS; आखिर UPSC की लिस्ट में ये कैसे हुआ",
@@ -275,13 +275,6 @@
         "link": "https://ndtv.in/bihar-news/chirag-paswan-badi-maa-ram-vilas-paswan-first-wife-rajkumari-devi-dies-today-12395187#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1796019460.0
-      },
-      {
-        "title": "बिहार विधानसभा: 28184 करोड़ का अनुपूरक बजट पेश, सम्राट-तेजस्वी गर्मजोशी से मिले; प्रशांत किशोर परिसीमन पर बोले",
-        "summary": "Bihar News: बिहार की राजनीति में आज से एक बार फिर हलचल बढ़ गई है। सदन के भीतर कुछ नए चेहरों पर सभी की निगाहें हैं। इस बीच बिहार विधानसभा में विपक्ष के नेता तेजस्वी यादव से मिलते हुए मंत्री अशोक चौधरी उनके गले लग गए…",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-assembly-winter-session-begins-today-opposition-attack-on-the-nda-government-prashant-kishor-2026-11-30",
-        "source": "अमर उजाला",
-        "ts": 1796019253.0
       }
     ]
   }
