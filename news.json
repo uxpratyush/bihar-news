@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-11-30T15:59:19+05:30",
+  "updated_at": "2026-12-01T03:08:32+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "गोपालगंज में दो बच्चों की मौत से हड़कंप, तालाब में मिले शव, हत्या का आरोप",
+        "summary": "घटना की सूचना पर सांसद पप्पू यादव ने पीड़ित परिवारों से मुलाकात कर दोषियों की जल्द गिरफ्तारी और सरकार से दोनों परिवारों को 10-10 लाख रुपये मुआवजा देने की मांग की है.",
+        "link": "https://www.tv9hindi.com/state/bihar/gopalganj-deaths-of-two-children-bodies-found-in-pond-murder-alleged-3979519.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796072070.0
+      },
+      {
+        "title": "मुजफ्फरपुर में दिनदहाड़े मर्डर, सैलून में घुसकर रिकवरी एजेंट को गोलियों से भूना; फिर फरार हुए शूटर",
+        "summary": "मुजफ्फरपुर के सिलौत गांव में रिकवरी एजेंट अविनाश कुमार उर्फ विपुल की दिनदहाड़े गोली मारकर हत्या कर दी गई. बाइक सवार दो हमलावरों ने सैलून में बैठे विपुल पर ताबड़तोड़ फायरिंग की.",
+        "link": "https://www.tv9hindi.com/state/bihar/muzaffarpur-recovery-agent-shot-dead-by-assailants-in-silaut-village-3979440.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796061321.0
+      },
       {
         "title": "गया: पाकिस्तान के आतंकी से कनेक्शन का शक, ATS ने अलीगंज से युवक को हिरासत में लिया; पुलिस को नहीं लगी भनक",
         "summary": "gaya-ats-raid-nishat-khurshid-detained-suspected-pakistan-terror-link",
@@ -19,11 +33,32 @@
         "ts": 1796017184.0
       },
       {
+        "title": "बिहार: निजी अस्पताल में ओटी असिस्टेंट का शव फंदे से लटका मिला, परिजनों ने जताई हत्या की आशंका",
+        "summary": "बिहार के किशनगंज में एक निजी अस्पताल की 25 वर्षीय ओटी असिस्टेंट पूजा कुमारी का शव संदिग्ध परिस्थितियों में फंदे से लटका मिला। घटना के बाद परिजनों ने हत्या की आशंका जताते हुए अस्पताल परिसर में हंगामा किया।",
+        "link": "https://www.amarujala.com/bihar/kosi/bihar-kishanganj-hospital-ot-assistant-suspicious-death-news-kosi-news-c-1-1-noi1578-4987022-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796012387.0
+      },
+      {
+        "title": "बिहार: प्रेमिका के भाई ने रची हत्या की साजिश! सीवान में युवक के मर्डर का खुलासा, तीन आरोपी गिरफ्तार",
+        "summary": "सीवान के बड़हरिया में 20 वर्षीय अरुण कुमार यादव हत्याकांड का पुलिस ने खुलासा करते हुए तीन आरोपितों को गिरफ्तार किया है। पुलिस के अनुसार, हत्या के पीछे प्रेम प्रसंग और युवती को परेशान करने का विवाद सामने आया है।",
+        "link": "https://www.amarujala.com/bihar/siwan-arun-kumar-yadav-murder-case-girlfriend-brother-three-arrested-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796011826.0
+      },
+      {
         "title": "बिहार: 20 फीट की सीढ़ी, पिस्टल और बम... बेगूसराय में डकैतों ने ऐसे दिया 25 लाख की लूट को अंजाम",
         "summary": "बेगूसराय के रिफाइनरी थाना क्षेत्र के चकबल्ली गांव के पास करीब 15 हथियारबंद डकैतों ने गलला कारोबारी के घर धावा बोलकर लगभग 25 लाख रुपये की संपत्ति लूट ली।",
         "link": "https://www.amarujala.com/bihar/munger/armed-robbery-worth-25-lakhs-in-begusarai-15-robbers-hold-family-hostage-munger-news-c-1-1-noi1564-4984908-2026-11-30",
         "source": "अमर उजाला",
         "ts": 1796011747.0
+      },
+      {
+        "title": "बिहार: खेत की नापी के बहाने बुलाया, फिर चाचा को मारी गोली; भतीजों पर लगा आरोप",
+        "summary": "सीवान के गुठनी थाना क्षेत्र में जमीन के बंटवारे को लेकर चाचा-भतीजे के बीच विवाद खूनी संघर्ष में बदल गया। आरोप है कि खेत की नापी के दौरान हुए विवाद के बाद भतीजों ने घर लौटे चाचा हरेंद्र यादव को गोली मार दी। गोली उनकी…",
+        "link": "https://www.amarujala.com/bihar/siwan-land-dispute-uncle-shot-by-nephews-guthni-oliya-village-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796009411.0
       },
       {
         "title": "बिहार: छत पर 20 लोग, अंदर 30 से ज्यादा यात्री... स्पीड ब्रेकर पर पलटी बस, 38 घायल",
@@ -33,69 +68,41 @@
         "ts": 1796008524.0
       },
       {
-        "title": "बिहार: भाई-भाई के विवाद में घर में लगाई आग! सिलेंडर जलाने का आरोप, परिवार को अंदर बंद कर फरार हुआ भाई",
-        "summary": "बिहार के सीवान जिले के महाराजगंज थाना क्षेत्र के रामापाली गांव में भाइयों के बीच चल रहा घरेलू विवाद हिंसक मोड़ पर पहुंच गया। आरोप है कि एक भाई ने घर में रखे गैस सिलेंडर में आग लगा दी और अंदर मौजूद लोगों को बाहर से ताला…",
-        "link": "https://www.amarujala.com/bihar/saran/siwan-brother-dispute-house-fire-gas-cylinder-family-locked-inside-ramapali-village-2026-11-30",
+        "title": "बिहार: कार्यालय नहीं पहुंचे एसआई तो तलाश में निकले सहकर्मी, कमरे का दरवाजा तोड़ा तो अंदर मिला शव",
+        "summary": "पश्चिम चंपारण के बेतिया में 59 वर्षीय सब-इंस्पेक्टर शंभू उरांव का शव उनके किराये के मकान में संदिग्ध हालत में मिला। वह बेतिया पुलिस कार्यालय के क्राइम सेक्शन में तैनात थे। सोमवार को कार्यालय नहीं पहुंचने पर सहकर्मी उनकी…",
+        "link": "https://www.amarujala.com/bihar/bettiah-si-shambhu-oraon-dead-body-found-rented-house-suspicious-condition-2026-11-30",
         "source": "अमर उजाला",
-        "ts": 1795983863.0
-      },
-      {
-        "title": "बिहार: कांग्रेस नेता हरिनारायण कुशवाहा को जान से मारने की धमकी, भाई के हत्याकांड में पैरवी रोकने का अल्टीमेटम",
-        "summary": "गोपालगंज के कुचायकोट विधानसभा क्षेत्र से कांग्रेस के पूर्व प्रत्याशी और उद्योगपति हरिनारायण सिंह कुशवाहा को अज्ञात व्यक्ति ने फोन कर जान से मारने की धमकी दी है।",
-        "link": "https://www.amarujala.com/bihar/saran/political-and-business-circles-in-gopalganj-former-congress-candidate-harinarayan-singh-receives-a-death-threat-bihar-news-saran-news-c-1-1-noi1232-4984933-2026-11-30",
-        "source": "अमर उजाला",
-        "ts": 1795980815.0
-      },
-      {
-        "title": "पटना: यूट्यूबर केल्विन का कार्यक्रम रद्द होने पर भीड़ बेकाबू , पथराव में पुलिसकर्मियों समेत कई जख्मी",
-        "summary": "बिहार की राजधानी पटना में रविवार (29 नवंबर) को यूट्यूबर आर्यन केल्विन का कार्यक्रम रद्द होने से हंगामा खड़ा हो गया. युवाओं ने जमकर बवाल काटा. मशहूर यूट्यूबर आर्यन पटना पहुंचे थे. मिलर ग्राउंड में आयोजित उनके कार्यक्रम…",
-        "link": "https://www.abplive.com/states/bihar/patna-youtuber-aryan-kelvin-event-chaos-at-miller-school-ground-several-including-police-personnel-injured-in-stone-pelting-ann-3221067",
-        "source": "ABP लाइव",
-        "ts": 1795973254.0
-      },
-      {
-        "title": "बिहार: शोरूम से 6.50 लाख की ज्वेलरी चोरी कर निकली, दूसरी जगह कैसे पकड़ी गई? कौन है वह",
-        "summary": "बक्सर के पीपी रोड स्थित किसना ज्वेलरी शोरूम से खरीदारी के बहाने तीन सोने की चेन चोरी होने का मामला सामने आया है। करीब 6.50 लाख रुपये की चेन चोरी के मामले में पुलिस ने सीसीटीवी फुटेज के आधार पर युवती को हिरासत में लिया…",
-        "link": "https://www.amarujala.com/bihar/patna/under-the-guise-of-shopping-jewellery-worth-rs-650-lakh-was-stolen-today-bihar-news-patna-news-c-1-1-noi1581-4981833-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795936921.0
-      },
-      {
-        "title": "बिहार: 12 कट्ठा जमीन के लिए खूनी संघर्ष, बड़े भाई ने छोटे को चाकू से गोदा; पेट से आंत तक आई बाहर",
-        "summary": "मुजफ्फरपुर के मोतीपुर में 12 कट्ठा जमीन विवाद में बड़े भाई ने छोटे भाई नंदलाल भगत पर चाकू से कई वार किए। हमले में उनकी आंत बाहर आ गई। गंभीर हालत में अस्पताल में भर्ती नंदलाल का इलाज जारी है। आरोपी फरार है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-dispute-could-be-resolved-elder-brother-stabbed-his-younger-brother-accused-fled-muzaffarpur-news-c-1-1-noi1376-4981817-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795931727.0
-      },
-      {
-        "title": "बिहार न्यूज: तिलक समारोह बना रणक्षेत्र! बीच-बचाव करने पहुंचे युवक पर चाकू से हमला, एक आरोपी गिरफ्तार",
-        "summary": "सीवान के दरौंदा थाना क्षेत्र के पकवलिया गांव में तिलक समारोह के दौरान खाना खाने को लेकर शुरू हुआ विवाद चाकूबाजी तक पहुंच गया। बीच-बचाव करने पहुंचे पृथ्वी यादव पर कई लोगों ने चाकू से हमला कर दिया, जिससे वह गंभीर रूप से…",
-        "link": "https://www.amarujala.com/bihar/siwan-tilak-ceremony-dispute-youth-stabbed-one-accused-arrested-2026-11-29",
-        "source": "अमर उजाला",
-        "ts": 1795925208.0
+        "ts": 1796005577.0
       }
     ],
     "market": [
       {
-        "title": "प्राइवेट नौकरी छोड़ गांव लौटा इंजीनियर, 8 एकड़ में मिर्च-टमाटर उगाकर हर महीने कमा रहा 10 लाख रुपये",
-        "summary": "उदय मिर्च और टमाटर की खेती करके महीने की 10 लाख की शुद्ध कमाई कर रहे हैं (फोटो- IANS, AI से क्लियर किया गया)",
-        "link": "https://ndtv.in/india/jharkhand-engineer-return-village-earn-10-lakhs-per-month-by-chilli-cultivation-modern-farming-success-story-youtube-training-12394372#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796020466.0
+        "title": "IPL 2027 Auction: मार्को यानसन के संन्यास से पंजाब किंग्स को मिलेंगे 7 करोड़? जानिए नियम",
+        "summary": "पंजाब किंग्स ने 2025 मेगा ऑक्शन में मार्को यानसन को 7 करोड़ रुपये में खरीदा था और लगातार 2 सीजन तक वो टीम के लिए खेलते रहे. तीसरे सीजन के लिए भी उन्हें रिटेन किया गया था लेकिन अब वो रिटायर हो गए हैं.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/will-punjab-kings-get-7-crore-back-for-ipl-auction-after-marco-jansen-retirement-3979470.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796061520.0
       },
       {
-        "title": "1959 में हुई थी शुरुआत, कभी शाम को बजता था म्यूजिक बैंड, आज भी शॉपिंग के लिए खास है पटना का ये बाजार",
-        "summary": "दिल्ली के सरोजनी नगर जैसा है पटना का हथुआ मार्केट",
-        "link": "https://ndtv.in/business-news/patna-hathwa-market-history-shopping-famous-market-12395159#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796020078.0
+        "title": "बड़ी पहल: बिहार में हर साल तैयार होंगे गन्ने के दो करोड़ पौधे, 40 बीज उत्पादकों को मिली जिम्मेदारी",
+        "summary": "बिहार में गन्ने की खेती को बढ़ावा देने के लिए सरकार ने बड़ी पहल की है। राज्य में हर साल दो करोड़ गन्ने के पौधे तैयार किए जाएंगे। इसके लिए गन्ना उद्योग विभाग ने 40 बीज उत्पादकों का चयन किया है।",
+        "link": "https://www.amarujala.com/bihar/bihar-sugarcane-cultivation-two-crore-saplings-40-seed-producers-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796004463.0
       },
       {
-        "title": "बिहार में 824 करोड़ का निवेश, बक्सर और बेगूसराय में वरुण बेवरेजेज की उत्पादन इकाइयों से 1,000 लोगों को रोजगाw",
-        "summary": "वरुण बेवरेजेस लिमिटेड ने बुक्सर और बेगूसराय में नई उत्पादन इकाइयां स्थापित करने के लिए फंड दिया है, जिससे लगभग 1,000 नौकरियों का सृजन होगा और बिहार के खाद्य प्रसंस्करण और पेय क्षेत्र को बढ़ावा मिलेगा।",
-        "link": "https://hindi.oneindia.com/news/india/varun-beverages-bihar-investment-buxar-begusarai-2024-012-1694115.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1795957277.0
+        "title": "बिहार: सोनपुर मेले में घोड़ों का कारोबार तेज, अब-तक 1952 की बिक्री; पांच लाख से अधिक रही महंगे घोड़े की कीमत",
+        "summary": "सोनपुर मेला-2026 में पशुओं की खरीद-बिक्री का सिलसिला जारी है। घोड़ों के कारोबार में खास तेजी देखने को मिल रही है। 28 नवंबर तक मेले में 1952 घोड़े, 370 बकरियां और 17 कुत्ते बिक चुके हैं।",
+        "link": "https://www.amarujala.com/bihar/sonpur-mela-2026-horse-sale-1952-expensive-horse-price-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1795994225.0
+      },
+      {
+        "title": "बिहार: मुजफ्फरपुर के राज आर्यन ने थाईलैंड में लहराया परचम, एशियन एमेच्योर शतरंज चैंपियनशिप में जीता कांस्य पदक",
+        "summary": "मुजफ्फरपुर के एमबीबीएस चतुर्थ वर्ष के छात्र राज आर्यन ने थाईलैंड की राजधानी बैंकॉक में आयोजित एशियन एमेच्योर शतरंज चैंपियनशिप के अंडर-1700 रैपिड वर्ग में कांस्य पदक जीता। उन्होंने अपनी उपलब्धि स्वर्गीय नानाजी को समर्पित…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-raj-aryan-won-a-bronze-medal-at-the-asian-amateur-chess-championship-in-thiland-muzaffarpur-news-c-1-1-noi1376-4985004-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1795991486.0
       },
       {
         "title": "अच्छी खबर: बिहार और एमपी के बीच 300 मेगावाट पावर बैंकिंग पर करार, ऊर्जा मंत्रियों के सम्मेलन में हुआ समझौता",
@@ -142,18 +149,39 @@
     ],
     "entertainment": [
       {
-        "title": "1 दिन के लिए ChatGPT इंसान बना तो क्या करेगा? AI बोला- 'मैं वो करूंगा, जो इंसान भूल गया'",
-        "summary": "ChatGPT का यह वायरल वीडियो आपको सोचने पर मजबूर कर देगा.",
-        "link": "https://ndtv.in/zara-hatke/chatgpt-reveals-what-it-would-do-as-a-human-for-a-day-viral-video-12395844#publisher=newsstand",
+        "title": "'मेरी बीवी का जवाब नहीं' का नया गाना ‘सजनिया सावर गइलु’ रिलीज, भोजपुरी सॉन्ग में रितेश-काजल की रोमांटिक केमिस्ट्री ने मचाई धूम",
+        "summary": "Sajaniya Sawar Gailu bhojpuri song: काजल राघवानी का रोमांटिक सॉन्ग 'सजनिया सावर गइलु' रिलीज",
+        "link": "https://ndtv.in/bhojpuri-cinema/sajaniya-sawar-gailu-bhojpuri-song-meri-biwi-ka-jawab-nahin-romantic-chemistry-of-kajal-raghwani-ritesh-upadhyay-12397724#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796028404.0
+        "ts": 1796048448.0
       },
       {
-        "title": "Meri Pari Meri Beti Bhojpuri Song: भोजपुरी सॉन्ग 'मेरी परी मेरी बेटी' गाने ने छुआ दिल, माही श्रीवास्तव बनी दुल्हन तो भर आई पिता की आंखें",
-        "summary": "Meri Pari Meri Beti Bhojpuri Song: 'कन्यादान 2' का इमोशनल सॉन्ग 'मेरी परी मेरी बेटी' रिलीज, माही श्रीवास्तव का इमोशनल अंदाज",
-        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-meri-pari-meri-beti-mahi-shrivastava-father-daughter-emotional-bond-kanyadaan-2-song-12394829#publisher=newsstand",
+        "title": "जिस गाने को पहले कर दिया गया रिजेक्ट, वही बना शिव भक्तों का एंथम, कैलाश खेर की आवाज में सुपरहिट भोले का ये गीत",
+        "summary": "कैलाश खेर का शिव भजन, पहले हुआ रिजेक्ट, रिलीज होने पर तोड़ डाले रिकॉर्ड",
+        "link": "https://ndtv.in/bollywood/kailash-kher-bam-lahiri-song-was-rejected-then-became-cult-hit-12393253#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796017787.0
+        "ts": 1796044290.0
+      },
+      {
+        "title": "‘मेरी बीवी का जवाब नहीं’ का नया गाना रिलीज, ‘काम कर रे बुढ़िया’ में सास-बहू का मजेदार टकराव",
+        "summary": "Bhojpuri Song: भोजपुरी फिल्म 'मेरी बीवी का जवाब नहीं' का नया गाना 'काम कर रे बुढ़िया' रिलीज",
+        "link": "https://ndtv.in/bhojpuri-cinema/kaam-kar-re-budhiya-bhojpuri-song-meri-biwi-ka-jawab-nahin-fun-new-track-hilarious-saas-bahu-face-off-wins-hearts-12387873#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796037157.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 नवम्बर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796018428.0
+      },
+      {
+        "title": "बिहार: व्यावसायिक वाहनों में यह डिवाइस लगाना अब अनिवार्य, इसके बिना नहीं होगा रजिस्ट्रेशन और फिटनेस",
+        "summary": "बिहार में सड़क सुरक्षा को लेकर परिवहन विभाग अब सख्ती के मूड में है। आने वाले दिनों में व्यावसायिक वाहन चालकों के लिए कुछ नियमों का पालन करना बेहद जरूरी होगा। नई व्यवस्था लागू होने के बाद वाहन मालिकों की मुश्किलें बढ़…",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-makes-speed-limiting-devices-compulsory-for-new-and-old-commercial-vehicles-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796001650.0
       },
       {
         "title": "Pawan Singh Affairs: 6 एक्ट्रेसेस के साथ था पवन सिंह का अफेयर? अब परिवार से तोड़ा नाता, क्या करेंगे तीसरी शादी",
@@ -161,27 +189,6 @@
         "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-affairs-with-6-actresses-now-he-broke-relationship-with-his-family-do-third-marriage-1694133.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1795998913.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 नवम्बर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-11-30",
-        "source": "अमर उजाला",
-        "ts": 1795989630.0
-      },
-      {
-        "title": "'बर्दाश्त की सीमा पार हुई, हाथ जोड़ रहा हूं', पवन सिंह ने परिवार से तोड़ा रिश्ता? मां-बड़े भाई से क्या कहा?",
-        "summary": "Pawan Singh: भोजपुरी सिनेमा के चर्चित एक्टर और गायक पवन सिंह एक बार फिर अपनी निजी जिंदगी को लेकर सुर्खियों में आ गए हैं। आज यानी 29 नवंबर 2026 (रविवार) को उन्होंने फेसबुक और इंस्टाग्राम स्टोरी पर परिवार से जुड़ी तस्वीर",
-        "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-why-break-relation-with-entire-family-said-cross-limit-of-my-tolerance-but-not-maa-1694049.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1795951084.0
-      },
-      {
-        "title": "'आज से मेरा परिवार से कोई रिश्ता नहीं', पवन सिंह ने किया ऐलान, बोले- 'बर्दाश्त की...'",
-        "summary": "भोजपुर पावर स्टार और एमएलसी पवन सिंह ने अपने परिवार और खानदान से सभी रिश्तों को खत्म करने का ऐलान किया. सोशल मीडिया स्टोरी में पवन सिंह ने इस बात का खुलासा किया. उनके इस पोस्ट से हड़कंप मच गया. पवन सिंह द्वारा इस तरह के…",
-        "link": "https://www.abplive.com/states/bihar/pawan-singh-bhojpuri-actor-break-his-relationship-with-his-family-bihar-power-star-3220915",
-        "source": "ABP लाइव",
-        "ts": 1795945746.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 नवम्बर के मुख्य और ताजा समाचार",
@@ -207,74 +214,74 @@
     ],
     "politics": [
       {
+        "title": "सरकारी विभागों के 47 फीसद इंस्टाग्राम पोस्ट पर एक भी कमेंट नहीं, सूचना एवं प्रसारण सचिव ने कंटेंट सुधारने के दिए निर्देश",
+        "summary": "सरकारी विभागों के इंस्टाग्राम पोस्ट पर जनता की प्रतिक्रिया बेहद कम है, 47% पोस्ट पर कोई कमेंट नहीं आया। सूचना एवं प्रसारण सचिव ने विभागों को कंटेंट सुधारने, रील्स व कैरोसेल का उपयोग करने और जन-केंद्रित जानकारी साझा करने…",
+        "link": "https://www.jagran.com/news/national-govt-instagram-posts-lack-engagement-ib-sec-orders-content-fix-40453866.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796069834.0
+      },
+      {
+        "title": "परिसीमन बिल पर वोटिंग आज, उससे पहले बिगड़ी BJP सांसद की तबीयत, RML अस्पताल में कराया गया भर्ती",
+        "summary": "बीजेपी सांसद अभिजीत गंगोपाध्याय. (फाइल फोटो)",
+        "link": "https://ndtv.in/india/bjp-mp-abhijit-gangopadhyay-admitted-rml-hospital-delhi-sugar-level-micu-12398715#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796063533.0
+      },
+      {
+        "title": "इंदौर में बना मध्य प्रदेश का पहला 1.5 KM लंबा लेवल-2 फ्लाईओवर, मेट्रो के ऊपर से गुजरेंगे वाहन",
+        "summary": "इंदौर ने लवकुश चौराहे पर 1.452 किमी लंबा तीन-स्तरीय फ्लाईओवर लॉन्च किया, जिससे शहरी यातायात प्रबंधन में क्रांति आ गई है और एमआर-10, हवाई अड्डे और मार्बल माता मार्गों के पास जाम कम हो गया है।",
+        "link": "https://hindi.oneindia.com/news/india/indore-flyover-transform-urban-traffic-012-1694979.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796063461.0
+      },
+      {
+        "title": "आनंद मोहन की रिहाई रद्द किए जाने के बाद बिहार सरकार का बड़ा फैसला",
+        "summary": "आनंद मोहन की रिहाई मामले में सुप्रीम कोर्ट के फैसले के बाद बिहार सरकार ने बड़ा कदम उठाते हुए 2023 में किए गए उस संशोधन को निरस्त कर दिया है, जिसके तहत ड्यूटी के दौरान लोक सेवक की हत्या से जुड़े दोषियों को समयपूर्व रिहाई…",
+        "link": "https://ndtv.in/india/bihar-government-revokes-2023-amendment-on-murder-of-public-servant-on-duty-following-supreme-court-verdict-12398695#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796062450.0
+      },
+      {
+        "title": "बिहार के सभी जिलों में जल्द तैनात होंगे जिला खेल पदाधिकारी, 37 हजार स्कूलों में होगी मशाल प्रतियोगिता",
+        "summary": "बिहार जिला खेल नेतृत्व, प्रशिक्षुओं की नियुक्ति और खेल विज्ञान केंद्र का विस्तार कर रहा है, जिसमें राष्ट्रीय और अंतर्राष्ट्रीय पहचान को बढ़ावा देने के लिए महत्वपूर्ण छात्रवृत्तियां और राज्य खेल प्रतियोगिताएं शुरू की जा…",
+        "link": "https://hindi.oneindia.com/news/india/bihar-sports-development-initiatives-implementation-scholarships-infrastructure-012-1694951.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796059874.0
+      },
+      {
+        "title": "3 से 20 लाख तक की छात्रवृति से सरकारी नौकरी तक, बिहार सरकार ने खिलाड़ियों के लिए खोला खजाना",
+        "summary": "बिहार में नई खेल नीति के तहत खिलाड़ियों को आगे बढ़ाने के लिए कई योजनाएं चलाई जाती है.",
+        "link": "https://ndtv.in/bihar-news/bihar-sports-policy-scholarship-and-government-jobs-for-athletes-12398457#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796057843.0
+      },
+      {
+        "title": "‘ठुकराए हुए Lover की तरह बर्ताव कर रही DMK’, Delimitation Bill पर कांग्रेस सांसद कार्ति चिदंबरम का तंज",
+        "summary": "Delimitation Bill Congress MP Karti Chidambaram: कांग्रेस सांसद कार्ति चिदंबरम ने परिसीमन विधेयक (Delimitation Bill) को लेकर DMK के रुख पर तंज कसा है। उन्होंने DMK के व्यवहार की तुलना एक ऐसे प्रेमी से की, जिसे छोड़ दिया…",
+        "link": "https://hindi.oneindia.com/news/india/delimitation-bill-congress-mp-karti-chidambaram-says-dmk-acting-like-a-rejected-lover-1694839.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796053176.0
+      },
+      {
         "title": "सरसों की चटनी कैसे बनाएं? बिहारी स्टाइल में घर पर बनाएं तीखी-चटपटी चटनी",
         "summary": "Sarso ki Chutney : सरसों की चटनी कैसे बनाएं?",
         "link": "https://ndtv.in/food/how-to-make-bihari-style-mustard-chutney-recipe-12392106#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796034556.106209
+        "ts": 1796047956.0
       },
       {
-        "title": "पटना-पूर्णिया ग्रीनफील्ड एक्सप्रेसवे पर फंसा पेंच! 150 मकान टूटने की आशंका, SC ने NHAI को थमाया नोटिस",
-        "summary": "पटना-पूर्णिया ग्रीनफील्ड एक्सप्रेसवे के सरायरंजन खंड में अलाइनमेंट विवाद पर सुप्रीम कोर्ट ने NHAI को नोटिस जारी किया है. इस परियोजना के कारण 150 से अधिक घरों और 60 वर्षीय कॉलेज पर टूटने का खतरा है.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-purnia-expressway-notice-nhai-demolition-risk-alignment-dispute-supreme-court-3978999.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796034433.0
+        "title": "परिसीमन बिल:'पोंगल-अप्पम' के मुकाबले कैसे फीका 'ठेकुआ'? Prashant Kishor ने बताया कैसे घटेगी Bihar की ताकत?",
+        "summary": "Prashant Kishor on Delimitation Bill: जन सुराज के नेता और बांकीपुर से विधायक प्रशांत किशोर पहली बार सोमवार (30 नवंबर) को बिहार विधानसभा की कार्यवाही में शामिल हुए। सदन पहुंचते ही उन्होंने परिसीमन के मुद्दे पर बिहार के…",
+        "link": "https://hindi.oneindia.com/news/india/delimitation-bill-prashant-kishor-explains-why-bihars-thekua-falls-behind-tamil-nadu-kerala-news-1694705.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796045662.0
       },
       {
-        "title": "Satna Road Accident News: सतना में भीषण सड़क हादसा! 26 मौत व 12 से अधिक घायल",
-        "summary": "मध्य प्रदेश के सतना जिले में एक भीषण सड़क हादसे में 26 लोगों की दुखद मौत हो गई है, जबकि 12 से अधिक घायल हुए हैं. सतना-नागोद मार्ग पर एक गिट्टी से भरे ट्रक और बस की टक्कर के बाद ट्रक बस पर पलट गया",
-        "link": "https://www.tv9hindi.com/videos/satna-madhya-pradesh-major-road-accident-bus-truck-collision-26-dead-12-injured-3978983.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796033344.0
-      },
-      {
-        "title": "कूनो से गांधी सागर और मुकुंदरा तक चीता कॉरिडोर बनाने की तैयारी, 17000 वर्ग किमी का जंगल कैसे बनेगा मददगार?",
-        "summary": "राजस्थान के मुकुंदरा हिल्स टाइगर रिजर्व के बफर जोन को करीब 299 वर्ग किमी तक बढ़ाने का प्रस्ताव तैयार किया गया है. SBWL की सिफारिश के बाद अब यह प्रस्ताव आगे के विचार के लिए NBWL के पास भेजा जाएगा.",
-        "link": "https://www.tv9hindi.com/state/rajasthan/mukundra-tiger-reserve-buffer-zone-expansion-cheetah-conservation-3978895.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796031720.0
-      },
-      {
-        "title": "बतौर विधायक पहली पर सदन पहुंचे प्रशांत किशोर, परिसीमन बिल पर तमिलनाडु का फॉर्मूला बता जताई चिंता",
-        "summary": "प्रशांत किशोर बिहार विधानसभा की कार्यवाही में हुए शामिल",
-        "link": "https://ndtv.in/bihar-news/prashant-kishor-attend-bihar-vidhan-sabha-proceedings-today-raise-question-on-delimitation-bill-12395296#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796020655.0
-      },
-      {
-        "title": "संसद का सत्र LIVE: लोकसभा की कार्यवाही शुरू, परिसीमन विधेयक पर चर्चा जारी",
-        "summary": "संसद का चार दिवसीय विशेष सत्र आज से शुरू हो गया है, जिसमें सरकार ने परिसीमन और महिला आरक्षण से जुड़े तीन संशोधित विधेयक पेश किए और चर्चा चल रही है।",
-        "link": "https://www.jagran.com/news/national-parliament-special-session-live-delimitation-and-women-reservation-bill-bjp-congress-pm-narendra-modi-lb-30000858.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796020432.0
-      },
-      {
-        "title": "रैंक 947, कैटेगरी जनरल, फिर भी मिल गया IAS; आखिर UPSC की लिस्ट में ये कैसे हुआ",
-        "summary": "UPSC सर्विल एलोकेशन में आखिरी की रैंक वालों को मिला IAS",
-        "link": "https://ndtv.in/education/upsc-ias-rank-947-general-category-candidate-get-ias-service-allocation-rules-12395206#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796020216.0
-      },
-      {
-        "title": "कौन थीं राजकुमारी?: दिवंगत राम विलास पासवान के परिवार में कौन-कौन? चिराग पासवान की 'बड़ी मां' का निधन",
-        "summary": "Ram Vilas Paswan Family Tree: भूतपूर्व केंद्रीय मंत्री और लोक जनशक्ति पार्टी के संस्थापक राम विलास पासवान के निधन के करीब छह साल बाद उनकी पहली पत्नी राजकुमारी देवी का सोमवार को निधन हो गया। केंद्रीय मंत्री चिराग पासवान…",
-        "link": "https://www.amarujala.com/jharkhand/go-throuhg-ram-vilas-paswan-family-tree-ram-vilas-paswan-wife-rajkumar-devi-passed-away-chirag-paswan-news-2026-11-30",
-        "source": "अमर उजाला",
-        "ts": 1796019750.0
-      },
-      {
-        "title": "चिराग पासवान की बड़ी मां राजकुमारी देवी का निधन, खगड़िया में ली अंतिम सांस",
-        "summary": "चिराग पासवान की बड़ी मां राजकुमारी देवी का निधन",
-        "link": "https://ndtv.in/bihar-news/chirag-paswan-badi-maa-ram-vilas-paswan-first-wife-rajkumari-devi-dies-today-12395187#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796019460.0
-      },
-      {
-        "title": "बिहार विधानसभा: 28184 करोड़ का अनुपूरक बजट पेश, सम्राट-तेजस्वी गर्मजोशी से मिले; प्रशांत किशोर परिसीमन पर बोले",
-        "summary": "Bihar News: बिहार की राजनीति में आज से एक बार फिर हलचल बढ़ गई है। सदन के भीतर कुछ नए चेहरों पर सभी की निगाहें हैं। इस बीच बिहार विधानसभा में विपक्ष के नेता तेजस्वी यादव से मिलते हुए मंत्री अशोक चौधरी उनके गले लग गए…",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-assembly-winter-session-begins-today-opposition-attack-on-the-nda-government-prashant-kishor-2026-11-30",
-        "source": "अमर उजाला",
-        "ts": 1796019253.0
+        "title": "परिसीमन पर चर्चा के बीच बिहार से बड़ी खबर, उपेंद्र की पार्टी में बगावत, 3 MLA बागी?",
+        "summary": "बिहार में उपेंद्र कुशवाहा की पार्टी राष्ट्रीय लोक मोर्चा (RLM) में अंदरूनी कलह की बात सामने आई है. पार्टी के चार में से तीन विधायक नेतृत्व से नाराज बताए जा रहे हैं. इन विधायकों के अलग गुट बनाने की चर्चा है. उन्होंने…",
+        "link": "https://www.abplive.com/content-hub/states/bihar/split-in-upendra-kushwaha-s-party-rlm-three-mlas-rebel-rameshwar-mahto-3221410",
+        "source": "ABP लाइव",
+        "ts": 1796040896.0
       }
     ]
   }
