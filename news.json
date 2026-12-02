@@ -1,15 +1,43 @@
 {
-  "updated_at": "2026-12-01T23:30:10+05:30",
+  "updated_at": "2026-12-02T11:33:47+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "बिहार में बदलेगा जेल सिस्टम, हर जिले में महिला-ट्रांसजेंडर के लिए अलग जेल; पैरोल पर GPS ट्रैकिंग अनिवार्य",
-        "summary": "130 साल बाद बदला बिहार के जेल कानून में बदलाव हो रहा है.",
-        "link": "https://ndtv.in/india/bihar-overhaul-prison-system-separate-jails-for-women-and-transgender-individuals-in-every-district-12401689#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796123749.0
+        "title": "पटना में RTI कार्यकर्ता की गोली मारकर हत्या, सरकारी योजना में 44 लाख के गबन का किया था खुलासा",
+        "summary": "RTI Activist Murder In Patna: पटना के गौरीचक में 44 लाख के गबन का खुलासा करने वाले RTI कार्यकर्ता व पूर्व वार्ड सदस्य अर्जुन कुमार की गोली मारकर हत्या. CCTV की मदद से जांच जारी.",
+        "link": "https://www.tv9hindi.com/state/bihar/patna-rti-activist-and-former-ward-member-arjun-kumar-shot-dead-exposed-rs-44-lakh-embezzlement-probe-on-3980795.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796189733.0
+      },
+      {
+        "title": "महाराष्ट्र: सोलापुर में iPhone विवाद में युवक की हत्या, 4 आरोपी हिरासत में",
+        "summary": "महाराष्ट्र के सोलापुर में iPhone विवाद में 19 साल के युवक की हत्या कर दी गई. लोहे की रॉड से हमला कर शव नहर में फेंका गया. दो नाबालिग समेत चार आरोपी हिरासत में लिए गए.",
+        "link": "https://www.tv9hindi.com/videos/iphone-dispute-leads-to-murder-of-19-year-old-in-solapur-four-accused-arrested-3980809.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796189608.0
+      },
+      {
+        "title": "बिहार: जरती मां मंदिर में लाखों के आभूषण चोरी, आधी रात ताला काटकर घुसे चोर; हार-नथुनी लेकर फरार",
+        "summary": "बिहार के सीवान जिले के महाराजगंज स्थित प्रसिद्ध जरती मां मंदिर में मंगलवार आधी रात चोरों ने मुख्य गेट का ताला काटकर चोरी की वारदात को अंजाम दिया।",
+        "link": "https://www.amarujala.com/bihar/saran/siwan-maharajganj-jarati-maa-temple-jewellery-theft-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796186542.0
+      },
+      {
+        "title": "बिहार: पांच साल बाद भी नहीं खुला महिला दारोगा की हत्या का राज, हाईकोर्ट ने सीबीआई को सौंपी जांच",
+        "summary": "दरभंगा में महिला प्रशिक्षु दारोगा की हत्या के करीब पांच साल बाद भी पुलिस मामले का खुलासा नहीं कर सकी है।",
+        "link": "https://www.amarujala.com/bihar/patna/darbhanga-woman-si-murder-case-cbi-investigation-patna-high-court-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796184963.0
+      },
+      {
+        "title": "'बहस यहीं खत्म',DK शिवकुमार के सवाल को ही स्टालिन ने बनाया हथियार,तमिलनाडु-कर्नाटक की सीटों पर क्यों उठा सवाल?",
+        "summary": "संशोधित परिसीमन बिल को समर्थन देने के फैसले पर घिरे तमिलनाडु के मुख्यमंत्री एमके स्टालिन को कांग्रेस नेता और कर्नाटक के मुख्यमंत्री डीके शिवकुमार की पोस्ट से बड़ा सहारा मिल गया है। डीके शिवकुमार ने सोशल मीडिया पर…",
+        "link": "https://hindi.oneindia.com/news/india/tamil-nadu-vs-karnataka-seats-delimitation-dk-shivakumar-says-unequal-allocation-mk-stalin-reply-1695737.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796177320.0
       },
       {
         "title": "बिहार: युवक की गला रेतकर हत्या, पोखर की रखवाली करने गया था; डेढ़ लाख की सोने की चेन और मोबाइल गायब",
@@ -45,57 +73,15 @@
         "link": "https://www.amarujala.com/bihar/patna/nalanda-mason-brutal-murder-hand-chopped-harassment-case-accused-accused-patna-news-c-1-1-noi1243-4988259-2026-12-01",
         "source": "अमर उजाला",
         "ts": 1796094525.0
-      },
-      {
-        "title": "बिहार: महिला को डायन बताकर बेरहमी से पीटा, लोहे की रॉड से किया हमला; मेडिकल कॉलेज में भर्ती",
-        "summary": "मुजफ्फरपुर के मीनापुर थाना क्षेत्र के मैथनापुर गांव में मुन्नी देवी नाम की महिला के साथ मारपीट का मामला सामने आया है। पीड़िता ने कुछ लोगों पर डायन बताकर प्रताड़ित करने और लोहे की रॉड से हमला करने का आरोप लगाया है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur-woman-assaulted-witchcraft-allegation-iron-rod-attack-2026-12-01",
-        "source": "अमर उजाला",
-        "ts": 1796092053.0
-      },
-      {
-        "title": "बिहार: ड्यूटी पर तैनात लोक सेवक की हत्या के दोषियों को सजा में छूट नहीं, कारा नियमावली में बड़ा बदलाव",
-        "summary": "बिहार सरकार ने बिहार कारा नियमावली, 2012 के नियम 481(i)(a) में संशोधन कर ड्यूटी के दौरान लोक सेवक की हत्या को फिर से विशेष श्रेणी में शामिल किया है।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-jail-manual-amendment-murder-public-servant-on-duty-remission-rules-2026-12-01",
-        "source": "अमर उजाला",
-        "ts": 1796091884.0
-      },
-      {
-        "title": "बिहार: युवक की संदिग्ध हालात में मौत, गला दबाकर हत्या की आशंका; दो हिरासत में",
-        "summary": "सीतामढ़ी के बररी बेहटा में युवक सुरेश चौधरी की हत्या मामले में पुलिस ने दो संदिग्धों को हिरासत में लेकर पूछताछ शुरू कर दी है। पुराने विवाद की आशंका के बीच मामले की जांच और पोस्टमार्टम रिपोर्ट का इंतजार जारी है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/sitamarhi-youth-murder-barri-behta-two-suspects-detained-for-questioning-muzaffarpur-news-c-1-1-noi1241-4988423-2026-12-01",
-        "source": "अमर उजाला",
-        "ts": 1796082362.0
-      },
-      {
-        "title": "ट्रक पर लदी थीं 200 बोरी: बिहार में सरकारी अनाज की तस्करी? गोदाम में मिला यूपी सरकार के टैग वाला चावल",
-        "summary": "मुंगेर में सरकारी चावल की तस्करी की आशंका पर एक गोदाम में छापेमारी की गई। मौके से ट्रक पर लदी 150 से 200 बोरियां बरामद हुईं। कुछ बोरियों पर उत्तर प्रदेश सरकार के खाद्य एवं रसद विभाग का टैग मिला। छापेमारी के दौरान चालक…",
-        "link": "https://www.amarujala.com/bihar/munger/government-rice-suspected-of-black-marketing-truck-seized-in-munger-munger-news-c-1-1-noi1377-4988353-2026-12-01",
-        "source": "अमर उजाला",
-        "ts": 1796074228.0
       }
     ],
     "market": [
       {
-        "title": "दिनभर की 10 सबसे बड़ी खबरें: पास हुआ परिसीमन बिल, बिखर गया विपक्ष, 3 दिसंबर को बैंकों की हड़ताल",
-        "summary": "लोकसभा में परिसीमन बिल दो-तिहाई बहुमत से पास, वोटिंग से पहले हंगामा, जाकिर नाइक भगोड़ा आर्थिक अपराधी घोषित, मेरठ होटल कांड में नया खुलासा और गौतम गंभीर का करारा जवाब. पढ़ें दिनभर की 10 बड़ी खबरें.",
-        "link": "https://ndtv.in/india/top-10-big-news-of-the-day-delimitation-bill-zakir-naik-meerut-case-gautam-gambhir-12402721#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796134914.0
-      },
-      {
-        "title": "डीजल कार में गलती से डल गया पेट्रोल? भूलकर भी न घुमाएं चाबी, एक झटके में तबाह हो सकता है पूरा इंजन",
-        "summary": "डीजल कार में पेट्रोल डालने से क्या होगा?",
-        "link": "https://ndtv.in/auto/what-to-do-if-petrol-filled-in-diesel-car-engine-damage-prevention-misfuelling-12400716#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796124922.0
-      },
-      {
-        "title": "LPG Price Hike: दिसंबर के पहले दिन महंगा हुआ LPG गैस सिलेंडर, दिल्ली से पटना तक चेक करें नए रेट",
-        "summary": "LPG Price Hike From December 1: दिसंबर की शुरुआत कारोबारियों के लिए महंगाई का एक और झटका लेकर आई है। तेल कंपनियों ने 1 दिसंबर से 19 किलो वाले कमर्शियल एलपीजी सिलेंडर की कीमत बढ़ा दी है। दिल्ली में अब इसके",
-        "link": "https://hindi.oneindia.com/news/business/lpg-price-hike-december-1-2026-commercial-cylinder-new-rates-city-wise-1695069.html",
+        "title": "Warren Buffett Death:'समय हमेशा जीतता है', दिग्गज निवेशक वॉरेन बफेट का निधन, $160 बिलियन की दौलत का क्या होगा?",
+        "summary": "​वैश्विक वित्तीय जगत और शेयर बाजार के एक महान युग का अंत हो गया है। दुनिया के सबसे सफल निवेशक और 'ओरेकल ऑफ ओमाहा' (Oracle of Omaha) के नाम से विख्यात वॉरेन बफेट का मंगलवार, 1 दिसंबर 2026 को 96 वर्ष",
+        "link": "https://hindi.oneindia.com/news/international/warren-buffett-death-who-gets-his-158-billion-wealth-inside-his-final-succession-plan-1695733.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796104068.0
+        "ts": 1796175796.0
       },
       {
         "title": "बिहार: पटना में सुधा दूध फिर हुआ महंगा, छह महीने में दूसरी बार बढ़े दाम; किस श्रेणी का पैकेट कितने में मिलेगा?",
@@ -131,64 +117,50 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-raj-aryan-won-a-bronze-medal-at-the-asian-amateur-chess-championship-in-thiland-muzaffarpur-news-c-1-1-noi1376-4985004-2026-11-30",
         "source": "अमर उजाला",
         "ts": 1795991486.0
-      },
-      {
-        "title": "बिहार: 706 करोड़ रुपये से विकसित होंगे तीन नए औद्योगिक क्षेत्र, कितनी जमीन के अधिग्रहण को सरकार ने दी मंजूरी?",
-        "summary": "बिहार में उद्योगों को लेकर सरकार की नई पहल से राज्य की आर्थिक तस्वीर बदल सकती है। अब तक निवेश के रास्ते में सबसे बड़ी अड़चनों में शामिल जमीन की समस्या दूर करने की तैयारी है।",
-        "link": "https://www.amarujala.com/bihar/bihar-approves-rs-706-52-crore-for-three-new-industrial-zones-in-nalanda-samastipur-and-sheikhpura-2026-11-28",
-        "source": "अमर उजाला",
-        "ts": 1795826530.0
-      },
-      {
-        "title": "बिहार: अतिक्रमण हटाने गई टीम पर कैसे हुआ हमला, वीडियो आया सामने; नौ पर प्राथमिकी दर्ज",
-        "summary": "मुजफ्फरपुर के साहेबगंज बाजार में अतिक्रमण हटाने गई प्रशासनिक टीम पर शुक्रवार शाम हमला और पत्थरबाजी की गई। घटना में जेसीबी क्षतिग्रस्त हो गई। मामले में नौ लोगों के खिलाफ नामजद प्राथमिकी दर्ज की गई है। जिला",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-attack-on-team-conducting-encroachment-drive-action-starts-fir-register-muzaffarpur-news-c-1-1-noi1376-4978791-2026-11-28",
-        "source": "अमर उजाला",
-        "ts": 1795816407.0
       }
     ],
     "entertainment": [
       {
-        "title": "Samantha Ruth Prabhu Post: पहली वेडिंग एनिवर्सरी पर समांथा ने खास अंदाज में किया पति को विश, बेटे वेद को गोद में लिए दिखे राज",
-        "summary": "Samantha Post: साउथ एक्ट्रेस समांथा शादी के एक साल के अंदर ही मां बनी हैं. उन्होंने बेटे को जन्म दिया. आज एक्ट्रेस की शादी को 1 साल पूरा हो गया है. एक्ट्रेस ने खास अंदाज में पति को विश किया है.",
-        "link": "https://www.tv9hindi.com/entertainment/south-cinema/samantha-ruth-prabhu-first-wedding-anniversary-post-husband-son-ved-3980504.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796140260.0
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 2 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796191230.0
       },
       {
-        "title": "गजब! घुड़चढ़ी से पहले गायब हो गया दूल्हे की शेरवानी का पजामा, 8500 में खरीदा था; शोरूम पर लगा 25000 जुर्माना",
-        "summary": "बागपत में शादी के दिन दूल्हे की शेरवानी का पाजामा ही गायब था. इस संबंध में दूल्हे ने उपभोक्ता फोरम में शिकायत की. अब फोरम ने दुकानदार पर 33,500 रुपये का जुर्माना लगाया है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/baghpat-groom-sherwani-pajama-missing-consumer-court-fines-showroom-rights-india-3980388.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796137926.0
-      },
-      {
-        "title": "Shilpi Raj Song: शिल्पी राज का गाना बना डीजे की शान, हर शादी-पार्टी में बज रहा गाना, डीजे बीट्स पर झूम रहे लोग",
-        "summary": "Shilpi Raj Song: 20 लाख बार देखा गया DJ लगवादी, शादी-पार्टी में छाया",
-        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-song-dj-lagwadi-become-superhit-song-played-wedding-party-people-dancing-along-dj-beats-12402878#publisher=newsstand",
+        "title": "भोजपुरी गाना 'चांद नियन चमके' रिलीज, 'पैसे वाली बहू' के सॉन्ग में संचिता बनर्जी-जय यादव की शादी में झूमकर नाचीं काजल त्रिपाठी",
+        "summary": "भोजपुरी सॉन्ग 'चांद नियन चमके' की धूम, संचिता बनर्जी और जय यादव की शादी में काजल त्रिपाठी ने जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/chand-niyan-chamke-bhojpuri-song-paise-wali-bahu-movie-kajal-dancein-sanchita-banerjee-jay-yadav-wedding-12405200#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796136211.0
+        "ts": 1796185917.0
       },
       {
-        "title": "Amrapali Tohar Kajra Bhojpuri Song: भोजपुरी सॉन्ग 'आम्रपाली तोहार कजरा' में आम्रपाली दुबे ने अरविंद अकेला कल्लू संग स्टेज पर उड़ाया गर्दा, दो साल पुराना गाना फिर रिलीज",
-        "summary": "Amrapali Tohar Kajra Bhojpuri Song: आम्रपाली दुबे का भोजपुरी सॉन्ग 'आम्रपाली तोहार कजरा' ने मचाई धूम",
+        "title": "Amrapali Dubey Bhojpuri Song: भोजपुरी सॉन्ग 'आम्रपाली तोहार कजरा' में आम्रपाली दुबे ने अरविंद अकेला कल्लू संग स्टेज पर उड़ाया गर्दा, दो साल पुराना गाना फिर रिलीज",
+        "summary": "Amrapali Dubey Bhojpuri Song: आम्रपाली दुबे का भोजपुरी सॉन्ग 'आम्रपाली तोहार कजरा' ने मचाई धूम",
         "link": "https://ndtv.in/bhojpuri-cinema/amrapali-tohar-kajra-bhojpuri-song-amrapali-dubey-arvind-akela-kallu-dance-2-year-old-bhojpuri-gana-rereleased-12400010#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796134376.0
+        "ts": 1796183494.0
       },
       {
-        "title": "Bhojpuri Movie Dulhan Ka Dabdaba Trailer: भोजपुरी फिल्म 'दुल्हन का दबदबा' का दमदार ट्रेलर, जंजीरों को तोड़ती दिखीं अंजना सिंह",
-        "summary": "Bhojpuri Movie Dulhan Ka Dabdaba Trailer: अंजना सिंह की 'दुल्हन का दबदबा' फिल्म का ट्रेलर रिलीज",
-        "link": "https://ndtv.in/bhojpuri-cinema/dulhan-ka-dabdaba-trailer-anjana-singh-solid-role-in-bhojpuri-movie-12400274#publisher=newsstand",
+        "title": "सपना चौधरी के ठुमके जाएंगे भूल जब देखेंगे गोरी नागोरी का 'सीटी पे सीटी' गाना, मचाया ऐसा उत्पात हिल गया हरियाणा",
+        "summary": "गोरी नागोरी ने अपने ठुमकों से दी सपना चौधरी को टक्कर, सीटी पे सीटी गाने में किया सबको फेल",
+        "link": "https://ndtv.in/bollywood/sapna-choudhary-tough-competition-from-gori-nagori-in-viral-song-seeti-pe-seeti-harjeet-deewana-12400227#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796132658.0
+        "ts": 1796181951.0
       },
       {
         "title": "Khana Banawatani Bhojpuri Song: रानी चटर्जी का नया भोजपुरी गाना 'खाना बनावतनी' रिलीज, प्रियंका सिंह की आवाज में 'घमंडी बहू' का देसी अंदाज",
         "summary": "Khana Banawatani Bhojpuri Song: रानी चटर्जी का नया गाना 'खाना बनावतनी' रिलीज, 'घमंडी बहू' का घरेलू अंदाज हिट",
         "link": "https://ndtv.in/bhojpuri-cinema/rani-chatterjee-bhojpuri-song-khana-banawatani-released-from-ghamandi-bahu-12399801#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796124406.0
+        "ts": 1796181742.0
+      },
+      {
+        "title": "Shilpi Raj Song: शिल्पी राज का गाना बना डीजे की शान, हर शादी-पार्टी में बज रहा गाना, डीजे बीट्स पर झूम रहे लोग",
+        "summary": "Shilpi Raj DJ Lagwadi Song: 20 लाख बार देखा गया DJ लगवादी, शादी-पार्टी में छाया",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-song-dj-lagwadi-become-superhit-song-played-wedding-party-people-dancing-along-dj-beats-12402878#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796180660.0
       },
       {
         "title": "क्या फिर से अक्षरा सिंह के प्यार में डूबकी लगा रहे हैं Pawan Singh? एक्टर बोले- जहां प्रेम, वहीं झगड़ा",
@@ -198,97 +170,97 @@
         "ts": 1796112577.0
       },
       {
-        "title": "परिवार से रिश्ता तोड़ने को लेकर Pawan Singh का शॉकिंग बयान, ये क्या बोल गए पावर स्टार? मची हलचल",
-        "summary": "Pawan Singh: भोजपुरी इंडस्ट्री के पावर स्टार पवन सिंह इन दिनों अपने पारिवारिक रिश्तों को लेकर सुर्खियों में हैं। हाल ही में सोशल मीडिया पर उनके एक पोस्ट ने लोगों का ध्यान खींचा था, जिसमें उन्होंने परिवार के कुछ सदस्यों…",
-        "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-shocking-statement-about-breaking-ties-with-his-family-what-he-said-on-this-1695071.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796104516.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 1 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-01",
         "source": "अमर उजाला",
-        "ts": 1796103031.0
+        "ts": 1796104826.0
       },
       {
-        "title": "पवन सिंह के परिवार में टूट का कारण भाई? रितिक बोला- 'हमने तो…'",
-        "summary": "पावरस्टर और बीजेपी नेता पवन सिंह पारिवारिक तनाव से गुजर रहे हैं. बीते कई दिनों से परिवार के भीतर विवाद चल रहा था. पवन सिंह इतने तनाव में थे कि 29 नवंबर को खुद ही सोशल मीडिया पर इस संबंध में एक पोस्ट करते हुए मां और बड़े…",
-        "link": "https://www.abplive.com/states/bihar/pawan-singh-family-breaks-reason-connected-with-his-brother-ritik-singh-3221505",
-        "source": "ABP लाइव",
-        "ts": 1796056993.0
+        "title": "बिहार: व्यावसायिक वाहनों में यह डिवाइस लगाना अब अनिवार्य, इसके बिना नहीं होगा रजिस्ट्रेशन और फिटनेस",
+        "summary": "बिहार में सड़क सुरक्षा को लेकर परिवहन विभाग अब सख्ती के मूड में है। आने वाले दिनों में व्यावसायिक वाहन चालकों के लिए कुछ नियमों का पालन करना बेहद जरूरी होगा। नई व्यवस्था लागू होने के बाद वाहन मालिकों की मुश्किलें बढ़…",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-makes-speed-limiting-devices-compulsory-for-new-and-old-commercial-vehicles-2026-11-30",
+        "source": "अमर उजाला",
+        "ts": 1796001650.0
+      },
+      {
+        "title": "बिहार: बड़े भाई की साली से मिलने रात के अंधेरे में पहुंचा छोटा भाई, फिर ग्रामीणों ने पकड़ा और करवा डाली शादी",
+        "summary": "मुजफ्फरपुर में प्रेम विवाह का एक अनोखा मामला सामने आया है। यहां बड़े भाई ने जिस लड़की की बड़ी बहन से शादी की थी, अब छोटे भाई ने उसी परिवार की छोटी बेटी को अपनी दुल्हन बना लिया। करीब एक साल से चल रहे प्रेम प्रसंग का…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-younger-brother-arrived-to-meet-brothers-sister-in-law-caught-him-them-married-muzaffarpur-news-c-1-1-noi1376-4982106-2026-11-29",
+        "source": "अमर उजाला",
+        "ts": 1795922186.0
       }
     ],
     "politics": [
       {
-        "title": "न्यूजीलैंड में ड्रॉ हुई टेस्ट सीरीज से टीम इंडिया ने क्या पाया-क्या खोया?",
-        "summary": "भारत और न्यूजीलैंड के बीच 2 मैच की टेस्ट सीरीज 0-0 से ड्रॉ रही. क्राइस्टचर्च में खेला गया दूसरा टेस्ट मैच आखिरी दिन बारिश के कारण बेनतीजा रहा और इस तरह कोई भी ट्रॉफी को अपने नाम नहीं कर सका.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/team-india-positive-and-negative-outcomes-from-new-zealand-test-series-draw-3980604.html",
+        "title": "Bihar Vidhan Sabha LIVE: कल PK, आज अनंत सिंह लूट ले गए महफिल; परिसीमन बिल पर घमासान के बीच तेजस्वी यादव कहां?",
+        "summary": "बिहार विधानसभा के शीतकालीन सत्र में बुधवार को फिर सियासी घमासान के आसार हैं। परिसीमन बिल पर विपक्ष सरकार को घेरने की तैयारी में है, तो तेजस्वी यादव की",
+        "link": "https://www.amarujala.com/live/bihar/patna/bihar-assembly-live-updates-opposition-to-target-nda-exam-paper-leak-prevention-bill-tejashwi-yadav-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796191419.0
+      },
+      {
+        "title": "बिहार में परिसीमन और महिला आरक्षण, सीएम सम्राट चौधरी ने पीएम मोदी को दी बधाई",
+        "summary": "मुख्यमंत्री सम्राट चौधरी ने परिसीमन विधेयक 2026 और महिला आरक्षण विधेयक पारित होने पर प्रधानमंत्री नरेंद्र मोदी को बधाई दी है.",
+        "link": "https://www.tv9hindi.com/videos/bihar-delimitation-bill-2026-samrat-choudhary-on-lok-sabha-seats-and-women-reservation-3980816.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796147505.0
+        "ts": 1796190429.0
       },
       {
-        "title": "'वक्त बदल गया है बाबू मोशाय', परिसीमन बहस के दौरान विपक्ष पर बरसीं सायोनी घोष",
-        "summary": "लोकसभा में परिसीमन विधेयक पर बहस के दौरान टीएमसी की बागी सांसद सायोनी घोष ने महिला प्रतिनिधित्व पर विपक्ष की रणनीति और विरोधाभासों पर तीखा कटाक्ष किया।",
-        "link": "https://www.jagran.com/news/national-sayoni-ghosh-slams-opposition-on-womens-reservation-bill-40454999.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796147218.0
-      },
-      {
-        "title": "'राहुल देख रहे मुंगेरी लाल के हसीन सपने', लोकसभा में कांग्रेस पर बरसे ललन सिंह",
-        "summary": "जदयू नेता ललन सिंह ने परिसीमन विधेयक पर चर्चा के दौरान कांग्रेस और राहुल गांधी पर तीखा हमला बोला, राहुल की पीएम बनने की महत्वाकांक्षा को 'मुंगेरी लाल के हसीन सपने' बताया।",
-        "link": "https://www.jagran.com/news/national-lalan-singh-slams-rahul-gandhi-congress-over-delimitation-bill-40454982.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796146906.0
-      },
-      {
-        "title": "'भारत के लिए बड़ा दिन', महिला आरक्षण और परिसीमन विधेयक पारित होने पर बोले पीएम मोदी",
-        "summary": "लोकसभा में परिसीमन बिल दो-तिहाई बहुमत से पास हो गया है। बिल के पक्ष में 363 वोट पड़े, वहीं विरोध में 166 वोट पड़े। लोकसभा में मतदान प्रक्रिया में कुल 529 सांसदों ने हिस्सा लिया। बिल पास कराने के लिए 353 वोटों की जरूरत…",
-        "link": "https://www.jagran.com/news/national-parliament-special-session-live-delimitation-and-women-reservation-bill-bjp-congress-pm-narendra-modi-lb-30000858.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796146874.0
-      },
-      {
-        "title": "'परिसीमन विधेयक पर मतदान के लिए किसी सांसद को नहीं रोका गया', रिजिजू ने विपक्ष के आरोपों को किया खारिज",
-        "summary": "केंद्रीय मंत्री किरेन रिजिजू ने मल्लिकार्जुन खरगे के उन आरोपों को खारिज किया कि परिसीमन विधेयक पर मतदान के लिए सांसदों को रोका गया है।",
-        "link": "https://www.jagran.com/news/national-kiren-rijiju-denies-mps-stopped-from-voting-on-delimitation-bill-40454970.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796146350.0
-      },
-      {
-        "title": "परिसीमन पर क्रॉस वोटिंग के आरोपों पर पप्पू यादव की सफाई, वोटिंग स्लिप दिखाकर बोले- मानहानि का मुकदमा करूंगा",
-        "summary": "परिसीमन और महिला आरक्षण से जुड़े संविधान संशोधन विधेयकों पर क्रॉस वोटिंग के आरोपों के बीच पूर्णिया के निर्दलीय सांसद पप्पू यादव ने मतदान पर्ची दिखाकर बताया कि उन्होंने बिल के खिलाफ वोट किया है. उन्होंने कहा कि बिना सबूत…",
-        "link": "https://ndtv.in/india/pappu-yadav-denies-cross-voting-claims-in-lok-sabha-voting-on-constitutional-amendment-12403743#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796146339.0
-      },
-      {
-        "title": "टीम इंडिया को स्प्लिट कोचिंग की जरूरत? गंभीर के विवादित बयानों के बीच सुनील गावस्कर ने कही ये बात",
-        "summary": "गौतम गंभीर जब से टीम इंडिया के कोच बने हैं और टेस्ट क्रिकेट में भारतीय टीम के नतीजे बिगड़े हैं, तब से ही स्प्लिट कोचिंग का मुद्दा बार-बार उठता रहा है. एक बार फिर ये मुद्दा छिड़ गया है.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/sunil-gavaskar-reacts-on-split-coaching-debate-after-india-new-zealand-test-draw-3980540.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796142020.0
-      },
-      {
-        "title": "'It's done bro!' लोकसभा में पास हुआ Delimitation Bill तो सोशल मीडिया पर आई Meme की बाढ़, किसने क्या लिखा",
-        "summary": "'It's done bro'! मंगलवार, 1 दिसंबर 2026 की शाम लोकसभा में जैसे ही स्पीकर ओम बिरला ने ऐलान किया कि परिसीमन और महिला आरक्षण से जुड़ा 131वां संविधान संशोधन विधेयक 363 बनाम 166 वोटों से पास हो गया है, वैसे ही",
-        "link": "https://hindi.oneindia.com/news/india/delimitation-bill-passed-lok-sabha-sambit-patra-its-done-bro-viral-memes-social-media-reactions-x-1695553.html",
+        "title": "क्या कीर्ति आजाद ने छोड़ दी TMC? महुआ मोइत्रा के गद्दार कहने पर अब दिया जवाब, कहा-खुद का चेहरा आईने में देखिए",
+        "summary": "तृणमूल कांग्रेस (TMC) के भीतर परिसीमन बिल पर हुई वोटिंग का विवाद अब खुलकर सामने आ गया है। पार्टी सांसद महुआ मोइत्रा ने कीर्ति आजाद को 'गद्दार' कहा था। अब आजाद ने भी पलटवार किया है। उन्होंने महुआ को नसीहत देते",
+        "link": "https://hindi.oneindia.com/news/india/kirti-azad-reply-to-mahua-moitra-traitor-remark-tmc-delimitation-bill-voting-1695785.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796141020.0
+        "ts": 1796190365.0
       },
       {
-        "title": "परिसीमन बिल पास होते ही स्टालिन का बड़ा बयान, बोले- DMK लड़ी और तमिलनाडु जीत गया",
-        "summary": "परिसीमन बिल को लेकर MK स्टालिन ने बड़ा बयान दिया है.",
-        "link": "https://ndtv.in/india/delimitation-bill-stalin-makes-major-statement-following-passage-declaring-12403136#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796139117.0
+        "title": "दुल्हन ने लौटाई बारात: कभी दूल्हे दिखाते थे यह नखरा, बिहार में दुल्हन ने कर दिया बखेड़ा",
+        "summary": "बिहार के मुजफ्फरपुर जिले के पारू चौक पर सोमवार रात सारण से आई बारात को दुल्हन ने वापस लौटा दिया। जयमाला के स्टेज पर दूल्हे को देखने के बाद उसने शादी से इनकार कर दिया।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-bride-refuses-her-marriage-sends-wedding-procession-back-says-she-does-not-like-groom-muzaffarpur-news-c-1-1-noi1376-4991957-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796189724.0
       },
       {
-        "title": "Bigg Boss 20: स्काउट और लव के विवाद पर क्यों चुप हैं काश्वी हिरानंदानी, कहा- मैं नहीं चाहती कि …",
-        "summary": "Kaashvi On Scout-Love Controversy: स्काउट ओपी और लव गिल का विवाद काफी ज्यादा बढ़ गया है. हालांकि, अब तक इस पर स्काउट की गर्लफ्रेंड काश्वी ने कुछ नहीं कहा है. आइए जानते हैं वो चुप क्यों हैं?",
-        "link": "https://www.tv9hindi.com/entertainment/television/bigg-boss-20-kaashvi-hiranandani-scout-love-controversy-silence-reason-3980484.html",
+        "title": "घने कोहरे की चादर से ढका उत्तर भारत, दिल्ली-यूपी-पंजाब समेत 8 राज्यों में बारिश के आसार; कश्मीर में बर्फबारी का अलर्ट",
+        "summary": "दिसंबर की शुरुआत के साथ ही उत्तर और मध्य भारत में ठंड का प्रकोप बढ़ गया है, माउंट आबू में तापमान 0 डिग्री सेल्सियस पहुंचा।",
+        "link": "https://www.jagran.com/news/national-north-india-forecast-imd-weather-today-up-delhi-noida-haryana-punjab-rain-expected-in-8-states-snowfall-alert-in-kashmir-ladakh-40455215.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796189051.0
+      },
+      {
+        "title": "परिसीमन बिल पर पोस्टर वार, समर्थन करने वालों को यूथ कांग्रेस ने बताया ‘ट्रेटर’",
+        "summary": "परिसीमन बिल के समर्थन पर यूथ कांग्रेस ने चार पोस्टर जारी किए हैं. इनमें सुप्रिया सुले, कनिमोझी और ओवैसी समेत समर्थन करने वाले नेताओं को 'ट्रेटर' यानी गद्दार बताया गया है.",
+        "link": "https://www.tv9hindi.com/videos/youth-congress-releases-posters-calling-delimitation-bill-supporters-traitors-3980798.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796137613.0
+        "ts": 1796189038.0
+      },
+      {
+        "title": "न लाइसेंस और न ही रजिस्ट्रेशन, आ गया नया स्कूटर, सिंगल चार्ज में 100 किमी की रेंज",
+        "summary": "Motovolt URBN X",
+        "link": "https://ndtv.in/auto/motovolt-mobility-launches-urbn-x-low-speed-electric-scooter-no-licence-required-price-12405351#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796188105.0
+      },
+      {
+        "title": "स्टालिन ने 7 शब्दों में दिया डीके शिवकुमार को जवाब, परिसीमन पर राज्यों के सीट बंटवारे को लेकर गहराया विवाद",
+        "summary": "परिसीमन विधेयक पारित होने के बाद लोकसभा सीटों के राज्य-वार आवंटन पर विवाद गहरा गया है।",
+        "link": "https://www.jagran.com/news/national-mk-stalin-7-word-reply-to-dk-shivakumar-on-delimitation-bill-on-tamil-nadu-karnataka-seat-sharing-40455261.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796187559.0
+      },
+      {
+        "title": "हरियाणा से बिहार 12 रूट पर दौड़ेंगी बसें, गुरुग्राम, पानीपत-अंबाला से पटना-पूर्णिया और गया जैसे जिलों तक प्रवासी मजदूरों को फायदा",
+        "summary": "Haryana to Bihar Direct Bus Service",
+        "link": "https://ndtv.in/utility-news/haryana-to-bihar-direct-bus-service-start-soon-on-12-routes-from-gurugram-panipat-ambala-to-patna-purnia-and-gaya-benefit-12405128#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796184812.0
+      },
+      {
+        "title": "पटना में आज: स्टेट गेम्स का शुभारंभ, विधानसभा में सवाल-जवाब, किसके विरोध में सड़क से लेकर सदन तक प्रदर्शन?",
+        "summary": "Patna News: बिहार विधानमंडल के शीतकालीन सत्र का आज तीन दिन है। परिसीमन बिल के विरोध में सदन से लेकर सड़क तक हलचल तेज रहेगी। कांग्रेस कुछ बड़ा खुलासा कर सकती है। पटना विश्वविद्यालय के छात्र भी सड़क पर प्रदर्शन करेंगे।",
+        "link": "https://www.amarujala.com/bihar/patna/patna-news-today-assembly-showdown-anti-delimitation-protests-cm-samrat-choudhary-to-inaugurate-state-games-2026-12-02",
+        "source": "अमर उजाला",
+        "ts": 1796184604.0
       }
     ]
   }
