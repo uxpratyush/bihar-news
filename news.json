@@ -1,87 +1,101 @@
 {
-  "updated_at": "2026-12-04T22:49:38+05:30",
+  "updated_at": "2026-12-05T15:12:05+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "दरभंगा में बालू माफिया का तांडव! खनन टीम को घेरा, निरीक्षक की शर्ट फाड़ी; 3 जवान घायल",
-        "summary": "दरभंगा में अवैध बालू कारोबारियों ने खनन विभाग की टीम पर हमला कर दिया. जांच के लिए पहुंची टीम को 40-45 लोगों की भीड़ ने लाठी-डंडों से घेरा और मारपीट की.",
-        "link": "https://www.tv9hindi.com/state/bihar/darbhanga-sand-mafia-attacks-mining-team-three-jawans-injured-fir-lodged-3983673.html",
+        "title": "पूर्णिया: रात में 3 बच्चों के साथ घर से निकली महिला, सुबह तालाब में मिले चारों के शव… परिवार में मचा कोहराम",
+        "summary": "बिहार के पूर्णिया जिले के रूपौली प्रखंड के टिंटेगा बलिया में दिल दहला देने वाली घटना सामने आई है. यहां एक तालाब से 30 वर्षीय महिला और उसके तीन मासूम बच्चों के शव बरामद हुए हैं.",
+        "link": "https://www.tv9hindi.com/state/bihar/purnia-mother-three-children-found-dead-pond-police-investigation-3984096.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796403642.0
+        "ts": 1796463339.0
       },
       {
-        "title": "हाथ जोड़े, घंटी बजाई और फिर कर गया हाथ साफ… जयपुर के मंदिर में चोरी का Video",
-        "summary": "राजस्थान की राजधानी जयपुर में एक हैरान करने वाली चोरी हुई है. कालवाड़ के ठाकुरजी मंदिर में एक चोर श्रद्धालु बनकर आया, भगवान के सामने हाथ जोड़े और फिर गर्भगृह से नकदी व कीमती झालर चुरा ली.",
-        "link": "https://www.tv9hindi.com/state/rajasthan/jaipur-temple-theft-devotee-impersonator-loots-thakurji-mandir-3983623.html",
+        "title": "ग्राउंड रिपोर्टः मुंबई में करण जौहर के रेस्टोरेंट पर लटका मिला ताला, FDA बोला- सेहत से खिलवाड़ करने वालों को नहीं छोड़ेंगे",
+        "summary": "करण जौहर के मुंबई स्थित चर्चित NEUMA रेस्टोरेंट पर FDA की छापेमारी के बाद ताला लटक गया है. कोलाबा के इस आलीशान रेस्टोरेंट में खाद्य सुरक्षा और स्वच्छता नियमों का गंभीर उल्लंघन पाया गया था.",
+        "link": "https://www.tv9hindi.com/state/maharashtra/mumbai-karan-johar-neuma-restaurant-closed-fda-raid-food-safety-hygiene-violations-3984086.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796402666.0
+        "ts": 1796461352.0
       },
       {
-        "title": "एटा में पूर्व MLA अजय यादव पर 25000 का इनाम, डॉक्टरों की हड़ताल खत्म; मेडिकल कॉलेज में OPD शुरू",
-        "summary": "एटा में फरार पूर्व विधायक अजय यादव पर पुलिस ने 25 हजार रुपए का इनाम घोषित किया है. वहीं DM-SSP के आश्वासन के बाद मेडिकल कॉलेज में डॉक्टरों और छात्र-छात्राओं का धरना खत्म हो गया है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/etah-former-mla-ajay-yadav-25000-reward-doctors-strike-ends-opd-services-restored-3983624.html",
+        "title": "क्रॉस वोटिंग पर घमासान के बीच मीसा भारती के घर सुरक्षा बढ़ी, कंग को भी मिली Y कैटेगरी सिक्योरिटी",
+        "summary": "दिल्ली के लोधी एस्टेट स्थित RJD सांसद मीसा भारती के आवास के बाहर दिल्ली पुलिस और अर्धसैनिक बलों को तैनात किया गया है. वहीं कंग को 'Y' कैटेगरी की सुरक्षा मिली है.",
+        "link": "https://www.tv9hindi.com/india/delimitation-bill-cross-voting-rjd-mp-misa-bharti-delhi-residence-security-deployed-aap-malvinder-kang-gets-y-security-3984067.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796397399.0
+        "ts": 1796461319.0
       },
       {
-        "title": "Anant Singh: लौटेंगे तो क्या करेंगे? अनंत सिंह ने आत्मसमर्पण के बाद बताया; दुलारचंद यादव हत्याकांड में सरेंडर",
-        "summary": "Bihar News: बाहुबली विधायक अनंत सिंह ने शुक्रवार को आत्मसमर्पण कर दिया। दुलारचंद यादव हत्याकांड जिस क्षेत्र में हुआ था,उसी भदौर थाने में सरेंडर किया। सरेंडर के बाद उन्हें पटना सिविल कोर्ट लाया गया है।",
-        "link": "https://www.amarujala.com/bihar/mla-anant-singh-surrenders-today-in-the-dularchand-yadav-murder-case-to-be-produced-in-court-from-beur-jail-2026-12-04",
+        "title": "Bihar: घर की कलह ने उजाड़ दी दुनिया! मां ने तीन मासूम बच्चों संग पोखर में लगाई छलांग, चारों की मौत",
+        "summary": "बिहार के पूर्णिया में मोहनपुर थाना क्षेत्र के मालपुर स्थित पोखर में एक महिला और उसके तीन छोटे बच्चों के शव मिले हैं। शुरुआती तौर पर पारिवारिक कलह की आशंका जताई जा रही है।",
+        "link": "https://www.amarujala.com/bihar/purnea/heart-wrenching-incident-in-purnia-mother-drowns-herself-along-with-three-minor-children-in-pond-over-family-dispute-purnea-news-c-1-1-noi1375-5002390-2026-12-05",
         "source": "अमर उजाला",
-        "ts": 1796363074.0
+        "ts": 1796449268.0
       },
       {
-        "title": "Bihar: शादी समारोह में हर्ष फायरिंग से मातम, 15 साल के किशोर की मौत; पांच लोग घायल, दो की हालत गंभीर",
-        "summary": "बक्सर के पंडितपुर गांव में शादी समारोह के दौरान कथित हर्ष फायरिंग में 15 वर्षीय अमन कुमार की मौत हो गई और पांच लोग घायल हो गए। दो घायलों की हालत गंभीर बताई जा रही है। पुलिस मामले की जांच कर रही है।",
-        "link": "https://www.amarujala.com/bihar/patna/celebratory-gunfire-turns-tragic-in-buxar-teenager-killed-five-injured-today-bihar-news-patna-news-c-1-1-noi1581-4999167-2026-12-04",
+        "title": "पंचायत चुनाव से पहले प्रधान जी की दिनदहाड़े हत्या; बागपत में कार रोककर बरसाईं गोलियां",
+        "summary": "एक साल पहले जिस हत्या मामले में नाम आने पर जेल गए ग्राम प्रधान देवप्रिय अब खुद गोलीकांड का शिकार हो गए हैं. बिहारीपुर गांव के प्रधान देवप्रिय की दिनदहाड़े गोली मारकर हत्या कर दी गई. पुलिस ने कई टीमें गठित कर जांच शुरू…",
+        "link": "https://ndtv.in/uttar-pradesh-news/panchayat-rivalry-baghpat-pradhan-murder-devpriya-shot-dead-in-broad-daylight-police-investigation-biharipur-up-crime-12420362#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796445592.0
+      },
+      {
+        "title": "Bihar Crime: अविनाश हत्याकांड का खुलासा, तीन आरोपी गिरफ्तार; दो शूटरों की तलाश",
+        "summary": "मुजफ्फरपुर के मनियारी थाना क्षेत्र में सैलून के अंदर हुई अविनाश उर्फ विपुल कुमार की हत्या का पुलिस ने खुलासा किया है। अवैध शराब कारोबार में मुखबिरी के शक और आपसी रंजिश में हत्या की साजिश रची गई थी। दो शूटरों को हायर…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-murder-case-solved-killing-carried-out-on-suspicion-of-being-police-informant-muzaffarpur-news-c-1-1-noi1376-5002372-2026-12-05",
         "source": "अमर उजाला",
-        "ts": 1796358875.0
+        "ts": 1796444556.0
       },
       {
-        "title": "Bihar Crime: पटना में फिर से अपराधियों और पुलिस के बीच मुठभेड़, कुख्यात के पैर में लगी गोली; जानिए पूरा मामला",
-        "summary": "Patna Crime News: पटना में अपराधियों के खिलाफ पुलिस की कार्रवाई लगातार चर्चा में है। पटना पुलिस और अपराधियों के बीच फिर से मुठभेड़ हुई है। इसमें एक कुख्यात घायल हुआ है। आईये जानते हैं क्या है पूरा मामला...",
-        "link": "https://www.amarujala.com/bihar/patna-police-encounter-abhishek-alias-bhoma-injured-in-police-action-over-security-vehicle-robbery-2026-12-04",
+        "title": "DMK विधायक वसंतम कार्तिकेयन चेन्नई एयरपोर्ट से गिरफ्तार, महिला अधिकारी को धमकाने का आरोप",
+        "summary": "द्रविड़ मुन्नेत्र कड़गम (DMK) के विधायक वसंतम के. कार्तिकेयन को चेन्नई एयरपोर्ट पर एक महिला अधिकारी को धमकाने के आरोप में गिरफ्तार किया गया है।",
+        "link": "https://www.jagran.com/news/national-dmk-mla-vasantham-karthikeyan-arrested-at-chennai-airport-threat-female-official-madras-high-court-denies-anticipatory-bail-40458365.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796440717.0
+      },
+      {
+        "title": "Bihar: 17 करोड़ की सोना लूट का वैशाली कनेक्शन! दिल्ली से 22 साल का आरोपी गिरफ्तार, गांव में मिला 3 किलो सोना",
+        "summary": "बेतिया के सुप्रिया रोड स्थित सेंको गोल्ड एंड डायमंड शोरूम में करीब 17 करोड़ रुपये की लूट के मामले में वैशाली कनेक्शन सामने आया है। दिल्ली पुलिस की स्पेशल सेल ने वैशाली निवासी 22 वर्षीय सूरजवीर दास को दिल्ली से गिरफ्तार…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-betia-senko-gold-showroom-loot-vaishali-connection-stf-raid-raghopur-gold-recovered-muzaffarpur-news-c-1-1-noi1236-5002408-2026-12-05",
         "source": "अमर उजाला",
-        "ts": 1796357758.0
+        "ts": 1796418889.0
       },
       {
-        "title": "Bihar Crime: आरसीपी सिंह के भाई के बंद घर में 32 लाख की चोरी, 30 लाख के जेवर और नकदी ले उड़े चोर",
-        "summary": "नालंदा के मुस्तफापुर गांव में पूर्व केंद्रीय मंत्री आरसीपी सिंह के भाई सीताराम प्रसाद सिंह के बंद घर में चोरी हुई। चोर करीब 30 लाख रुपये के जेवरात और दो लाख रुपये नकद ले गए।",
-        "link": "https://www.amarujala.com/bihar/patna/nalanda-asthawan-theft-at-former-union-minister-rcp-singh-brother-house-jewelry-cash-stolen-patna-news-c-1-1-noi1243-4999161-2026-12-04",
-        "source": "अमर उजाला",
-        "ts": 1796356313.0
-      },
-      {
-        "title": "बिहार: सौतेली मां की हत्या कराने के लिए बेटे ने रची साजिश, गोलीकांड का मुख्य आरोपी गिरफ्तार",
-        "summary": "अरवल जिले के शहरतेलपा थाना क्षेत्र के पकड़ी गांव में सौतेली मां को गोली मारकर जख्मी करने के मामले में पुलिस ने मुख्य साजिशकर्ता पुत्र शुभम कुमार को गिरफ्तार किया है।",
-        "link": "https://www.amarujala.com/bihar/arwal-stepmother-shooting-case-son-shubham-kumar-arrested-murder-conspiracy-2026-12-04",
-        "source": "अमर उजाला",
-        "ts": 1796356002.0
-      },
-      {
-        "title": "Bihar: तेलंगाना में दो करोड़ की ज्वेलरी चोरी कर दरभंगा में छिपा था आरोपी, घर से 84 लाख के सोने के गहने बरामद",
-        "summary": "तेलंगाना की ज्वेलरी दुकान से करीब दो करोड़ रुपये के सोने के आभूषण चोरी करने के आरोपी सोनू सिंह को पुलिस ने दरभंगा के मझिगामा गांव से गिरफ्तार किया है।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/accused-stealing-jewellery-worth-rs-2-crore-telangana-arrested-darbhanga-darbhanga-news-c-1-1-noi1239-4999154-2026-12-04",
-        "source": "अमर उजाला",
-        "ts": 1796353237.0
-      },
-      {
-        "title": "कटिहार में खूनी संघर्ष, बड़े भाई और भाभी की हत्या से सनसनी",
-        "summary": "बिहार के कटिहार में गहनों को लेकर सगे भाइयों में विवाद इतना बढ़ा कि छोटे भाइयों ने अपने बड़े भाई और भाभी की हत्या कर दी. इसके बाद पूरे इलाके में सनसनी फैल गई है. मामला बारसोई थाना क्षेत्र के चोन्दी गांव का है. इस घटना में…",
-        "link": "https://www.abplive.com/states/bihar/katihar-double-murder-jewellery-dispute-brothers-accused-ann-3222895",
+        "title": "झारखंड से आ रहे थे पति-पत्नी, बिहार में गिरफ्तार, पकड़े गए तो खुली पोल",
+        "summary": "बिहार के मुंगरे में पुलिस ने बड़ी कार्रवाई की है. शुक्रवार (04 दिसंबर, 2026) को सूचना के आधार पर पुलिस ने पति-पत्नी को गिरफ्तार किया. ये दोनों झारखंड से बिहार आ रहे थे. दोनों शराब के अवैध धंधे में लगे थे. इनके पास से 87…",
+        "link": "https://www.abplive.com/states/bihar/munger-police-arrested-husband-and-wife-in-supply-of-wine-in-bihar-from-jharkhand-ann-3223244",
         "source": "ABP लाइव",
-        "ts": 1796351824.0
+        "ts": 1796395835.0
+      },
+      {
+        "title": "औरंगाबाद में दिनदहाड़े बैंक डकैती, 72 लाख कैश और करोड़ों जेवर ले उड़े बदमाश",
+        "summary": "बिहार के औरंगाबाद शहर में दिनदहाड़े बैंक डकैती की बड़ी वारदात हुई है. शुक्रवार (04 दिसंबर 2026) को करीब 11 बजे सुबह प्रियव्रत पथ स्थित बैंक ऑफ महाराष्ट्र में हथियारबंद अपराधी घुस गए. उन्होंने बैंक के मैनेजर, कर्मचारियों…",
+        "link": "https://www.abplive.com/states/bihar/aurangabad-bank-of-maharashtra-daylight-robbery-75-lakh-cash-ann-3223101",
+        "source": "ABP लाइव",
+        "ts": 1796380399.0
       }
     ],
     "market": [
       {
-        "title": "1198 किलो फर्जी सोना कहां गया? 4 ज्वेलरी फर्मों से कैसे खपाया, ED रेड में कई चौंकाने वाले खुलासे",
-        "summary": "3.6 किलो सोना जब्त",
-        "link": "https://ndtv.in/india/fake-gold-jewellery-export-1198-kg-gold-ed-raids-3-states-12418416#publisher=newsstand",
+        "title": "DA Hike: नए साल से पहले सरकारी कर्मचारियों को खुशखबरी, 3% बढ़ गया महंगाई भत्ता, इन 2 राज्‍यों में CM ने कर दिया ऐलान",
+        "summary": "एक के बाद एक... दो राज्‍यों में कर्मचारियों का महंगाई भत्ता सरकार ने बढ़ा दिया है.",
+        "link": "https://ndtv.in/business-news/da-hike-meghalaya-raises-da-by-3-percent-after-jammu-kashmir-govt-now-employees-to-get-3-pc-more-of-basic-pay-12421106#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796395453.0
+        "ts": 1796458437.0
+      },
+      {
+        "title": "बिहार: 10 मिनट में करोड़ों की बैंक लूट, बदमाश गन पॉइंट पर लूट ले गए 73 लाख कैश और साढ़े 5 करोड़ का सोना",
+        "summary": "बिहार में बैंक से कैश और गोल्ड की लूट",
+        "link": "https://ndtv.in/bihar-news/bihar-aurangabad-bank-looted-of-crores-at-gunpoint-73-lakh-cash-and-5-5-crore-price-gold-12420372#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796444194.0
+      },
+      {
+        "title": "Bihar: किशनगंज में GST का बड़ा एक्शन, सुपारी कारोबारी के घर और दुकान पर एक साथ छापेमारी",
+        "summary": "बिहार के किशनगंज में सेंट्रल जीएसटी की चार सदस्यीय टीम ने शनिवार को सुपारी कारोबारी सुनील सुपारी के बड़ी कोठी स्थित घर और दुकान पर छापेमारी की।",
+        "link": "https://www.amarujala.com/bihar/purnea/kishanganj-central-gst-raid-sunil-supari-trader-house-shop-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796412952.0
       },
       {
         "title": "बिहार के कारोबारियों को मिलेगा विदेशी बाजार, अफ्रीका तक पहुंचेगा वॉटर प्यूरीफाइंग सिस्टम; 30 देशों के खरीदारों ने दिखाई दिलचस्पी",
@@ -100,6 +114,48 @@
     ],
     "entertainment": [
       {
+        "title": "भोजपुरी सॉन्ग 'केकरा के देले बाड़ा दिल' यूट्यूब पर 100 मिलियन पार, गोल्डी यादव की आवाज और काजल त्रिपाठी के डांस ने उड़ाया गर्दा",
+        "summary": "Kekra Ke Dele Bada Dil Bhojpuri Song: गोल्डी-काजल के भोजपुरी सॉन्ग 'केकरा के देले बाड़ा दिल' का धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/kekra-ke-dele-bada-dil-bhojpuri-song-crosses-100-million-on-youtube-goldi-yadav-voice-kajal-tripathi-dance-make-it-superhit-12421270#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796460948.0
+      },
+      {
+        "title": "दो उंगलियों के बीच फिट हो गया दुनिया का सबसे नन्हा चलता-फिरता कैमरा, साइज पेपरक्लिप से भी छोटा",
+        "summary": "मेलबर्न के एक टीचर ल्यूक फाजेकास ने पेपरक्लिप से भी छोटा वर्किंग फिल्म कैमरा बनाकर गिनीज वर्ल्ड रिकॉर्ड अपने नाम कर लिया है. जिसने दुनिया को हैरान कर दिया है.",
+        "link": "https://www.tv9hindi.com/trending/melbourne-teacher-builds-working-camera-smaller-than-a-paperclip-3984066.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796460345.0
+      },
+      {
+        "title": "Ak Bar Rani Kaha Da Bhojpuri Song: भोजपुरी गाना 'एक बार रानी कहदा' रिलीज, शिल्पी राज की आवाज, नीलम गिरी के डांस ने उड़ाया गर्दा",
+        "summary": "AK Bar Rani Kaha Da Bhojpuri Song: शिल्पी राज के इस भोजपुरी गाने ने जीता दिल, नीलम गिरी का शानदार डांस",
+        "link": "https://ndtv.in/bhojpuri-cinema/ak-baar-rani-kahda-shilpi-raj-bhojpuri-song-neelam-giri-dance-storm-internet-million-views-12417423#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796444383.0
+      },
+      {
+        "title": "Barat Leke Bhojpuri Song: भोजपुरी गाना बारात लेके रिलीज, दूल्हा-दुल्हन की बातों पर बना मजेदार गाना, रितेश पांडे-प्रियंका शर्मा की आवाज में हुआ हिट",
+        "summary": "Barat Leke Bhojpuri Song: रितेश-प्रियंका का भोजपुरी सॉन्ग 'बारात लेके' रिलीज, दूल्हा-दुल्हन की नोकझोंक ने जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/barat-leke-bhojpuri-song-released-bride-groom-conversations-become-hit-ritesh-pandey-priyanka-sharma-made-it-superhit-12416192#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796444000.0
+      },
+      {
+        "title": "Sapna Chauhan Bhojpuri Song: सपना चौहान का नया भोजपुरी गाना 'सरसों के साग' रिलीज, सृष्टि भारती की आवाज ने जीता दिल, यूट्यूब पर है ट्रेंडिंग",
+        "summary": "Sapna Chauhan Bhojpuri Song: सपना चौहान का नया भोजपुरी गाना सरसों का साग रिलीज, सृष्टि भारती की आवाज ने जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/sarso-ke-saag-new-bhojpuri-song-sapna-chauhan-dance-and-srishti-bharti-made-bhojpuri-gana-trending-on-youtube-12415816#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796442943.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 5 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796419849.0
+      },
+      {
         "title": "'Pawan Singh के बच्चे की मां बनने वाली थीं अक्षरा सिंह', ज्योति सिंह का शॉकिंग खुलासा, वीडियो में ये क्या कहा?",
         "summary": "Pawan Singh: भोजपुरी सिनेमा के पावर स्टार पवन सिंह एक बार फिर अपनी निजी जिंदगी को लेकर सुर्खियों में आ गए हैं। उनकी दूसरी पत्नी ज्योति सिंह के साथ तलाक का मामला अभी अदालत में चल रहा है। इस बीच ज्योति",
         "link": "https://hindi.oneindia.com/news/entertainment/pawan-singh-actress-akshara-singh-was-going-to-be-mother-of-actor-child-jyoti-singh-video-1697887.html",
@@ -107,32 +163,18 @@
         "ts": 1796398622.0
       },
       {
-        "title": "सपना चौहान का नया भोजपुरी गाना सरसों का साग रिलीज, सृष्टि भारती की आवाज ने जीता दिल, यूट्यूब पर है ट्रेंडिंग",
-        "summary": "सपना चौहान का नया भोजपुरी गाना सरसों का साग रिलीज, सृष्टि भारती की आवाज ने जीता दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/sarso-ke-saag-new-bhojpuri-song-sapna-chauhan-dance-and-srishti-bharti-made-bhojpuri-gana-trending-on-youtube-12415816#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796384517.0
-      },
-      {
-        "title": "AK Bar Rani Kaha Da Bhojpuri Song: शिल्पी राज का नया गाना 'एक बार रानी कहदा' रिलीज, नीलम गिरी के जबरदस्त डांस ने उड़ाया गर्दा, मिलियन व्यूज",
-        "summary": "AK Bar Rani Kaha Da Bhojpuri Song: शिल्पी राज के इस भोजपुरी गाने ने जीता दिल, नीलम गिरी के ठुमकों पर फिदा हुए फैंस",
-        "link": "https://ndtv.in/bhojpuri-cinema/ak-baar-rani-kahda-shilpi-raj-bhojpuri-song-neelam-giri-dance-storm-internet-million-views-12417423#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796383680.0
-      },
-      {
-        "title": "जैकलीन-बादशाह के पानी- पानी का भोजपुरी वर्जन क्या आपने देखा, खेसारी-अक्षरा का ग्लैमरस अंदाज, यूट्यूब पर गदर",
-        "summary": "जैकलीन-बादशाह के पानी- पानी का भोजपुरी वर्जन क्या आपने देखा ?",
-        "link": "https://ndtv.in/bollywood/jacqueline-badshah-paani-paani-bhojpuri-version-featuring-khesari-lal-and-akshara-singh-million-views-on-youtube-12417180#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796381048.0
+        "title": "परिवार से रिश्ता खत्म करने के बाद अब कैमरे पर क्या बोले पवन सिंह? जानें",
+        "summary": "भोजपुरी सिनेमा के पावरस्टार और बीजेपी एमएलसी पवन सिंह इन दिनों पारिवारिक विवाद को लेकर सुर्खियों में हैं. अभी हाल ही में उन्होंने सोशल मीडिया पर पोस्ट कर अपने पूरे परिवार और खानदान से रिश्ता खत्म करने की बात कही थी. इस…",
+        "link": "https://www.abplive.com/states/bihar/pawan-singh-reaction-on-his-social-media-post-to-severing-ties-with-the-family-ann-3223227",
+        "source": "ABP लाइव",
+        "ts": 1796391139.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 4 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-04",
         "source": "अमर उजाला",
-        "ts": 1796360428.0
+        "ts": 1796364028.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 3 दिसंबर के मुख्य और ताजा समाचार",
@@ -140,92 +182,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-03",
         "source": "अमर उजाला",
         "ts": 1796277626.0
-      },
-      {
-        "title": "Bihar: ट्रेलर की टक्कर के बाद बेकाबू बोलेरो ने बाइक को रौंदा, एक की मौत",
-        "summary": "सीवान के हुसैनगंज थाना क्षेत्र में ट्रेलर की टक्कर के बाद अनियंत्रित हुई बोलेरो ने बाइक को टक्कर मार दी। हादसे में जयंत पटेल की मौत हो गई, जबकि बिट्टू पांडे गंभीर रूप से घायल हैं।",
-        "link": "https://www.amarujala.com/bihar/saran/young-motorcyclist-killed-another-critically-injured-in-bolero-collision-saran-news-c-1-1-noi1450-4997704-2026-12-03",
-        "source": "अमर उजाला",
-        "ts": 1796271217.0
-      },
-      {
-        "title": "बिहार: 11 से 13 दिसंबर तक होगा अंतर्राष्ट्रीय बौद्ध सम्मेलन-2026, 14 देशों के 1000 भिक्षु होंगे शामिल",
-        "summary": "वैशाली में 11 से 13 दिसंबर तक अंतरराष्ट्रीय बौद्ध सम्मेलन आयोजित होगा। इसमें 14 देशों के करीब 1000 बौद्ध भिक्षु और देश-विदेश के विद्वान शामिल होंगे। सम्मेलन में धार्मिक अनुष्ठान, शैक्षणिक चर्चा और सांस्कृतिक कार्यक्रम…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-international-buddhist-conference-2026-11-to-13-december-1000-monks-14-countries-muzaffarpur-news-c-1-1-noi1236-4991976-2026-12-02",
-        "source": "अमर उजाला",
-        "ts": 1796169356.0
       }
     ],
     "politics": [
       {
-        "title": "UP: निर्वाचन कार्य में लापरवाही पर प्रशासन का चाबुक, श्रावस्ती में 105 BLO पर गिरी गाज; रोका गया वेतन",
-        "summary": "यूपी के श्रावस्ती में निर्वाचन कार्य में लापरवाही पर 100 से अधिक BLO पर गाज गिरी है. जिलाधिकारी के निर्देश पर उनकी सैलरी रोक दी गई है, जिससे निर्वाचन ड्यूटी में लगे कर्मचारियों में हड़कंप मच गया है.",
-        "link": "https://www.tv9hindi.com/india/shravasti-dm-action-on-blo-salary-stopped-voter-list-revision-ssr-in-uttar-pradesh-3983662.html",
+        "title": "प्रीमियम इंटीरियर, स्मार्ट फीचर्स, आरामदायक सफर… क्या वंदे भारत स्लीपर है Gen-Z की पहली पसंद?",
+        "summary": "कॉलेज ट्रिप से लेकर वीकेंड की छुट्टियों तक, वंदे भारत स्लीपर रेल यात्रा को एक नया अंदाज दे रही है. प्रीमियम इंटीरियर, आरामदायक बर्थ, पर्सनल रीडिंग लाइट जैसी सुविधाएं यात्रियों को रास आ रही हैं.",
+        "link": "https://www.tv9hindi.com/india/vande-bharat-sleeper-for-gen-z-vande-bharat-express-indian-railways-tourist-train-3984102.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796403107.0
+        "ts": 1796462541.0
       },
       {
-        "title": "'नाविक' से पकड़ी रफ्तार, स्वदेशी जीपीएस फिर दिखाएगा राह",
-        "summary": "भारत का स्वदेशी जीपीएस 'नाविक' तकनीकी चुनौतियों के बाद नए एनवीएस-03 उपग्रह के साथ फिर से सक्रिय हो गया है।",
-        "link": "https://www.jagran.com/news/national-indias-navic-gps-system-restored-with-nvs03-satellite-40458158.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796403022.0
+        "title": "EV कार वालों की मौज, हर 50 KM पर मिलेगा हाईटेक चार्जिंग हब, आराम करने की भी होगी सुविधा",
+        "summary": "AI से बनी प्रतीकात्मक फोटो",
+        "link": "https://ndtv.in/auto/nhev-to-set-up-271-charging-stations-across-5-500-km-on-highway-12421220#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796460171.0
       },
       {
-        "title": "Parthiv Shivling Puja: पार्थिव शिवलिंग पूजा क्यों है खास? शिव पुराण में भी है महिमा",
-        "summary": "हिंदू धर्म में शिवालय जाकर जलाभिषेक करने का अपना अलग महत्व है, लेकिन शिव पुराण में मिट्टी से बने शिवलिंग यानी पार्थिव शिवलिंग की पूजा को कलयुग में मनोकामना पूर्ति का सबसे अचूक माध्यम बताया गया है.",
-        "link": "https://www.tv9hindi.com/religion/parthiv-shivling-puja-importance-according-to-shiv-puran-rituals-and-spiritual-benefits-3983188.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796401856.0
+        "title": "लालू परिवार में बढ़ी कलह! रोहिणी ने छोड़ा घर, तेजस्वी चुप; राबड़ी पर RJD की जिम्मेदारी? इनसाइड स्टोरी",
+        "summary": "आरजेडी में सियासी संग्राम, परिवार और पार्टी दोनों में संकट",
+        "link": "https://ndtv.in/india/lalu-family-dispute-rjd-rohini-acharya-targets-party-leadership-tejashwi-yadav-silence-rabri-devi-new-role-cross-voting-inside-story-12421115#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796459227.0
       },
       {
-        "title": "अंबेडकरनगर: गोविंद साहब मठ में अचानक धंसी जमीन, भरभराकर गिरे 4 पिलर; 18 दिसंबर से लग रहा मेला",
-        "summary": "अंबेडकरनगर के प्रसिद्ध महात्मा गोविंद साहब मठ में शुक्रवार सुबह अचानक जमीन धंसने से हड़कंप मच गया. हादसे में परिक्रमा मार्ग के तीन से चार पिलर ढह गए और मंदिर की दीवारों में दरारें पड़ गईं.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ambedkarnagar-govind-sahab-math-temple-land-sinking-pillars-collapsed-mela-2026-3983645.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796400285.0
+        "title": "अग्निवीर गगनदीप सिंह की 4 दिन बाद भी कोई खबर नहीं, रुड़की गंगनहर में ट्रेनिंग के दौरान पलट गई थी नाव",
+        "summary": "उत्तराखंड में ट्रेनिंग के दौरान जवानों की नाव पलटने एक अग्निवीर जवान लापता हो गया. घटना रुड़की गंगनहर की बताई जा रही है, जहां तेज बहाव में नाव पलट गई, इसके बाद से ही जवान की तलाश जारी है.",
+        "link": "https://ndtv.in/india/roorkee-gangnahar-agniveer-gagandeep-singh-punjab-missing-four-days-helicopter-search-in-uttarakhand-12420956#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796455288.0
       },
       {
-        "title": "इलेक्ट्रिकल उपकरणों की सेफ्टी पर सरकार सख्त, अब BIS मानक जरूरी",
-        "summary": "घर से ऑफिस तक इस्तेमाल होने वाले बिजली के सामान पर सरकार ने सख्ती बढ़ा दी है. DPIIT के नए 2026 आदेश के तहत अब घरेलू और कमर्शियल उपकरणों पर BIS मार्क और वैध लाइसेंस होना पूरी तरह जरूरी कर दिया गया है.",
-        "link": "https://www.tv9hindi.com/business/electrical-appliances-quality-control-second-order-2026-bis-mark-mandatory-india-3983637.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796399810.0
+        "title": "Bihar: पप्पू यादव बोले- राहुल-प्रियंका के साथ रहूंगा, PK से पूछे पांच सवाल; लालू-तेजस्वी के बारे में क्या कहा?",
+        "summary": "Bihar Politics: पूर्णिया सांसद पप्पू यादव ने परिसीमन बिल पर फिर से प्रतिक्रिया दी है। उन्होंने राहुल गांधी, प्रियंका गांधी, लालू प्रसाद और तेजस्वी यादव के बारे में भी बातचीत की।",
+        "link": "https://www.amarujala.com/bihar/bihar-pappu-yadav-holds-a-pc-on-the-delimitation-bill-discusses-tejashwi-lalu-rahul-priyanka-and-pk-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796452985.0
       },
       {
-        "title": "पटना पुस्तक मेले में VR से मंगल ग्रह की सैर करेंगे विद्यार्थी, तकनीकी शिक्षा के कोर्स और छात्रवृत्ति की भी मिलेगी जानकारी",
-        "summary": "पटना बुक फेयर में बिहार सरकार का टेक एजुकेशन स्टॉल इंजीनियरिंग और पॉलिटेक्निक के कोर्स करा रहा है, साथ ही छात्रों और आगंतुकों के लिए मुफ्त वीआर मार्स का अनुभव भी दे रहा है।",
-        "link": "https://hindi.oneindia.com/news/india/patna-book-fair-tech-education-stall-offers-vr-mars-experience-012-1697837.html",
+        "title": "जॉब एप्‍लाई कर-कर के थक गए, नहीं आ रही कॉल? 8 लाख रिज्‍यूमे स्‍कैन किया तो कारण पता चल गया",
+        "summary": "बार-बार एप्‍लाई करने के बावजूद क्‍यों नहीं मिल रही नौकरी?",
+        "link": "https://ndtv.in/business-news/why-you-cant-get-job-study-reveals-reasons-ats-resume-score-india-mployee-report-2026-12420825#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796452690.0
+      },
+      {
+        "title": "बिहार विधानसभा का विशेष सत्र 7 दिसंबर को: महिला आरक्षण और परिसीमन बिल पर लगेगी मुहर, सीएम सम्राट क्या बोले?",
+        "summary": "बिहार में 7 दिसंबर को विधानसभा का विशेष सत्र बुलाया गया है। मुख्यमंत्री सम्राट चौधरी के अनुसार, इसमें 132वें संविधान संशोधन विधेयक के अनुमोदन का प्रस्ताव लाया जाएगा।",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-special-assembly-session-december-7-samrat-choudhary-womens-reservation-delimitation-bill-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796452184.0
+      },
+      {
+        "title": "'सब चंगा लेकिन कुछ गड़बड़,' महुआ मोइत्रा ने RJD की क्रॉस-वोटिंग को IRCTC केस की तारीख टलने से जोड़ा,उठाए सवाल",
+        "summary": "परिसीमन बिल पर हुई कथित क्रॉस-वोटिंग को लेकर विपक्षी खेमे में घमासान तेज हो गया है। तृणमूल कांग्रेस (TMC) की सांसद महुआ मोइत्रा ने राष्ट्रीय जनता दल (RJD) के सांसदों पर सीधा निशाना साधा है। महुआ मोइत्रा ने आरोप लगाया कि",
+        "link": "https://hindi.oneindia.com/news/india/tmc-mp-mahua-moitra-says-nothing-fishy-here-rjd-cross-voting-delimitation-irctc-case-hearing-delay-1698135.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796396481.0
+        "ts": 1796450594.0
       },
       {
-        "title": "करीब चार महीने बाद संसद के मानसून सत्र का हुआ सत्रावसान, लोकसभा की कुल 22 बैठकें हुईं",
-        "summary": "संसद का मानसून सत्र, जिसमें महिला आरक्षण और परिसीमन विधेयक पारित हुए थे, शुक्रवार को औपचारिक रूप से समाप्त हो गया।",
-        "link": "https://www.jagran.com/news/national-parliament-monsoon-session-prorogued-after-key-bills-passed-40458052.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796396255.0
+        "title": "Bihar: रोहिणी ने संजय यादव पर लगाया बड़ा आरोप, मीसा को भी नहीं छोड़ा; प्रशांत किशोर को क्यों धन्यवाद दिया?",
+        "summary": "Lalu Family: लालू परिवार में कलह जारी है। अब रोहिणी आचार्य ने खुलकर अपनी बहन समेत राजद के तीन सांसदों पर हमला बोला है। उन्होंने अपने भाई तेजस्वी यादव के करीबी सांसद संजय यादव पर भी गंभीर आरोप लगाए।",
+        "link": "https://www.amarujala.com/bihar/rohini-acharya-attacks-sanjay-yadav-misa-bharti-rjd-lalu-family-dispute-bihar-politics-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796445251.0
       },
       {
-        "title": "बिहार के पटना-गया-बरौनी समेत 95 स्टेशनों पर मिलेगा 12 प्रकार का पिज्जा, जानें कब शुरू होगी यह सुविधा",
-        "summary": "Pizza shop on Bihar Railway Station",
-        "link": "https://ndtv.in/utility-news/bihar-95-railway-stations-including-patna-gaya-and-barauni-12-types-of-pizza-will-be-available-know-when-this-service-will-begin-12418567#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796395535.0
-      },
-      {
-        "title": "बिहार में भूमिहीन परिवारों को मिलेंगे फ्लैट, सरकार ने शुरू किया सर्वे, डीएम को जारी हुए निर्देश",
-        "summary": "Flats for Landless families in Bihar",
-        "link": "https://ndtv.in/utility-news/landless-families-in-bihar-to-receive-flats-government-initiates-survey-instructions-issued-to-dms-12418237#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796391978.0
-      },
-      {
-        "title": "'राहुल गांधी की तरह नाम नहीं लूंगा...' ओवैसी का बड़ा दावा, बोले- बिहार चुनाव में कांग्रेस ने मांगी थी मदद",
-        "summary": "राहुल गांधी पर ओवैसी का पलटवार",
-        "link": "https://ndtv.in/india/asaduddin-owaisi-claims-congress-leaders-asked-aimim-to-stay-away-from-several-bihar-seats-12417614#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796388972.0
+        "title": "बिहार: विधान परिषद से जुड़े प्रश्न को सोशल मीडिया पर किया वायरल, शिक्षक निलंबित; विभागीय कार्रवाई भी शुरू",
+        "summary": "बिहार विधान परिषद का प्रश्न वायरल करना शिक्षक को पड़ा भारी, शिक्षा विभाग ने कसा शिकंजा ने किए गए निलंबित। मीनापुर प्रखंड क्षेत्र के शिक्षक को शिक्षा विभाग ने कड़ी एक्शन लेते हुए निलंबित किया है और विभागीय कार्रवाई में…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-teacher-faces-consequences-for-leaking-bihar-legislative-c-council-question-muzaffarpur-news-c-1-1-noi1376-5002380-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796445029.0
       }
     ]
   }
