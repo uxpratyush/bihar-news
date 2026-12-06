@@ -1,23 +1,9 @@
 {
-  "updated_at": "2026-12-06T14:53:40+05:30",
+  "updated_at": "2026-12-06T22:54:59+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
-      {
-        "title": "वर्दी पहनी, बुलेट पर सवार होकर गांठने लगा रौब; तभी पहुंची असली पुलिस…इंदौर में फिर पकड़ाया नकली SI",
-        "summary": "इंदौर में एक बार फिर नकली सब इंस्पेक्टर (SI) को गिरफ्तार किया गया है. शुभम मालवीय नामक यह युवक पुलिस की वर्दी पहन बुलेट पर रौब गांठ रहा था. एमआईजी पुलिस ने चेकिंग के दौरान उसे पकड़ा.",
-        "link": "https://www.tv9hindi.com/state/madhya-pradesh/indore-fake-si-arrested-uniform-imposter-police-crime-officer-uniform-bullet-caught-3984903.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796548721.0
-      },
-      {
-        "title": "दिल्ली क्राइम ब्रांच के हत्थे चढ़ी 400 करोड़ की पोंजी स्कीम की आरोपी महिला, मणिपुर में निवेश के नाम पर जुटाई थी मोटी रकम",
-        "summary": "मणिपुर में 400 करोड़ की कथित पोंजी निवेश योजना के जरिए लोगों से ठगी के मामले में दिल्ली क्राइम ब्रांच ने 47 वर्षीय महिला को गिरफ्तार किया है. आरोपी को सफदरजंग एन्क्लेव के हुमायूंपुर से पकड़ा गया.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/crime-branch-woman-arrested-manipur-400-crore-ponzi-scheme-3984822.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796544092.0
-      },
       {
         "title": "बिहार: मां के साथ जा रही दो बहनों से दुष्कर्म की कोशिश, विरोध करने पर फाड़े कपड़े; एक आरोपी गिरफ्तार",
         "summary": "बिहार के मुजफ्फरपुर जिले के जैतपुर थाना क्षेत्र में मां के साथ जा रही दो बहनों से दुष्कर्म की कोशिश का मामला सामने आया है।",
@@ -26,11 +12,25 @@
         "ts": 1796538247.0
       },
       {
-        "title": "दिल्ली के अलीपुर में प्रॉपर्टी डीलर की गोली मारकर हत्या, टिल्लू ताजपुरिया गिरोह ने ली घटना की जिम्मेदारी",
-        "summary": "पुलिस ने बताया कि सीसीटीवी फुटेज से कुछ सुराग मिले हैं और संदिग्धों का पता लगाने के लिए छापेमारी की जा रही है. अधिकारियों के अनुसार, पूछताछ के लिए तीन से चार लोगों को हिरासत में भी लिया गया है.",
-        "link": "https://ndtv.in/delhi-ncr-news/property-dealer-shot-dead-in-alipur-delhi-tillu-tajpuria-gang-claims-responsibility-12423684#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796519913.0
+        "title": "बिहार न्यूज: रोको-टोको अभियान में पुलिस को मिली बड़ी सफलता, स्कूटी से 100 किलो धातु बरामद",
+        "summary": "पटना के कदमकुआं थाना क्षेत्र में वाहन जांच के दौरान पुलिस ने स्कूटी से करीब 100 किलो चांदी जैसी दिखने वाली धातु बरामद की है। मामले में महाराष्ट्र निवासी एक युवक को हिरासत में लिया गया है।",
+        "link": "https://www.amarujala.com/bihar/patna/100-kg-of-silver-like-metal-recovered-from-a-scooter-during-vehicle-inspection-patna-news-c-1-1-noi1566-5005770-2026-12-06",
+        "source": "अमर उजाला",
+        "ts": 1796523625.0
+      },
+      {
+        "title": "बिहार: कहां से आया था आदेश कुमार? सड़क किनारे शव मिलने से उठे कई सवाल; पोस्टमार्टम रिपोर्ट से खुलेगा राज",
+        "summary": "मुंगेर के धरहरा थाना क्षेत्र में रविवार को सड़क किनारे एक युवक का शव मिलने से सनसनी फैल गई। मृतक की पहचान बरियारपुर के रतनपुर गांव निवासी आदेश कुमार के रूप में हुई है। शव के पास से मिले आधार कार्ड और डायरी के जरिए उसकी…",
+        "link": "https://www.amarujala.com/bihar/munger/youth-found-dead-along-road-in-munger-suspected-murder-identified-through-diary-and-aadhaar-card-munger-news-c-1-1-noi1377-5005589-2026-12-06",
+        "source": "अमर उजाला",
+        "ts": 1796514441.0
+      },
+      {
+        "title": "बिहार: दुबई में फंसे प्रदेश के चार युवक, वीजा एजेंसी पर पासपोर्ट जब्त करने का आरोप; मैनेजर हिरासत में",
+        "summary": "दुबई में फंसे पूर्णिया के चार युवकों ने सोशल मीडिया पर वीडियो साझा कर मदद की गुहार लगाई है। युवकों का आरोप है कि गिरजा चौक स्थित एक वीजा एजेंसी के जरिए वे रोजगार के लिए दुबई गए थे, जहां उनके पासपोर्ट जब्त कर लिए गए।",
+        "link": "https://www.amarujala.com/bihar/purnea/four-purnia-youths-stranded-in-dubai-accuse-visa-agency-of-seizing-passports-k-hat-police-detain-manager-for-questioning-purnea-news-c-1-1-noi1375-5005630-2026-12-06",
+        "source": "अमर उजाला",
+        "ts": 1796514143.0
       },
       {
         "title": "बिहार में हुआ बड़ा सड़क हादसा: अज्ञात वाहन ने बाइक को मारी टक्कर; सीएसपी संचालक समेत दो की मौत",
@@ -61,48 +61,27 @@
         "ts": 1796499592.0
       },
       {
-        "title": "Man-eater Tiger Escape: Chennai Zoo से आदमखोर बाघ फरार, 10 ड्रोन-हथियारबंद पुलिस तैनात, रेड अलर्ट",
-        "summary": "Chennai Zoo Man-eater Tiger Escape: तमिलनाडु के चेन्नई स्थित अरिग्नार अन्ना जूलॉजिकल पार्क यानी वंडालूर चिड़ियाघर से 12 साल का बाघ T37 लापता हो गया। इस बाघ को 2026 में नीलगिरि जिले में दो किसानों की मौत से जुड़े हमलों के",
-        "link": "https://hindi.oneindia.com/news/india/man-eater-tiger-escapes-chennai-zoo-red-alert-issued-10-drones-deployed-news-hindi-1698383.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796475520.0
+        "title": "बिहार न्यूज: तिलक समारोह में शामिल होने आया 10 साल का प्रिंस लापता, तीन दिन बाद कुएं में मिला शव",
+        "summary": "सीवान के बड़हरिया थाना क्षेत्र के सुंदरपुर गांव में तिलक समारोह से लापता हुए 10 वर्षीय प्रिंस कुमार का शव शनिवार को कुएं से बरामद हुआ। बालक दो दिसंबर को समारोह में शामिल होने आया था। उसकी मौत के कारणों का पता लगाने के…",
+        "link": "https://www.amarujala.com/bihar/saran/10-year-old-boy-who-went-to-attend-a-pre-wedding-ceremony-goes-missing-body-found-in-a-well-saran-news-c-1-1-noi1450-5002510-2026-12-05",
+        "source": "अमर उजाला",
+        "ts": 1796444725.0
       },
       {
-        "title": "Bihar: घर की कलह ने उजाड़ दी दुनिया! मां ने तीन मासूम बच्चों संग पोखर में लगाई छलांग, चारों की मौत",
-        "summary": "बिहार के पूर्णिया में मोहनपुर थाना क्षेत्र के मालपुर स्थित पोखर में एक महिला और उसके तीन छोटे बच्चों के शव मिले हैं। शुरुआती तौर पर पारिवारिक कलह की आशंका जताई जा रही है।",
-        "link": "https://www.amarujala.com/bihar/purnea/heart-wrenching-incident-in-purnia-mother-drowns-herself-along-with-three-minor-children-in-pond-over-family-dispute-purnea-news-c-1-1-noi1375-5002390-2026-12-05",
+        "title": "Bihar Crime: अविनाश हत्याकांड का खुलासा, तीन आरोपी गिरफ्तार; दो शूटरों की तलाश",
+        "summary": "मुजफ्फरपुर के मनियारी थाना क्षेत्र में सैलून के अंदर हुई अविनाश उर्फ विपुल कुमार की हत्या का पुलिस ने खुलासा किया है। अवैध शराब कारोबार में मुखबिरी के शक और आपसी रंजिश में हत्या की साजिश रची गई थी। दो शूटरों को हायर…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-murder-case-solved-killing-carried-out-on-suspicion-of-being-police-informant-muzaffarpur-news-c-1-1-noi1376-5002372-2026-12-05",
         "source": "अमर उजाला",
-        "ts": 1796449268.0
+        "ts": 1796444556.0
       }
     ],
     "market": [
-      {
-        "title": "गुटखे के बकाया 2 रुपये मांग रहा था दुकानदार, पिस्टल लेकर धमकाने पहुंच गई ग्राहक की पत्नी… पटना का गजब मामला",
-        "summary": "Patna 2 Rupee Dispute: पटना के मिठापुर बाइपास में 27 के बजाय 25 रुपये देने पर विवाद के बाद पत्नी ने झोले में लाई पिस्टल. गश्ती पुलिस ने पति-पत्नी को पकड़ा.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-2-rupee-dispute-over-27-rupee-gutkha-leads-to-pistol-in-bag-wife-and-husband-held-by-police-3984863.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796546408.0
-      },
-      {
-        "title": "\"मैं तुम्हारी माँ की तरह खड़ी हूं...\" रोते हुए छात्र को देख भावुक हुईं पूर्व IAS दिव्या मित्तल, वीडियो देख आपकी भी आंखें भर आएंगी!",
-        "summary": "इलाहाबाद हाईकोर्ट द्वारा परीक्षा स्थगित करने की याचिका खारिज होने के बाद महीनों से दिन-रात तैयारी कर रहे युवाओं का सब्र टूट गया.",
-        "link": "https://ndtv.in/jobs/uppsc-pcs-exam-divya-mittal-emotional-video-student-crying-12424378#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796541126.0
-      },
       {
         "title": "बिहार: कोयला गोदाम में भीषण आग, अंदर सो रहे मजदूरों में मची अफरातफरी; बाल-बाल बची जान",
         "summary": "पटना के एयरपोर्ट थाना क्षेत्र में बीएसएससी कार्यालय के पीछे स्थित कोयला गोदाम में शनिवार देर रात भीषण आग लग गई। गोदाम के अंदर सो रहे मजदूर किसी तरह बाहर निकलकर सुरक्षित बच गए।",
         "link": "https://www.amarujala.com/bihar/patna/fierce-fire-breaks-out-in-coal-warehouse-behind-bssc-office-sleeping-laborers-narrowly-escape-patna-news-c-1-1-noi1566-5005506-2026-12-06",
         "source": "अमर उजाला",
         "ts": 1796526417.0
-      },
-      {
-        "title": "दिल्ली-NCR से पंजाब-हरियाणा, UP तक घना कोहरा, अटल टनल में फंसी गाड़ियां, कश्मीर में भारी बर्फबारी, 4 दिन भारी",
-        "summary": "Weather Update Today: कश्मीर, उत्तराखंड, हिमाचल में हो रही भारी बर्फबारी की वजह से मैदानी राज्यों में ठंड बढ़ गई है. दिल्ली-एनसीआर, यूपी, बिहार तक भारी कोहरा छाया हुआ है. IMD ने अगले चार दिन शीतलहर की संभावना जताई है.",
-        "link": "https://ndtv.in/india/weather-update-today-6-december-2026-delhi-ncr-punjab-haryana-up-bihar-dense-fog-imd-cold-alert-aaj-ka-mausam-12423681#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796520481.0
       },
       {
         "title": "रोहिणी आचार्य का छलका दर्द, बोलीं- 'अंग दिया था, बदले में अपनों से ही जख्म...'",
@@ -126,13 +105,6 @@
         "ts": 1796425067.0
       },
       {
-        "title": "Bihar: किशनगंज में GST का बड़ा एक्शन, सुपारी कारोबारी के घर और दुकान पर एक साथ छापेमारी",
-        "summary": "बिहार के किशनगंज में सेंट्रल जीएसटी की चार सदस्यीय टीम ने शनिवार को सुपारी कारोबारी सुनील सुपारी के बड़ी कोठी स्थित घर और दुकान पर छापेमारी की।",
-        "link": "https://www.amarujala.com/bihar/purnea/kishanganj-central-gst-raid-sunil-supari-trader-house-shop-2026-12-05",
-        "source": "अमर उजाला",
-        "ts": 1796412952.0
-      },
-      {
         "title": "Bihar: 14 औद्योगिक इकाइयों को 10.51 एकड़ जमीन आवंटित करने की मंजूरी, 1200 नौकरियों की उम्मीद",
         "summary": "बिहार में बियाडा ने 14 औद्योगिक इकाइयों को 10.51 एकड़ जमीन और प्लग एंड प्ले शेड आवंटित करने की मंजूरी दी है। 224.50 करोड़ रुपये के प्रस्तावित निवेश से करीब 1200 रोजगार के अवसर पैदा होने की संभावना है।",
         "link": "https://www.amarujala.com/bihar/patna/bihar-biada-14-industrial-units-land-allocation-1200-jobs-investment-2026-12-03",
@@ -142,32 +114,46 @@
     ],
     "entertainment": [
       {
-        "title": "अनुपम खेर की ‘श्रीराम जन्मभूमि’ का फर्स्ट लुक आउट, कब रिलीज होगी फिल्म?",
-        "summary": "श्रीराम जन्मभूमि फिल्म का फर्स्ट लुक जारी कर दिया गया है. अनुपम खेर की इस फिल्म का पहला लुक शेयर करने के साथ ही फिल्म की रिलीज डेट का भी खुलासा कर दिया गया है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shri-ram-janmbhoomi-film-first-look-out-anupam-kher-bollywood-actor-3984799.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796545236.0
-      },
-      {
-        "title": "Kekra Ke Dele Bada Dil Bhojpuri Song: 'केकरा के देले बाड़ा दिल' यूट्यूब पर 100 मिलियन पार, गोल्डी यादव की आवाज और काजल त्रिपाठी के डांस ने उड़ाया गर्दा",
-        "summary": "Kekra Ke Dele Bada Dil Bhojpuri Song: गोल्डी-काजल के भोजपुरी सॉन्ग 'केकरा के देले बाड़ा दिल' का धमाल",
-        "link": "https://ndtv.in/bhojpuri-cinema/kekra-ke-dele-bada-dil-bhojpuri-song-crosses-100-million-on-youtube-goldi-yadav-voice-kajal-tripathi-dance-make-it-superhit-12421270#publisher=newsstand",
+        "title": "काजल राघवानी के नए भोजपुरी गाने ने मचाई हलचल, 'मेरी बीवी का जवाब नहीं' के टाइटल ट्रैक में रितेश उपाध्याय के साथ दिखी शानदार केमिस्ट्री",
+        "summary": "'मेरी बीवी का जवाब नहीं' का टाइटल ट्रैक रिलीज, छाई रितेश उपाध्याय और काजल राघवानी की जोड़ी",
+        "link": "https://ndtv.in/bollywood/meri-biwi-ka-jawab-nahin-title-song-release-ritesh-upadhyay-kajal-raghwani-chemistry-wins-internet-12426032#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796542737.0
+        "ts": 1796572602.0
       },
       {
-        "title": "माही श्रीवास्तव का भोजपुरी विवाह गीत रिलीज, बहू का मायका फिल्म के सात गो फेरा में प्रियंका सिंह ने मोहा मन",
+        "title": "चलो इश्क लड़ाएं पर दादी का जबरदस्त डांस हुआ वायरल, वीडियो देख लोग बोले- उम्र तो बस एक नंबर है!",
+        "summary": "शादी के जश्न में चलो इश्क लड़ाएं गाने पर एक बुजुर्ग दादी का बिंदास डांस वायरल हो गया है. बिना किसी झिझक और पूरे जोश के साथ थिरकती दादी की प्यारी मुस्कान ने सोशल मीडिया यूजर्स का दिल जीत लिया है.",
+        "link": "https://www.tv9hindi.com/trending/grand-mother-steals-the-show-with-energetic-dance-to-chalo-ishq-ladaaye-at-wedding-video-goes-viral-3985190.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796567220.0
+      },
+      {
+        "title": "Aditi Rao Hydari पर टूटा दुखों का पहाड़, 42 साल की करीबी दोस्त फराह अग्रवाल की हुई मौत, छलका दर्द",
+        "summary": "Aditi Rao Hydari: बॉलीवुड एक्ट्रेस अदिति राव हैदरी इन दिनों अपनी निजी जिंदगी में बेहद मुश्किल दौर से गुजर रही हैं। एक्ट्रेस की करीबी दोस्त और मशहूर डिजाइनर फराह अग्रवाल का निधन हो गया है। इस खबर ने अदिति को गहरे",
+        "link": "https://hindi.oneindia.com/news/entertainment/aditi-rao-hydari-in-deep-grief-after-losing-her-42-year-old-friend-farah-aggarwal-1698853.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796555707.0
+      },
+      {
+        "title": "बहू का मायका फिल्म का भोजपुरी विवाह गीत सात गो फेरा रिलीज, माही श्रीवास्तव की शादी की झलक, प्रिंयका सिंह की आवाज",
         "summary": "माही श्रीवास्तव का भोजपुरी विवाह गीत सात गो फेरा रिलीज, प्रियंका सिंह ने गाया",
         "link": "https://ndtv.in/bhojpuri-cinema/mahi-srivastava-bhojpuri-vivah-geet-saat-go-fera-released-priyanka-singh-sung-wedding-song-from-bahu-ka-mayka-12424345#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796540509.0
+        "ts": 1796547394.0
       },
       {
-        "title": "'मेरे रश्के कमर' का भोजपुरी वर्जन क्या आपने देखा, पवन सिंह की आवाज में यूट्यूब पर धूम",
-        "summary": "'मेरे रश्के कमर' का भोजपुरी वर्जन क्या आपने देखा",
-        "link": "https://ndtv.in/bollywood/mere-rashke-qamar-bhojpuri-version-sung-by-pawan-singh-millions-views-on-youtube-12421328#publisher=newsstand",
+        "title": "अंजना सिंह का करवा चौथ के करिले त्योहार की यूट्यूब पर धूम, भोजपुरी गाने में दिखाया पति का प्यार",
+        "summary": "अंजना सिंह का भोजपुरी गाना करवा चौथ के करिले त्योहार यूट्यूब पर मचा रहा धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/karvachauth-ke-karile-tyohar-song-on-youtube-viraj-bhatt-anjana-singh-trishul-bhojpuri-movie-video-songs-12424736#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796533957.0
+        "ts": 1796547166.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 6 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-06",
+        "source": "अमर उजाला",
+        "ts": 1796533228.0
       },
       {
         "title": "Bihar: बुद्ध के 2600 साल पुराने रास्ते पर फिर गूंजेगा शांति का संदेश, 35 देशों के लोग करेंगे पदयात्रा",
@@ -175,13 +161,6 @@
         "link": "https://www.amarujala.com/bihar/patna/international-buddhist-dhamma-yatra-35-countries-jethian-to-venuvan-rajgir-december-13-2026-12-06",
         "source": "अमर उजाला",
         "ts": 1796523535.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 6 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796504437.0
       },
       {
         "title": "वैशाली में जुटेंगे 4 देशों के बौद्ध विद्वान, 11-12 दिसंबर को शांति और करुणा के संदेश पर होगा मंथन",
@@ -200,74 +179,74 @@
     ],
     "politics": [
       {
-        "title": "जैसलमेर सीमेंट प्लांट में श्रमिक की मौत पर हिंसक प्रदर्शन, पथराव और तोड़फोड़",
-        "summary": "जैसलमेर में एक सीमेंट प्लांट में मशीन गिरने से श्रमिक की मौत के बाद भारी बवाल हो गया.",
-        "link": "https://www.tv9hindi.com/videos/jaisalmer-cement-plant-worker-death-protest-police-action-compensation-safety-demands-3984855.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796544380.0
+        "title": "परिसीमन विधेयक के पक्ष में मतदान को लेकर तृणमूल के दोनों सांसदों में टकराव",
+        "summary": "तृणमूल कांग्रेस के सांसद कीर्ति आजाद और महुआ मोइत्रा के बीच परिसीमन विधेयक पर मतदान को लेकर विवाद अब कानूनी लड़ाई में बदल गया है। कीर्ति आजाद द्वारा मानहानि का केस दर्ज कराने के बाद महुआ ने अपने आरोप दोहराते हुए उन्हें…",
+        "link": "https://www.jagran.com/news/national-tmc-mps-kirti-azad-mahua-moitra-defamation-row-escalates-40460086.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796577386.0
       },
       {
-        "title": "Bihar News: विक्रमशिला सेतु पर फिर लौटेगी रफ्तार, 30 जनवरी 2027 तक आवागमन बहाल करने का लक्ष्य",
-        "summary": "भागलपुर का विक्रमशिला सेतु लोहे की रेलिंग और मजबूत स्लैब के साथ तेजी से पुनर्निर्माण के दौर से गुजर रहा है, जिसका लक्ष्य जनवरी 2027 तक यातायात बहाल करना और आजीविका का समर्थन करना है।",
-        "link": "https://hindi.oneindia.com/news/india/vikramshila-setu-reconstruction-bhagalpur-2027-012-1698727.html",
+        "title": "Bihar News: ट्रांसजेंडर समुदाय को सम्मान और समानता दिलाने के लिए और प्रयास जरूरी: न्यायमूर्ति अतुल शरदचंद्र चंदुरकर",
+        "summary": "पटना में न्यायाधीश और अधिकारी ट्रांसजेंडर लोगों के लिए सम्मान, सेवाओं तक समान पहुंच और दस्तावेज़ीकरण को आसान बनाने के लिए एकल-खिड़की प्रणाली पर जोर देते हैं।",
+        "link": "https://hindi.oneindia.com/news/india/patna-transgender-rights-conference-social-acceptance-reforms-012-1699085.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796544064.0
+        "ts": 1796576476.0
       },
       {
-        "title": "बिहार न्यूज: मतदाता सूची के काम में लापरवाही, दरौंदा के 17 BLO को नोटिस; 24 घंटे में मांगा जवाब",
-        "summary": "बिहार के सीवान जिले के दरौंदा प्रखंड में मतदाता सूची के विशेष संक्षिप्त पुनरीक्षण अभियान के तहत फॉर्म-6 भरने और ऑनलाइन अपलोड करने में देरी पर 17 बीएलओ को कारण बताओ नोटिस जारी किया गया है।",
-        "link": "https://www.amarujala.com/bihar/siwan-daraunda-17-blo-show-cause-notice-voter-list-form-6-delay-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796542068.0
-      },
-      {
-        "title": "बिहार: देश की बिजली राजधानी बनने की ओर औरंगाबाद, ताप, जल और सौर ऊर्जा से देगा 7627.8 मेगावाट बिजली",
-        "summary": "बिहार का औरंगाबाद जिला ताप, जल और सौर ऊर्जा उत्पादन के क्षेत्र में देश का प्रमुख केंद्र बनने की दिशा में आगे बढ़ रहा है।",
-        "link": "https://www.amarujala.com/bihar/gaya/future-power-capital-aurangabad-bihar-alone-will-supply-76278-mw-electricity-to-entire-nation-gaya-news-c-1-1-noi1244-5005528-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796539706.0
-      },
-      {
-        "title": "'मुझे मंत्री बनाने का ऑफर दिया, पर मैं बिका नहीं' NDTV से सुधाकर सिंह का दावा-25 से 200 करोड़ तक लगा था रेट",
-        "summary": "RJD सांसद सुधाकर सिंह ने लोकसभा में परिसीमन बिल के खिलाफ वोट दिया था. अब NDTV से बातचीत में कई सनसनीखेज दावे किए हैं, उन्होंने कहा कि मुझे बिल के समर्थन में वोट करने के लिए मंत्री बनाने का ऑफर दिया गया था.",
-        "link": "https://ndtv.in/bihar-news/sudhakar-singh-ndtv-interview-delimitation-bill-lalu-yadav-to-take-action-against-three-mp-including-misa-bharti-12424238#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796539281.0
-      },
-      {
-        "title": "गीजर में कैल्शियम जम गया है तो कैसे हटाएं? गीजर की रॉड कैसे साफ करें, जान‍िए...",
-        "summary": "geyser ko kaise saaf karen",
-        "link": "https://ndtv.in/lifestyle/geyser-ko-kaise-saaf-karen-how-to-clean-geyser-without-opening-how-to-remove-calcium-deposits-from-a-geyser-12414052#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796538822.0
-      },
-      {
-        "title": "परिसीमन बिल पर क्रॉस वोटिंग से RJD में घमासान! तेजस्वी यादव ने बुलाई विधायक दल की बैठक",
-        "summary": "आरजेडी में घमासान के बीच तेजस्वी यादव ने बुलाई बैठक.",
-        "link": "https://ndtv.in/bihar-news/bihar-rjd-mla-meeting-tejashwi-yadav-delimitation-bill-assembly-special-session-patna-12424236#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796537369.0
-      },
-      {
-        "title": "नारा लोकेश और सुप्रिया सुले की अहमदाबाद में हुई मुलाकात, मंत्री का 'दो हग्स' वाला पोस्ट वायरल, किसकी तरफ इशारा?",
-        "summary": "चंद्रबाबू नायडू के बेटे और आंध्र प्रदेश सरकार के मंत्री नारा लोकेश और सुप्रिया सुले के बीच हुई मुलाकात के बाद सियासी अटकलों का दौर फिर शुरू हो गया है. दोनों नेता अहमदाबाद में आयोजित एक शादी समारोह में मिले थे.",
-        "link": "https://ndtv.in/india/nara-lokesh-supriya-sule-meeting-ahmedabad-wedding-two-hugs-post-viral-delimitation-bill-12424079#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796533762.0
-      },
-      {
-        "title": "4 स्पेशल टीम, 10 ड्रोन... आदमखोर बाघ को पकड़ने के लिए रात भर चला तलाशी अभियान, बाद में रेस्क्यू सेंटर में ही दिखा Tiger",
-        "summary": "चेन्नई में पिंजरा तोड़कर भागे आदमखोर बाघ को रात भर चले तलाशी अभियान के बाद वंडालूर रेस्क्यू सेंटर के अंदर ही देखा गया है।",
-        "link": "https://www.jagran.com/news/national-chennai-man-eating-tiger-found-inside-vandalur-rescue-center-4-special-teams-10-drones-in-search-operation-40459386.html",
+        "title": "परिसीमन विधेयक के मामले में सुदीप बंद्योपाध्याय ने अधीर रंजन चौधरी को भेजा मानहानि नोटिस, माफी की मांग",
+        "summary": "एनसीपीआई सांसद सुदीप बंद्योपाध्याय ने कांग्रेस नेता अधीर रंजन चौधरी को मानहानि का कानूनी नोटिस भेजा है। यह नोटिस परिसीमन विधेयक के समर्थन के लिए सांसदों को आर्थिक प्रलोभन के आरोपों को लेकर भेजा गया है, जिसे सुदीप ने…",
+        "link": "https://www.jagran.com/news/national-ncpi-mp-sudip-bandyopadhyay-sends-defamation-notice-to-adhir-chowdhury-40460068.html",
         "source": "दैनिक जागरण",
-        "ts": 1796527214.0
+        "ts": 1796576131.0
       },
       {
-        "title": "1971 के शौर्य की यादगार तस्वीर लौटी, आर्मी चीफ के दफ्तर में फिर लगाई गई पाक सेना के सरेंडर वाली ऐतिहासिक पेंटिंग",
-        "summary": "रायसीना हिल्स स्थित साउथ ब्लॉक में सेना प्रमुख के कार्यालय से दिसंबर 2024 में इस तस्वीर को हटाकर दूसरी जगह पर भेजा गया था, जिसके बाद काफी विवाद हुआ था। बाद में इसे मानेकशॉ कन्वेंशन सेंटर में लगाया गया था।",
-        "link": "https://www.jagran.com/news/national-historic-1971-painting-of-the-pakistani-army-surrender-returns-to-the-army-chief-office-40459351.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796527171.0
+        "title": "Panchayat Season 6: 'पंचायत 6' में नहीं दिखेंगे सचिव जी? क्या फुलेरा गांव लौटेंगे अभिषेक त्रिपाठी?",
+        "summary": "Panchayat Season 6: ओटीटी की दुनिया में अपनी अलग पहचान बना चुकी वेब सीरीज 'पंचायत' एक बार फिर सुर्खियों में है। जितेंद्र कुमार स्टारर इस सीरीज का पांचवां सीजन 3 दिसंबर 2026 को प्राइम वीडियो पर रिलीज किया गया। रिलीज के",
+        "link": "https://hindi.oneindia.com/news/entertainment/panchayat-season-6-sachiv-ji-not-seen-in-upcoming-web-serise-or-not-return-phulera-village-1699071.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796574700.0
+      },
+      {
+        "title": "Bihar News: वाल्मीकिनगर को इको-टूरिज्म हब बनाने की तैयारी, वाटर स्पोर्ट्स और फाइव स्टार होटल विकसित करने के CM सम्राट चौधरी ने दिए निर्देश",
+        "summary": "वाल्मीकिनगर, बिहार, वॉटर स्पोर्ट्स, वेलनेस सुविधाओं और लक्ज़री होटल नेटवर्क के साथ एक प्रमुख इको-टूरिज्म केंद्र बनने जा रहा है, जिससे पर्यटन और स्थानीय आजीविका को बढ़ावा मिलेगा।",
+        "link": "https://hindi.oneindia.com/news/india/valmikinagar-eco-tourism-development-bihar-012-1699069.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796574665.0
+      },
+      {
+        "title": "MP News: धार में महिला शक्ति वंदन पदयात्रा में उमड़ा जनसैलाब, CM मोहन यादव ने नर्मदा लाइन लाने का किया ऐलान",
+        "summary": "मध्य प्रदेश के सीएम मोहन यादव ने महिला आरक्षण के लिए पीएम मोदी को धन्यवाद दिया और धार पदयात्रा में आगे की योजनाओं के बारे में बताया, जिसमें 33% आरक्षण और स्थानीय शासन सुधारों का वादा किया गया है।",
+        "link": "https://hindi.oneindia.com/news/india/madhya-pradesh-womens-reservation-bill-dhar-padyatra-012-1699041.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796572870.0
+      },
+      {
+        "title": "'पंचायत' के विकास का असली घर देखा है? बिहार के इस शहर से हैं चंदन रॉय, देखें वीडियो",
+        "summary": "पंचायत 5 एक्टर चंदन रॉय का बिहार वाला घर, जहां से निकलकर तय किया ग्लैमर इंडस्ट्री तक का सफर",
+        "link": "https://ndtv.in/bollywood/panchayat-vikas-aka-actor-chandan-roy-bihar-home-video-12425624#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796563488.0
+      },
+      {
+        "title": "दिल्ली से कोलकाता-सिलिगुड़ी तक हाई स्पीड कनेक्टिविटी, बुलेट ट्रेन से पहले 6 लेन के नए एक्सप्रेसवे का ऐलान, यूपी-बिहार भी जुड़ेगा",
+        "summary": "Kolkata Siliguri Expressway: कोलकाता-सिलिगुड़ी तक एक्सप्रेसवे",
+        "link": "https://ndtv.in/india/kolkata-siliguri-expressway-connects-north-south-bengal-via-kharagpur-kishanganj-farakka-bridge-darjeeling-north-east-high-speed-connectivity-12424867#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796563113.0
+      },
+      {
+        "title": "केली कुंज ट्रस्ट विवाद में कथित ऑडियो से मचा नया बवाल, दिनेश फलाहारी महाराज ने गर्वीली शरण पर लगाए गंभीर आरोप",
+        "summary": "प्रेमानंद महाराज के केली कुंज विवाद के बीच एक कथित ऑडियो वायरल होने से नया विवाद खड़ा हो गया है.",
+        "link": "https://ndtv.in/uttar-pradesh-news/premanand-maharaj-keli-kunj-trust-audio-viral-garvili-sharan-dinesh-falahari-allegations-12425217#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796560683.0
+      },
+      {
+        "title": "महिला आरक्षण नारी शक्ति पर कोई उपकार नहीं, यह सनातन के संस्कार का प्रकटीकरण",
+        "summary": "भारतीय चिन्तन में महिलाओं की समस्याओं को केवल महिला की समस्या न मानकर सम्पूर्ण समाज की समस्या माना गया है . इसलिए भारत में महिलाओं की समस्याओं के समाधान के लिए संघर्ष सदैव पुरुष वर्ग ने ही किया है.",
+        "link": "https://ndtv.in/blogs/women-reservation-and-delimitation-bill-change-perspective-towards-women-12425393#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796559504.0
       }
     ]
   }
