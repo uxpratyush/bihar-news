@@ -1,9 +1,58 @@
 {
-  "updated_at": "2026-12-06T22:54:59+05:30",
+  "updated_at": "2026-12-07T15:57:12+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "पति कर रहा था दूसरी शादी, मंडप में पुलिस लेकर पहुंची पहली पत्नी… बारात छोड़कर हुआ फरार",
+        "summary": "गाजीपुर: पति की दूसरी शादी की तैयारियों के बीच पहली पत्नी पुलिस और परिजनों के साथ विवाह स्थल पहुंच गई. पुलिस के हस्तक्षेप के बाद शादी की रस्में रुक गईं और दूल्हा बरातियों के साथ मौके से फरार हो गया.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ghazipur-first-wife-stops-husband-second-marriage-with-police-3985473.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796636630.0
+      },
+      {
+        "title": "Karnataka Assembly: बेलगावी सत्र में सियासी संग्राम! धर्मांतरण कानून हटाने की तैयारी, गोहत्या पर टला फैसला",
+        "summary": "Karnataka Assembly Belagavi Session: कर्नाटक के बेलगावी स्थित सुवर्णा विधानसौधा में 2 दिसंबर से चल रहे विधानमंडल के नौ-दिवसीय शीतकालीन सत्र (2 से 11 दिसंबर 2026) में सियासी पारा अपने चरम पर पहुंच गया है। मुख्यमंत्री…",
+        "link": "https://hindi.oneindia.com/news/india/karnataka-belagavi-winter-session-2026-anti-conversion-law-repeal-cattle-slaughter-act-deferred-1699237.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796628991.0
+      },
+      {
+        "title": "किन्नरों के हंगामे से रो पड़ी महिला पुलिसकर्मी... ट्रैफिक नियम तोड़ने पर रोका गया था ऑटो",
+        "summary": "सागर में किन्नरों ने सड़क पर किया हंगामा.",
+        "link": "https://ndtv.in/madhya-pradesh-news/mp-sagar-female-police-officer-breaks-down-tears-transgender-dispute-traffic-violation-12427697#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796622681.0
+      },
+      {
+        "title": "बिहार: DPS स्कूलों पर पुलिस की बड़ी छापेमारी, दिल्ली हाईकोर्ट के कमिश्नर भी पहुंचे; दस्तावेजों की जांच जारी",
+        "summary": "गयाजी में बिहार पुलिस की संयुक्त टीम ने डीपीएस हाई स्कूल और डीपीएस जूनियर स्कूल में छापेमारी की। डीपीएस नाम के कथित इस्तेमाल के आरोप में हो रही कार्रवाई के दौरान पटना हाईकोर्ट के कमिश्नर भी पहुंचे। दस्तावेजों की जांच…",
+        "link": "https://www.amarujala.com/rajasthan/bihar-major-police-raid-on-dps-schools-a-patna-high-court-appointed-commissioner-also-arrives-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796619108.0
+      },
+      {
+        "title": "बिहार: शादी से लौट रहे 20 वर्षीय युवक की सड़क हादसे में मौत, बाइक सवार दोस्त गंभीर रूप से घायल",
+        "summary": "मुजफ्फरपुर के मिठनपुरा थाना क्षेत्र में रविवार रात तेज रफ्तार बाइक अनियंत्रित होने से 20 वर्षीय अक्षत क्षेत्री उर्फ मोनू की मौत हो गई। वह दोस्त के साथ शादी समारोह से लौट रहा था। हादसे में उसका दोस्त गंभीर रूप से घायल…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-young-died-road-accident-returning-with-a-friend-loses-life-due-to-not-wearing-helmet-muzaffarpur-news-c-1-1-noi1376-5008773-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796609879.0
+      },
+      {
+        "title": "बिहार में हैवानियत: नाबालिग को बिजली के खंभे से उल्टा लटकाकर पीटा, वीडियो सामने आने पर एक आरोपी गिरफ्तार",
+        "summary": "मुजफ्फरपुर के कांटी थाना क्षेत्र में चोरी के शक में एक नाबालिग बच्चे को बिजली के खंभे से उल्टा लटकाकर पीटने का मामला सामने आया है। वीडियो सामने आने के बाद पुलिस ने एक आरोपी को गिरफ्तार किया है। अन्य आरोपियों की तलाश…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-accused-arrested-for-hanging-a-minor-child-upside-down-from-pole-and-beating-him-muzaffarpur-news-c-1-1-noi1376-5008768-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796609728.0
+      },
+      {
+        "title": "बिहार: मधुबनी में 23 साल के युवक को मारी गोली, पैर में लगी गोली; पुलिस ने छह लोगों को हिरासत में लिया",
+        "summary": "Bihar news एक 23 वर्षीय युवक को गोली मारकर गंभीर रूप से जख्मी घटना राजनगर थाना क्षेत्र के चकदह के समीप की है. गांव में तनाव",
+        "link": "https://www.amarujala.com/bihar/darbhanga/youth-shot-by-friend-in-madhubani-critically-injured-bihar-news-darbhanga-news-c-1-1-noi1452-5008726-2026-12-06",
+        "source": "अमर उजाला",
+        "ts": 1796604673.0
+      },
       {
         "title": "बिहार: मां के साथ जा रही दो बहनों से दुष्कर्म की कोशिश, विरोध करने पर फाड़े कपड़े; एक आरोपी गिरफ्तार",
         "summary": "बिहार के मुजफ्फरपुर जिले के जैतपुर थाना क्षेत्र में मां के साथ जा रही दो बहनों से दुष्कर्म की कोशिश का मामला सामने आया है।",
@@ -24,58 +73,23 @@
         "link": "https://www.amarujala.com/bihar/munger/youth-found-dead-along-road-in-munger-suspected-murder-identified-through-diary-and-aadhaar-card-munger-news-c-1-1-noi1377-5005589-2026-12-06",
         "source": "अमर उजाला",
         "ts": 1796514441.0
-      },
-      {
-        "title": "बिहार: दुबई में फंसे प्रदेश के चार युवक, वीजा एजेंसी पर पासपोर्ट जब्त करने का आरोप; मैनेजर हिरासत में",
-        "summary": "दुबई में फंसे पूर्णिया के चार युवकों ने सोशल मीडिया पर वीडियो साझा कर मदद की गुहार लगाई है। युवकों का आरोप है कि गिरजा चौक स्थित एक वीजा एजेंसी के जरिए वे रोजगार के लिए दुबई गए थे, जहां उनके पासपोर्ट जब्त कर लिए गए।",
-        "link": "https://www.amarujala.com/bihar/purnea/four-purnia-youths-stranded-in-dubai-accuse-visa-agency-of-seizing-passports-k-hat-police-detain-manager-for-questioning-purnea-news-c-1-1-noi1375-5005630-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796514143.0
-      },
-      {
-        "title": "बिहार में हुआ बड़ा सड़क हादसा: अज्ञात वाहन ने बाइक को मारी टक्कर; सीएसपी संचालक समेत दो की मौत",
-        "summary": "मुजफ्फरपुर के बोचहां थाना क्षेत्र में एनएच-57 के सरफुद्दीनपुर फ्लाईओवर पर देर रात सड़क हादसे में बाइक सवार दो लोगों की मौत हो गई। मृतकों में फिनो बैंक के सीएसपी संचालक और एक निजी फाइनेंस कंपनी का कर्मी शामिल हैं।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-two-people-died-in-a-road-accident-including-csp-operator-unknown-vehicle-collied-bike-muzaffarpur-news-c-1-1-noi1376-5005569-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796503831.0
-      },
-      {
-        "title": "मवेशी लदे वाहन से कथित वसूली! केनगर पुलिस पर उठे सवाल",
-        "summary": "मवेशी लदे वाहन से कथित वसूली! केनगर पुलिस पर उठे सवाल",
-        "link": "https://www.amarujala.com/video-shots/short-videos/alleged-extortion-from-a-vehicle-carrying-cattle-questions-raised-about-kenagar-police-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796500839.0
-      },
-      {
-        "title": "बिहार: कर्ज के विवाद में युवक की पीट-पीटकर हत्या, 25 दिन बाद इलाज के दौरान मौत; शव रखकर NH-57 जाम",
-        "summary": "मुजफ्फरपुर के अहियापुर थाना क्षेत्र में पांच हजार रुपये के कर्ज के विवाद में कथित तौर पर मारपीट से घायल विकास राम की 25 दिन बाद इलाज के दौरान मौत हो गई।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-after-death-agitated-crowd-arson-and-block-road-family-says-its-murder-muzaffarpur-news-c-1-1-noi1376-5005536-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796499883.0
-      },
-      {
-        "title": "बिहार: खरई बांधने गई 14 साल की किशोरी पर फेंका बम, हाथ में विस्फोट से पंजा जख्मी; दो आरोपी गिरफ्तार",
-        "summary": "पश्चिम चंपारण के बैरिया थाना क्षेत्र में खरई बांधने गई 14 वर्षीय किशोरी पर हैंडमेड बम फेंकने का मामला सामने आया है।",
-        "link": "https://www.amarujala.com/bihar/west-champaran-minor-girl-injured-in-handmade-bomb-blast-two-accused-arrested-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796499592.0
-      },
-      {
-        "title": "बिहार न्यूज: तिलक समारोह में शामिल होने आया 10 साल का प्रिंस लापता, तीन दिन बाद कुएं में मिला शव",
-        "summary": "सीवान के बड़हरिया थाना क्षेत्र के सुंदरपुर गांव में तिलक समारोह से लापता हुए 10 वर्षीय प्रिंस कुमार का शव शनिवार को कुएं से बरामद हुआ। बालक दो दिसंबर को समारोह में शामिल होने आया था। उसकी मौत के कारणों का पता लगाने के…",
-        "link": "https://www.amarujala.com/bihar/saran/10-year-old-boy-who-went-to-attend-a-pre-wedding-ceremony-goes-missing-body-found-in-a-well-saran-news-c-1-1-noi1450-5002510-2026-12-05",
-        "source": "अमर उजाला",
-        "ts": 1796444725.0
-      },
-      {
-        "title": "Bihar Crime: अविनाश हत्याकांड का खुलासा, तीन आरोपी गिरफ्तार; दो शूटरों की तलाश",
-        "summary": "मुजफ्फरपुर के मनियारी थाना क्षेत्र में सैलून के अंदर हुई अविनाश उर्फ विपुल कुमार की हत्या का पुलिस ने खुलासा किया है। अवैध शराब कारोबार में मुखबिरी के शक और आपसी रंजिश में हत्या की साजिश रची गई थी। दो शूटरों को हायर…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-murder-case-solved-killing-carried-out-on-suspicion-of-being-police-informant-muzaffarpur-news-c-1-1-noi1376-5002372-2026-12-05",
-        "source": "अमर उजाला",
-        "ts": 1796444556.0
       }
     ],
     "market": [
+      {
+        "title": "केवल दो घंटे में दिल्ली से पटना, आम लोगों के लिए दुनिया की सबसे तेज कार, जानें कीमत और माइलेज",
+        "summary": "World Fastest Car: चीन ने दुनिया की सबसे तेज प्रोडक्शन कार U9 Xtreme बनाई है (फोटो- BYD)",
+        "link": "https://ndtv.in/auto/world-fastest-car-china-byd-u9-xtreme-eclectic-car-breaks-the-500-km-per-hour-barrier-price-mileage-12428152#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796629072.0
+      },
+      {
+        "title": "बिहार: नशे की लत में फंसे लोगों को समाज से अलग न करें, उपचार और पुनर्वास पर दें जोर : न्यायमूर्ति विक्रमनाथ",
+        "summary": "पटना में आयोजित नालसा पूर्वी जोन सम्मेलन में न्यायमूर्ति विक्रमनाथ ने नशे की रोकथाम में सरकार, शिक्षण संस्थानों और परिवार की भूमिका अहम बताई। न्यायाधीशों ने नशे से प्रभावित लोगों के उपचार, पुनर्वास, विधिक सहायता और…",
+        "link": "https://www.amarujala.com/bihar/patna/justice-vikram-nath-speaks-against-isolating-individuals-struggling-with-substance-addiction-from-society-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796610466.0
+      },
       {
         "title": "बिहार: कोयला गोदाम में भीषण आग, अंदर सो रहे मजदूरों में मची अफरातफरी; बाल-बाल बची जान",
         "summary": "पटना के एयरपोर्ट थाना क्षेत्र में बीएसएससी कार्यालय के पीछे स्थित कोयला गोदाम में शनिवार देर रात भीषण आग लग गई। गोदाम के अंदर सो रहे मजदूर किसी तरह बाहर निकलकर सुरक्षित बच गए।",
@@ -84,76 +98,55 @@
         "ts": 1796526417.0
       },
       {
-        "title": "रोहिणी आचार्य का छलका दर्द, बोलीं- 'अंग दिया था, बदले में अपनों से ही जख्म...'",
-        "summary": "RJD प्रमुख लालू प्रसाद यादव की बेटी रोहिणी आचार्य ने एक बार फिर सोशल मीडिया पर अपना दर्द जाहिर किया है. क्रॉस वोटिंग को लेकर परिवार और पार्टी में चल रहे विवाद के बीच उन्होंने भावुक पोस्ट लिखा है. उन्होंने कहा कि सच का…",
-        "link": "https://www.abplive.com/states/bihar/rohini-acharya-emotional-post-kidney-donation-lalu-yadav-cross-voting-3223508",
-        "source": "ABP लाइव",
-        "ts": 1796463494.0
-      },
-      {
-        "title": "बिहार न्यूज: मौत के बाद भी नहीं मिली राहत! एंबुलेंस के अभाव में शव लेकर पैदल चलने को मजबूर हुए परिजन",
-        "summary": "सहरसा सदर अस्पताल में एंबुलेंस नहीं मिलने पर एक बुजुर्ग के परिजनों को उनका शव स्ट्रेचर पर रखकर कंधों के सहारे करीब 600 मीटर तक ले जाना पड़ा। परिजनों का आरोप है कि डॉक्टर ने पांच मिनट के भीतर शव पोस्टमार्टम हाउस पहुंचाने…",
-        "link": "https://www.amarujala.com/bihar/kosi/bihar-saharsa-sadar-hospital-no-ambulance-family-carries-dead-body-on-stretcher-for-600-meters-kosi-news-c-1-1-noi1476-5002420-2026-12-05",
-        "source": "अमर उजाला",
-        "ts": 1796440813.0
-      },
-      {
         "title": "बिहार: अंग दिया था, बदले में अपनों से ही जख्म मिले', रोहिणी आचार्य की भावुक पोस्ट",
         "summary": "सियासी घमासान के बीच रोहिणी आचार्य ने एक बार फिर अपनी प्रतिक्रिया दी है। एक्स पर भावुक पोस्ट साझा करते हुए उन्होंने पिता लालू प्रसाद यादव को किडनी देने की घटना याद की और अपनों से मिले आरोपों व अपमान पर दुख जताया।",
         "link": "https://www.amarujala.com/bihar/rohini-acharya-emotional-post-lalu-prasad-kidney-donation-family-dispute-2026-12-05",
         "source": "अमर उजाला",
         "ts": 1796425067.0
-      },
-      {
-        "title": "Bihar: 14 औद्योगिक इकाइयों को 10.51 एकड़ जमीन आवंटित करने की मंजूरी, 1200 नौकरियों की उम्मीद",
-        "summary": "बिहार में बियाडा ने 14 औद्योगिक इकाइयों को 10.51 एकड़ जमीन और प्लग एंड प्ले शेड आवंटित करने की मंजूरी दी है। 224.50 करोड़ रुपये के प्रस्तावित निवेश से करीब 1200 रोजगार के अवसर पैदा होने की संभावना है।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-biada-14-industrial-units-land-allocation-1200-jobs-investment-2026-12-03",
-        "source": "अमर उजाला",
-        "ts": 1796267261.0
       }
     ],
     "entertainment": [
       {
-        "title": "काजल राघवानी के नए भोजपुरी गाने ने मचाई हलचल, 'मेरी बीवी का जवाब नहीं' के टाइटल ट्रैक में रितेश उपाध्याय के साथ दिखी शानदार केमिस्ट्री",
-        "summary": "'मेरी बीवी का जवाब नहीं' का टाइटल ट्रैक रिलीज, छाई रितेश उपाध्याय और काजल राघवानी की जोड़ी",
-        "link": "https://ndtv.in/bollywood/meri-biwi-ka-jawab-nahin-title-song-release-ritesh-upadhyay-kajal-raghwani-chemistry-wins-internet-12426032#publisher=newsstand",
+        "title": "Exclusive: 15 दिन की कड़ी मेहनत, घुटनों के बल डांस और चोटें, श्रद्धा कपूर की 'ईठा' के लिए भोजपुरी एक्ट्रेस अक्षरा सिंह ने की थी इतने मेहनत, रो-रोकर किया काम",
+        "summary": "bollywood news",
+        "link": "https://ndtv.in/bollywood/actress-akshara-singh-calls-shraddha-kapoor-her-long-lost-sister-separated-at-the-kumbh-mela-says-she-was-left-in-tears-12427942#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796572602.0
+        "ts": 1796634068.0
       },
       {
-        "title": "चलो इश्क लड़ाएं पर दादी का जबरदस्त डांस हुआ वायरल, वीडियो देख लोग बोले- उम्र तो बस एक नंबर है!",
-        "summary": "शादी के जश्न में चलो इश्क लड़ाएं गाने पर एक बुजुर्ग दादी का बिंदास डांस वायरल हो गया है. बिना किसी झिझक और पूरे जोश के साथ थिरकती दादी की प्यारी मुस्कान ने सोशल मीडिया यूजर्स का दिल जीत लिया है.",
-        "link": "https://www.tv9hindi.com/trending/grand-mother-steals-the-show-with-energetic-dance-to-chalo-ishq-ladaaye-at-wedding-video-goes-viral-3985190.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796567220.0
-      },
-      {
-        "title": "Aditi Rao Hydari पर टूटा दुखों का पहाड़, 42 साल की करीबी दोस्त फराह अग्रवाल की हुई मौत, छलका दर्द",
-        "summary": "Aditi Rao Hydari: बॉलीवुड एक्ट्रेस अदिति राव हैदरी इन दिनों अपनी निजी जिंदगी में बेहद मुश्किल दौर से गुजर रही हैं। एक्ट्रेस की करीबी दोस्त और मशहूर डिजाइनर फराह अग्रवाल का निधन हो गया है। इस खबर ने अदिति को गहरे",
-        "link": "https://hindi.oneindia.com/news/entertainment/aditi-rao-hydari-in-deep-grief-after-losing-her-42-year-old-friend-farah-aggarwal-1698853.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796555707.0
-      },
-      {
-        "title": "बहू का मायका फिल्म का भोजपुरी विवाह गीत सात गो फेरा रिलीज, माही श्रीवास्तव की शादी की झलक, प्रिंयका सिंह की आवाज",
-        "summary": "माही श्रीवास्तव का भोजपुरी विवाह गीत सात गो फेरा रिलीज, प्रियंका सिंह ने गाया",
-        "link": "https://ndtv.in/bhojpuri-cinema/mahi-srivastava-bhojpuri-vivah-geet-saat-go-fera-released-priyanka-singh-sung-wedding-song-from-bahu-ka-mayka-12424345#publisher=newsstand",
+        "title": "बिहार के सिनेमाघर में फ्री में दिखाई जा रही ईठा, श्रद्धा कपूर को देखने वालों की भीड़, जमकर बरस रहे नोट",
+        "summary": "पटना में फ्री में दिखाई जा रही ईठा, श्रद्धा कपूर की फिल्म ने कमाए इतने करोड़",
+        "link": "https://ndtv.in/bollywood/eetha-screened-for-free-in-bihar-cinema-hall-amid-shraddha-kapoor-film-3-days-box-office-collection-12427744#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796547394.0
+        "ts": 1796623273.0
       },
       {
-        "title": "अंजना सिंह का करवा चौथ के करिले त्योहार की यूट्यूब पर धूम, भोजपुरी गाने में दिखाया पति का प्यार",
-        "summary": "अंजना सिंह का भोजपुरी गाना करवा चौथ के करिले त्योहार यूट्यूब पर मचा रहा धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/karvachauth-ke-karile-tyohar-song-on-youtube-viraj-bhatt-anjana-singh-trishul-bhojpuri-movie-video-songs-12424736#publisher=newsstand",
+        "title": "'मेरे रश्के कमर' का भोजपुरी वर्जन क्या आपने देखा, पवन सिंह की आवाज में यूट्यूब पर धूम",
+        "summary": "Mere Rashke Qamar Bhojpuri Version: 'मेरे रश्के कमर' का भोजपुरी वर्जन क्या आपने देखा",
+        "link": "https://ndtv.in/bhojpuri-cinema/mere-rashke-qamar-bhojpuri-version-sung-by-pawan-singh-millions-views-on-youtube-12421328#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796547166.0
+        "ts": 1796622275.0
+      },
+      {
+        "title": "Bhojpuri Song Kekra Ke Dele Bada Dil: 'केकरा के देले बाड़ा दिल' यूट्यूब पर 100 मिलियन पार, गोल्डी यादव की आवाज और काजल त्रिपाठी के डांस ने उड़ाया गर्दा",
+        "summary": "Bhojpuri Song Kekra Ke Dele Bada Dil: गोल्डी-काजल के भोजपुरी सॉन्ग 'केकरा के देले बाड़ा दिल' का धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/kekra-ke-dele-bada-dil-bhojpuri-song-crosses-100-million-on-youtube-goldi-yadav-voice-kajal-tripathi-dance-make-it-superhit-12421270#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796621777.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 7 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796594431.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 6 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-06",
         "source": "अमर उजाला",
-        "ts": 1796533228.0
+        "ts": 1796536827.0
       },
       {
         "title": "Bihar: बुद्ध के 2600 साल पुराने रास्ते पर फिर गूंजेगा शांति का संदेश, 35 देशों के लोग करेंगे पदयात्रा",
@@ -161,92 +154,78 @@
         "link": "https://www.amarujala.com/bihar/patna/international-buddhist-dhamma-yatra-35-countries-jethian-to-venuvan-rajgir-december-13-2026-12-06",
         "source": "अमर उजाला",
         "ts": 1796523535.0
-      },
-      {
-        "title": "वैशाली में जुटेंगे 4 देशों के बौद्ध विद्वान, 11-12 दिसंबर को शांति और करुणा के संदेश पर होगा मंथन",
-        "summary": "वैशाली, बिहार में अंतर्राष्ट्रीय बौद्ध सम्मेलन 2026 में वरिष्ठ भिक्षु और विद्वान धम्म, ह्वयान शिक्षाओं, त्रिपिटक और सांस्कृतिक संबंधों पर चर्चा करेंगे।",
-        "link": "https://hindi.oneindia.com/news/india/international-buddhist-conference-2026-vaishali-bihar-012-1698447.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796479268.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 5 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-05",
-        "source": "अमर उजाला",
-        "ts": 1796450427.0
       }
     ],
     "politics": [
       {
-        "title": "परिसीमन विधेयक के पक्ष में मतदान को लेकर तृणमूल के दोनों सांसदों में टकराव",
-        "summary": "तृणमूल कांग्रेस के सांसद कीर्ति आजाद और महुआ मोइत्रा के बीच परिसीमन विधेयक पर मतदान को लेकर विवाद अब कानूनी लड़ाई में बदल गया है। कीर्ति आजाद द्वारा मानहानि का केस दर्ज कराने के बाद महुआ ने अपने आरोप दोहराते हुए उन्हें…",
-        "link": "https://www.jagran.com/news/national-tmc-mps-kirti-azad-mahua-moitra-defamation-row-escalates-40460086.html",
+        "title": "मिथिला में लौटेगा रोजगार-व्यापार, किसानों से लेकर छोटे कारोबारियों तक… चीनी मिलें खुलने से किसे बड़ा फायदा?",
+        "summary": "बिहार के मिथिलांचल में बंद पड़ी चीनी मिलों को फिर से शुरू करने की तैयारी तेज हो गई है. इन परियोजनाओं से गन्ना किसानों को बेहतर बाजार, युवाओं को रोजगार और स्थानीय कारोबार को बढ़ावा मिलने की उम्मीद है.",
+        "link": "https://www.tv9hindi.com/state/bihar/bihar-sugar-mills-revival-amit-shah-to-lay-foundation-stone-of-raiyam-sakri-mills-3985878.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796639051.0
+      },
+      {
+        "title": "परिसीमन बिल को 14 राज्यों की मंजूरी क्यों जरूरी? MP, बिहार और असम विधानसभा में लगी मुहर",
+        "summary": "संसद के दोनों सदनों में पास होने के बाद परिसीमन बिल राज्यों को भेज दिया गया है. अब इसे कम से कम 14 राज्यों की विधानसभाओं की मंजूरी चाहिए. जानें, राज्यों की हरी झंडी क्यों जरूरी.",
+        "link": "https://www.tv9hindi.com/knowledge/delimitation-bill-14-states-ratification-why-needed-3985916.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796638967.0
+      },
+      {
+        "title": "वंदे भारत ट्रेन में खाना नहीं खाया, फिर भी देना होगा पैसा! टिकट के साथ कटेगा कैटरिंग चार्ज, बिहार की 3 ट्रेनें भी शामिल",
+        "summary": "रेलवे बोर्ड ने नई व्यवस्था के तहत चेयर कार और एग्जीक्यूटिव क्लास में खानपान की अलग-अलग दरें तय की हैं. मॉर्निंग टी से लेकर ब्रेकफास्ट, लंच और हाई-टी तक का शुल्क निर्धारित किया गया है.",
+        "link": "https://www.tv9hindi.com/state/bihar/vande-bharat-catering-charge-new-rule-bihar-three-trains-3985857.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796635740.0
+      },
+      {
+        "title": "विधानसभा में तेजस्वी पर भड़के निशांत, पूछा- 15 साल में कितने मेडिकल कॉलेज बनाए?",
+        "summary": "निशांत कुमार और तेजस्वी यादव",
+        "link": "https://ndtv.in/bihar-news/bihar-legislative-assembly-debate-between-tejashwi-yadav-and-nishant-kumar-delimitation-bill-passed-12428559#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796635418.0
+      },
+      {
+        "title": "UGC के नए नियमों पर केंद्र सरकार का यू-टर्न? समीक्षा के लिए बनी कमेटी, SC ने कहा- 2012 के नियम ही रहेंगे लागू",
+        "summary": "UGC Equity Regulations 2026: विश्वविद्यालय अनुदान आयोग (UGC) के नए समानता नियमों को लेकर चल रहा विवाद अब एक नए मोड़ पर पहुंच गया है। केंद्र सरकार ने सुप्रीम कोर्ट को बताया है कि UGC ने 2026 के नियमों की दोबारा",
+        "link": "https://hindi.oneindia.com/news/india/ugc-equity-regulations-2026-review-committee-supreme-court-tushar-mehta-1699291.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796633917.0
+      },
+      {
+        "title": "'ऐश्वर्या और रोहिणी भी तो इसी बिहार की बेटियां हैं...', तेजस्वी यादव के बयान पर भड़कीं मंत्री श्रेयसी सिंह",
+        "summary": "तेजस्वी यादव के बयान पर श्रेयसी सिंह का आया जवाब.",
+        "link": "https://ndtv.in/bihar-news/bihar-vidhan-sabha-tejashwi-yadav-statement-row-shreyasi-singh-maithili-thakur-12428450#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796633901.0
+      },
+      {
+        "title": "बिहार और असम में पास हुआ परिसीमन बिल, मध्य प्रदेश विधानसभा ने भी दी मंजूरी",
+        "summary": "असम और बिहार देश के पहले राज्य बन गए हैं जिन्होंने संविधान (132वां संशोधन) विधेयक, 2026 को मंजूरी दी है।",
+        "link": "https://www.jagran.com/news/national-assam-bihar-become-first-state-to-pass-delimitation-bill-2026-for-women-quota-madhya-pradesh-also-approved-40460559.html",
         "source": "दैनिक जागरण",
-        "ts": 1796577386.0
+        "ts": 1796633034.0
       },
       {
-        "title": "Bihar News: ट्रांसजेंडर समुदाय को सम्मान और समानता दिलाने के लिए और प्रयास जरूरी: न्यायमूर्ति अतुल शरदचंद्र चंदुरकर",
-        "summary": "पटना में न्यायाधीश और अधिकारी ट्रांसजेंडर लोगों के लिए सम्मान, सेवाओं तक समान पहुंच और दस्तावेज़ीकरण को आसान बनाने के लिए एकल-खिड़की प्रणाली पर जोर देते हैं।",
-        "link": "https://hindi.oneindia.com/news/india/patna-transgender-rights-conference-social-acceptance-reforms-012-1699085.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796576476.0
-      },
-      {
-        "title": "परिसीमन विधेयक के मामले में सुदीप बंद्योपाध्याय ने अधीर रंजन चौधरी को भेजा मानहानि नोटिस, माफी की मांग",
-        "summary": "एनसीपीआई सांसद सुदीप बंद्योपाध्याय ने कांग्रेस नेता अधीर रंजन चौधरी को मानहानि का कानूनी नोटिस भेजा है। यह नोटिस परिसीमन विधेयक के समर्थन के लिए सांसदों को आर्थिक प्रलोभन के आरोपों को लेकर भेजा गया है, जिसे सुदीप ने…",
-        "link": "https://www.jagran.com/news/national-ncpi-mp-sudip-bandyopadhyay-sends-defamation-notice-to-adhir-chowdhury-40460068.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796576131.0
-      },
-      {
-        "title": "Panchayat Season 6: 'पंचायत 6' में नहीं दिखेंगे सचिव जी? क्या फुलेरा गांव लौटेंगे अभिषेक त्रिपाठी?",
-        "summary": "Panchayat Season 6: ओटीटी की दुनिया में अपनी अलग पहचान बना चुकी वेब सीरीज 'पंचायत' एक बार फिर सुर्खियों में है। जितेंद्र कुमार स्टारर इस सीरीज का पांचवां सीजन 3 दिसंबर 2026 को प्राइम वीडियो पर रिलीज किया गया। रिलीज के",
-        "link": "https://hindi.oneindia.com/news/entertainment/panchayat-season-6-sachiv-ji-not-seen-in-upcoming-web-serise-or-not-return-phulera-village-1699071.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796574700.0
-      },
-      {
-        "title": "Bihar News: वाल्मीकिनगर को इको-टूरिज्म हब बनाने की तैयारी, वाटर स्पोर्ट्स और फाइव स्टार होटल विकसित करने के CM सम्राट चौधरी ने दिए निर्देश",
-        "summary": "वाल्मीकिनगर, बिहार, वॉटर स्पोर्ट्स, वेलनेस सुविधाओं और लक्ज़री होटल नेटवर्क के साथ एक प्रमुख इको-टूरिज्म केंद्र बनने जा रहा है, जिससे पर्यटन और स्थानीय आजीविका को बढ़ावा मिलेगा।",
-        "link": "https://hindi.oneindia.com/news/india/valmikinagar-eco-tourism-development-bihar-012-1699069.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796574665.0
-      },
-      {
-        "title": "MP News: धार में महिला शक्ति वंदन पदयात्रा में उमड़ा जनसैलाब, CM मोहन यादव ने नर्मदा लाइन लाने का किया ऐलान",
-        "summary": "मध्य प्रदेश के सीएम मोहन यादव ने महिला आरक्षण के लिए पीएम मोदी को धन्यवाद दिया और धार पदयात्रा में आगे की योजनाओं के बारे में बताया, जिसमें 33% आरक्षण और स्थानीय शासन सुधारों का वादा किया गया है।",
-        "link": "https://hindi.oneindia.com/news/india/madhya-pradesh-womens-reservation-bill-dhar-padyatra-012-1699041.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796572870.0
-      },
-      {
-        "title": "'पंचायत' के विकास का असली घर देखा है? बिहार के इस शहर से हैं चंदन रॉय, देखें वीडियो",
-        "summary": "पंचायत 5 एक्टर चंदन रॉय का बिहार वाला घर, जहां से निकलकर तय किया ग्लैमर इंडस्ट्री तक का सफर",
-        "link": "https://ndtv.in/bollywood/panchayat-vikas-aka-actor-chandan-roy-bihar-home-video-12425624#publisher=newsstand",
+        "title": "बिहार में 16 लाख की कार फ्री लेने की अनोखी प्रतियोगिता, 56 घंटे से हाथ टच करके खड़े हैं दर्जनों लोग",
+        "summary": "मुजफ्फरपुर मॉल का अनोखा वीडियो हुआ वायरल.",
+        "link": "https://ndtv.in/zara-hatke/bihar-muzaffarpur-icon-plaza-mall-touch-car-challenge-endurance-contest-12428404#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796563488.0
+        "ts": 1796632534.0
       },
       {
-        "title": "दिल्ली से कोलकाता-सिलिगुड़ी तक हाई स्पीड कनेक्टिविटी, बुलेट ट्रेन से पहले 6 लेन के नए एक्सप्रेसवे का ऐलान, यूपी-बिहार भी जुड़ेगा",
-        "summary": "Kolkata Siliguri Expressway: कोलकाता-सिलिगुड़ी तक एक्सप्रेसवे",
-        "link": "https://ndtv.in/india/kolkata-siliguri-expressway-connects-north-south-bengal-via-kharagpur-kishanganj-farakka-bridge-darjeeling-north-east-high-speed-connectivity-12424867#publisher=newsstand",
+        "title": "बिहार विधानसभा में पास हुआ परिसीमन बिल, सीएम सम्राट ने बताया ऐतिहासिक दिन",
+        "summary": "बिहार विधानसभा का विशेष सत्र आज होगा",
+        "link": "https://ndtv.in/bihar-news/bihar-vidhansabha-special-session-today-for-delimitation-bill-live-update-cm-samrat-choudhary-prashant-kishor-tejashwi-yadav-12427284#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796563113.0
+        "ts": 1796630082.0
       },
       {
-        "title": "केली कुंज ट्रस्ट विवाद में कथित ऑडियो से मचा नया बवाल, दिनेश फलाहारी महाराज ने गर्वीली शरण पर लगाए गंभीर आरोप",
-        "summary": "प्रेमानंद महाराज के केली कुंज विवाद के बीच एक कथित ऑडियो वायरल होने से नया विवाद खड़ा हो गया है.",
-        "link": "https://ndtv.in/uttar-pradesh-news/premanand-maharaj-keli-kunj-trust-audio-viral-garvili-sharan-dinesh-falahari-allegations-12425217#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796560683.0
-      },
-      {
-        "title": "महिला आरक्षण नारी शक्ति पर कोई उपकार नहीं, यह सनातन के संस्कार का प्रकटीकरण",
-        "summary": "भारतीय चिन्तन में महिलाओं की समस्याओं को केवल महिला की समस्या न मानकर सम्पूर्ण समाज की समस्या माना गया है . इसलिए भारत में महिलाओं की समस्याओं के समाधान के लिए संघर्ष सदैव पुरुष वर्ग ने ही किया है.",
-        "link": "https://ndtv.in/blogs/women-reservation-and-delimitation-bill-change-perspective-towards-women-12425393#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796559504.0
+        "title": "बिहार: पहली महिला सीएम लालू ने दिया, हम आरक्षण के पक्ष में; परिसीमन पर तेजस्वी ने पीएम मोदी से पूछे ये सवाल?",
+        "summary": "बिहार विधान सभा : महिला आरक्षण और परिसीमन विधेयक पर संसद में अपने चार में से तीन सांसदों के समर्थन के बाद राजद ने विधानसभा में अपना रुख स्पष्ट किया।",
+        "link": "https://www.amarujala.com/bihar/patna/tejashwi-yadav-made-a-statement-on-the-women-s-reservation-bill-in-the-bihar-legislative-assembly-2026-12-07",
+        "source": "अमर उजाला",
+        "ts": 1796624823.0
       }
     ]
   }
