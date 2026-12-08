@@ -1,29 +1,50 @@
 {
-  "updated_at": "2026-12-08T17:48:35+05:30",
+  "updated_at": "2026-12-09T02:16:48+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "पटना के महावीर घाट में बुलडोजर एक्शन, भारी पुलिस बल तैनात",
-        "summary": "पटना के महावीर घाट इलाके में अवैध अतिक्रमण के खिलाफ बुलडोजर कार्रवाई शुरू हुई. भारी पुलिस बल और मजिस्ट्रेट की निगरानी में प्रशासन ने अतिक्रमण हटाया और लोगों से सहयोग की अपील की.",
-        "link": "https://www.tv9hindi.com/videos/bulldozer-action-against-illegal-encroachment-in-patna-mahavir-ghat-3987061.html",
+        "title": "अखिलेश से पहले अभिराम दास और बरकत अली… जब इन लोगों के सपने में आए भगवान राम!",
+        "summary": "मुस्लिम पुलिसकर्मी बरकत अली ने अयोध्या में दिव्य प्रकाश देखा था. उनके मुताबिक, दिव्य प्रकाश के बीच चार-पांच साल के एक बेहद सुंदर और दिव्य बालक की आकृति दिखाई दी थी, जिसे भगवान राम का स्वरूप माना गया.",
+        "link": "https://www.tv9hindi.com/india/akhilesh-yadav-ram-mandir-ayodhya-story-of-abhiram-das-and-barkat-ali-when-lord-ram-appeared-in-their-dreams-3987359.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796728678.0
+        "ts": 1796748403.0
       },
       {
-        "title": "गर्लफ्रेंड को लेकर भागा भाई, लड़की वालों ने उसकी बहन से किया गैंगरेप; मां और बड़ी बहन के सामने हैवानियत!",
-        "summary": "बिहार के पश्चिम चंपारण में प्रेम प्रसंग के बदले इंसानियत को शर्मसार करने वाली घटना सामने आई है. युवक के फरार होने पर लड़की पक्ष ने उसकी मां और दो बहनों को अगवा कर गैंगरेप किया है.",
-        "link": "https://www.tv9hindi.com/state/bihar/west-champaran-gangrape-minor-raped-love-affair-revenge-arrests-police-action-3987056.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796728639.0
+        "title": "Lawrence Bishnoi के पिता का निधन, क्यों वापस ली कस्टडी पैरोल? भाई भी जेल में, कब-कहां और कौन देगा मुखाग्नि?",
+        "summary": "Lawrence Bishnoi Father Death: गैंगस्टर लॉरेंस बिश्नोई के पिता लविंदर कुमार का मंगलवार, 8 दिसंबर 2026 को निधन हो गया। वह लंबे समय से गंभीर बीमारियों से जूझ रहे थे। पिता के अंतिम संस्कार में शामिल होने के लिए लॉरेंस ने",
+        "link": "https://hindi.oneindia.com/news/india/lawrence-bishnoi-father-death-reason-why-was-custody-parole-withdrawn-funeral-update-news-hindi-1700523.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796747289.0
       },
       {
-        "title": "‘कानपुर में होंगे बम धमाके’… फर्जी वायरल पोस्ट ने उड़ाए होश, पुलिस ने दर्ज की FIR",
-        "summary": "कानपुर और मेरठ में पाकिस्तान प्रायोजित बम धमाके की खबर फर्जी निकली है. सोशल मीडिया पर 7 दिसंबर को बंदरगाहों पर हवाई हमले का दावा किया गया था, जिसे पुलिस ने अफवाह बताया है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/kanpur-meerut-bomb-blast-hoax-police-clarifies-fake-pakistan-rumor-debunked-3987004.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796727138.0
+        "title": "हनुमानगढ़ में प्रॉपर्टी डीलर के ऑफिस पर फायरिंग, लॉरेंस बिश्नोई गैंग के नाम से जिम्मेदारी लेने का दावा",
+        "summary": "राजस्थान के हनुमानगढ़ में प्रॉपर्टी डीलर पिंटू गोयल के ऑफिस पर फायरिंग की घटना से हड़कंप मच गया. वारदात के बाद लॉरेंस बिश्नोई गैंग के नाम से एक सोशल मीडिया पोस्ट और ऑडियो सामने आया, जिसमें आरजू बिश्नोई ने फायरिंग की…",
+        "link": "https://ndtv.in/india/hanumangarh-property-dealer-office-firing-sparks-sensation-police-investigate-claims-of-lawrence-bishnoi-gang-involvement-12435959#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796744459.0
+      },
+      {
+        "title": "दिनभर की 10 बड़ी खबरें: अखिलेश का 'दानव' वाला हमला, राहुल से 'गुप्त' मीटिंग और दिल्ली में महंगी शराब",
+        "summary": "अयोध्या में अखिलेश यादव का 'दानव-असुर' बयान, दिल्ली में महंगी होगी शराब, बिहार में नाव हादसे में 9 मौतें, एविएशन सेक्टर में सुस्ती समेत पढ़ें दिनभर की 10 बड़ी खबरें",
+        "link": "https://ndtv.in/india/top-10-news-akhilesh-yadav-ayodhya-delhi-liquor-bihar-boat-accident-12435560#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796740423.0
+      },
+      {
+        "title": "कानपुर में 'पाकिस्तानी एयर स्ट्राइक' की खबर ट्विटर पर डालने से मचा हड़कंप, पुलिस ने क्या कहा?",
+        "summary": "कानपुर में सोशल मीडिया पर पाकिस्तान की ओर से एयर स्ट्राइक और बम विस्फोट में पुलिसकर्मियों के घायल होने की फर्जी खबर वायरल होने से हड़कंप मच गया. मामले को गंभीरता से लेते हुए एसीपी कर्नलगंज अंजना दहिया की तहरीर पर 8 सोशल…",
+        "link": "https://ndtv.in/india/kanpur-police-takes-action-against-cyber-criminals-spreading-fake-news-of-pakistan-air-strike-and-bomb-blast-12434802#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796732928.0
+      },
+      {
+        "title": "स्कॉर्पियो चुराने आया था, चोर का खुल गया पूरा खेल; घर से मिलीं 22 फर्जी नंबर प्लेटें",
+        "summary": "दिल्ली पुलिस ने चोरों के एक पूरे नेटवर्क का खुलासा कर दिया.",
+        "link": "https://ndtv.in/india/high-tech-car-thief-arrested-in-delhi-22-fake-number-plates-recovered-from-his-home-12434529#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796730379.0
       },
       {
         "title": "बेतिया के 17 करोड़ के ज्वेलर्स लूटकांड में बड़ी कार्रवाई",
@@ -33,6 +54,13 @@
         "ts": 1796711132.0
       },
       {
+        "title": "बिहार क्राइम: पटना में पूर्व आरजेडी विधायक मुकेश रोशन के घर के बाहर फायरिंग, कई आरोपी गिरफ्तार",
+        "summary": "बिहार की राजधानी पटना में पूर्व राजद विधायक मुकेश रोशन के आवास के बाहर फायरिंग का मामला सामने आया है। पुलिस ने कार्रवाई करते हुए कई आरोपियों को गिरफ्तार किया है।",
+        "link": "https://www.amarujala.com/bihar/patna/patna-firing-outside-former-rjd-mla-mukesh-raushan-residence-accused-arrested-2026-12-08",
+        "source": "अमर उजाला",
+        "ts": 1796707303.0
+      },
+      {
         "title": "बिहार में फिर एनकाउंटर, सोना लूटने वाले दो आरोपियों को मारी गोली",
         "summary": "बिहार के बेतिया में 'सेनको गोल्ड एंड डायमंड' शोरूम से करीब 17 करोड़ रुपये के गहनों की लूट में शामिल दो आरोपियों को पुलिस ने मुठभेड़ के बाद गिरफ्तार किया है. मंगलवार (08 दिसंबर 2026) सुबह समस्तीपुर के मोहनपुर थाना…",
         "link": "https://www.abplive.com/states/bihar/bihar-news-samastipur-2-accused-injured-in-encounter-bettiah-senco-gold-loot-ann-3224518",
@@ -40,48 +68,20 @@
         "ts": 1796706848.0
       },
       {
-        "title": "बेतिया गोल्ड लूटकांड: समस्तीपुर में पुलिस और अपराधियों के बीच मुठभेड़, दो आरोपियों को लगी गोली",
-        "summary": "बेतिया के सेनको गोल्ड एंड डायमंड्स शोरूम में 18 नवंबर को हुई करोड़ों रुपये की लूट के मामले में सोमवार रात समस्तीपुर के मोहनपुर थाना क्षेत्र में पुलिस और आरोपियों के बीच मुठभेड़ हुई।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/bettiah-senco-gold-robbery-two-accused-injured-in-police-encounter-samastipur-2026-12-08",
+        "title": "बिहार: अंतरराज्यीय साइबर ठगी गिरोह का भंडाफोड़, 14 आरोपी गिरफ्तार; मकान मालिक भी हिरासत में",
+        "summary": "पटना के बाढ़ में किराए के मकान में चल रहे अंतरराज्यीय साइबर ठगी गिरोह का पुलिस ने भंडाफोड़ किया है। छापेमारी के दौरान पुलिस ने 14 लोगों को गिरफ्तार किया है, जिनमें बिहार और तमिलनाडु के आरोपी शामिल हैं।",
+        "link": "https://www.amarujala.com/bihar/patna/police-raid-inter-state-cybercrime-gang-fourteen-individuals-tamilnadu-bihar-arrested-patna-news-c-1-1-noi1474-5013833-2026-12-08",
         "source": "अमर उजाला",
-        "ts": 1796699971.0
-      },
-      {
-        "title": "बिहार: रिटायर्ड इंस्पेक्टर के घर पर ताबड़तोड़ फायरिंग, एक दर्जन राउंड चलीं गोलियां; इलाके में दहशत",
-        "summary": "मुजफ्फरपुर के मिठनपुरा थाना क्षेत्र स्थित बावन बीघा मोहल्ले में सोमवार देर रात बाइक सवार अज्ञात अपराधियों ने सेवानिवृत्त इंस्पेक्टर रामनारायण ठाकुर के घर के पास करीब एक दर्जन राउंड फायरिंग की।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-dozen-of-rounds-fired-near-retired-police-inspector-house-panic-grips-area-muzaffarpur-news-c-1-1-noi1376-5012089-2026-12-07",
-        "source": "अमर उजाला",
-        "ts": 1796695424.0
-      },
-      {
-        "title": "बिहार: शराब तस्करी की कार ने उजाड़ा गरीब का आशियाना, दीवार गिरने से गृहस्वामी घायल; बोतलें समेटकर भागे लोग",
-        "summary": "मुंगेर में शराब तस्करी के दौरान तेज रफ्तार कार अनियंत्रित होकर एनएच-80 किनारे स्थित एक मिट्टी के घर में घुस गई। टक्कर से घर की दीवार ढह गई और मलबे में दबकर गृहस्वामी रामशरण साह घायल हो गए। हादसे के बाद चालक कार छोड़कर…",
-        "link": "https://www.amarujala.com/bihar/munger/liquor-laden-car-crashes-into-house-wall-collapses-on-sleeping-owner-munger-news-c-1-1-noi1377-5012277-2026-12-08",
-        "source": "अमर उजाला",
-        "ts": 1796686726.0
-      },
-      {
-        "title": "बिहार: पटना में बेली रोड पर सड़क हादसे में महिला की मौत; पुलिस मुख्यालय जाते समय वाहन ने मारी टक्कर",
-        "summary": "पटना में सड़क हादसे ने तीन मासूम बच्चों के सिर से मां का साया छीन लिया। पति की मौत के बाद अकेले बच्चों की परवरिश कर रही 32 वर्षीय निभा देवी की सरदार पटेल भवन के मुख्य गेट के पास अज्ञात वाहन की टक्कर से मौत हो गई।",
-        "link": "https://www.amarujala.com/bihar/patna/mother-becomes-support-for-three-children-after-husbands-death-road-accident-claims-her-life-patna-news-c-1-1-noi1566-5012282-2026-12-08",
-        "source": "अमर उजाला",
-        "ts": 1796683397.0
-      },
-      {
-        "title": "बिहार: महावीर घाट में सुबह-सुबह चला बुलडोजर, 1000 पुलिसकर्मियों की मौजूदगी में हटाया गया अतिक्रमण",
-        "summary": "पटना सिटी के महावीर घाट इलाके में मंगलवार सुबह प्रशासन ने अतिक्रमण के खिलाफ बड़ी कार्रवाई की। भारी पुलिस बल और मजिस्ट्रेट की मौजूदगी में बुलडोजर से पक्के मकानों समेत कई निर्माण ध्वस्त कर दिए गए। पोकलेन, जेसीबी और क्रेन…",
-        "link": "https://www.amarujala.com/bihar/patna/bulldozer-action-at-patnas-mahavir-ghat-permanent-structures-demolished-patna-news-c-1-1-noi1566-5012267-2026-12-08",
-        "source": "अमर उजाला",
-        "ts": 1796682934.0
+        "ts": 1796703674.0
       }
     ],
     "market": [
       {
-        "title": "Bihar Home Guard : 14,535 नए गृह रक्षकों की भर्ती पूरी, सेवानिवृत्त जवानों को मिले 144 करोड़ रुपये",
-        "summary": "एक हजार से अधिक अग्निशमन कर्मियों को नागपुर स्थित राष्ट्रीय अग्निशमन सेवा महाविद्यालय में प्रशिक्षण दिया गया है.",
-        "link": "https://ndtv.in/jobs/bihar-home-guard-80th-raising-day-commando-parade-recruitment-compensation-12433250#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796717053.0
+        "title": "मध्य प्रदेश में गोदाम में आग के बाद सीएनजी टंकी में विस्फोट, 35 लोग झुलसे; कई लोग गंभीर हालत में इंदौर रेफर",
+        "summary": "मध्य प्रदेश के बड़वानी में सोमवार रात पाटीदार सेल्स की दुकान और गोदाम में आग लगने के बाद गैस सिलेंडर व सीएनजी टंकी में विस्फोट हुआ। हादसे में 35 लोग झुलस गए। इनमें से 16 लोगों को गंभीर हालत में इंदौर रेफर किया गया।",
+        "link": "https://www.jagran.com/news/national-cng-tank-explodes-following-a-fire-at-a-warehouse-in-madhya-pradesh-35-people-sustain-burns-40462390.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796762105.0
       },
       {
         "title": "बिहार की बेटियां: कोई बना रही ड्रोन, तो किसी के उत्पाद पहुंच रहे विदेश, महिला उद्यमी संभाल रहीं कारोबार की कमान",
@@ -103,22 +103,57 @@
         "link": "https://www.amarujala.com/bihar/patna/justice-vikram-nath-speaks-against-isolating-individuals-struggling-with-substance-addiction-from-society-2026-12-07",
         "source": "अमर उजाला",
         "ts": 1796610466.0
-      },
-      {
-        "title": "बिहार: कोयला गोदाम में भीषण आग, अंदर सो रहे मजदूरों में मची अफरातफरी; बाल-बाल बची जान",
-        "summary": "पटना के एयरपोर्ट थाना क्षेत्र में बीएसएससी कार्यालय के पीछे स्थित कोयला गोदाम में शनिवार देर रात भीषण आग लग गई। गोदाम के अंदर सो रहे मजदूर किसी तरह बाहर निकलकर सुरक्षित बच गए।",
-        "link": "https://www.amarujala.com/bihar/patna/fierce-fire-breaks-out-in-coal-warehouse-behind-bssc-office-sleeping-laborers-narrowly-escape-patna-news-c-1-1-noi1566-5005506-2026-12-06",
-        "source": "अमर उजाला",
-        "ts": 1796526417.0
       }
     ],
     "entertainment": [
       {
-        "title": "VGGS 2027 के साथ वाइब्रेंट गुजरात ग्लोबल ट्रेड-शो… जानें गांधीनगर के आयोजन की बड़ी बातें",
-        "summary": "गांधीनगर के महात्मा मंदिर में 10-12 जनवरी 2027 तक VGGS-2027 का आयोजन होने जा रहा है. वाइब्रेंट गुजरात ग्लोबल ट्रेड-शो का भी आयोजन किया गया है. सेमीकंडक्टर के क्षेत्र में इसे अहम बताया जा रहा है.",
-        "link": "https://www.tv9hindi.com/india/vibrant-gujarat-global-trade-show-alongside-vggs-2027-key-details-event-in-gandhinagar-by-deputy-cm-harsh-sanghvi-3987081.html",
+        "title": "कौन है 16 साल पहले संन्यास ले चुका एक्टर? जिसने Nvidia के CEO जेनसन हुआंग से 12 घंटे पूछताछ की",
+        "summary": "पूर्व एक्टर डेविड डॉर्फमैन का नाम अचानक से सुर्खियों में आ गया है. उन्होंने Nvidia के CEO जेनसन हुआंग से 12 घंटे तक पूछताछ की. डॉर्फमैन कभी एक्टर थे, लेकिन अब वो एक सरकारी वकील हैं.",
+        "link": "https://www.tv9hindi.com/entertainment/hollywood/who-is-david-dorfman-former-child-actor-turned-lawyer-questioned-nvidia-ceo-jensen-huang-3987388.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796729524.0
+        "ts": 1796752880.0
+      },
+      {
+        "title": "Love And War Trailer: हो गया कंफर्म, इस दिन रिलीज होगा रणबीर कपूर की ‘लव एंड वॉर’ का ट्रेलर",
+        "summary": "Love And War Trailer Udpate: संजय लीला भंसाली की फिल्म 'लव एंड वॉर' के ट्रेलर से जल्द ही पर्दा उठने वाला है. रणबीर कपूर, आलिया भट्ट और विक्की कौशल स्टारर फिल्म की ट्रेलर रिलीज डेट सामने आ चुकी है.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/love-and-war-trailer-release-date-starring-ranbir-kapoor-vicky-kaushal-and-alia-bhatt-directed-by-sanjay-leela-bhansali-3987338.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796745807.0
+      },
+      {
+        "title": "धुरंधर द रिवेंज, एवेंजर्स डूम्सडे और रामायण को पछाड़ इस वेब सीरीज ने मारी बाजी, 2026 का सबसे ज्यादा देखा गया ट्रेलर",
+        "summary": "2026 का सबसे ज्यादा देखा गया YouTube Trailer बना War, 11.8 करोड़ व्यूज के साथ ‘धुरंधर 2’ और ‘Avengers: Doomsday’ को छोड़ा पीछे",
+        "link": "https://ndtv.in/bollywood/war-becomes-most-viewed-youtube-trailer-of-2026-with-118-million-views-beats-dhurandhar-the-revenge-avengers-doomsday-ramayana-12432979#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796743924.0
+      },
+      {
+        "title": "Reel Wali Dulhaniya trailer: अंजना-लाडो की 'रील वाली दुल्हनिया' का धमाकेदार ट्रेलर आउट, रील की खातिर घरवालों में कराई लड़ाई",
+        "summary": "Reel Wali Dulhaniya Trailer: रील के चक्कर में घर में मचा बवाल, अंजना सिंह की भोजपुरी फिल्म 'रील वाली दुल्हनिया' का ट्रेलर रिलीज",
+        "link": "https://ndtv.in/bhojpuri-cinema/reel-wali-dulhaniya-bhojpuri-film-trailer-anjana-lado-acting-family-fight-sparked-obsession-of-making-reels-12433782#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796743454.0
+      },
+      {
+        "title": "Shilpi Raj Song: शिल्पी राज का नया भोजपुरी गाना 'घाघरा गुलाबी' रिलीज, नंद, भाभी और जेठानी को मारे ताने, श्वेता शर्मा ने डांस ने उड़ाया गर्दा",
+        "summary": "Shilpi Raj Song: शिल्पी राज की आवाज और श्वेता शर्मा की अदाओं का चला जादू, नया गाना 'घाघरा गुलाबी' मचा रहा धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-bhojpuri-song-ghagra-gulabi-release-shweta-sharma-dance-song-lyrics-saas-bhabi-nand-funny-song-seta-stage-on-fire-12434630#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796742755.0
+      },
+      {
+        "title": "Panchayat Bhojpuri Song: पंचायत का वो भोजपुरी गाना, जिसमें देसी मिठास, मनोज तिवारी की आवाज, विधायक के अच्छे दिनों की मिलेगी झलक",
+        "summary": "Panchayat Bhojpuri Song: भोजपुरी की मिठास, देसी धुन का खुमार, सोशल मीडिया पर धूम मचा रहा गाना",
+        "link": "https://ndtv.in/web-series/panchayat-bhojpuri-song-o-raja-ji-hind-ke-sitara-become-social-media-sunsation-manoj-tiwari-voice-weaving-its-magic-12433704#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796741607.0
+      },
+      {
+        "title": "Manoj Kumar Bhatia Death: मनोज कुमार भाटिया का निधन, 300 से ज्यादा फिल्मों-टीवी शोज में किया काम",
+        "summary": "Manoj Kumar Bhatia Death: फिल्मों और टेलीविजन की दुनिया में अपने अभिनय से पहचान बनाने वाले एक्टर मनोज कुमार भाटिया का निधन हो गया है। उनके निधन की खबर से फैंस और मनोरंजन जगत से जुड़े कलाकारों को झटका लगा है।",
+        "link": "https://hindi.oneindia.com/news/entertainment/manoj-kumar-bhatia-death-worked-in-more-than-300-films-and-tv-shows-1700253.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796733221.0
       },
       {
         "title": "Akshara Singh ने जमकर की पवन सिंह की तारीफ, भोजपुरी इंडस्ट्री में महिलाओं की हालत पर उठाए सवाल",
@@ -128,39 +163,11 @@
         "ts": 1796727703.0
       },
       {
-        "title": "Most viewed YouTube trailer of 2026: धुरंधर द रिवेंज, एवेंजर्स डूम्सडे और रामायण को पछाड़ इस वेब सीरीज ने मारी बाजी, 2026 का सबसे ज्यादा देखा गया ट्रेलर",
-        "summary": "Most viewed YouTube trailer of 2026: 2026 का सबसे ज्यादा देखा गया YouTube Trailer बना War, 11.8 करोड़ व्यूज के साथ ‘धुरंधर 2’ और ‘Avengers: Doomsday’ को छोड़ा पीछे",
-        "link": "https://ndtv.in/bollywood/war-becomes-most-viewed-youtube-trailer-of-2026-with-118-million-views-beats-dhurandhar-the-revenge-avengers-doomsday-ramayana-12432979#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796726314.0
-      },
-      {
-        "title": "Reel Wali Dulhaniya Bhojpuri Film: अंजना-लाडो की 'रील वाली दुल्हनिया' का धमाकेदार ट्रेलर आउट, रील की खातिर घरवालों में कराई लड़ाई",
-        "summary": "Reel Wali Dulhaniya Bhojpuri Film: रील के चक्कर में घर में मचा बवाल, अंजना सिंह की भोजपुरी फिल्म 'रील वाली दुल्हनिया' का ट्रेलर रिलीज",
-        "link": "https://ndtv.in/bhojpuri-cinema/reel-wali-dulhaniya-bhojpuri-film-trailer-anjana-lado-acting-family-fight-sparked-obsession-of-making-reels-12433782#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796722820.0
-      },
-      {
-        "title": "भोजपुरी की मिठास, देसी धुन का खुमार, सोशल मीडिया पर धूम मचा रहा इस सुपरहिट सीरीज का गाना, मनोज तिवारी की आवाज ने चलाया जादू",
-        "summary": "भोजपुरी की मिठास, देसी धुन का खुमार, सोशल मीडिया पर धूम मचा रहा इस सुपरहिट सीरीज का गाना",
-        "link": "https://ndtv.in/bollywood/panchayat-bhojpuri-song-o-raja-ji-hind-ke-sitara-become-social-media-sunsation-manoj-tiwari-voice-weaving-its-magic-12433704#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796722580.0
-      },
-      {
-        "title": "तेलंगानाः ग्रीनफील्ड हाईवे पर लॉरी से टकराकर रेलिंग से भिड़ी कार, पांच लोग घायल",
-        "summary": "तेलंगाना के खम्मम-देवरापल्ली ग्रीनफील्ड हाईवे पर एक तेज रफ्तार इनोवा क्रिस्टा लॉरी से टकराकर रेलिंग से जा भिड़ी, जिससे पांच युवक गंभीर रूप से घायल हो गए। हादसा सीसीटीवी में कैद हो गया।",
-        "link": "https://www.jagran.com/news/national-telangana-road-accident-on-a-greenfield-highway-car-collides-with-a-lorry-and-then-crashes-into-a-railing-leaving-five-people-injured-40461597.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796716610.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 8 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-08",
         "source": "अमर उजाला",
-        "ts": 1796688047.0
+        "ts": 1796709626.0
       },
       {
         "title": "बिहार: हवेली में घुसे चोर, चार करोड़ के खानदानी जेवरात ले गए; फिल्मी अंदाज में आए थे पांच, CCTV में दिखा सच",
@@ -168,23 +175,65 @@
         "link": "https://www.amarujala.com/bihar/gaya/gaya-bhusunda-haveli-theft-4-crore-jewellery-cash-five-masked-thieves-today-bihar-news-gaya-news-c-1-1-noi1233-5012217-2026-12-08",
         "source": "अमर उजाला",
         "ts": 1796674655.0
-      },
-      {
-        "title": "Nipah Virus की तेलंगाना में दस्तक! ताड़ी पीने वालों में संक्रमण, 2 संदिग्ध मौतों से बढ़ी टेंशन-सरकार अलर्ट",
-        "summary": "Nipah Virus Positive Cases in Telangana: तेलंगाना के जगित्याल जिले में निपाह वायरस के मामले सामने आने के बाद स्वास्थ्य विभाग अलर्ट हो गया है। शुरुआती जानकारी के मुताबिक, संक्रमित पाए गए कुछ लोगों ने खजूर और ताड़ के…",
-        "link": "https://hindi.oneindia.com/news/india/nipah-virus-positive-cases-in-telangana-suspected-deaths-raise-concerns-over-palm-toddy-news-hindi-1699819.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796667482.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 7 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-07",
-        "source": "अमर उजाला",
-        "ts": 1796623226.0
       }
     ],
     "politics": [
+      {
+        "title": "आतंकियों पर शिकंजा, 26/11 का मास्टरमाइंड हाफिज सईद समेत 7 टेररिस्ट भगोड़ा घोषित",
+        "summary": "26/11 हमले के मास्टरमाइंड हाफिज सईद समेत 7 आतंकियों को भगोड़ा घोषित किया गया है. NIA कोर्ट ने भारत-पाकिस्तान में छपने वाले अखबारों में पब्लिक अनाउंसमेंट पब्लिश करने का भी निर्देश दिया है.",
+        "link": "https://www.tv9hindi.com/india/nia-court-declared-26-11-mastermind-hafiz-saeed-zaki-ur-rehman-lakhvi-and-5-others-absconders-3987418.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796754593.0
+      },
+      {
+        "title": "संजू सैमसन की टीम इंडिया में वापसी का एक ही तरीका- जो कभी नहीं किया, वो करके दिखाओ",
+        "summary": "टी20 वर्ल्ड कप 2026 में भारत की जीत के स्टार रहे सैमसन को श्रीलंका के खिलाफ सीरीज के लिए स्क्वॉड से ड्रॉप कर दिया गया. इसके चलते उनके टीम इंडिया में भविष्य को लेकर सवाल उठ रहे हैं.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/sanju-samson-needs-to-score-600-runs-in-ipl-for-team-india-comeback-says-ashwin-3987389.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796752167.0
+      },
+      {
+        "title": "पटना में राजद के पूर्व विधायक मुकेश रोशन के घर पर फायरिंग, तेज प्रताप के खिलाफ लड़ा था चुनाव",
+        "summary": "पटना में आरजेडी नेता और महुआ के पूर्व विधायक मुकेश रोशन के आवास पर फायरिंग हुई. बदमाशों ने 6 से 7 राउंड गोलियां चलाईं. रोशन ने तेज प्रताप के खिलाफ चुनाव लड़ा था.",
+        "link": "https://ndtv.in/india/patna-firing-at-residence-of-former-rjd-mla-mukesh-roshan-12435825#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796750884.0
+      },
+      {
+        "title": "2 घंटे में मुंबई, अहमदाबाद बुलेट ट्रेन स्टेशन ले रहा आकार, कुछ महीनों में दौड़ेगी सुपरफास्ट ट्रेन",
+        "summary": "अहमदाबाद में बन रहा बुलेट ट्रेन स्टेशन शहर की सांस्कृतिक पहचान को दर्शाएगा. स्टेशन के फसाड और कॉनकोर्स में पतंग से प्रेरित डिजाइन, जबकि कैनोपी में सिदी सैय्यद की प्रसिद्ध जाली का पैटर्न इस्तेमाल किया गया है. पश्चिम…",
+        "link": "https://ndtv.in/india/ahmedabad-bullet-train-station-to-reflect-citys-cultural-heritage-with-modern-design-and-facilities-12436433#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796750775.0
+      },
+      {
+        "title": "‘अखिलेश यादव का असली चेहरा बेनकाब…’, सपा सुप्रीमो के राम मंदिर जाने पर भड़के ओवैसी, बोला हमला",
+        "summary": "ओवैसी ने आरोप लगाया कि राम मंदिर जाने से अखिलेश यादव असली चेहरा बेनकाब हो गया है. उन्होंने जनता से अखिलेश यादव की विचारधारा और राजनीतिक रुख को समझने की अपील की.",
+        "link": "https://www.tv9hindi.com/india/asaduddin-owaisi-lashes-out-akhilesh-yadav-visit-ram-mandir-say-sp-supremo-true-face-exposed-3987330.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796744946.0
+      },
+      {
+        "title": "बिहार में तिलक समारोह की खुशियां मातम में बदलीं, सोन नदी में नाव पलटी, 9 की मौत, कई अब भी लापता",
+        "summary": "रोहतास में बड़ा हादसा, सोन नदी में नाव डूबी",
+        "link": "https://ndtv.in/bihar-news/bihar-boat-tragedy-boat-carrying-family-members-capsizes-in-sone-river-in-rohtas-many-dead-12435156#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796741541.0
+      },
+      {
+        "title": "Bihar News: सहयोग पोर्टल बना आम लोगों का सहारा, जमीन विवाद से लेकर बिजली समस्या तक का हो रहा समाधान",
+        "summary": "बिहार सरकार का सहयोग कार्यक्रम निवासियों को सीधे मुख्यमंत्री के सामने मुद्दे उठाने की सुविधा देता है, जिससे भूमि, बिजली और सेवा शिकायतों का समाधान तेजी से होता है।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-sahayog-citizen-grievance-redressal-programme-012-1700333.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1796736676.0
+      },
+      {
+        "title": "पाकिस्तान ने अफगानिस्तान पर रात में किया एयर स्ट्राइक, मंत्री ने जारी किया वीडियो, कई की मौत",
+        "summary": "पाकिस्तान के सूचना मंत्री अत्ताउल्लाह तारड़ ने सोशल मीडिया पर एक वीडियो भी साझा किया है. वीडियो में एक इमारत को निशाना बनाकर हमला करते और उसके बाद जोरदार विस्फोट होते हुए दिखाया गया है.",
+        "link": "https://ndtv.in/world-news/pakistan-conducts-airstrike-in-afghanistans-nimroz-province-amid-rising-tensions-12435153#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796736455.0
+      },
       {
         "title": "बिहार में औद्योगिक विकास को नई रफ्तार देने की तैयारी, 1,393 एकड़ सरकारी भूमि चिह्नित",
         "summary": "बिहार ने निवेश, रोजगार सृजन और क्षेत्र के विकास में तेजी लाने के लिए जिलों में 1,393.14 एकड़ सरकारी भूमि और औद्योगिक उपयोग के लिए उपयुक्त 4,041.99 एकड़ भूमि की पहचान की है।",
@@ -193,67 +242,11 @@
         "ts": 1796731265.0
       },
       {
-        "title": "महिला आरक्षण बिल को लेकर छात्राओं में उत्साह, जानें बिहार की युवतियों की राय",
-        "summary": "बिहार में महिलाओं को आरक्षण देने की पहल पहले भी की जा चुकी है. राज्य में पंचायती राज संस्थाओं और नगर निकायों में महिलाओं को वर्ष 2006 से ही 50 प्रतिशत आरक्षण दिया जा रहा है.",
-        "link": "https://www.tv9hindi.com/india/enthusiasm-among-female-students-regarding-the-womens-reservation-bill-find-out-the-views-of-young-women-in-bihar-3987047.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796728291.0
-      },
-      {
-        "title": "'गुस्से में भेजा गया व्हाट्सएप मैसेज वैवाहिक क्रूरता नहीं', मद्रास हाई कोर्ट ने सुनाया अहम फैसला",
-        "summary": "मद्रास हाई कोर्ट ने फैसला सुनाया है कि पति-पत्नी के बीच गुस्से में भेजे गए व्हाट्सएप मैसेज को वैवाहिक क्रूरता नहीं माना जा सकता।",
-        "link": "https://www.jagran.com/news/national-whatsapp-message-sent-in-anger-does-not-constitute-matrimonial-cruelty-madras-high-court-delivers-a-significant-ruling-on-spousal-squabbles-40461774.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796725556.0
-      },
-      {
-        "title": "'सिर्फ 10 मिनट ब्रेक, सुबह 11 से खड़े रहना', मुजफ्फरपुर में 16 लाख की कार के लिए 19 लोगों में संघर्ष जारी",
-        "summary": "16 लाख की कार के लिए 40 घंटे से खड़े लोग.",
-        "link": "https://ndtv.in/zara-hatke/muzaffarpur-touch-the-car-contest-to-win-16-lakh-car-goes-viral-12433833#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796723439.0
-      },
-      {
-        "title": "13 दिन बाद अस्पताल से घर लौटे शरद पवार; डिस्चार्ज होने के बाद यहां करेंगे आराम, सुले ने इनका जताया आभार",
-        "summary": "13 दिन बाद अस्पताल से डिस्चार्ज हुए शरद पवार",
-        "link": "https://ndtv.in/maharashtra-news/sharad-pawar-discharged-from-breach-candy-hospital-mumbai-after-13-days-rest-silver-oak-bungalow-supriya-sule-ncp-sp-12433615#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796721266.0
-      },
-      {
-        "title": "दोपहर की 10 बड़ी खबरें: अयोध्या में अखिलेश, बांके बिहारी प्रबंधन पर SC सख्त, सलमान खान को बड़ा झटका",
-        "summary": "अखिलेश यादव की अयोध्या यात्रा, लॉरेंस बिश्नोई की पैरोल अर्जी, बांके बिहारी मंदिर प्रबंधन पर सुप्रीम कोर्ट की टिप्पणी, दिल्ली में कचरा प्रोसेसिंग मिशन, नोएडा एयरपोर्ट कनेक्टिविटी और दिनभर की 10 बड़ी खबरें एक जगह पढ़ें.",
-        "link": "https://ndtv.in/india/today-top-10-news-akhilesh-yadav-ayodhya-lawrence-bishnoi-supreme-court-12433552#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796720473.0
-      },
-      {
-        "title": "बांके बिहारी के मंदिर प्रबंधन को SC ने लगाई फटकार, पूछा- लाखों श्रद्धालु परेशान क्यों, ये मंदिर का दुरुपयोग",
-        "summary": "बांके बिहारी मंदिर को लेकर सुप्रीम कोर्ट में सुनवाई",
-        "link": "https://ndtv.in/india/supreme-court-big-remark-on-banke-bihari-temple-and-goswami-priests-12433356#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796720408.0
-      },
-      {
         "title": "बिहार के रोहतास में नाव पलटी, शादी में आए थे मेहमान, कई लोग लापता",
         "summary": "बिहार के रोहतास में मंगलवार (08 दिसंबर, 2026) को एक नाव हादसा हो गया. शादी समारोह में आए मेहमानों से भरी नाव सोन नदी में पलट गई. इस हादसे में कई लोगों के लापता होने की खबर है. रेस्क्यू अभियान शुरू है. घटना दरिहट थाना…",
         "link": "https://www.abplive.com/states/bihar/boat-capsizes-in-rohtas-bihar-guests-arrived-for-wedding-many-people-missing-ann-3224630",
         "source": "ABP लाइव",
         "ts": 1796717020.0
-      },
-      {
-        "title": "निशांत का फ्यूचर ब्राइट! संजय झा ने क्या कह दिया? तेजस्वी पर भविष्यवाणी",
-        "summary": "बिहार विधानसभा के विशेष सत्र में स्वास्थ्य मंत्री निशांत कुमार के बयान की जेडीयू में खूब चर्चा हो रही है. बीते सोमवार को निशांत ने सदन में नेता प्रतिपक्ष तेजस्वी यादव से उनके परिवार के 15 साल के शासनकाल में बने मेडिकल…",
-        "link": "https://www.abplive.com/states/bihar/jdu-leader-sanjay-jha-praises-for-nishant-kumar-attack-on-tejashwi-yadav-ann-3224609",
-        "source": "ABP लाइव",
-        "ts": 1796716363.0
-      },
-      {
-        "title": "चेन्नई की सड़क पर दिखने के बाद वापस जंगल लौटा आदमखोर बाघ, चार दिनों से चल रहा तलाशी अभियान",
-        "summary": "चेन्नई के रेस्क्यू सेंटर से भागा बाघ T-37 अभी भी लापता है, जिसे ढूंढने के लिए वन विभाग और NSG कमांडो लगे हुए हैं। बाघ को वंडलूर में सड़क पर देखा गया था, जिसके बाद वह वापस जंगल में चला गया।",
-        "link": "https://www.jagran.com/news/national-chennai-tiger-t37-escape-return-to-forest-after-being-spotted-on-chennai-road-search-operation-underway-for-four-days-40461550.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796715196.0
       }
     ]
   }
