@@ -1,22 +1,43 @@
 {
-  "updated_at": "2026-12-09T18:59:57+05:30",
+  "updated_at": "2026-12-10T05:10:30+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "लुधियानाः अकाली दल के नेता के ऑफिस पर फायरिंग केस में 2 गिरफ्तार, 2 पिस्तौल और 5 करोड़ की हेरोइन बरामद",
-        "summary": "शिकायतकर्ता भिंडा के बयान दर्ज कराने के बाद, यूरोप में रहने वाले गैंगस्टर रोहित गोदारा, अमेरिका में रहने वाले अमृत चीमा और बाइक पर सवार 2 अज्ञात लोगों के खिलाफ मामला दर्ज किया गया.",
-        "link": "https://www.tv9hindi.com/india/ludhiana-akali-dal-office-firing-case-solved-2-arrested-accused-injured-encounter-recovered-pistols-bike-heroin-3988231.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796820810.0
+        "title": "छत्तीसगढ़ में कलयुगी बेटी की खौफनाक करतूत, ऑर्केस्ट्रा देखने से रोकने पर पिता को उतारा मौत के घाट",
+        "summary": "छत्तीसगढ़ के सूरजपुर जिले के बिहारपुर थाना क्षेत्र के देवढ़ी गांव में ऑर्केस्ट्रा देखने जाने से रोकने पर 20 वर्षीय बेटी लालकुमारी पंडो ने पिता रामसाय पंडो की हत्या कर दी। गांव में छठ्ठी कार्यक्रम के दौरान ऑर्केस्ट्रा…",
+        "link": "https://www.jagran.com/news/national-daughter-killed-her-father-after-he-stopped-her-from-watching-an-orchestra-performance-40463553.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796850750.0
       },
       {
-        "title": "मुंबई के डॉक्टर के घर से 69 लाख का सोना चोरी, UP के खेत में गाड़कर बैठा था चोर; पुलिस ने खोदकर निकाला",
-        "summary": "मुंबई के दादर में रिटायर्ड डॉक्टर के घर से चोरी हुआ 69.16 लाख रुपए का 650 ग्राम सोना उत्तर प्रदेश के जौनपुर में एक खेत से बरामद किया गया है. हाउसकीपर पर चोरी का आरोप था.",
-        "link": "https://www.tv9hindi.com/state/maharashtra/mumbai-doctor-house-gold-theft-69-lakh-gold-recovered-from-field-in-jaunpur-up-3988208.html",
+        "title": "बंगाल में पुलिस मुठभेड़ों की निष्पक्ष जांच की मांग, हाई कोर्ट पहुंचा मामला",
+        "summary": "बंगाल में लगातार हो रही पुलिस मुठभेड़ों का मामला अब कलकत्ता हाई कोर्ट पहुंच गया है। इन घटनाओं की निष्पक्ष जांच और संबंधित पुलिसकर्मियों के विरुद्ध विभागीय कार्रवाई की मांग करते हुए जनहित याचिका दायर की गई है।",
+        "link": "https://www.jagran.com/news/national-demand-for-impartial-probe-into-police-encounters-in-bengal-matter-reaches-high-court-40463546.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796849315.0
+      },
+      {
+        "title": "25 के लड़के से शादी करने पर अड़ी 57 की महिला, थानेदार से बोला युवक- 'मुझे बचा लो, जिंदगी खराब हो जाएगी'",
+        "summary": "महिला और युवक का मामला पुलिस थाने तक पहुंच गया है.",
+        "link": "https://ndtv.in/uttar-pradesh-news/meerut-57-year-old-woman-25-year-old-boy-marriage-station-drama-12441744#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796839146.0
+      },
+      {
+        "title": "दिल्ली: मंगोलपुरी में कुत्तों के शेल्टर में लगाई आग, 4 की जिंदा जलकर मौत; आरोपी गिरफ्तार",
+        "summary": "दिल्ली के मंगोलपुरी में कुत्तों के नवजात पिल्लों के शेल्टर में आग लगाने का मामला सामने आया. आग में झुलसकर 4 पिल्लों की मौत हो गई, जबकि 2 को बचा लिया गया. पुलिस ने आरोपी को गिरफ्तार कर लिया है",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-mangolpuri-dog-shelter-fire-four-puppies-killed-accused-priyanshu-arrested-3988380.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796820469.0
+        "ts": 1796833626.0
+      },
+      {
+        "title": "ब्लेड से गला काटा, बोरे में भरकर शव जलाया… iPhone के लिए बड़ी बहन को मार डाला, प्रेमी संग मिलकर रची खौफनाक साजिश",
+        "summary": "गाजियाबाद के मुरादनगर में एक आईफोन के लिए छोटी बहन ने अपने मंगेतर के साथ मिलकर सगी बहन की हत्या कर दी. आरोप है कि पहले सिर पर डंडे से वार किया गया, फिर ब्लेड से गला काट दिया.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ghaziabad-sister-kills-elder-sister-with-fiance-over-theft-of-iphone-muradnagar-murder-case-3988361.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796832271.0
       },
       {
         "title": "बिहार: ढाई साल के बेटे की हत्या की आरोपी महिला ने जेल में दिया बच्चे को जन्म, छह माह की गर्भवती थी आरती",
@@ -24,6 +45,20 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-murderous-mother-who-took-her-son-life-by-poisoning-him-now-new-life-born-muzaffarpur-news-c-1-1-noi1376-5015633-2026-12-09",
         "source": "अमर उजाला",
         "ts": 1796793487.0
+      },
+      {
+        "title": "बिहार न्यूज: अहियापुर थाने के मालखाने में कैसे लगी आग? आधा दर्जन से अधिक वाहन स्वाहा",
+        "summary": "मुजफ्फरपुर के अहियापुर थाना परिसर स्थित पुराने मालखाने में बुधवार शाम भीषण आग लग गई। अगलगी में मालखाने में जब्त कर रखे गए आधा दर्जन से अधिक वाहन जलकर राख हो गए। दमकल की टीम ने घंटों की मशक्कत के बाद आग पर काबू पाया।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-massive-fire-broke-out-police-station-evidence-reducing-half-a-dozen-seized-vehicles-ashes-muzaffarpur-news-c-1-1-noi1376-5017263-2026-12-09",
+        "source": "अमर उजाला",
+        "ts": 1796788289.0
+      },
+      {
+        "title": "बिहार न्यूज: नेशनल खो-खो चैंपियनशिप में गया की खिलाड़ियों से दुर्व्यवहार का आरोप, महासचिव पर एफआईआर",
+        "summary": "गुजरात के वडोदरा में आयोजित 45वीं जूनियर नेशनल खो-खो चैंपियनशिप के दौरान गया की दो महिला खिलाड़ियों के साथ कथित दुर्व्यवहार और मारपीट का मामला सामने आया है। खो-खो फेडरेशन ऑफ इंडिया के महासचिव उपकार सिंह को मुख्य आरोपी…",
+        "link": "https://www.amarujala.com/bihar/gaya/gaya-kho-kho-players-harassment-case-kho-kho-federation-secretary-upkar-singh-pocso-fir-2026-today-bihar-news-gaya-news-c-1-1-noi1233-5017262-2026-12-09",
+        "source": "अमर उजाला",
+        "ts": 1796787931.0
       },
       {
         "title": "बंगाल के मालदा में डबल मर्डर, मां और 7 साल के बेटे की हत्या के आरोपी नोमान शेख की पुलिस एनकाउंटर में मौत",
@@ -38,50 +73,22 @@
         "link": "https://www.amarujala.com/bihar/munger/firing-video-during-obscene-dance-at-shraddh-ceremony-goes-viral-retired-army-man-detained-munger-news-c-1-1-noi1377-5015614-2026-12-09",
         "source": "अमर उजाला",
         "ts": 1796782296.0
-      },
-      {
-        "title": "बिहार में बदले की सनक: नाबालिग से सामूहिक दुष्कर्म में सात गिरफ्तारी की कहानी चौंकाने वाली; किससे लिया बदला?",
-        "summary": "बेतिया दुष्कर्म कांड: प्रेम विवाह या घर से भागने की एक पुरानी रंजिश पर बदले की आग ने किस तरह इंसानियत को शर्मसार कर दिया, इसकी खौफनाक हकीकत पश्चिम चंपारण जिले के नौतन थाना क्षेत्र से सामने आई है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/two-girls-abuse-in-bettiahwest-champaran-bihar-news-muzaffarpur-news-c-1-1-noi1589-5014498-2026-12-08",
-        "source": "अमर उजाला",
-        "ts": 1796781395.0
-      },
-      {
-        "title": "बिहार न्यूज: सात साल पुराने हत्याकांड में फरार आरोपी गिरफ्तार, पटना पुलिस ने दानापुर से दबोचा",
-        "summary": "पटना पुलिस ने सात साल पुराने हत्याकांड में फरार चल रहे आरोपी को गिरफ्तार किया है। मामला परसा बाजार थाना क्षेत्र में वर्ष 2018 में दर्ज हत्या के केस से जुड़ा है। गुप्त सूचना के आधार पर पुलिस ने दानापुर इलाके में छापेमारी…",
-        "link": "https://www.amarujala.com/bihar/patna-seven-year-old-murder-case-absconding-accused-arrested-danapur-2026-12-09",
-        "source": "अमर उजाला",
-        "ts": 1796779754.0
-      },
-      {
-        "title": "Lawrence Bishnoi के पिता का निधन, क्यों वापस ली कस्टडी पैरोल? भाई भी जेल में, कब-कहां और कौन देगा मुखाग्नि?",
-        "summary": "Lawrence Bishnoi Father Death: गैंगस्टर लॉरेंस बिश्नोई के पिता लविंदर कुमार का मंगलवार, 8 दिसंबर 2026 को निधन हो गया। वह लंबे समय से गंभीर बीमारियों से जूझ रहे थे। पिता के अंतिम संस्कार में शामिल होने के लिए लॉरेंस ने",
-        "link": "https://hindi.oneindia.com/news/india/lawrence-bishnoi-father-death-reason-why-was-custody-parole-withdrawn-funeral-update-news-hindi-1700523.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796747289.0
-      },
-      {
-        "title": "बिहार के रोहतास में बड़ा हादसा, सोन नदी में नाव पलटने से 9 की मौत",
-        "summary": "रोहतास के सोन नदी में मंगलवार (08 दिसंबर, 2026) की दोपहर नाव पलटने से कई लोग डूब गए. शाम तक आए आंकड़ों के अनुसार, 9 लोगों की मौत हुई है. पोस्टमार्टम के लिए सारे शवों को सदर अस्पताल पहुंचाया गया. मृतकों में ज्यादातर…",
-        "link": "https://www.abplive.com/states/bihar/rohtas-boat-accident-live-updates-9-people-died-boat-capsizes-in-sone-river-ann-3224802",
-        "source": "ABP लाइव",
-        "ts": 1796736188.0
-      },
-      {
-        "title": "बिहार में घर से 2 लड़कियों को उठाया, एक के साथ रेप, पकड़े गए 7 आरोपी",
-        "summary": "बिहार के बेतिया में कुछ दरिंदों ने बीते सोमवार (07 दिसंबर, 2026) को घर से दो लड़कियों को उठा लिया. इनमें से एक नाबालिग है जिसके साथ गैंगरेप हुआ है. घटना नौतन थाना क्षेत्र के एक गांव की है. आरोप है कि कुछ लड़कों ने दोनों…",
-        "link": "https://www.abplive.com/states/bihar/bihar-crime-news-rape-with-minor-in-nautan-bettiah-7-accused-arrested-ann-3224749",
-        "source": "ABP लाइव",
-        "ts": 1796732439.0
       }
     ],
     "market": [
       {
-        "title": "थाने में गया था सिर पर गिर गई छत, छत्तीसगढ़ के बलौदा बाजार में हादसा: वीडियो",
-        "summary": "छत्तीसगढ़ के बलौदा बाजार शहर में व्यक्ति के ऊपर छत का हिस्सा गिर गया.",
-        "link": "https://ndtv.in/india/chhattisgarh-man-had-arrived-police-station-some-work-when-debris-from-ceiling-fell-onto-head-12439835#publisher=newsstand",
+        "title": "‘सास ने बेच दी 50 करोड़ की फर्म’, दवा कारोबारी की बहू शालू मिनोचा का आरोप- हत्या की साजिश में भी शामिल!",
+        "summary": "कानपुर के कारोबारी विनीत मिनोचा की मौत के मामले में नया मोड़ आ गया है. मृतक की बहू शालू मिनोचा ने अपनी सास पुनीता मिनोचा पर 50 करोड़ रुपए का दवा कारोबार बेच देने का आरोप लगाया है.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/kanpur-businessman-vineet-minocha-death-case-daughter-in-law-accuses-mother-in-law-of-conspiracy-3988412.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796837531.0
+      },
+      {
+        "title": "पटना में सजेगा NDTV का 'बदलता बिहार' का मंच, विकास, राजनीति और निवेश पर होगी चर्चा",
+        "summary": "एनडीटीवी 12 दिसंबर को बिहार की राजधानी पटना के पटना के ताज सिटी सेंटर में 'बदलता बिहार' के नाम से एक कार्यक्रम का आयोजन कर रहा है.",
+        "link": "https://ndtv.in/india/ndtv-badalta-bihar-event-in-patna-on-december-12-full-schedule-speakers-and-key-sessions-12440433#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796816550.0
+        "ts": 1796822573.0
       },
       {
         "title": "बिहार: तीन महीने में 1.35 करोड़ रुपए का कारोबार, 500 लोगों का रोजगार है यह; किस रोटी ने बदली बोधगया की तस्वीर?",
@@ -89,6 +96,13 @@
         "link": "https://www.amarujala.com/bihar/gaya/bodhgaya-tibetan-phalep-bread-business-generates-135-crore-during-tourism-season-today-bihar-news-gaya-news-c-1-1-noi1233-5012203-2026-12-08",
         "source": "अमर उजाला",
         "ts": 1796798722.0
+      },
+      {
+        "title": "बिहार: बुद्ध की धरती से दुनिया की राजधानियों तक पहुंचेगा प्रदेश का कारोबार, निवेशकों को बुला रहे सम्राट चौधरी",
+        "summary": "बिहार को राष्ट्रीय और अंतरराष्ट्रीय निवेश का प्रमुख केंद्र बनाने की दिशा में मुख्यमंत्री सम्राट चौधरी ने दिल्ली में निवेशकों और विभिन्न देशों के राजनयिकों से मुलाकात की। इस दौरान 6,600 करोड़ रुपये से अधिक के कई समझौतों…",
+        "link": "https://www.amarujala.com/bihar/bihar-6600-crore-investment-many-mous-samrat-choudhary-2026-12-09",
+        "source": "अमर उजाला",
+        "ts": 1796789417.0
       },
       {
         "title": "सोने-चांदी के दामों पर अपडेट: होगी गिरावट या आसमान छुएंगे दाम, आधी रात को क्या होने वाला है?",
@@ -112,20 +126,6 @@
         "ts": 1796764614.0
       },
       {
-        "title": "मध्य प्रदेश में गोदाम में आग के बाद सीएनजी टंकी में विस्फोट, 35 लोग झुलसे; कई लोग गंभीर हालत में इंदौर रेफर",
-        "summary": "मध्य प्रदेश के बड़वानी में सोमवार रात पाटीदार सेल्स की दुकान और गोदाम में आग लगने के बाद गैस सिलेंडर व सीएनजी टंकी में विस्फोट हुआ। हादसे में 35 लोग झुलस गए। इनमें से 16 लोगों को गंभीर हालत में इंदौर रेफर किया गया।",
-        "link": "https://www.jagran.com/news/national-cng-tank-explodes-following-a-fire-at-a-warehouse-in-madhya-pradesh-35-people-sustain-burns-40462390.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796762105.0
-      },
-      {
-        "title": "बिहार में 'टच द कार चैलेंज', 16 लाख की गाड़ी को छूकर 44 घंटे से खड़े हैं लोग",
-        "summary": "बिहार में एक ऐसी अनोखी प्रतियोगिता हो रही है जिसकी देश भर में चर्चा हो रही है. दरअसल, मुजफ्फरपुर के एक मॉल में पांच दिसंबर से 'टच द कार' चैलेंज शुरू हुआ है. जो प्रतिभागी अंतिम समय तक 16 लाख की चमचमाती कार को छूकर खड़ा…",
-        "link": "https://www.abplive.com/states/bihar/bihar-muzaffarpur-touch-the-car-challenge-poeple-keeping-their-hands-on-car-worth-16-lakh-ann-3224870",
-        "source": "ABP लाइव",
-        "ts": 1796749204.0
-      },
-      {
         "title": "बिहार न्यूज: सीताराम विवाह महोत्सव का आगाज, कृतपुरा में 14 दिसंबर से धीरेंद्र शास्त्री की रामकथा",
         "summary": "बक्सर के नया बाजार स्थित श्री सीताराम विवाह महोत्सव आश्रम में 57वें श्री सीताराम विवाह महोत्सव का शुभारंभ हुआ। नौ दिनों तक रामचरितमानस पाठ, अखंड हरिनाम संकीर्तन, रामलीला और रासलीला के आयोजन होंगे।",
         "link": "https://www.amarujala.com/bihar/patna/sitaram-vivah-mahotsav-2026-buxardhirendra-krishna-shastri-ram-katha-divya-darbar-buxar-patna-news-c-1-1-noi1581-5009432-2026-12-07",
@@ -135,18 +135,46 @@
     ],
     "entertainment": [
       {
-        "title": "Year Ender 2026: आलिया भट्ट से जाह्नवी कपूर तक, एक्ट्रेसेस जो अपने फैशन से ग्लोबल रेड कार्पेट पर छा गईं",
-        "summary": "गूगल 'ईयर इन सर्च 2026' के अनुसार, कूर्ग भारत का सबसे ज़्यादा ट्रेंड करने वाला ट्रैवल डेस्टिनेशन बन गया है, जिसने गोवा और श्रीलंका को पीछे छोड़ दिया है. ट्रैवल ट्रेंड्स की पूरी रिपोर्ट पढ़ें.",
-        "link": "https://www.tv9hindi.com/photo-gallery/lifestyle-photos/year-ender-2026-bollywood-actresses-who-stole-spotlight-on-globally-her-fashion-statement-3987696.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796821618.0
+        "title": "सोशल मीडिया पर वायरल हुआ बिहार के महादलित बच्चों का दर्द; वीडियो देख तुरंत एक्शन में आए CM; DM को दिया आदेश",
+        "summary": "दरभंगा महादलित बच्चों का वायरल वीडियो",
+        "link": "https://ndtv.in/india/bihar-darbhanga-mahadalit-children-viral-video-cm-samrat-choudhary-action-school-12441815#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796840253.0
       },
       {
-        "title": "नाना पाटेकर के निधन के बाद नाम फाउंडेशन की कमान किसके हाथ? दोस्त मकरंद अनासपुरे ने किया ऐलान",
-        "summary": "मशहूर एक्टर नाना पाटेकर के निधन के बाद उनके नाम फाउंडेशन की कमान किसको दी जाएगी? इस सवाल का जवाब मिल गया है. नाना की पत्नी नीलकांती पाटेकर को फाउंडेशन का अध्यक्ष बनाया गया है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/nana-patekar-death-wife-neelkantee-patekar-appointed-as-naam-foundation-chief-3988187.html",
+        "title": "Exclusive: ‘काजी सिर्फ एंटरटेनर हैं, विनर नहीं…’ आम्रपाली दुबे की बहन का बयान, ‘स्कार’ कोडवर्ड का भी खोला राज",
+        "summary": "भोजपुरी स्टार आम्रपाली दुबे की बहन आंचल दुबे ने 'स्कार' कोडवर्ड का मतलब बताया है. उन्होंने 'बिग बॉस' कंटेस्टेंट स्काउट और काजी तौकीर पर भी बात की है. उन्होंने कई अहम सवालों के जवाब दिए हैं.",
+        "link": "https://www.tv9hindi.com/entertainment/television/aamrapali-dubey-sister-aanchal-dubey-calls-qazi-tauqeer-an-entertainer-not-a-winner-3988408.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796820766.0
+        "ts": 1796837539.0
+      },
+      {
+        "title": "Shilpi Raj Bhojpuri Song: शिल्पी राज-गुजंन सिंह का नया भोजपुरी गाना 'Life Me Wife' रिलीज, पत्नी-पति की नोकझोंक पर बना सॉन्ग",
+        "summary": "Shilpi Raj Bhojpuri Song: शिल्पी राज और गुंजन सिंह का नया भोजपुरी गाना,पति-पत्नी की प्यार भरी नोकझोंक",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-gunjan-singh-bhojpuri-song-life-me-wife-captures-fun-fight-love-of-husband-wife-12441150#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796830073.0
+      },
+      {
+        "title": "कुमार सानू की आवाज और आरडी बर्मन का म्यूजिक, 90 के दशक में लड़की-लड़कों का फेवरेट बन गया था ये रोमांटिक गाना, आज भी है हिट",
+        "summary": "32 साल पुराने इस गाने को कुमार सानू ने गाया था एक ही टेक में",
+        "link": "https://ndtv.in/bollywood/kumar-sanu-sang-32-year-old-song-kuch-na-kaho-in-a-single-take-anil-kapoor-become-romantic-hero-r-d-burman-music-made-superhit-12439549#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796828596.0
+      },
+      {
+        "title": "700 दिनों तक सिनेमाघरों से नहीं उतरी थी अमिताभ बच्चन की ये फिल्म, बच्चा-बच्चा हो गया था फिल्म का फैन, 51 साल बाद भी कहलाती है कल्ट",
+        "summary": "700 दिनों तक सिनेमाघरों से नहीं उतरी थी अमिताभ बच्चन की ये फिल्म",
+        "link": "https://ndtv.in/bollywood/amitabh-bachchan-film-deewaar-was-run-in-theater-for-700-days-everyone-become-fan-of-big-b-after-51-years-later-considered-a-cult-classic-12440767#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796826081.0
+      },
+      {
+        "title": "Pawan Singh Bhojpuri Song: पवन सिंह के गाने का यूट्यूब पर गर्दा, 11 साल छोटी नीलम गिरी के साथ दिखाया 'बिहारी के दम'",
+        "summary": "'बिहारी के दम' गाने ने यूट्यूब पर उड़ाया गर्दा",
+        "link": "https://ndtv.in/bhojpuri-cinema/pawan-singh-song-bihari-ke-dum-with-neelam-giri-gets-54-million-youtube-views-in-60-days-12439453#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796821568.0
       },
       {
         "title": "फिल्मी स्टाइल में शादी में घुसा चोर, दावत उड़ाई, नाचा और जेवरों से भरा बैग ले उड़ा",
@@ -156,46 +184,11 @@
         "ts": 1796817350.0
       },
       {
-        "title": "पवन सिंह के गाने का यूट्यूब पर गर्दा, 11 साल छोटी नीलम गिरी के साथ दिखाया 'बिहारी के दम', 60 दिन में मिले 54 मिलियन व्यूज",
-        "summary": "'बिहारी के दम' गाने ने यूट्यूब पर उड़ाया गर्दा",
-        "link": "https://ndtv.in/bhojpuri-cinema/pawan-singh-song-bihari-ke-dum-with-neelam-giri-gets-54-million-youtube-views-in-60-days-12439453#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796813050.0
-      },
-      {
-        "title": "Neelam Giri Lattu Bhojpuri Song: नीलम गिरी का गाना लट्टू रिलीज, नीलकमल सिंह की आवाज और नीलम के मजेदार डांस ने उड़ाया गर्दा",
-        "summary": "Neelam Giri Lattu Bhojpuri Song: भोजपुरी एक्ट्रेस नीलम गिरी के 'लट्टू' ने मचाया धमाल, नीलकमल सिंह साथ खूब जमा अंदाज",
-        "link": "https://ndtv.in/bhojpuri-cinema/neelam-giri-bhojpuri-song-lattu-neelkamal-singh-released-song-lyrics-neelam-giri-dance-viral-12425830#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796811913.0
-      },
-      {
-        "title": "रानी मुखर्जी के इस गाने में छिपे थे बॉलीवुड के 18 सुपरहिट गाने, 250 गानों में से किया गया था इसको सिलेक्ट, लता, उदित, सोनू निगम, पामेला चोपड़ा की आवाज में हिट",
-        "summary": "250 गानों को खंगालकर चुने गए थे 18 सुपरहिट गाने, ऋतिक रोशन और रानी मुखर्जी की इस फिल्म का दिलचस्प किस्सा",
-        "link": "https://ndtv.in/bollywood/rani-mukerji-24-year-old-song-contained-18-bollywood-songs-selected-250-tracks-lata-mangeshkar-udit-narayan-sonu-nigam-voice-made-superhit-12439327#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796811580.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 9 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-09",
         "source": "अमर उजाला",
-        "ts": 1796778049.0
-      },
-      {
-        "title": "Manoj Kumar Bhatia Death: मनोज कुमार भाटिया का निधन, 300 से ज्यादा फिल्मों-टीवी शोज में किया काम",
-        "summary": "Manoj Kumar Bhatia Death: फिल्मों और टेलीविजन की दुनिया में अपने अभिनय से पहचान बनाने वाले एक्टर मनोज कुमार भाटिया का निधन हो गया है। उनके निधन की खबर से फैंस और मनोरंजन जगत से जुड़े कलाकारों को झटका लगा है।",
-        "link": "https://hindi.oneindia.com/news/entertainment/manoj-kumar-bhatia-death-worked-in-more-than-300-films-and-tv-shows-1700253.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796733221.0
-      },
-      {
-        "title": "Akshara Singh ने जमकर की पवन सिंह की तारीफ, भोजपुरी इंडस्ट्री में महिलाओं की हालत पर उठाए सवाल",
-        "summary": "Akshara Singh: भोजपुरी सिनेमा की जानी-मानी एक्ट्रेस और सिंगर अक्षरा सिंह एक बार फिर अपने बेबाक बयानों को लेकर सुर्खियों में हैं। इस बार उनके चर्चा में आने की वजह भोजपुरी सुपरस्टार पवन सिंह की तारीफ है। दोनों कलाकारों के…",
-        "link": "https://hindi.oneindia.com/news/entertainment/akshara-singh-praised-pawan-singh-raised-questions-on-condition-of-women-in-bhojpuri-industry-1700125.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796727703.0
+        "ts": 1796796027.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 8 दिसंबर के मुख्य और ताजा समाचार",
@@ -207,74 +200,74 @@
     ],
     "politics": [
       {
-        "title": "बिहार में उर्दू स्कूलों की शुक्रवार की छुट्टी खत्म करने पर बवाल, तेजस्वी ने CM सम्राट चौधरी को लिखा पत्र",
-        "summary": "बिहार सरकार ने राज्य के उर्दू स्कूलों में शुक्रवार का साप्ताहिक अवकाश खत्म कर दिया है, जिसको लेकर सियासी घमासान मचा हुआ है. तेजस्वी यादव ने सीएम को पत्र लिखकर फैसले को वापस लेने की मांग की है.",
-        "link": "https://www.tv9hindi.com/india/bihar-urdu-schools-friday-holiday-controversy-tejashwi-yadav-writes-a-letter-to-cm-samrat-chaudhary-3988211.html",
+        "title": "'किसने तैयार किए मुजाहिद?' मुनीर की फौज पर बरसे PAK सांसद, बोले- दूसरों के घर जलाकर अमन नहीं मिल सकता",
+        "summary": "बलूचिस्तान के रेको डिक हमले के बाद पाकिस्तान की संसद में ANP प्रमुख ऐमल वली खान ने अपनी ही सेना पर निशाना साधा. उन्होंने सवाल उठाया कि अफगान शरणार्थियों को 'मुजाहिदीन' बनाकर ट्रेनिंग किसने दी और क्या इनका इस्तेमाल…",
+        "link": "https://ndtv.in/world-news/pakistani-mp-aimal-wali-khan-admits-terrorism-roots-lie-within-pakistan-not-india-or-afghanistan-12441880#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796841262.0
+      },
+      {
+        "title": "VHT 2026-27: टीम इंडिया से किया गया बाहर, अब इस टीम के कप्तान बने साई सुदर्शन, वरुण चक्रवर्ती को भी मिली जगह",
+        "summary": "Vijay Hazare Trophy 2026-27: विजय हजारे ट्रॉफी 2026-27 के लिए तमिलनाडु क्रिकेट टीम ने अपने स्क्वॉड का ऐलान कर दिया है. इस टीम की कमान स्टार बल्लेबाज साई सुदर्शन संभालेंगे.",
+        "link": "https://www.tv9hindi.com/photo-gallery/cricket-photos/sai-sudharsan-named-captain-of-tamil-nadu-for-vijay-hazare-trophy-2026-27-3988435.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796820234.0
+        "ts": 1796840118.0
       },
       {
-        "title": "सड़क किनारे मिली Maaza पीने से बच्ची की मौत, 5 बच्चे बीमार; अब SIT करेगी मोतिहारी घटना की जांच",
-        "summary": "मोतिहारी में सड़क किनारे मिली माजा-फ्रूटी पीने से 5 साल की बच्ची की मौत, पांच हॉस्पिटल में",
-        "link": "https://ndtv.in/bihar-news/motihari-tragedy-girl-death-after-drinking-discarded-soft-drink-like-maaza-children-hospitalised-dm-sp-sit-probe-champaran-12438981#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796819246.0
-      },
-      {
-        "title": "घर के बाहर खड़ी SUV और आलीशान बंगला, फिर भी चलाते हैं ऑटो! केरल के ड्राइवर की लाइफस्टाइल देख दंग रह गए लोग",
-        "summary": "केरल के अलप्पुझा के ऑटो ड्राइवर चाचन का Day In My Life वीडियो वायरल हो गया. घर के सामने SUV, आलीशान घर और सुकून भरी जिंदगी देखकर लोग हैरान हैं.",
-        "link": "https://www.tv9hindi.com/trending/kerala-auto-driver-lifestyle-goes-viral-owns-suv-and-big-house-3986735.html",
+        "title": "NSA अजीत डोभाल के डिप्टी बने भारत के नए विदेश सचिव, कौन हैं पवन कपूर?",
+        "summary": "सीनियर डिप्लोमैट पवन कपूर को भारत का अगला फॉरेन सेक्रेटरी अपॉइंट किया गया है. वह नई जिम्मेदारी संभालने तक भारत सरकार के सेक्रेटरी के रैंक और पे पर OSD के तौर पर काम करेंगे.",
+        "link": "https://www.tv9hindi.com/india/pavan-kapoor-appointed-next-foreign-secretary-to-succeed-vikram-misri-on-30-december-3988427.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796818192.0
+        "ts": 1796839794.0
       },
       {
-        "title": "‘सिर्फ शादी का रजिस्ट्रेशन काफी नहीं…’, मोनालिसा के पति को HC से झटका; अग्रिम जमानत खारिज",
-        "summary": "प्रयागराज महाकुंभ की वायरल गर्ल मोनालिसा की फरमान अली से शादी पर संकट गहरा गया है. इंदौर हाईकोर्ट ने फरमान की जमानत अर्जी खारिज करते हुए अंतरधार्मिक विवाह की वैधता पर सवाल उठाए हैं.",
-        "link": "https://www.tv9hindi.com/state/madhya-pradesh/indore-monalisa-farman-marriage-controversy-hc-bail-rejected-interfaith-3988179.html",
+        "title": "नौकरी जाने के डर में कर दी बड़ी गलती! नई कंपनी में एक हफ्ते बाद ही सामने आई चौंकाने वाली सच्चाई",
+        "summary": "लेऑफ के बाद जल्दबाजी में नई नौकरी स्वीकार करना एक कर्मचारी को भारी पड़ गया. जॉइनिंग के महज एक हफ्ते बाद कंपनी ने 6 दिन काम करने का प्रेशर बनाया. जिसके बाद शख्स ने नौकरी छोड़ने का फैसला किया.",
+        "link": "https://www.tv9hindi.com/trending/laid-off-employee-joins-new-company-in-a-hurry-but-quits-after-just-one-week-over-shocking-workplace-conditions-3988421.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796817744.0
+        "ts": 1796839758.0
       },
       {
-        "title": "विशाखापत्तनम में बसाएं 'स्‍टार्ट-अप सिटी', आंध्र सरकार का निखिल कामथ को बुलावा, बिहार से श्रेयसी सिंह ने भी दिया ऑफर",
-        "summary": "कई राज्य निखिल कामथ को दे चुके हैं न्योता",
-        "link": "https://ndtv.in/business-news/nara-lokesh-invites-nikhil-kamath-startup-city-vizag-andhra-pradesh-bihar-minister-shreyasi-singh-also-offers-12439881#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796817213.0
+        "title": "भाई के ठाठ तो देखिए! स्कूटी पर साइकिल लेकर बैठा बच्चा, कैमरा देखते ही बना सेलिब्रिटी",
+        "summary": "नई साइकिल मिलते ही बच्चे की खुशी सातवें आसमान पर पहुंच गई. वह स्कूटी पर रखी अपनी साइकिल पर ही बैठ गया. कैमरा देखते ही ऐसा स्वैग दिखाया कि वीडियो 81 लाख से ज्यादा बार देखा जा चुका है.",
+        "link": "https://www.tv9hindi.com/trending/boy-reaction-after-getting-a-new-bicycle-wins-hearts-his-unique-style-goes-viral-3988386.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1796835312.0
       },
       {
-        "title": "साल की आखिरी राष्ट्रीय लोक अदालत 12 दिसंबर को बिहार में, कोर्ट में लंबित मामलों का निपटारा करने का अवसर",
-        "summary": "National Lok Adalat",
-        "link": "https://ndtv.in/utility-news/final-national-lok-adalat-of-the-year-will-held-on-december-12-in-bhagalpur-an-opportunity-to-resolve-cases-pending-in-court-12439862#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796816781.0
-      },
-      {
-        "title": "यूपी विधानसभा का शीतकालीन सत्र कब होगा शुरू? जारी हो गया पूरा कार्यक्रम, अंतरिम बजट भी पेश करेगी सरकार",
-        "summary": "फाइल फोटो",
-        "link": "https://ndtv.in/uttar-pradesh-news/uttar-pradesh-vidhan-sabha-winter-session-scheduled-from-december-11-to-18-with-key-budget-discussions-12439720#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796816584.0
-      },
-      {
-        "title": "बिहार: सड़क पर पड़े शीतल पेय को पीने से बच्ची की मौत, चार की बिगड़ी तबीयत; जांच के लिए भेजा गया सैंपल",
-        "summary": "बिहार न्यूज: फेंके हुए शीतल पेय के टेट्रा पैक का सेवन करने से एक बच्ची की मौत हो गई। चार बीमार हैं। शीतल पेय पर पैकिंग का डेट सही छपा है। तो क्या खराब शीतल पेय की पैकिंग डेट बदली गई होगी या पैक में जहर इंजेक्ट किया गया…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/child-dies-after-consuming-discarded-maaza-four-other-children-fall-ill-motihari-bihar-news-muzaffarpur-news-c-1-1-noi1371-5015649-2026-12-09",
-        "source": "अमर उजाला",
-        "ts": 1796799090.0
-      },
-      {
-        "title": "Apple यूजर्स को लगा बड़ा झटका! App Store से लेकर Apple Music तक कई सेवाएं हुईं ठप, भारत में भी दिखा असर",
-        "summary": "Apple Services Outage: दुनिया की दिग्गज टेक कंपनी एप्पल के यूजर्स को 9 दिसंबर 2026 (बुधवार) की सुबह कई तरह की तकनीकी परेशानियों का सामना करना पड़ा। कंपनी की कई ऑनलाइन सेवाओं में अचानक आउटेज आ गया, जिससे भारत समेत…",
-        "link": "https://hindi.oneindia.com/news/business/apple-services-outage-from-app-store-to-music-many-services-disrupted-impact-visible-in-india-1700727.html",
+        "title": "Supreme Court on EWS Reservation: 50% जनरल कोटे से 10% EWS आरक्षण! SC ने पलटा पटना HC का आदेश, NEET पर क्या?",
+        "summary": "Supreme Court on EWS Reservation: सुप्रीम कोर्ट ने आर्थिक रूप से कमजोर वर्गों (EWS) को मिलने वाले 10 प्रतिशत आरक्षण के दायरे और संवैधानिक गणित को एक बार फिर पूरी तरह स्पष्ट कर दिया है। शीर्ष अदालत ने कहा है कि 10",
+        "link": "https://hindi.oneindia.com/news/india/supreme-court-ews-reservation-bihar-patna-high-court-verdict-analysis-1701209.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796797880.0
+        "ts": 1796834275.0
       },
       {
-        "title": "शुक्रवार की छुट्टी खत्म करने पर घमासान: तेजस्वी ने सम्राट सरकार पर लगाया बड़ा आरोप, राजद ने क्या कहा?",
-        "summary": "शिक्षा विभाग के एक फैसले के बाद सरकार और विपक्ष के बीच सियासी घमासान फिर से शुरू हो गया है। बात इतनी बढ़ गई है कि राष्ट्रीय जनता दल ने ईंट से ईंट बजाने तक की बात कह दी है।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-politics-heats-up-over-ending-friday-holidays-in-urdu-schools-rjd-warns-of-protest-tejashwi-2026-12-09",
-        "source": "अमर उजाला",
-        "ts": 1796793650.0
+        "title": "कैप्टन अमरिंदर सिंह पहुंचे तो स्वागत को उमड़ी कांग्रेसियों की भीड़, 84 साल के नेता का दिखा दम",
+        "summary": "कांग्रेस में वापसी के बाद पहली बार पंजाब कांग्रेस भवन पहुंचे पूर्व मुख्यमंत्री कैप्टन अमरिंदर सिंह के स्वागत में भारी भीड़ उमड़ पड़ी. समर्थकों की भीड़ इतनी ज्यादा थी कि कांग्रेस कार्यालय के प्रवेश द्वार का शीशा टूट गया.",
+        "link": "https://ndtv.in/india/captain-amarinder-singh-returns-to-punjab-congress-headquarters-amid-enthusiastic-welcome-and-calls-for-unity-12441151#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796830073.0
+      },
+      {
+        "title": "LeT आतंकी मौलाना फैसल यूनुस की संदिग्ध सड़क हादसे में मौत, शादी से दो दिन पहले गई जान",
+        "summary": "पाकिस्तान में लश्कर-ए-तैयबा (LeT) से जुड़े मौलाना फैसल यूनुस की संदिग्ध सड़क हादसे में मौत हो गई है. बताया जा रहा है कि वह कथित हिट एंड रन का शिकार हुआ. उसकी शादी दो दिन बाद होने वाली थी, लेकिन उससे पहले ही उसकी मौत हो…",
+        "link": "https://ndtv.in/world-news/let-terrorist-maulana-faisal-yunus-dies-in-suspicious-hit-and-run-in-pakistan-12440992#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796829291.0
+      },
+      {
+        "title": "पटना हाईकोर्ट ने बिहार शिक्षा विभाग के अपर मुख्य सचिव के खिलाफ किया जमानती वारंट जारी, जानें क्या है पूरा मामला",
+        "summary": "20 नवंबर के आदेश की आधिकारिक सूचना 28 नवंबर 2026 को ही शिक्षा विभाग के अपर मुख्य सचिव/प्रधान सचिव को दे दी गई थी.",
+        "link": "https://ndtv.in/education/patna-high-court-issues-bailable-warrant-against-bihar-education-department-acs-appearing-order-on-15-december-12440930#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796828257.0
+      },
+      {
+        "title": "RJD सांसदों की क्रॉस वोटिंग पर अब्दुल बारी सिद्दीकी बोले, 'हमलोगों का सिर नीचे हो गया'",
+        "summary": "महिला आरक्षण और परिसीमन संशोधन बिल पर लोकसभा में आरजेडी की मीसा भारती सहित तीन सांसदों ने समर्थन में वोट किया था. इस पर अभी तक बिहार की राजनीतिक गरमाई हुई है. आरजेडी के कई नेता यह कर चुके हैं कि लालू यादव ने नोटिस भेजा…",
+        "link": "https://www.abplive.com/states/bihar/abdul-bari-siddiqui-on-cross-voting-of-rjd-3-mps-including-misa-bharti-in-lok-sabha-delimitation-bill-ann-3225228",
+        "source": "ABP लाइव",
+        "ts": 1796823495.0
       }
     ]
   }
