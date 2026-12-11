@@ -1,15 +1,29 @@
 {
-  "updated_at": "2026-12-10T21:26:04+05:30",
+  "updated_at": "2026-12-11T07:23:52+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "लखनऊ के ऐशबाग स्टेशन पर ट्रेन में मिली युवती की लाश, मचा हड़कंप; जांच में जुटी पुलिस",
-        "summary": "लखनऊ के ऐशबाग स्टेशन पर एक ट्रेन के महिला कोच में युवती का शव मिलने से हड़कंप मच गया. जीआरपी और आरपीएफ ने मौके पर पहुंचकर जांच शुरू कर दी है. युवती की पहचान और मौत के कारणों का पता नहीं चला है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/lucknow-woman-body-found-in-train-at-aishbagh-station-police-investigate-suspicious-death-3989174.html",
+        "title": "लद्दाख और लक्षद्वीप में कई छोटे अपराधों को अपराध की श्रेणी से हटाने को राष्ट्रपति की मंजूरी, सुगम होगा कामकाज",
+        "summary": "राष्ट्रपति लद्दाख और लक्षद्वीप में विभिन्न कानूनों के तहत कई अपराधों को अपराध की श्रेणी से बाहर करने और दंड प्रविधानों को तर्कसंगत बनाने वाले अलग-अलग नियमों को अधिसूचित कर दिया। इन नियमों के तहत कई मामलों में जेल की सजा…",
+        "link": "https://www.jagran.com/news/national-presidential-approval-granted-for-regulations-that-decriminalize-various-offenses-in-ladakh-and-lakshadweep-40464704.html",
+        "source": "दैनिक जागरण",
+        "ts": 1796952245.0
+      },
+      {
+        "title": "जम्मू में CBI का बड़ा एक्शन, 5.50 लाख रुपए की रिश्वत लेते CGST के 2 सुपरिंटेंडेंट गिरफ्तार",
+        "summary": "जम्मू में CBI ने भ्रष्टाचार के खिलाफ बड़ी कार्रवाई करते हुए CGST के 2 सुपरिंटेंडेंट को गिरफ्तार किया है. दोनों अधिकारियों को एक कारोबारी से 5.50 लाख रुपए की रिश्वत लेते हुए रंगे हाथों पकड़ा गया.",
+        "link": "https://www.tv9hindi.com/state/jammu-and-kashmir/jammu-cbi-arrests-two-cgst-superintendents-for-accepting-bribe-of-rs-5-50-lakh-3989411.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796912207.0
+        "ts": 1796925265.0
+      },
+      {
+        "title": "भारत-अमेरिका का सबसे बड़ा ड्रग्स ऑपरेशन, 16 गिरफ्तार; अमित शाह बोले- 2029 तक बनाएंगे नशा मुक्त भारत",
+        "summary": "दिल्ली से चला ड्रग्स माफिया का खेल बेनकाब हो गया है, जिसमें 41 लाख गोलियां जब्त हुई है.",
+        "link": "https://ndtv.in/india/india-us-anti-drug-major-operation-16-arrested-amit-shah-says-drug-free-india-by-2029-12446378#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796915997.0
       },
       {
         "title": "Delhi-Bihar Cyber Fraud: सोलर पैनल-सीमेंट डीलरशिप और जमीन के नाम पर ठगी, दिल्ली-बिहार से 10 गिरफ्तार",
@@ -17,6 +31,13 @@
         "link": "https://hindi.oneindia.com/news/india/delhi-bihar-cyber-fraud-10-arrested-in-solar-panel-cement-dealership-and-land-scam-1701663.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1796905149.0
+      },
+      {
+        "title": "एमपी न्यूज: छतरपुर में जमीन विवाद में हत्या के तीन दोषियों को उम्रकैद, खेत पर कुल्हाड़ी से किया था हमला",
+        "summary": "छतरपुर में जमीन विवाद को लेकर न्यायालयीन प्रकरण में राजीनामा करने का दबाव बनाने के दौरान घनश्याम मिश्रा की हत्या के मामले में अदालत ने तीन आरोपियों को आजीवन कारावास की सजा सुनाई है। तीनों पर कुल 6,500 रुपये का अर्थदंड…",
+        "link": "https://www.amarujala.com/video/madhya-pradesh/chhatarpur/the-murder-was-committed-by-attacking-with-an-axe-and-sticks-on-the-farm-three-culprits-were-sentenced-to-life-imprisonment-chhatarpur-news-c-1-1-noi1359-5021759-2026-12-10",
+        "source": "अमर उजाला",
+        "ts": 1796876978.0
       },
       {
         "title": "बिहार: बारात से लौटते समय गैंगस्टर पुल्लू सिंह के भाई की गोली मारकर हत्या, लगी 13 गोलियां; दो साथी गंभीर",
@@ -52,30 +73,16 @@
         "link": "https://www.amarujala.com/bihar/patna/bihar-discovery-of-three-aadhaar-cards-in-a-dustbin-exposes-a-cannabis-smuggling-racket-2026-12-10",
         "source": "अमर उजाला",
         "ts": 1796870273.0
-      },
-      {
-        "title": "बिहार में दर्दनाक हादसा: पांच जिंदगियां लील गया बेकाबू हाइवा, घर में दबकर दो महिला और तीन बच्चों की मौत",
-        "summary": "बिहार के शिवहर जिले के पुरनहिया थाना क्षेत्र के कटैया बांध में हाइवा पलटकर घर पर गिर गया। हादसे में दो महिलाओं और तीन बच्चों समेत पांच लोगों की दबकर मौत हो गई।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/sheohar-hyva-overturns-house-five-people-killed-bihar-accident-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796869035.0
-      },
-      {
-        "title": "बिहार: रिटायर्ड इंस्पेक्टर के घर फिर फायरिंग, 48 घंटे में दूसरी बार चली गोलियां; आधा दर्जन से अधिक खोखे बरामद",
-        "summary": "मुजफ्फरपुर के मिठनपुरा थाना क्षेत्र के बावन बीघा मोहल्ले में झारखंड पुलिस के रिटायर्ड इंस्पेक्टर रामनारायण ठाकुर के घर पर 48 घंटे के भीतर दूसरी बार फायरिंग हुई। बुधवार रात हुई घटना के बाद पुलिस ने मौके से आधा दर्जन से…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-shooting-incident-occurred-second-time-in-last-48-hours-the-home-of-retired-inspector-muzaffarpur-news-c-1-1-noi1376-5019452-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796868799.0
-      },
-      {
-        "title": "बिहार: ठेका और नौकरी दिलाने का झांसा देकर 87 लाख की ठगी, एनएचएआई का फर्जी डीजी गिरफ्तार; कई जिलों में केस",
-        "summary": "एनएचएआई का फर्जी महानिदेशक बनकर बिहार और झारखंड में ठेका व नौकरी दिलाने के नाम पर ठगी करने वाले अतुल कुमार सिद्धार्थ को औरंगाबाद पुलिस ने गयाजी जंक्शन से गिरफ्तार किया है। उसके खिलाफ कई जिलों में ठगी के मामले दर्ज हैं।",
-        "link": "https://www.amarujala.com/bihar/gaya/fake-nhai-dg-arrested-wanted-for-bihar-jharkhand-police-aurangabad-bihar-police-investigation-gaya-news-c-1-1-noi1244-5020079-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796866910.0
       }
     ],
     "market": [
+      {
+        "title": "क्या भारत-कनाडा व्यापार समझौता होने वाला है? उच्चायुक्त दिनेश पटनायक ने जानकारी दी",
+        "summary": "कनाडा में भारत के उच्चायुक्त दिनेश के. पटनायक ने भारत-कनाडा ट्रेड डील की स्थिति के बारे में बताया.",
+        "link": "https://ndtv.in/world-news/is-an-india-canada-trade-agreement-in-the-offing-high-commissioner-dinesh-patnaik-provides-an-update-12447339#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796930598.0
+      },
       {
         "title": "बिहार में 6,600 करोड़ रुपये के निवेश प्रस्ताव, 14 MoU पर हस्ताक्षर; रिलायंस समेत कई कंपनियां करेंगी निवेश",
         "summary": "बिहार ने राजदूतों और निवेशकों की बैठक में 6,600 करोड़ रुपये से अधिक के समझौता ज्ञापनों के साथ एक औद्योगिक बढ़ावा दिया, साथ ही नई एआई और बायोफ्यूल नीतियां भी।",
@@ -121,25 +128,25 @@
     ],
     "entertainment": [
       {
-        "title": "एवोकाडो पिज्जा…गौरी खान के जिस रेस्टोरेंट TORRI का लाइसेंस हुआ रद्द, वहां परोसे जाने वाली अनोखी डिशेज",
-        "summary": "बॉलीवुड एक्टर शाहरुख खान की पत्नी गौरी खान के रेस्टोरेंट पर खाद्य एवं औषधि प्रशासन (एफडीए) ने कार्रवाई की है. हाइजीन की वजह से लाइसेंस रद्द किया गया है. जानें रेस्टोरेंट के बारे में...",
-        "link": "https://www.tv9hindi.com/lifestyle/fda-suspended-food-license-of-gauri-khan-restaurant-torri-mumbai-unique-dishes-menu-3989265.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796912075.0
+        "title": "सास बड़ी धरम की माई भोजपुरी गाना रिलीज, दहेज का लालच में प्रियंका सिंह की आवाज की यूट्यूब पर धूम",
+        "summary": "दहेज का लालच का नया भोजपुरी गाना, सास बड़ी धरम की माई में प्रियंका सिंह की आवाज",
+        "link": "https://ndtv.in/bhojpuri-cinema/dahej-ka-lalach-new-bhojpuri-movie-song-saas-baadi-dharam-ke-mayi-release-with-priyanka-singh-voice-12442965#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796950247.0
       },
       {
-        "title": "‘सॉरी, थोड़ा लेट हो गया…’शाहरुख की ‘किंग’ के लिए दिलजीत दोसांझ ने रिकॉर्ड किया गाना, देरी के लिए फैंस से मांगी माफी",
-        "summary": "Diljit Dosanjh: दिलजीत दोसांझ शाहरुख खान की फिल्म 'किंग' अपनी आवाज का जादू चलाने वाले हैं. सिंगर ने खुद इस बात को कंफर्म किया है. हालांकि, दिलजीत ने फैंस से माफी भी मांगी है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/diljit-dosanjh-records-song-for-shah-rukh-khan-king-apologises-for-delay-3989235.html",
+        "title": "पंजाब के बिजनेसमैन को डेट कर रहीं उर्फी जावेद? अचानक क्यों बदल गया एक्ट्रेस का फैशन गेम",
+        "summary": "Urfi Javed relationship: ऊर्फी जावेद किसी न किसी वजह से चर्चा में बनी रहती हैं. इस वक्त उनका फैशन स्टाइल बदल गया है. वहीं, खबरे हैं कि उर्फी कि जिदंगी में प्यार की एंट्री हो गई है.",
+        "link": "https://www.tv9hindi.com/entertainment/television/is-urfi-javed-dating-punjab-businessman-know-full-details-3989352.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796911959.0
+        "ts": 1796925694.0
       },
       {
-        "title": "व्हिस्की विवाद पर बड़ा फैसला: भारत ने रिलीज की 50000 लीटर जब्त स्कॉच, UK ने की ट्रेल डील लागू करने की अपील",
-        "summary": "भारत और ब्रिटेन के बीच स्कॉच व्हिस्की आयात पर चल रहा विवाद सुलझ गया है, जिसके तहत भारत ने 50,000 लीटर जब्त व्हिस्की जारी कर दी है।",
-        "link": "https://www.jagran.com/news/national-india-uk-resolve-scotch-whisky-dispute-release-seized-stock-40464341.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796910817.0
+        "title": "'खान सर, ख्याल रखिए, बिहार को आपकी जरूरत', खेसारी लाल का भावुक संदेश",
+        "summary": "मशहूर कोचिंग शिक्षक फैजल खान उर्फ खान सर एक भीषण सड़क हादसे में घायल हुए हैं. बुधवार (09 दिसंबर, 2026) की देर रात उनकी गाड़ी हादसे का शिकार हो गई. इसमें वे गंभीर रूप से जख्मी हुए हैं. घायल अवस्था में उनकी तस्वीर सोशल…",
+        "link": "https://www.abplive.com/states/bihar/khan-sir-road-accident-news-khesari-lal-yadav-gives-emotional-message-3225681",
+        "source": "ABP लाइव",
+        "ts": 1796914281.0
       },
       {
         "title": "Swara Bhasker के ससुर जिरार अहमद का निधन, 365 दिन कोमा में थे, क्या हुआ था उन्हें? एक्ट्रेस ने लिखा ऐसा नोट",
@@ -160,7 +167,7 @@
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-10",
         "source": "अमर उजाला",
-        "ts": 1796873438.0
+        "ts": 1796882427.0
       },
       {
         "title": "बिहार: लीची के बागान में पेड़ से लटका मिला आर्केस्ट्रा डांसर का शव, परिजनों ने जताई हत्या की आशंका",
@@ -193,74 +200,74 @@
     ],
     "politics": [
       {
-        "title": "क्या विपक्षी गठबंधन का होगा अंत? CWC की बैठक में बनी नई रणनीति, राहुल गांधी बोले- कांग्रेस के लिए खुलेंगे नए द्वार",
-        "summary": "राहुल गांधी ने कांग्रेस कार्यसमिति में कहा कि परिसीमन बिल पर वोटिंग के बाद बिहार और महाराष्ट्र में कांग्रेस के लिए नए रास्ते खुले हैं।",
-        "link": "https://www.jagran.com/news/national-rahul-gandhi-new-paths-for-congress-in-bihar-maharashtra-40464410.html",
+        "title": "दिल्ली-UP में आज बारिश, पश्चिमी विक्षोभ और पहाड़ों की बर्फीली हवाओं से बढ़ेगी ठंड, तूफान कानी पर IMD अलर्ट",
+        "summary": "Today Weather Update: दिल्ली से यूपी बिहार तक बदलेगा मौसम (फोटो:IANS)",
+        "link": "https://ndtv.in/india/rain-alert-in-delhi-ncr-uttar-pradesh-today-weather-update-cyclinic-storm-imd-alert-aaj-ka-mausam-12447895#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796952938.0
+      },
+      {
+        "title": "'क्या अखिल भारतीय न्यायिक सेवा शुरू करने का समय नहीं आ गया', न्यायिक सुधारों पर सुप्रीम कोर्ट की अहम टिप्पणी",
+        "summary": "सीजेआई ने इसे अपनी निजी राय बताते हुए कहा कि अखिल भारतीय न्यायिक सेवा की परीक्षा संघ लोक सेवा आयोग जैसी संस्था करा सकती है और फिर साक्षात्कार के लिए एक बोर्ड बनाया जा सकता है। चयनित उम्मीदवारों को न्यायिक अकादमियों में…",
+        "link": "https://www.jagran.com/news/national-has-the-time-not-come-to-introduce-an-all-india-judicial-service-says-supreme-court-40464706.html",
         "source": "दैनिक जागरण",
-        "ts": 1796917476.0
+        "ts": 1796952322.0
       },
       {
-        "title": "रुद्रनाथ धाम के आसपास अवैध लॉज-सराय पर हाई कोर्ट सख्त, DM को 10 दिन का अल्टीमेटम",
-        "summary": "उत्तराखंड के रुद्रनाथ मंदिर के 22 किलोमीटर ट्रैक पर अवैध लॉज और सराय निर्माण के आरोपों पर हाई कोर्ट सख्त है. चमोली DM को 10 दिन में निरीक्षण कर रिपोर्ट देने का निर्देश दिया गया है.",
-        "link": "https://www.tv9hindi.com/india/uttarakhand-high-court-orders-probe-into-illegal-construction-near-rudranath-temple-3989303.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796915522.0
-      },
-      {
-        "title": "Kharmas 2026: खरमास में तुलसी से लेकर सूर्य पूजा तक.. पहले दिन से करें ये काम",
-        "summary": "हिंदू धर्म और ज्योतिष शास्त्र में खरमास की अवधि को बेहद संवेदनशील और महत्वपूर्ण माना गया है. आइए जानते हैं, खरमास के पहले दिन कौन- कौन से उपाय करने से जीवन की परेशानियां कम हो सकती है.",
-        "link": "https://www.tv9hindi.com/religion/kharmas-2026-upay-first-day-surya-dev-lord-vishnu-worship-daan-punya-religious-remedies-3989050.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796914804.0
-      },
-      {
-        "title": "कर्नाटक में 'मतांतरण विरोधी कानून' को रद करने का विधेयक पारित, विधानसभा में बीजेपी ने जताया विरोध",
-        "summary": "कर्नाटक विधानसभा में भाजपा के विरोध के बावजूद 'मतांतरण विरोधी' कानून को रद करने वाला विधेयक पारित हो गया।",
-        "link": "https://www.jagran.com/news/national-karnataka-repeals-anticonversion-law-amid-bjp-protest-40464315.html",
-        "source": "दैनिक जागरण",
-        "ts": 1796912979.0
-      },
-      {
-        "title": "मुंबई जाने वाले यूपी-बिहार के रेलयात्रियों को तोहफा, 47 जोड़ी नई ट्रेनें चलेंगी, रेलवे 468 करोड़ से लोकमान्य तिलक टर्मिनस स्टेशन का विकास करेगा",
+        "title": "यूपी-बिहार के रेलयात्रियों को राहत, मुंबई से चलेंगी 47 जोड़ी नई ट्रेनें; 468 करोड़ से मुंबई के लोकमान्य तिलक टर्मिनस का कायाकल्प",
         "summary": "Lokmanya Tilak Terminus: लोकमान्य तिलक रेलवे स्टेशन का विकास होगा",
         "link": "https://ndtv.in/india/mumbai-lokmanya-tilak-terminus-mega-development-project-approved-says-indian-railways-to-benefot-up-bihar-trains-12445983#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1796912121.0
+        "ts": 1796951247.0
       },
       {
-        "title": "UP Election 2027: यूपी में चुनावी रंग…जनता से ज्यादा EC पर जंग!",
-        "summary": "यूपी चुनाव 2027 से पहले मतदाता सूची को लेकर विवाद गहरा गया है. समाजवादी पार्टी और कांग्रेस ने चुनाव आयोग पर वोटरों के नाम काटने और जोड़ने में अनियमितताओं का आरोप लगाया है",
-        "link": "https://www.tv9hindi.com/videos/up-election-2027-voter-list-discrepancies-election-commission-under-fire-samajwadi-party-allegations-3989252.html",
+        "title": "17 साल में युद्ध, आंतरिक कलह और अलग-थलग पड़ता इजराइल… सत्ता से विदा होते नेतन्याहू कैसी विरासत छोड़ गए हैं?",
+        "summary": "अब सबसे बड़ा सवाल यही है कि क्या हाल ही में 77 वर्ष के हुए नेतन्याहू का राजनीतिक सफर सचमुच खत्म हो गया है और वे फिर वापसी करेंगे, या अब इजराइल की कमान एक नई पीढ़ी के हाथों में जाएगी.",
+        "link": "https://www.tv9hindi.com/world/netanyahu-long-rule-has-reshaped-israel-and-region-is-this-end-3989465.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796911670.0
+        "ts": 1796948855.0
       },
       {
-        "title": "Khan Sir Accident: फॉर्च्यूनर के उड़े परखच्चे! गुरु रहमान ने बताया कैसे बचे खान सर, कितना खौफनाक था मंजर?",
-        "summary": "मशहूर शिक्षक और यूट्यूबर खान सर (फैजल खान) गुरुवार, 10 दिसंबर 2026 की तड़के एक बेहद भीषण सड़क हादसे में बाल-बाल बच गए। भोजपुर जिले (आरा) के सकड्डी टोल प्लाजा के पास हुए इस हादसे में उनकी टोयोटा फॉर्च्यूनर (Toyota…",
-        "link": "https://hindi.oneindia.com/news/india/khan-sir-fortuner-accident-ara-patna-guru-rahman-reveals-how-he-survived-who-is-guru-rahman-profile-1701749.html",
+        "title": "'उन्होंने कभी हां नहीं कहा': पीएम मोदी के कार्यक्रम में मार्क कार्नी को लेकर कनाडा में भारत के उच्चायुक्त",
+        "summary": "कनाडा में भारत के उच्चायुक्त दिनेश के. पटनायक ने बताया कि ट्रेड डील पर भारत-कनाडा के बीच 99 प्रतिशत बातों पर सहमति बन चुकी है. (फोटो-एनडीटीवी)",
+        "link": "https://ndtv.in/world-news/indian-high-commissioner-to-canada-on-mark-carney-attending-pm-modis-event-he-never-said-yes-12447045#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796929845.0
+      },
+      {
+        "title": "दिल्ली से 15 घंटे में भागलपुर, बक्सर-गया समेत बिहार के 13 जिलों का सफर आसान, नए एक्सप्रेसवे का रास्ता साफ",
+        "summary": "प्रतीकात्मक तस्वीर",
+        "link": "https://ndtv.in/india/buxar-bhagalpur-six-lane-greenfield-expressway-new-update-12446886#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1796927441.0
+      },
+      {
+        "title": "बिहार: उर्दू स्कूलों में शुक्रवार की छुट्टी बदलने पर यू-टर्न! शिक्षा मंत्री ने दी सफाई",
+        "summary": "बिहार के सरकारी उर्दू स्कूलों में साप्ताहिक अवकाश शुक्रवार की जगह रविवार को किए जाने के प्रस्ताव को लेकर राज्य की राजनीति में विवाद गहराता जा रहा है. इस मुद्दे पर मुस्लिम नेताओं और विपक्षी दलों की नाराजगी के बीच अब…",
+        "link": "https://www.abplive.com/states/bihar/bihar-urdu-school-friday-holiday-controversy-education-minister-mithilesh-tiwari-reaction-3225732",
+        "source": "ABP लाइव",
+        "ts": 1796926321.0
+      },
+      {
+        "title": "बिहार: सिर्फ परीक्षार्थी नहीं... अधिकारी भी जाएंगे जेल, बोर्ड एग्जाम से पहले बड़ा आदेश",
+        "summary": "बिहार बोर्ड मैट्रिक और इंटर की परीक्षा की तैयारी में जुटा है. इस बीच शिक्षा मंत्री मिथिलेश तिवारी ने सख्त निर्देश जारी किया है. उन्होंने कहा कि जिस परीक्षा केंद्र पर कदाचार होगा, वहां संबंधित परीक्षार्थियों के साथ…",
+        "link": "https://www.abplive.com/states/bihar/bihar-board-bseb-matric-intermediate-exam-2027-guidelines-action-on-officials-too-ann-3225715",
+        "source": "ABP लाइव",
+        "ts": 1796922467.0
+      },
+      {
+        "title": "Odisha Toxic Liquor Case: ‘मंत्री के हाथ खून से सने’, BJD MLA वर्षा सिंह बरिहा ने विधानसभा में छिड़का गंगाजल",
+        "summary": "Odisha Toxic Liquor Case: ओडिशा के बालासोर जिले के सिमुलिया में कथित जहरीली शराब से हुई मौतों को लेकर विधानसभा में सियासी घमासान तेज हो गया है। बीजू जनता दल (BJD) के विधायकों ने आबकारी मंत्री पृथ्वीराज हरिचंदन के…",
+        "link": "https://hindi.oneindia.com/news/india/odisha-toxic-liquor-case-bjd-mla-barsa-singh-bariha-sprinkles-gangajal-assembly-know-reason-news-1701931.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1796911558.0
+        "ts": 1796918866.0
       },
       {
-        "title": "Vastu Tips For Study Room: घर में इस दिशा में बनाएं स्टडी रूम, वास्तु में माना गया है शुभ!",
-        "summary": "वास्तु शास्त्र में स्टडी रूम और स्टडी टेबल को लेकर भी कुछ खास नियम बताए गए हैं. आइए जानते हैं, घर की कौन-सी दिशा सबसे अच्छी मानी जाती है और किस दिशा में मुंह करके बैठना चाहिए?",
-        "link": "https://www.tv9hindi.com/religion/vastu-shastra-study-room-study-table-direction-for-students-best-direction-to-study-3988971.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796911203.0
-      },
-      {
-        "title": "PM मोदी के कनाडा दौरे से भारत-कनाडा का रिश्ता होगा'रीसेट', कई अहम समझौतों की तैयारी: उच्चायुक्त पटनायक",
-        "summary": "फाइल फोटो",
-        "link": "https://ndtv.in/india/prime-minister-modis-upcoming-canada-visit-marks-new-beginning-in-bilateral-relations-says-indian-high-commissioner-12445627#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796908789.0
-      },
-      {
-        "title": "नीतीश जो कहेंगे मानेंगे... ललन के इस बयान के बाद संजय झा से मिले पूर्व सीएम, जेडीयू में बदलाव तय?",
-        "summary": "फाइल फोटो",
-        "link": "https://ndtv.in/india/jdu-leaders-discuss-future-strategy-ahead-of-important-december-meeting-amid-leadership-speculations-12445170#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796906827.0
+        "title": "गठबंधन में दरार के बीच RJD को झटका, समर्थकों के साथ 2 नेता कांग्रेस में शामिल",
+        "summary": "बिहार में राष्ट्रीय जनता दल (आरजेडी) और कांग्रेस के बीच राजनीतिक खींचतान के बीच आरजेडी के दो नेताओं ने गुरुवार (10 दिसंबर, 2026) को अपने सैकड़ों समर्थकों के साथ कांग्रेस की सदस्यता ग्रहण कर ली. इनमें आरजेडी युवा मोर्चा…",
+        "link": "https://www.abplive.com/states/bihar/bihar-politics-setback-for-rjd-2-leaders-along-with-their-supporters-join-congress-3225693",
+        "source": "ABP लाइव",
+        "ts": 1796916313.0
       }
     ]
   }
