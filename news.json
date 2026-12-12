@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-11T22:31:43+05:30",
+  "updated_at": "2026-12-12T07:20:35+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "‘नौकरी नहीं, पहले न्याय चाहिए’, भरत तिवारी की मां बोलीं- सभी 12 आरोपियों को गिरफ्तार करे सरकार",
-        "summary": "भोजपुर के चर्चित भरत तिवारी एनकाउंटर मामले में बिहार सरकार द्वारा दी गई सरकारी नौकरी से परिवार असंतुष्ट है. मृतक की मां ने साफ कहा कि उन्हें नौकरी से अधिक अपने बेटे की हत्या के मामले में न्याय चाहिए.",
-        "link": "https://www.tv9hindi.com/state/bihar/bharat-tiwari-encounter-family-demands-justic-not-just-job-in-bhojpur-3990222.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1796999294.0
+        "title": "जुमे की नमाज के दौरान अमेरिका में मस्जिद के बाहर गोलीबारी, एक की मौत; 19 साल का हमलावर भी मारा गया",
+        "summary": "अमेरिका में जुमे की नमाज के दौरान गोलीबारी, एक की मौत",
+        "link": "https://ndtv.in/world-news/milwaukee-mosque-shooting-one-killed-19-year-old-gunman-dead-islamic-dawah-center-targeted-attack-on-muslim-community-12452655#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797037377.0
       },
       {
-        "title": "SBI के 4 लाख ग्राहकों का डेटा चोरी! डार्क वेब पर बेचने की फिराक में था 20 साल का युवक, ऐसे पकड़ा गया",
-        "summary": "स्टेट बैंक ऑफ इंडिया के करीब चार लाख ग्राहकों का डेटा चोरी होने का सनसनीखेज मामला सामने आया है. महाराष्ट्र साइबर पुलिस ने आरोपी को डेटा चोरी कर डार्क वेब पर बेचने की कोशिश के आरोप में अरेस्ट किया है.",
-        "link": "https://www.tv9hindi.com/state/maharashtra/sbi-data-breach-four-lakh-customers-info-stolen-maharashtra-cyber-police-arrest-youth-3990205.html",
+        "title": "Muzaffarpur News: गला रेतकर फोटोग्राफर का कत्ल, प्रेम-प्रसंग में रची गई थी साजिश; महिला समेत 3 गिरफ्तार",
+        "summary": "मुजफ्फरपुर में फोटोग्राफर सोनू कुमार हत्याकांड का पुलिस ने सनसनीखेज खुलासा किया है. जांच में सामने आया कि प्रेम-प्रसंग और अवैध संबंध हत्या की मुख्य वजह थे.",
+        "link": "https://www.tv9hindi.com/state/bihar/muzaffarpur-photographer-murder-girlfriend-love-affair-behind-killing-3990312.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1796998363.0
+        "ts": 1797011775.0
       },
       {
         "title": "Bihar News: 12 दिसंबर को बिहार पुलिस को मिलेगा राष्ट्रपति कलर अवॉर्ड, गृह मंत्री अमित शाह करेंगे सम्मानित",
@@ -68,14 +68,21 @@
         "ts": 1796944055.0
       },
       {
-        "title": "Delhi-Bihar Cyber Fraud: सोलर पैनल-सीमेंट डीलरशिप और जमीन के नाम पर ठगी, दिल्ली-बिहार से 10 गिरफ्तार",
-        "summary": "Delhi-Bihar Cyber Fraud: दिल्ली और बिहार में सक्रिय एक अंतरराज्यीय साइबर ठगी गिरोह का दिल्ली पुलिस ने भंडाफोड़ किया है। यह गिरोह कभी सोलर एनर्जी और सीमेंट कंपनियों का प्रतिनिधि बनकर तो कभी जमीन के दाखिल-खारिज से जुड़े…",
-        "link": "https://hindi.oneindia.com/news/india/delhi-bihar-cyber-fraud-10-arrested-in-solar-panel-cement-dealership-and-land-scam-1701663.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796905149.0
+        "title": "एमपी न्यूज: छतरपुर में जमीन विवाद में हत्या के तीन दोषियों को उम्रकैद, खेत पर कुल्हाड़ी से किया था हमला",
+        "summary": "छतरपुर में जमीन विवाद को लेकर न्यायालयीन प्रकरण में राजीनामा करने का दबाव बनाने के दौरान घनश्याम मिश्रा की हत्या के मामले में अदालत ने तीन आरोपियों को आजीवन कारावास की सजा सुनाई है। तीनों पर कुल 6,500 रुपये का अर्थदंड…",
+        "link": "https://www.amarujala.com/video/madhya-pradesh/chhatarpur/the-murder-was-committed-by-attacking-with-an-axe-and-sticks-on-the-farm-three-culprits-were-sentenced-to-life-imprisonment-chhatarpur-news-c-1-1-noi1359-5021759-2026-12-10",
+        "source": "अमर उजाला",
+        "ts": 1796876978.0
       }
     ],
     "market": [
+      {
+        "title": "Aaj Ki Taaja Khabar Live Updates: 2014 के बाद से भारत में बहुत कुछ बदल गया- पीएम मोदी",
+        "summary": "पीएम नरेंद्र मोदी आज ओटावा में कनाडा के प्रधानमंत्री मार्क कार्नी के साथ द्विपक्षीय वार्ता करेंगे. इस बैठक में भारत और कनाडा के बीच व्यापारिक और रणनीतिक साझेदारी को मजबूत करने पर जोर रहेगा.",
+        "link": "https://www.tv9hindi.com/india/aaj-ki-taaja-khabar-live-updates-latest-news-hindi-samachar-daily-breaking-12-dec-2026-3990349.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797013869.0
+      },
       {
         "title": "बिहार में 6,600 करोड़ रुपये के निवेश प्रस्ताव, 14 MoU पर हस्ताक्षर; रिलायंस समेत कई कंपनियां करेंगी निवेश",
         "summary": "बिहार ने राजदूतों और निवेशकों की बैठक में 6,600 करोड़ रुपये से अधिक के समझौता ज्ञापनों के साथ एक औद्योगिक बढ़ावा दिया, साथ ही नई एआई और बायोफ्यूल नीतियां भी।",
@@ -107,18 +114,39 @@
     ],
     "entertainment": [
       {
-        "title": "Avengers Doomsday Hindi Song: 3700 करोड़ के मास्टरपीस का हुआ बॉलीवुडिया हाल, एवेंजर्स डूम्सडे में हिंदी गाना, धुरंधर से कनेक्शन",
-        "summary": "Avengers Doomsday Hindi Song: एवेंजर्स डूम्सडे का पंजाबी हिंदी गाना रिलीज हो गया है, जिसे धुरंधर सिंगर जैस्मिन सैंडलस ने गाया है",
-        "link": "https://ndtv.in/hollywood/avengers-doomsday-hindi-song-3700-crore-masterpiece-gets-bollywood-treatment-know-dhurandhar-connection-12449101#publisher=newsstand",
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 12 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797039032.0
+      },
+      {
+        "title": "कौन हैं शहीद खान? आइसक्रीम बेचकर खरीदा था बैट-बॉल, अब भारत की जर्सी पहनकर मचाएंगे धमाल",
+        "summary": "Indian Para Cricket Team: भारत-नेपाल पैरा क्रिकेट सीरीज के लिए टीम इंडिया का ऐलान हो गया है. इस टीम में शहीद खान का भी नाम शामिल है, जो एक समय आइसक्रीम बेचा करते थे.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/shahid-khan-from-selling-ice-cream-to-indian-para-cricket-team-selected-for-ind-vs-nep-series-3990357.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797037259.0
+      },
+      {
+        "title": "Avengers Doomsday Punjabi Song: 3700 करोड़ की एवेंजर्स डूम्सडे का पंजाबी गाना रिलीज, धुरंधर फेम जैस्मिन सैंडलस और शाश्वत सचदेव का तड़का",
+        "summary": "Avengers Doomsday Punjabi Song: एवेंजर्स डूम्सडे का पंजाबी हिंदी गाना रिलीज हो गया है, जिसे धुरंधर सिंगर जैस्मिन सैंडलस ने गाया है",
+        "link": "https://ndtv.in/hollywood/avengers-doomsday-punjabi-song-3700-crore-masterpiece-gets-bollywood-treatment-know-dhurandhar-connection-12449101#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797004894.0
+        "ts": 1797037241.0
+      },
+      {
+        "title": "Saas Baadi Dharam Ke Mayi Bhojpuri Song: सास बड़ी धरम की माई भोजपुरी गाना रिलीज, दहेज का लालच में प्रियंका सिंह की आवाज की यूट्यूब पर धूम",
+        "summary": "Saas Baadi Dharam Ke Mayi Bhojpuri Song: दहेज का लालच का नया भोजपुरी गाना, सास बड़ी धरम की माई में प्रियंका सिंह की आवाज",
+        "link": "https://ndtv.in/bhojpuri-cinema/dahej-ka-lalach-new-bhojpuri-movie-song-saas-baadi-dharam-ke-mayi-release-with-priyanka-singh-voice-12442965#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797036464.0
       },
       {
         "title": "Char Din Se Khana Nahi Bhojpuri song: अरविंद अकेला कल्लू का नौ साल पुराना भोजपुरी गाना, 'चार दिन से खाना नहीं' का यूट्यूब पर धमाल",
         "summary": "Char Din Se Khana Nahi Bhojpuri song: अरविंद अकेला कल्लू का 9 साल पुराना भोजपुरी गाना, यूट्यूब पर मचाया धमाल",
         "link": "https://ndtv.in/bhojpuri-cinema/arvind-akela-kallu-bhojpuri-song-9-year-old-bhojpuri-track-char-din-se-khana-nahi-trend-on-youtube-trishul-movie-12449358#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797004097.0
+        "ts": 1797036408.0
       },
       {
         "title": "रणदीप हुड्डा की प्रेमिका ने दिया ऐसा धोखा, टूटकर बिखर गया आशिक, B Praak की आवाज में दिखा बेवफाई का दर्द, Youtube पर 231 मिलियन व्यूज",
@@ -126,20 +154,6 @@
         "link": "https://ndtv.in/bollywood/randeep-hooda-song-girlfriend-betrays-zohrajabeen-song-bewafai-story-b-praak-voice-music-jaani-lyrics-got-231-million-views-youtube-12451542#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1797002986.0
-      },
-      {
-        "title": "माही श्रीवास्तव और गोल्डी यादव का नया भोजपुरी गाना ‘बन जइती दुल्हनिया’ रिलीज, डांस और आवाज का धमाल",
-        "summary": "Mahi Shrivastava Bhojpuri Song: माही श्रीवास्तव और गोल्डी यादव का भोजपुरी सॉन्ग 'बन जइती दुल्हनिया' की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/ban-jaiti-dulhania-bhojpuri-song-mahi-shrivastava-dance-and-goldi-yadav-voice-make-it-superhit-12448699#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797001231.0
-      },
-      {
-        "title": "जब जीनत अमान के प्यार में डूब गए थे दूरदर्शन के 'मेघनाद', 53 साल पहले आशा-किशोर ने छेड़ी थी मोहब्बत की धुन",
-        "summary": "दूरदर्शन के मेघनाद ने जब जीनत अमान से फरमाया था इश्क, 53 साल पुराना गाना बन गया आशिकों के दिलों की पुकार",
-        "link": "https://ndtv.in/bollywood/when-doordarshan-meghnad-romanced-zeenat-aman-53-year-old-song-o-meri-soni-meri-tamanna-became-timeless-by-kishore-kumar-and-asha-bhosle-12449757#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796999077.0
       },
       {
         "title": "रिपोर्ट: PM मोदी, मैक्रों और बिल गेट्स समेत लाखों के पासपोर्ट डेटा लीक, 6 देशों के सिस्टम में क्या मिली खामी?",
@@ -160,7 +174,7 @@
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-11",
         "source": "अमर उजाला",
-        "ts": 1796965229.0
+        "ts": 1796968829.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 10 दिसंबर के मुख्य और ताजा समाचार",
@@ -168,85 +182,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-10",
         "source": "अमर उजाला",
         "ts": 1796882427.0
-      },
-      {
-        "title": "बिहार: लीची के बागान में पेड़ से लटका मिला आर्केस्ट्रा डांसर का शव, परिजनों ने जताई हत्या की आशंका",
-        "summary": "मुजफ्फरपुर के मीनापुर में लीची के बागान में पेड़ से लटका आर्केस्ट्रा डांसर बलराम महतो का शव मिला। वह सीतामढ़ी का रहने वाला था और शादी समारोह में कार्यक्रम करने आया था।",
-        "link": "https://www.amarujala.com/bihar/bihar-body-of-an-orchestra-dancer-found-hanging-from-a-tree-in-a-litchi-orchard-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796868730.0
       }
     ],
     "politics": [
       {
-        "title": "हार्दिक पंड्या बाहर रहकर भी कैसे कर रहे हैं टीम इंडिया की मदद?",
-        "summary": "नीतीश कुमार रेड्डी ने श्रीलंका के खिलाफ वनडे सीरीज से पहले बताया है कि हार्दिक पंड्या उनकी मदद कर रहे हैं.",
-        "link": "https://www.tv9hindi.com/photo-gallery/cricket-photos/nitish-kumar-reddy-hardik-pandya-india-vs-sri-lanka-odi-series-3990271.html",
+        "title": "अमित शाह का बिहार दौरा: दो दिवसीय दौरे पर पहुंचे गृह मंत्री, पटना से दरभंगा तक खास कार्यक्रम",
+        "summary": "बिहार में केंद्रीय गृह मंत्री अमित शाह के दौरे को लेकर सियासी और प्रशासनिक गतिविधियां तेज हो गई हैं। इस बार उनके दौरे में कई ऐसे कार्यक्रम शामिल हैं, जिनका असर आने वाले दिनों में राज्य की तस्वीर पर दिख सकता है।",
+        "link": "https://www.amarujala.com/bihar/amit-shah-s-bihar-visit-president-s-colour-to-police-sugar-mill-projects-and-bharat-taxi-launch-2026-12-11",
+        "source": "अमर उजाला",
+        "ts": 1797040232.441701
+      },
+      {
+        "title": "बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे सम्मानित",
+        "summary": "Amit Shah reaches Bihar on 2-day visit; to award police personnel, launch projects worth Rs 20,000 cr - बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे सम्मानित",
+        "link": "https://www.amarujala.com/bihar/amit-shah-reaches-bihar-on-2-day-visit-to-award-police-personnel-launch-projects-worth-rs-20-000-cr-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797040232.441701
+      },
+      {
+        "title": "बारिश की फुहारों से भीगी दिल्ली, लुढ़का पारा… हिमाचल-उत्तराखंड में बर्फबारी, जानें यूपी-बिहार समेत 24 राज्यों का हाल",
+        "summary": "Aaj Ka Mausam: दिल्ली-NCR में बारिश और तेज हवाओं से लुढ़का पारा. पहाड़ों पर बर्फबारी, उत्तर-पूर्व-मध्य भारत में कोहरे-बारिश का अलर्ट और देश के प्रमुख शहरों में हवा का हाल.",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/aaj-ka-mausam-december-12-2026-weather-update-delhi-ncr-rain-snowfall-up-bihar-gujarat-ner-south-himachal-punjab-haryana-3990398.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797004617.0
+        "ts": 1797039160.0
       },
       {
-        "title": "योगी ने यूपी में डबल डोज के साथ चला बिहार वाला दांव, 5 राज्यों का हाल बता रहा विपक्ष के लिए कठिन हुआ चुनाव?",
-        "summary": "योगी सरकार 3 करोड़ गरीब महिलाओं को 10,000 रुपये सीधे उनको खातों में ट्रांसफर करेगी. यूपी की स्थायी निवासी महिलाओं को यह रकम मिलेगी, जिनका नाम वोटर लिस्ट में है. आयु सीमा 18 से 60 साल रहेगी.",
-        "link": "https://ndtv.in/india/yogi-adityanath-govt-cash-scheme-for-women-game-changer-in-up-elections-trouble-for-akhilesh-yadav-12451636#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797004268.0
-      },
-      {
-        "title": "200 साल तक परिवार में छिपाकर रखा गया ताजमहल का यह अनमोल खजाना, अब नीलामी में हुई करोड़ों की बारिश",
-        "summary": "ताजमहल के नीचे बने एक कमरे में मिला संगमरमर का दुर्लभ स्लैब पिछले 200 साल से एक ब्रिटिश परिवार के पास सेफ थी और अब इसकी नीलामी 1.2 करोड़ में हुई.",
-        "link": "https://www.tv9hindi.com/trending/200-year-old-taj-mahal-treasure-the-rare-marble-slab-preserved-by-a-british-family-3990220.html",
+        "title": "नेतन्याहू के जाने का वक्त आ गया था…बोले ट्रंप, नए PM आइजेनकोट को बुलाया व्हाइट हाउस",
+        "summary": "अमेरिकी राष्ट्रपति ट्रंप ने इजराइल के नए प्रधानमंत्री गादी आइजेनकोट को बधाई देते हुए व्हाइट हाउस आने का निमंत्रण दिया. साथ ही ट्रंप ने बेंजामिन नेतन्याहू की विदाई को सही समय पर लिया गया फैसला बताया.",
+        "link": "https://www.tv9hindi.com/world/donald-trump-invites-israel-new-pm-gadi-eisenkot-white-house-netanyahu-exit-3990384.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797003297.0
+        "ts": 1797026177.0
       },
       {
-        "title": "हरियाणा विधानसभा में परिसीमन बिल को मंजूरी; पक्ष में 49 तो विरोध में पड़े 37 वोट",
-        "summary": "हरियाणा विधानसभा ने शुक्रवार को परिसीमन बिल को मंजूरी दे दी, जिसमें 49 सदस्यों ने प्रस्ताव के पक्ष में और 37 ने इसके खिलाफ वोट किया. हालांकि हाउस में वोटिंग के बाद यह प्रस्ताव पास हो गया.",
-        "link": "https://www.tv9hindi.com/india/haryana-assembly-ratifies-women-reservation-delimitation-bill-49-mlas-vote-in-favour-and-38-against-3990248.html",
+        "title": "विदेश में जॉब के नाम पर बड़ा धोखा: इंदौर के युवक को म्यांमार में बनाया बंधक, परिवार से मांगी फिरौती",
+        "summary": "थाईलैंड में नौकरी का सपना देखकर घर से निकला इंदौर का युवक म्यांमार में बंधक है। दरअसल, नौकरी दिलाने के नाम पर झांसा देकर उसे थाईलैंड से म्यांमार ले जाया गया। वहां बंधक बनाकर उसके स्वजन से फिरौती मांगी गई है।",
+        "link": "https://www.jagran.com/news/national-man-from-indore-held-captive-in-myanmar-after-being-promised-a-job-in-thailand-40465792.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797021000.0
+      },
+      {
+        "title": "ईरान में अब शनिवार को भी रहेगा सार्वजनिक अवकाश, दूसरों को ईंधन बेचने वाला खुद कैसे पड़ गया संकट में?",
+        "summary": "खाड़ी के तट पर स्थित दक्षिणी ईरानी बंदरगाह शहर असलुयेह में साउथ पार्स गैस फील्ड की सुविधाएं.",
+        "link": "https://ndtv.in/world-news/iran-will-now-also-observe-a-public-holiday-on-saturdays-how-did-a-country-that-sells-fuel-to-others-end-up-in-a-crisis-itself-12452229#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797014258.0
+      },
+      {
+        "title": "मुजफ्फरपुर में 16 लाख की कार जीतने के रेस में बचे अब सिर्फ 6 लोग, छठें दिन और कड़े हुए नियम",
+        "summary": "16 लाख की कार जीतने के लिए प्रतिभागियों की कड़ी परीक्षा",
+        "link": "https://ndtv.in/zara-hatke/muzaffarpur-touch-the-car-challenge-only-6-contestants-left-in-race-to-win-16-lakh-car-12452158#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797012802.0
+      },
+      {
+        "title": "ऑपरेशन के बाद पेट में छूट गया स्पंज, कंज्यूमर कोर्ट ने डॉक्टर और नर्सिंग होम पर लगाया ₹12 लाख का जुर्माना",
+        "summary": "कंज्यूमर फोरम ने सुनाया बड़ा फैसला (प्रतीकात्मक तस्वीर)",
+        "link": "https://ndtv.in/delhi-ncr-news/consumer-court-orders-12-lakh-compensation-after-surgical-sponge-left-inside-woman-abdomen-during-operation-12452109#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797012471.0
+      },
+      {
+        "title": "नौकरी के शुरुआती दिनों में टीम लीड की सख्ती और 12 घंटे की शिफ्ट, फ्रेशर ने लोगों से मांगी मदद",
+        "summary": "नए जॉब में सख्त टीम लीड, 12 घंटे की शिफ्ट और हर दो घंटे में चेकिंग से परेशान एक फ्रेशर ने Reddit पर मदद मांगी है. जिसके बाद पोस्ट लोगों के बीच वायरल हो गया.",
+        "link": "https://www.tv9hindi.com/trending/bengaluru-man-builds-app-that-tracks-pothole-bumps-on-his-bike-and-sends-bills-to-government-2-3990324.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797002994.0
+        "ts": 1797012250.0
       },
       {
-        "title": "'जिन्ना जी को नमन' पर RJD भी गरम, पार्टी प्रवक्ता ने कहा, कांग्रेस की योगी से डील",
-        "summary": "राहुल गांधी, तेजस्वी यादव.",
-        "link": "https://ndtv.in/india/rajendra-pal-gautam-comment-on-jinnah-in-mathura-rally-rjd-also-attack-on-congress-12451534#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797002904.0
-      },
-      {
-        "title": "आंखों पर लाल पट्टी, शरीर पर भगवा वस्त्र… उज्जैन के खड़े हनुमानजी मंदिर में शुरू हुई खुदाई",
-        "summary": "उज्जैन के प्राचीन खड़े हनुमान मंदिर में प्रतिमा को शिफ्ट करने की प्रक्रिया शुरू हो गई है. विशेष पूजन के बाद हनुमान जी की प्रतिमा को भगवा वस्त्र से ढक दिया गया है और आंखों पर लाल पट्टी बांधी गई है.",
-        "link": "https://www.tv9hindi.com/state/madhya-pradesh/ujjain-khade-hanumanji-idol-shifting-excavation-started-at-temple-know-mp-high-court-decision-3990251.html",
+        "title": "गुरु रंधावा के कॉन्सर्ट में जा रहे? 12 दिसंबर को देर रात तक चलेगी दिल्ली मेट्रो, जानें कब मिलेगी आखिरी ट्रेन",
+        "summary": "दिल्ली मेट्रो (DMRC) ने 12 दिसंबर को जवाहरलाल नेहरू स्टेडियम में होने वाले गुरु रंधावा के 'सिर्रा एरा कॉन्सर्ट' के लिए खास इंतजाम किए हैं. मेट्रो लाइनों पर परिचालन समय आधे घंटे बढ़ाया गया है.",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-metro-extends-hours-for-guru-randhawa-concert-travel-made-easy-3990327.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797002175.0
-      },
-      {
-        "title": "कल का मौसम: दिल्ली-यूपी समेत 17 राज्यों में बारिश, हिमाचल-उत्तराखंड में बर्फबारी, बिहार में कोहरे का अलर्ट",
-        "summary": "कल का मौसम: जानिए कहां होगी बारिश Weather Update",
-        "link": "https://ndtv.in/india/weather-forecast-kal-ka-mausam-12-december-2026-imd-rain-alert-delhi-up-17-states-snowfall-himachal-utttarakhand-bihar-12451091#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796998592.0
-      },
-      {
-        "title": "बिहार में 1089 एकड़ में बनेंगे नए औद्योगिक क्षेत्र, जमुई-दरभंगा समेत 4 जिलों में होगा विस्तार, जमीन के लिए 871 करोड़ मंजूर",
-        "summary": "Bihar 4 New industrial zone development",
-        "link": "https://ndtv.in/utility-news/bihar-4-new-industrial-zone-development-1089-acres-and-871-crore-approved-expansion-will-cover-four-districts-including-jamui-to-darbhanga-12451090#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1796997997.0
-      },
-      {
-        "title": "Karnataka Assembly Session: कर्नाटक विधानसभा अनिश्चितकाल के लिए स्थगित, 8 दिन में कौन-कौन से 21 विधेयक पास?",
-        "summary": "Karnataka Assembly Session: कर्नाटक विधानसभा का 11वां सत्र शुक्रवार, 11 दिसंबर को अनिश्चितकाल के लिए स्थगित कर दिया गया। बेलगावी के सुवर्ण विधान सौधा में 2 दिसंबर से शुरू हुआ यह सत्र आठ दिन तक चला। विधानसभा अध्यक्ष जी…",
-        "link": "https://hindi.oneindia.com/news/india/karnataka-assembly-adjourned-sine-die-21-bills-passed-in-8-days-belagavi-session-explained-1702393.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796991630.0
-      },
-      {
-        "title": "MP News: डॉ. मोहन सरकार के 3 वर्ष: खेतों से समृद्धि तक, उन्नत कृषि और किसान कल्याण की दिशा में आगे बढ़ता मध्यप्रदेश",
-        "summary": "मध्य प्रदेश ने किसान कल्याण को बढ़ावा देने और कृषि आधुनिकीकरण के लिए 2026 को किसान कल्याण वर्ष घोषित किया, जिसमें सिंचाई, डेयरी, बागवानी और मूल्यवर्धन पर जोर दिया गया है।",
-        "link": "https://hindi.oneindia.com/news/india/madhya-pradesh-farmers-welfare-year-2026-agriculture-initiatives-012-1702241.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796981461.0
+        "ts": 1797011874.0
       }
     ]
   }
