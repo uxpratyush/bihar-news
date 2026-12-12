@@ -1,22 +1,71 @@
 {
-  "updated_at": "2026-12-12T07:20:35+05:30",
+  "updated_at": "2026-12-12T21:29:48+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "जुमे की नमाज के दौरान अमेरिका में मस्जिद के बाहर गोलीबारी, एक की मौत; 19 साल का हमलावर भी मारा गया",
-        "summary": "अमेरिका में जुमे की नमाज के दौरान गोलीबारी, एक की मौत",
-        "link": "https://ndtv.in/world-news/milwaukee-mosque-shooting-one-killed-19-year-old-gunman-dead-islamic-dawah-center-targeted-attack-on-muslim-community-12452655#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797037377.0
+        "title": "‘यहां शिवलिंग है…’ मथुरा में कोसीकलां की मस्जिद में घुसकर हरियाणवी युवक ने काटा बवाल, पहुंची पुलिस",
+        "summary": "मथुरा के कोसीकलां स्थित मंडी वाली मस्जिद में तोड़फोड़ से हड़कंप मच गया. एक युवक ने मस्जिद में घुसकर शिवलिंग होने का दावा किया और नुकसान पहुंचाया. पुलिस ने एक आरोपी को पकड़ लिया है, जबकि दो फरार हैं.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/mathura-mosque-vandalism-shivaling-claim-sparks-tension-police-probe-kosi-kalan-3991061.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797086878.0
       },
       {
-        "title": "Muzaffarpur News: गला रेतकर फोटोग्राफर का कत्ल, प्रेम-प्रसंग में रची गई थी साजिश; महिला समेत 3 गिरफ्तार",
-        "summary": "मुजफ्फरपुर में फोटोग्राफर सोनू कुमार हत्याकांड का पुलिस ने सनसनीखेज खुलासा किया है. जांच में सामने आया कि प्रेम-प्रसंग और अवैध संबंध हत्या की मुख्य वजह थे.",
-        "link": "https://www.tv9hindi.com/state/bihar/muzaffarpur-photographer-murder-girlfriend-love-affair-behind-killing-3990312.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797011775.0
+        "title": "बिहार: सीएम सम्राट चौधरी ने बताया कितनी देर में पहुंच रही पुलिस, हत्या-डकैती और लूट के मामलों पर क्या बोले?",
+        "summary": "बिहार पुलिस को राष्ट्रीय स्तर पर मिले बड़े सम्मान के बाद राज्य सरकार ने सुरक्षा व्यवस्था को लेकर अपनी प्राथमिकताएं सामने रखीं। समारोह में मुख्यमंत्री ने पुलिस की उपलब्धियों के साथ भविष्य की चुनौतियों का भी जिक्र किया।",
+        "link": "https://www.amarujala.com/bihar/bihar-police-gets-president-s-colour-award-cm-samrat-choudhary-highlights-security-reforms-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797060354.0
+      },
+      {
+        "title": "अमित शाह का बिहार दौरा: बिहार पुलिस को सम्मान देकर गृह मंत्री ने क्या कहा, 2005 से किन चीजों की तुलना की?",
+        "summary": "बिहार पुलिस को राष्ट्रपति निशान से सम्मानित किया जाना राज्य के लिए बड़ी उपलब्धि है। इस सम्मान के बीच केंद्रीय गृह मंत्री अमित शाह ने पुलिस के सामने भविष्य की कई चुनौतियां भी रखीं।",
+        "link": "https://www.amarujala.com/bihar/bihar-police-receives-president-s-colour-award-amit-shah-highlights-future-security-challenges-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797058811.0
+      },
+      {
+        "title": "बिहार: मधेपुरा में भीषण सड़क हादसा, कार-ऑटो की आमने-सामने टक्कर में तीन की मौत; विरोध में जमकर हंगामा",
+        "summary": "मधेपुरा में शनिवार की सुबह भीषण सड़क हादसे में तीन लोगों की मौत हो गई, जबकि 5 लोग घायल हो गए। घटना ग्वालपाड़ा थाना क्षेत्र अंतर्गत एनएच-106 पर अरार घाट पुल से 50 मीटर पहले की है। कार और ऑटो में आमने-सामने की टक्कर हो गई।",
+        "link": "https://www.amarujala.com/bihar/kosi/madhepura-car-auto-collision-3-dead-many-injured-bihar-road-accident-bihar-news-kosi-news-c-1-1-noi1373-5025861-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797051958.0
+      },
+      {
+        "title": "बिहार न्यूज: दरभंगा में बेकाबू ट्रक ने तीन बाइक को मारी टक्कर, एक की मौत; तीन लोग गंभीर रूप से घायल",
+        "summary": "दरभंगा के लहेरियासराय थाना क्षेत्र में दारू भट्ठी चौक के पास तेज रफ्तार ट्रक ने तीन बाइक को टक्कर मार दी। हादसे में पंडासराय निवासी संतोष कुमार दास की मौत हो गई, जबकि तीन लोग गंभीर रूप से घायल हुए हैं।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/uncontrolled-truck-wreaks-havoc-hits-three-bikes-one-death-three-in-critical-condition-darbhanga-news-c-1-1-noi1239-5025842-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797045819.0
+      },
+      {
+        "title": "बिहार: रांची जा रहे खगौल के चार दोस्तों की कार पुलिस वाहन से टकराई, दो युवकों की मौत; दो गंभीर",
+        "summary": "बिहार के खगौल से झारखंड के रांची बारात में शामिल होने जा रहे चार दोस्तों की कार हजारीबाग के चौपारण में दुर्घटनाग्रस्त हो गई।",
+        "link": "https://www.amarujala.com/bihar/khagaul-friends-car-accident-hazaribagh-two-killed-two-injured-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797044215.0
+      },
+      {
+        "title": "बिहार न्यूज: भीषण सड़क हादसे में दो दोस्तों की मौत, स्कॉर्पियो की टक्कर से बाइक सवारों ने तोड़ा दम",
+        "summary": "गोपालगंज के थावे थाना क्षेत्र के भगवानपुर गांव के पास तेज रफ्तार स्कॉर्पियो की टक्कर से बाइक सवार दो युवकों की मौत हो गई। दोनों घायलों ने सदर अस्पताल में इलाज के दौरान दम तोड़ दिया।",
+        "link": "https://www.amarujala.com/bihar/saran/gopalganj-a-speeding-scorpio-hit-a-motorcycle-two-young-men-died-while-undergoing-treatment-bihar-news-saran-news-c-1-1-noi1232-5026068-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797039183.0
+      },
+      {
+        "title": "Amit Shah Bihar Visit: अमित शाह ने बिहारवासियों दी बड़ी सौगात, दरभंगा से क्या-क्या बड़ी घोषणाएं की?",
+        "summary": "Amit Shah Bihar Visit Live: आज बिहारवासियों के लिए खास दिन है। केंद्रीय गृह मंत्री अमित शाह आज बिहार वासियों को कई सौगात देने वाले हैं। पहले वह पटना में बिहार पुलिस को देश का सर्वोच्च पुरस्कार देंगे। इसके बाद दरभंगा…",
+        "link": "https://www.amarujala.com/live/bihar/amit-shah-visit-to-bihar-live-bihar-police-president-colour-award-sugar-mill-india-taxi-patna-darbhanga-news-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797027869.0
+      },
+      {
+        "title": "बिहार: 50 से ज्यादा एडमिट कार्ड ने खोली सॉल्वर गैंग की पोल, यहां एक साथ दबोचे गए 9 आरोपी; मास्टरमाइंड कहां है?",
+        "summary": "गयाजी के मानपुर इलाके में प्रतियोगी परीक्षाओं में सेंधमारी की आशंका के बीच पुलिस ने सॉल्वर गैंग के नौ सदस्यों को गिरफ्तार किया है। आरोपियों के पास से 50 से अधिक एडमिट कार्ड, फर्जी सिम कार्ड, मोबाइल फोन और नकदी बरामद हुई…",
+        "link": "https://www.amarujala.com/bihar/gaya/gaya-solver-gang-busted-9-arrested-over-50-admit-cards-fake-sim-cards-seized-today-bihar-news-gaya-news-c-1-1-noi1233-5025916-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797025845.0
       },
       {
         "title": "Bihar News: 12 दिसंबर को बिहार पुलिस को मिलेगा राष्ट्रपति कलर अवॉर्ड, गृह मंत्री अमित शाह करेंगे सम्मानित",
@@ -24,71 +73,43 @@
         "link": "https://hindi.oneindia.com/news/india/bihar-police-receive-presidents-colour-award-2026-012-1702179.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1796974267.0
-      },
-      {
-        "title": "बिहार: सड़क हादसे में तेज रफ्तार स्कॉर्पियो गड्ढे में गिरी, युवक की मौत; अनंत सिंह के करीबी समेत दो घायल",
-        "summary": "बिहार में देर रात हुए एक सड़क हादसे में कुख्यात समेत दो लोग घायल हो गए। साथ ही एक युवक की मौत हो गई। घायल बाहुबली विधायक अनंत सिंह का करीबी बताया जा रहा है। हादसे के बाद पुलिस मामले की जांच में जुट गई है। जानिए क्या है…",
-        "link": "https://www.amarujala.com/bihar/patna/tittu-dhamaka-close-associate-anant-singh-injured-road-accident-one-shooter-died-patna-news-c-1-1-noi1474-5022699-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796973116.0
-      },
-      {
-        "title": "बिहार न्यूज: छपरा के रिविलगंज थाने में एएसआई की मौत, बैडमिंटन खेलते समय अचानक गिर पड़े",
-        "summary": "सारण के रिविलगंज थाना परिसर में बैडमिंटन खेलते समय 43 वर्षीय एएसआई मोहम्मद फिरोज की अचानक तबीयत बिगड़ गई।",
-        "link": "https://www.amarujala.com/bihar/saran/chhapra-revilganj-asi-death-badminton-saran-news-c-1-1-noi1590-5022677-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796971773.0
-      },
-      {
-        "title": "बिहार: प्रेम-प्रसंग में खूनी साजिश! फोटोग्राफर की हत्या के बाद की हैवानियत, विवाहित महिला समेत तीन गिरफ्तार",
-        "summary": "मुजफ्फरपुर पुलिस ने पूर्वी चंपारण के फोटोग्राफर सोनू कुमार हत्याकांड का खुलासा करते हुए एक विवाहित महिला समेत तीन आरोपियों को गिरफ्तार किया है। पुलिस के अनुसार, प्रेम संबंध और आपसी विवाद के चलते हत्या की साजिश रची गई थी।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-murder-case-solved-in-love-affair-and-illicit-relationship-accused-arrest-muzaffarpur-news-c-1-1-noi1376-5024522-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796963171.0
-      },
-      {
-        "title": "बिहार: पिस्तौल की नोक पर दंपती को बनाया बंधक, 12 लाख की डकैती के बाद बरामदे में बैठकर खाया खाना",
-        "summary": "दानापुर के उसरी कुम्हार टोला में आठ हथियारबंद डकैतों ने बिजली मिस्त्री के घर धावा बोलकर करीब 12 लाख रुपये की संपत्ति लूट ली। दंपती को पिस्तौल की नोक पर बंधक बनाकर पीटा और हाथ-पैर बांध दिए।",
-        "link": "https://www.amarujala.com/bihar/patna/armed-robbers-run-amok-in-danapur-hold-a-couple-hostage-and-loot-property-worth-12-million-patna-news-c-1-1-noi1566-5022856-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796960754.0
-      },
-      {
-        "title": "बिहार: शादी से लौट रहे सोनू की हत्या से सनसनी, 10 करोड़ की सोना लूट से जुड़ा था नाम; पुरानी रंजिश या गैंगवार?",
-        "summary": "बेगूसराय में शादी समारोह से लौट रहे सोनू सिंह की हत्या ने अंतरराज्यीय आपराधिक नेटवर्क और सोना लूटकांडों से जुड़े कई सवाल खड़े कर दिए हैं।",
-        "link": "https://www.amarujala.com/bihar/munger/who-scripted-a-tale-of-death-amidst-the-wedding-festivities-in-begusarai-bihar-munger-news-c-1-1-noi1564-5023108-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796957496.0
-      },
-      {
-        "title": "फर्जी एनकाउंटर: किस 'अपराध' पर किसने मारी थी भरत तिवारी को गोली? अब भाई को सरकारी नौकरी",
-        "summary": "भोजपुर के बिलौटी गांव में पुलिस मुठभेड़ के दौरान भरत भूषण तिवारी की मौत के करीब छह महीने बाद उनके बड़े भाई को सरकारी नौकरी देने की मंजूरी मिल गई है।",
-        "link": "https://www.amarujala.com/bihar/bhojpur-bharat-bhushan-tiwari-encounter-death-family-job-justice-demand-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796944055.0
-      },
-      {
-        "title": "एमपी न्यूज: छतरपुर में जमीन विवाद में हत्या के तीन दोषियों को उम्रकैद, खेत पर कुल्हाड़ी से किया था हमला",
-        "summary": "छतरपुर में जमीन विवाद को लेकर न्यायालयीन प्रकरण में राजीनामा करने का दबाव बनाने के दौरान घनश्याम मिश्रा की हत्या के मामले में अदालत ने तीन आरोपियों को आजीवन कारावास की सजा सुनाई है। तीनों पर कुल 6,500 रुपये का अर्थदंड…",
-        "link": "https://www.amarujala.com/video/madhya-pradesh/chhatarpur/the-murder-was-committed-by-attacking-with-an-axe-and-sticks-on-the-farm-three-culprits-were-sentenced-to-life-imprisonment-chhatarpur-news-c-1-1-noi1359-5021759-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796876978.0
       }
     ],
     "market": [
       {
-        "title": "Aaj Ki Taaja Khabar Live Updates: 2014 के बाद से भारत में बहुत कुछ बदल गया- पीएम मोदी",
-        "summary": "पीएम नरेंद्र मोदी आज ओटावा में कनाडा के प्रधानमंत्री मार्क कार्नी के साथ द्विपक्षीय वार्ता करेंगे. इस बैठक में भारत और कनाडा के बीच व्यापारिक और रणनीतिक साझेदारी को मजबूत करने पर जोर रहेगा.",
-        "link": "https://www.tv9hindi.com/india/aaj-ki-taaja-khabar-live-updates-latest-news-hindi-samachar-daily-breaking-12-dec-2026-3990349.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797013869.0
+        "title": "मालामाल हुए भारतीय परिवार, कोरोना के बाद 5 गुना उछलकर ₹400 लाख करोड़ पहुंचा घरेलू सोने का मूल्य",
+        "summary": "कोरोना महामारी के बाद भारतीय परिवारों के पास मौजूद सोने का मूल्य पांच गुना बढ़कर 400 लाख करोड़ रुपये हो गया है, जबकि इक्विटी से जुड़ी संपत्ति भी साढ़े तीन गुना से अधिक बढ़ी है।",
+        "link": "https://www.jagran.com/news/national-indian-households-gold-equity-value-soars-postcovid-news-in-hindi-40466419.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797077759.0
       },
       {
-        "title": "बिहार में 6,600 करोड़ रुपये के निवेश प्रस्ताव, 14 MoU पर हस्ताक्षर; रिलायंस समेत कई कंपनियां करेंगी निवेश",
-        "summary": "बिहार ने राजदूतों और निवेशकों की बैठक में 6,600 करोड़ रुपये से अधिक के समझौता ज्ञापनों के साथ एक औद्योगिक बढ़ावा दिया, साथ ही नई एआई और बायोफ्यूल नीतियां भी।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-investment-push-ambassadors-investors-meet-2026-012-1701687.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796905880.0
+        "title": "बिहार: बक्सर लोक अदालत में 1,342 मामलों का निपटारा, 5.94 करोड़ रुपये की समझौता राशि पर बनी सहमति",
+        "summary": "बक्सर व्यवहार न्यायालय परिसर में आयोजित वर्ष 2026 की चौथी राष्ट्रीय लोक अदालत में 1,342 मामलों का सुलह-समझौते के आधार पर निष्पादन किया गया। इन मामलों में कुल 5.94 करोड़ रुपये की समझौता राशि तय हुई। इसके लिए आठ बेंचों का…",
+        "link": "https://www.amarujala.com/bihar/patna/national-lok-adalat-buxar-1342-cases-settled-5-94-crore-compromise-amount-bihar-news-patna-news-c-1-1-noi1581-5027807-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797047839.0
+      },
+      {
+        "title": "बिहार: एक दिन में 18 हजार ट्रैफिक चालानों का निपटारा, जुर्माने के रूप में जमा हुए 1.31 करोड़ रुपये",
+        "summary": "मुजफ्फरपुर में इस वर्ष की अंतिम राष्ट्रीय लोक अदालत में ट्रैफिक चालानों के निपटारे के लिए 16 विशेष बेंच बनाई गईं। शाम पांच बजे तक 18 हजार चालानों का निष्पादन किया गया और जुर्माने के रूप में 1.31 करोड़ रुपये सरकारी खजाने…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-crowd-gathered-to-settle-traffic-challans-national-lok-adalat-more-than-1-crore-collect-muzaffarpur-news-c-1-1-noi1376-5026450-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797046745.0
+      },
+      {
+        "title": "सोने-चांदी के भाव: क्यों गिर रहे सोने-चांदी के दाम? असली वजह जान चौंक जाएंगे!",
+        "summary": "सोना-चांदी खरीदने का सोच रहे हैं तो एक मिनट रुक जाइए... क्योंकि बाजार से एक ऐसी खबर आई है, जिसने सबको चौंका दिया है। दिल्ली के सर्राफा बाजार में शुक्रवार को कुछ ऐसा हुआ, जिसका इंतजार लोग काफी दिनों से कर रहे थे।",
+        "link": "https://www.amarujala.com/video/india-news/gold-and-silver-prices-why-are-the-prices-of-gold-and-silver-falling-you-ll-be-surprised-to-learn-the-real-r-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797035495.0
+      },
+      {
+        "title": "बिहार: यहां 80 घंटे से कार पर टिके हैं हाथ, 16 लाख की गाड़ी के लिए अब छह के बीच आर-पार की जंग!",
+        "summary": "मुजफ्फरपुर के एक मॉल में 16 लाख रुपये की कार जीतने के लिए चल रहा 'टच द कार एंड विन चैलेंज' अब रोमांचक मोड़ पर पहुंच गया है। सात दिनों से जारी इस मुकाबले में 10 प्रतिभागियों में से चार बाहर हो गए हैं।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur-touch-the-car-and-win-challenge-six-contestants-16-lakh-car-final-fight-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797025088.0
       },
       {
         "title": "अच्छी खबर: बिहार में 6,600 करोड़ रुपये से अधिक का निवेश, रिलायंस और अमृत सीमेंट समेत 14 कंपनियों ने किए एमओयू",
@@ -96,13 +117,6 @@
         "link": "https://www.amarujala.com/bihar/patna/over-6-600-crore-investment-in-bihar-14-companies-including-reliance-and-amrit-cement-sign-mous-2026-12-10",
         "source": "अमर उजाला",
         "ts": 1796866003.0
-      },
-      {
-        "title": "बिहार: बुद्ध की धरती से दुनिया की राजधानियों तक पहुंचेगा प्रदेश का कारोबार, निवेशकों को बुला रहे सम्राट चौधरी",
-        "summary": "बिहार को राष्ट्रीय और अंतरराष्ट्रीय निवेश का प्रमुख केंद्र बनाने की दिशा में मुख्यमंत्री सम्राट चौधरी ने दिल्ली में निवेशकों और विभिन्न देशों के राजनयिकों से मुलाकात की। इस दौरान 6,600 करोड़ रुपये से अधिक के कई समझौतों…",
-        "link": "https://www.amarujala.com/bihar/bihar-6600-crore-investment-many-mous-samrat-choudhary-2026-12-09",
-        "source": "अमर उजाला",
-        "ts": 1796789417.0
       },
       {
         "title": "बिहार : 20 वर्षों का इंतजार, फिर 13 वर्ष बाद आया ऑडिशन; KBC में 25 लाख जीतने वाले आनंद के मुरीद हुए अमिताभ",
@@ -114,46 +128,67 @@
     ],
     "entertainment": [
       {
+        "title": "कौन हैं रघुराज किशोर तिवारी? फिर चुने गए ABVP के अध्यक्ष, श्रवण बी राज बने सचिव",
+        "summary": "एबीवीपी (ABVP) ने ने 2026-27 के लिए अपनी नेशनल लीडरशिप की घोषणा कर दी है, जिसमें रघुराज किशोर तिवारी को अध्यक्ष बनाए रखा गया है और श्रवण बी. राज को जनरल सेक्रेटरी चुना गया है.",
+        "link": "https://www.tv9hindi.com/india/abvp-re-elects-raghuraj-kishore-tiwari-as-president-names-shravan-b-raj-secretary-3991086.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797090464.0
+      },
+      {
+        "title": "Neelam Giri-Ritesh Pandey Bhojpuri Song: रितेश पांडे-नीलम गिरी की जोड़ी ने उड़ाया गर्दा, भोजपुरी गाने 'मेला में झमेला' में गूंजी प्रियंका सिंह की आवाज",
+        "summary": "Mela Me Jhamela Bhojpuri Song: नीलम गिरी और रितेश पांडे के भोजपुरी गाने की धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/mela-mein-jhamela-bhojpuri-song-neelam-giri-ritesh-pandey-song-goes-viral-in-priyanka-singh-voice-echoes-on-youtube-12454399#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797088792.0
+      },
+      {
+        "title": "Vikram Bhatt Father Death: विक्रम भट्ट के पिता का निधन, 90 साल की उम्र में दुनिया को कहा अलविदा",
+        "summary": "Vikram Bhatt Father Death: बॉलीवुड फिल्ममेकर विक्रम भट्ट के परिवार से एक दुखद खबर सामने आई है। उनके पिता और दिग्गज सिनेमैटोग्राफर प्रवीण भट्ट का 90 साल की उम्र में निधन हो गया है। उनके जाने से हिंदी फिल्म इंडस्ट्री में",
+        "link": "https://hindi.oneindia.com/news/entertainment/vikram-bhatt-father-death-dies-at-the-age-of-90-1703157.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797088198.0
+      },
+      {
+        "title": "NDTV BIHAR SAMVAAD 2026: 'बिहार में ऐसे कलाकार भी हैं...', जब डिंपल भूमि की गायकी सुनकर राजस्थान में हैरान रह गए लोग",
+        "summary": "डिंपल भूमि ने बताया कैसे बदल रही बिहार के लोकसंगीत की दुनिया",
+        "link": "https://ndtv.in/bhojpuri-cinema/dimpal-bhumi-reveals-how-singing-performance-in-rajasthan-leaves-audience-surprised-and-changes-perception-of-bihar-folk-music-12455147#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797086760.0
+      },
+      {
+        "title": "लड़की के डांस मूव्स ने जीता लोगों का दिल, ‘Kya Baat Ay’ पर दिखाया शानदार अंदाज",
+        "summary": "जींस पहनकर लड़की ने मशहूर गाने 'Kya Baat Ay' पर शानदार डांस किया है. उसके जबरदस्त मूव्स, खूबसूरत एक्सप्रेशन और कॉन्फिडेंस ने लोगों का दिल जीत लिया. वीडियो को यूट्यूब पर शेयर किया गया है.",
+        "link": "https://www.tv9hindi.com/trending/girl-stunning-dance-on-kya-baat-ay-goes-viral-her-moves-win-hearts-online-3991029.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797085428.0
+      },
+      {
+        "title": "NDTV Bihar Samvaad 2026: 'अश्लीलता से दूर रहने के लिए ठुकराईं दर्जनों फिल्में', स्मृति सिन्हा ने खोले भोजपुरी इंडस्ट्री के राज",
+        "summary": "स्मृति सिन्हा ने बताई भोजपुरी इंडस्ट्री में महिलाओं की स्थिति",
+        "link": "https://ndtv.in/bollywood/smrity-sinha-reveals-dark-secrets-of-bhojpuri-industry-says-rejected-dozens-of-films-over-vulgarity-ndtv-exclusive-12454913#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797084776.0
+      },
+      {
+        "title": "Jodi Siya Ram Ke Bhojpuri Song: शिल्पी राज की आवाज में सुनिए सीता-राम की जोड़ी की महिमा, नीलम गिरी के अंदाज ने बनाया जबरदस्त",
+        "summary": "Jodi Siya Ram Ke Bhojpuri Song: राम-सीता के पवित्र रिश्ते पर बना ये भोजपुरी गाना, शिल्पी राज की आवाज ने बनाया खास",
+        "link": "https://ndtv.in/bhojpuri-cinema/jodi-siya-ram-ke-bhojpuri-song-celebrating-divine-duo-of-sita-ram-shilpi-raj-voice-neelam-giri-dance-made-it-hit-12454481#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797076054.0
+      },
+      {
+        "title": "Bharath GS Dies: फिल्म देखते-देखते चली गई तमिल एक्टर भरत जीएस की जान, बेंगलुरु के थिएटर में बिगड़ी तबीयत",
+        "summary": "Tamil Actor Bharath GS Dies: तमिल फिल्म इंडस्ट्री से दुखद खबर सामने आई है। अभिनेता और फिल्ममेकर भरत जीएस (Bharath GS) का बेंगलुरु में निधन हो गया। वह शुक्रवार (11 दिसंबर) शाम एक सिनेमा हॉल में फिल्म देख रहे थे, तभी",
+        "link": "https://hindi.oneindia.com/news/entertainment/tamil-actor-filmmaker-bharath-gs-dies-heart-attack-while-watching-film-in-bengaluru-1702745.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797052736.0
+      },
+      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 12 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-12",
         "source": "अमर उजाला",
-        "ts": 1797039032.0
-      },
-      {
-        "title": "कौन हैं शहीद खान? आइसक्रीम बेचकर खरीदा था बैट-बॉल, अब भारत की जर्सी पहनकर मचाएंगे धमाल",
-        "summary": "Indian Para Cricket Team: भारत-नेपाल पैरा क्रिकेट सीरीज के लिए टीम इंडिया का ऐलान हो गया है. इस टीम में शहीद खान का भी नाम शामिल है, जो एक समय आइसक्रीम बेचा करते थे.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/shahid-khan-from-selling-ice-cream-to-indian-para-cricket-team-selected-for-ind-vs-nep-series-3990357.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797037259.0
-      },
-      {
-        "title": "Avengers Doomsday Punjabi Song: 3700 करोड़ की एवेंजर्स डूम्सडे का पंजाबी गाना रिलीज, धुरंधर फेम जैस्मिन सैंडलस और शाश्वत सचदेव का तड़का",
-        "summary": "Avengers Doomsday Punjabi Song: एवेंजर्स डूम्सडे का पंजाबी हिंदी गाना रिलीज हो गया है, जिसे धुरंधर सिंगर जैस्मिन सैंडलस ने गाया है",
-        "link": "https://ndtv.in/hollywood/avengers-doomsday-punjabi-song-3700-crore-masterpiece-gets-bollywood-treatment-know-dhurandhar-connection-12449101#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797037241.0
-      },
-      {
-        "title": "Saas Baadi Dharam Ke Mayi Bhojpuri Song: सास बड़ी धरम की माई भोजपुरी गाना रिलीज, दहेज का लालच में प्रियंका सिंह की आवाज की यूट्यूब पर धूम",
-        "summary": "Saas Baadi Dharam Ke Mayi Bhojpuri Song: दहेज का लालच का नया भोजपुरी गाना, सास बड़ी धरम की माई में प्रियंका सिंह की आवाज",
-        "link": "https://ndtv.in/bhojpuri-cinema/dahej-ka-lalach-new-bhojpuri-movie-song-saas-baadi-dharam-ke-mayi-release-with-priyanka-singh-voice-12442965#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797036464.0
-      },
-      {
-        "title": "Char Din Se Khana Nahi Bhojpuri song: अरविंद अकेला कल्लू का नौ साल पुराना भोजपुरी गाना, 'चार दिन से खाना नहीं' का यूट्यूब पर धमाल",
-        "summary": "Char Din Se Khana Nahi Bhojpuri song: अरविंद अकेला कल्लू का 9 साल पुराना भोजपुरी गाना, यूट्यूब पर मचाया धमाल",
-        "link": "https://ndtv.in/bhojpuri-cinema/arvind-akela-kallu-bhojpuri-song-9-year-old-bhojpuri-track-char-din-se-khana-nahi-trend-on-youtube-trishul-movie-12449358#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797036408.0
-      },
-      {
-        "title": "रणदीप हुड्डा की प्रेमिका ने दिया ऐसा धोखा, टूटकर बिखर गया आशिक, B Praak की आवाज में दिखा बेवफाई का दर्द, Youtube पर 231 मिलियन व्यूज",
-        "summary": "रणदीप हुड्डा बने धोखा खाए आशिक, बी प्राक की आवाज ने बढ़ाया दर्द, 23 करोड़ बार देखा गया गाना और छोटे heading दें इसे ज्यादा catchy बनाएं SEO-friendly heading दें",
-        "link": "https://ndtv.in/bollywood/randeep-hooda-song-girlfriend-betrays-zohrajabeen-song-bewafai-story-b-praak-voice-music-jaani-lyrics-got-231-million-views-youtube-12451542#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797002986.0
+        "ts": 1797046230.0
       },
       {
         "title": "रिपोर्ट: PM मोदी, मैक्रों और बिल गेट्स समेत लाखों के पासपोर्ट डेटा लीक, 6 देशों के सिस्टम में क्या मिली खामी?",
@@ -161,99 +196,78 @@
         "link": "https://hindi.oneindia.com/news/international/global-data-breach-pm-modi-top-leaders-royals-passport-data-exposed-six-countries-1702143.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1796973318.0
-      },
-      {
-        "title": "Janhvi Kapoor के बेडरूम में घुसा अनजान शख्स, देखते ही बोला 'My Wife', एक्ट्रेस के घर में बिताए 2 घंटे",
-        "summary": "Janhvi Kapoor: बॉलीवुड एक्ट्रेस जाह्नवी कपूर की सुरक्षा से जुड़ा एक चौंकाने वाला मामला सामने आया है। कुछ दिन पहले एक अनजान शख्स उनकी प्रॉपर्टी में स्क्रिप्ट राइटर बनकर दाखिल हो गया था। अब इस मामले में नए खुलासे हुए हैं।",
-        "link": "https://hindi.oneindia.com/news/entertainment/janhvi-kapoor-bedroom-an-unknown-man-entered-said-my-wife-upon-seeing-her-spent-2-hours-1702161.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796972620.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 11 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-11",
-        "source": "अमर उजाला",
-        "ts": 1796968829.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 10 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796882427.0
       }
     ],
     "politics": [
+      {
+        "title": "लालू जी की उत्पत्ति में ही भाजपा का सहयोग रहा है... RJD को लेकर पूछे गए सवाल पर बोले CM सम्राट चौधरी",
+        "summary": "पटना में एनडीटीवी के कार्यक्रम में बिहार के मुख्यमंत्री सम्राट चौधरी से बातचीत करते राहुल कंवल.",
+        "link": "https://ndtv.in/india/cm-samrat-chaudhary-spoke-in-response-to-a-question-about-the-rjd-12455148#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797090154.0
+      },
+      {
+        "title": "UP: बेसमेंट में खड़ी कार से मिली युवक की सड़ी-गली लाश, बदबू आने से खुला राज",
+        "summary": "गाजियाबाद की प्रतीक ग्रैंड सिटी सोसाइटी में एक कार के अंदर युवक का शव मिलने से हड़कंप मच गया. शव 4-5 दिन पुराना बताया जा रहा है, जिससे दुर्गंध आ रही थी. मृतक राहुल यादव, हरियाणा का रहने वाला था.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ghaziabad-man-found-dead-in-car-in-society-parking-3991079.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797089415.0
+      },
+      {
+        "title": "'AI कभी गुरुजी की जगह नहीं ले सकता क्योंकि उसमें दिल नहीं होता' पटना में बोले सुपर 30 के आनंद कुमार",
+        "summary": "आनंद कुमार ने मंच से घोषणा करते हुए कहा कि सुपर 30 के मॉडल की सफलता के बाद अब उन्होंने इसे पूरी तरह से ऑनलाइन करने की कोशिश की है.",
+        "link": "https://ndtv.in/education/ndtv-badalta-bihar-anand-kumar-super-30-on-ai-threat-to-teachers-bihar-education-reforms-12455295#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797089177.0
+      },
+      {
+        "title": "‘वो बड़े नेता हैं, हम छोटे नेता हैं, बाक़ी कोई फ़र्क़ नहीं’….नीतीश और सम्राट मॉडल की तुलना पर बोले बिहार CM",
+        "summary": "NDTV के मंच पर सीएम सम्राट चौधरी ने नीतीश को लेकर बड़ा बयान दिया है.",
+        "link": "https://ndtv.in/india/bihar-cm-samrat-chaudhary-said-on-comparing-nitish-and-samrat-model-he-big-leader-we-small-leaders-12455282#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797088798.0
+      },
+      {
+        "title": "‘उसके लिए अच्छा काम करना होता है’… लालू को भारत रत्न की डिमांड पर बोले CM सम्राट चौधरी",
+        "summary": "NDTV के 'बदलता बिहार' कार्यक्रम में मुख्यमंत्री सम्राट चौधरी ने लालू यादव को भारत रत्न देने की मांग पर तंज कसते हुए कहा कि इसके लिए अच्छा काम करना होता है. उन्होंने राजद के एनडीए में शामिल होने की अटकलों, लालू के…",
+        "link": "https://ndtv.in/india/bihar-chief-minister-samrat-chaudhary-criticises-demand-for-bharat-ratna-to-lalu-prasad-yadav-12455253#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797088425.0
+      },
+      {
+        "title": "इजराइली राजदूत की खामेनेई पर टिप्पणी से भड़का ईरान, दिल्ली स्थित दूतावास ने जताई कड़ी आपत्ति",
+        "summary": "दिल्ली में ईरान और इजराइल के बीच कूटनीतिक तनाव बढ़ गया है. इजराइली राजदूत की कथित टिप्पणी पर ईरानी दूतावास ने पलटवार करते हुए कूटनीतिक मर्यादा और धार्मिक भावनाओं के सम्मान का मुद्दा उठाया.",
+        "link": "https://www.tv9hindi.com/india/iran-hits-back-at-israeli-ambassador-over-remarks-in-new-delhi-3991026.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797085276.0
+      },
+      {
+        "title": "Kolkata: पश्चिम बंगाल की नाट्य परंपरा के लिए सरकार गंभीर… कलाकारों की मांग पर मंत्री का आश्वासन",
+        "summary": "बंगाल के नाट्य कलाकारों के साथ हुई बैठक सूचना एवं संस्कृति विभाग के अधिकारियों की उपस्थिति में आयोजित की गई. इस दौरान कलाकारों द्वारा रखे गए विभिन्न विचारों और प्रस्तावों को गंभीरतापूर्वक सुना गया.",
+        "link": "https://www.tv9hindi.com/india/minister-of-state-purnima-chakraborty-meetiing-with-theatre-artists-kolkata-bengali-art-and-culture-3990988.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797082940.0
+      },
+      {
+        "title": "BBL 2026-27: 25 रन पर गिरे 4 विकेट… फिर एश्टन टर्नर ने पलटी बाजी, पर्थ ने जीता भारत में खेला गया पहला BBL मैच",
+        "summary": "BBL 2026-27 Opener: बिग बैश लीग 2026-27 का पहला मैच भारत में खेला गया. इस मुकाबले में छह बार की चैंपियन पर्थ स्कॉर्चर्स ने मेलबर्न रेनेगेड्स को 4 विकेट से हराकर विजयी शुरुआत की.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/bbl-2026-27-opener-in-india-perth-scorchers-beat-melbourne-renegades-by-4-wickets-3991002.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797082929.0
+      },
+      {
+        "title": "कोलकाता में अभिषेक बनर्जी के काफिले पर जानलेवा हमला! अंडे, ईंट और लाठी बरसाए, लगे 'चोर-चोर' के नारे",
+        "summary": "Abhishek Banerjee Car Attacked: पश्चिम बंगाल की सियासत शनिवार को उस वक्त गरमा गई, जब TMC (ममता गुट) के राष्ट्रीय महासचिव और डायमंड हार्बर सांसद अभिषेक बनर्जी के काफिले पर हमला हो गया। यह घटना कोलकाता के जोका क्रॉसिंग के…",
+        "link": "https://hindi.oneindia.com/news/india/abhishek-banerjee-car-attacked-joka-kolkata-sebaashray-health-camp-police-summons-1702837.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797068587.0
+      },
       {
         "title": "अमित शाह का बिहार दौरा: दो दिवसीय दौरे पर पहुंचे गृह मंत्री, पटना से दरभंगा तक खास कार्यक्रम",
         "summary": "बिहार में केंद्रीय गृह मंत्री अमित शाह के दौरे को लेकर सियासी और प्रशासनिक गतिविधियां तेज हो गई हैं। इस बार उनके दौरे में कई ऐसे कार्यक्रम शामिल हैं, जिनका असर आने वाले दिनों में राज्य की तस्वीर पर दिख सकता है।",
         "link": "https://www.amarujala.com/bihar/amit-shah-s-bihar-visit-president-s-colour-to-police-sugar-mill-projects-and-bharat-taxi-launch-2026-12-11",
         "source": "अमर उजाला",
-        "ts": 1797040232.441701
-      },
-      {
-        "title": "बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे सम्मानित",
-        "summary": "Amit Shah reaches Bihar on 2-day visit; to award police personnel, launch projects worth Rs 20,000 cr - बिहार पहुंचे गृह मंत्री अमित शाह: 20 हजार करोड़ की परियोजनाओं की देंगे सौगात, पुलिसकर्मी भी होंगे सम्मानित",
-        "link": "https://www.amarujala.com/bihar/amit-shah-reaches-bihar-on-2-day-visit-to-award-police-personnel-launch-projects-worth-rs-20-000-cr-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797040232.441701
-      },
-      {
-        "title": "बारिश की फुहारों से भीगी दिल्ली, लुढ़का पारा… हिमाचल-उत्तराखंड में बर्फबारी, जानें यूपी-बिहार समेत 24 राज्यों का हाल",
-        "summary": "Aaj Ka Mausam: दिल्ली-NCR में बारिश और तेज हवाओं से लुढ़का पारा. पहाड़ों पर बर्फबारी, उत्तर-पूर्व-मध्य भारत में कोहरे-बारिश का अलर्ट और देश के प्रमुख शहरों में हवा का हाल.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/aaj-ka-mausam-december-12-2026-weather-update-delhi-ncr-rain-snowfall-up-bihar-gujarat-ner-south-himachal-punjab-haryana-3990398.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797039160.0
-      },
-      {
-        "title": "नेतन्याहू के जाने का वक्त आ गया था…बोले ट्रंप, नए PM आइजेनकोट को बुलाया व्हाइट हाउस",
-        "summary": "अमेरिकी राष्ट्रपति ट्रंप ने इजराइल के नए प्रधानमंत्री गादी आइजेनकोट को बधाई देते हुए व्हाइट हाउस आने का निमंत्रण दिया. साथ ही ट्रंप ने बेंजामिन नेतन्याहू की विदाई को सही समय पर लिया गया फैसला बताया.",
-        "link": "https://www.tv9hindi.com/world/donald-trump-invites-israel-new-pm-gadi-eisenkot-white-house-netanyahu-exit-3990384.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797026177.0
-      },
-      {
-        "title": "विदेश में जॉब के नाम पर बड़ा धोखा: इंदौर के युवक को म्यांमार में बनाया बंधक, परिवार से मांगी फिरौती",
-        "summary": "थाईलैंड में नौकरी का सपना देखकर घर से निकला इंदौर का युवक म्यांमार में बंधक है। दरअसल, नौकरी दिलाने के नाम पर झांसा देकर उसे थाईलैंड से म्यांमार ले जाया गया। वहां बंधक बनाकर उसके स्वजन से फिरौती मांगी गई है।",
-        "link": "https://www.jagran.com/news/national-man-from-indore-held-captive-in-myanmar-after-being-promised-a-job-in-thailand-40465792.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797021000.0
-      },
-      {
-        "title": "ईरान में अब शनिवार को भी रहेगा सार्वजनिक अवकाश, दूसरों को ईंधन बेचने वाला खुद कैसे पड़ गया संकट में?",
-        "summary": "खाड़ी के तट पर स्थित दक्षिणी ईरानी बंदरगाह शहर असलुयेह में साउथ पार्स गैस फील्ड की सुविधाएं.",
-        "link": "https://ndtv.in/world-news/iran-will-now-also-observe-a-public-holiday-on-saturdays-how-did-a-country-that-sells-fuel-to-others-end-up-in-a-crisis-itself-12452229#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797014258.0
-      },
-      {
-        "title": "मुजफ्फरपुर में 16 लाख की कार जीतने के रेस में बचे अब सिर्फ 6 लोग, छठें दिन और कड़े हुए नियम",
-        "summary": "16 लाख की कार जीतने के लिए प्रतिभागियों की कड़ी परीक्षा",
-        "link": "https://ndtv.in/zara-hatke/muzaffarpur-touch-the-car-challenge-only-6-contestants-left-in-race-to-win-16-lakh-car-12452158#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797012802.0
-      },
-      {
-        "title": "ऑपरेशन के बाद पेट में छूट गया स्पंज, कंज्यूमर कोर्ट ने डॉक्टर और नर्सिंग होम पर लगाया ₹12 लाख का जुर्माना",
-        "summary": "कंज्यूमर फोरम ने सुनाया बड़ा फैसला (प्रतीकात्मक तस्वीर)",
-        "link": "https://ndtv.in/delhi-ncr-news/consumer-court-orders-12-lakh-compensation-after-surgical-sponge-left-inside-woman-abdomen-during-operation-12452109#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797012471.0
-      },
-      {
-        "title": "नौकरी के शुरुआती दिनों में टीम लीड की सख्ती और 12 घंटे की शिफ्ट, फ्रेशर ने लोगों से मांगी मदद",
-        "summary": "नए जॉब में सख्त टीम लीड, 12 घंटे की शिफ्ट और हर दो घंटे में चेकिंग से परेशान एक फ्रेशर ने Reddit पर मदद मांगी है. जिसके बाद पोस्ट लोगों के बीच वायरल हो गया.",
-        "link": "https://www.tv9hindi.com/trending/bengaluru-man-builds-app-that-tracks-pothole-bumps-on-his-bike-and-sends-bills-to-government-2-3990324.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797012250.0
-      },
-      {
-        "title": "गुरु रंधावा के कॉन्सर्ट में जा रहे? 12 दिसंबर को देर रात तक चलेगी दिल्ली मेट्रो, जानें कब मिलेगी आखिरी ट्रेन",
-        "summary": "दिल्ली मेट्रो (DMRC) ने 12 दिसंबर को जवाहरलाल नेहरू स्टेडियम में होने वाले गुरु रंधावा के 'सिर्रा एरा कॉन्सर्ट' के लिए खास इंतजाम किए हैं. मेट्रो लाइनों पर परिचालन समय आधे घंटे बढ़ाया गया है.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-metro-extends-hours-for-guru-randhawa-concert-travel-made-easy-3990327.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797011874.0
+        "ts": 1797060027.0
       }
     ]
   }
