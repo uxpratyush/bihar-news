@@ -1,15 +1,50 @@
 {
-  "updated_at": "2026-12-13T05:57:49+05:30",
+  "updated_at": "2026-12-13T20:26:03+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "त्विषा शर्मा केस: 194 दिन बाद जेल से रिहा हुई पूर्व जिला जज गिरिबाला सिंह, सुप्रीम कोर्ट ने दी थी जमानत",
-        "summary": "गिरिबाला सिंह को सीबीआई ने गिरफ्तार किया था। उनकी जमानत याचिकाएं पहले निचली अदालत और उच्च न्यायालय से खारिज हो चुकी थीं। इस मामले को अब भोपाल से दिल्ली स्थानांतरित कर दिया गया है।",
-        "link": "https://www.jagran.com/news/national-tvisha-sharma-case-former-district-judge-giribala-singh-released-from-jail-after-194-days-40466836.html",
+        "title": "उदयपुर हत्याकांड के आरोपी का एनकाउंटर, क्राइम सीन से भाग रहा था अरमान; पैर में लगी गोली",
+        "summary": "उदयपुर के राहुल गायरी हत्याकांड में मुख्य आरोपी अरमान पुलिस की गोली से घायल हो गया, जब उसने मौका तस्दीक के दौरान भागने का प्रयास किया. इस घटना के बाद शहर में तनाव बढ़ गया है.",
+        "link": "https://www.tv9hindi.com/state/rajasthan/udaipur-rahul-gayri-murder-main-accused-armaan-shot-by-police-during-escape-bid-3991850.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797173318.0
+      },
+      {
+        "title": "'नशा मुक्त भारत' की ओर बड़ा कदम: थाईलैंड से डिपोर्ट किए गए 2 ड्रग तस्कर; अमित शाह ने दी जानकारी",
+        "summary": "केंद्रीय गृह मंत्री अमित शाह ने बताया कि 2024 से थाईलैंड में छिपे दो वांछित ड्रग तस्करों, मुस्तफा पनिकरकाथ और मुहम्मद रईस कीट्टुकंडी को भारत वापस लाया गया है।",
+        "link": "https://www.jagran.com/news/national-thailand-drug-traffickers-deported-to-india-said-amit-shah-40467556.html",
         "source": "दैनिक जागरण",
-        "ts": 1797107400.0
+        "ts": 1797169466.0
+      },
+      {
+        "title": "बिहार: गोलगप्पे के पैसे मांगना दुकानदार को पड़ा भारी, युवकों ने घेरकर पीट-पीटकर अधमरा किया; जानिए पूरा मामला",
+        "summary": "सीवान के सराय थाना क्षेत्र के चाप गांव स्थित रेलवे क्रॉसिंग के पास गोलगप्पे के पैसे मांगना एक दुकानदार को भारी पड़ गया। गोलगप्पे खाने के बाद पैसे मांगने पर कुछ युवकों ने दुकानदार को घेर लिया और बेरहमी से पिटाई कर अधमरा…",
+        "link": "https://www.amarujala.com/bihar/saran/siwan-golgappa-vendor-brutally-beaten-over-money-demand-youths-flee-saran-news-c-1-1-noi1591-5028973-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797144955.0
+      },
+      {
+        "title": "बिहार क्राइम: घर में घुसकर मां-बेटी की हत्या, भाई-बहन गंभीर रूप से घायल; एक आरोपी गिरफ्तार",
+        "summary": "रोहतास के बिक्रमगंज में घर में घुसकर धारदार हथियार से हमला किए जाने से 70 वर्षीय अमरावती देवी और उनकी बेटी रीता देवी की मौत हो गई। सोनू गुप्ता और उनकी बहन गंभीर रूप से घायल हैं।",
+        "link": "https://www.amarujala.com/bihar/patna/one-accused-arrested-in-bikramganj-double-murder-case-rohtas-bihar-news-patna-news-c-1-1-noi1396-5028975-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797135163.0
+      },
+      {
+        "title": "बिहार: पेड़ काटने के विवाद में दो भाइयों के परिवारों के बीच मारपीट, घायल महिला की मौत",
+        "summary": "मुजफ्फरपुर के मोतीपुर थाना क्षेत्र में साझी जमीन पर लगे पेड़ को काटने के विवाद में दो भाइयों के परिवारों के बीच मारपीट हुई। हमले में घायल विजय राम की पत्नी कुंती देवी की पटना ले जाते समय मौत हो गई।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-woman-dies-following-assault-over-dispute-regarding-tree-felling-on-shared-land-muzaffarpur-news-c-1-1-noi1376-5028383-2026-12-12",
+        "source": "अमर उजाला",
+        "ts": 1797128573.0
+      },
+      {
+        "title": "बिहार: ऑर्केस्ट्रा की आड़ में चल रहा था देह व्यापार, तीन ठिकानों पर छापेमारी कर सात नाबालिगों का रेस्क्यू",
+        "summary": "पश्चिम चंपारण के शिकारपुर थाना क्षेत्र में ऑर्केस्ट्रा की आड़ में चल रहे देह व्यापार के धंधे का भंडाफोड़ हुआ है। प्रशासन और सामाजिक संगठनों की संयुक्त टीम ने तीन ठिकानों पर छापेमारी कर सात नाबालिग बच्चियों का रेस्क्यू…",
+        "link": "https://www.amarujala.com/bihar/west-champaran-human-trafficking-racket-busted-seven-minor-girls-rescued-five-suspects-detained-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797112397.0
       },
       {
         "title": "बिहार: सीएम सम्राट चौधरी ने बताया कितनी देर में पहुंच रही पुलिस, हत्या-डकैती और लूट के मामलों पर क्या बोले?",
@@ -33,55 +68,41 @@
         "ts": 1797056248.0
       },
       {
-        "title": "बिहार: मधेपुरा में भीषण सड़क हादसा, कार-ऑटो की आमने-सामने टक्कर में तीन की मौत; विरोध में जमकर हंगामा",
-        "summary": "मधेपुरा में शनिवार की सुबह भीषण सड़क हादसे में तीन लोगों की मौत हो गई, जबकि 5 लोग घायल हो गए। घटना ग्वालपाड़ा थाना क्षेत्र अंतर्गत एनएच-106 पर अरार घाट पुल से 50 मीटर पहले की है। कार और ऑटो में आमने-सामने की टक्कर हो गई।",
-        "link": "https://www.amarujala.com/bihar/kosi/madhepura-car-auto-collision-3-dead-many-injured-bihar-road-accident-bihar-news-kosi-news-c-1-1-noi1373-5025861-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797051958.0
-      },
-      {
         "title": "बिहार न्यूज: शादी के 17 दिन बाद पति पर जानलेवा हमला! पत्नी पर गला दबाने और जीभ काटने का आरोप",
         "summary": "भोजपुर के नरही गांव में शादी के महज 17 दिन बाद नवविवाहित दंपती के बीच विवाद का गंभीर मामला सामने आया है। पति ने पत्नी पर गला दबाकर हत्या की कोशिश करने और विरोध करने पर दांतों से उसकी जीभ काटकर अलग कर देने का आरोप लगाया…",
         "link": "https://www.amarujala.com/bihar/patna/newlywed-woman-accused-of-biting-off-husbands-tongue-17-days-after-marriage-patna-news-c-1-1-noi1565-5027632-2026-12-12",
         "source": "अमर उजाला",
         "ts": 1797049773.0
-      },
-      {
-        "title": "बिहार न्यूज: दरभंगा में बेकाबू ट्रक ने तीन बाइक को मारी टक्कर, एक की मौत; तीन लोग गंभीर रूप से घायल",
-        "summary": "दरभंगा के लहेरियासराय थाना क्षेत्र में दारू भट्ठी चौक के पास तेज रफ्तार ट्रक ने तीन बाइक को टक्कर मार दी। हादसे में पंडासराय निवासी संतोष कुमार दास की मौत हो गई, जबकि तीन लोग गंभीर रूप से घायल हुए हैं।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/uncontrolled-truck-wreaks-havoc-hits-three-bikes-one-death-three-in-critical-condition-darbhanga-news-c-1-1-noi1239-5025842-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797045819.0
-      },
-      {
-        "title": "बिहार: रांची जा रहे खगौल के चार दोस्तों की कार पुलिस वाहन से टकराई, दो युवकों की मौत; दो गंभीर",
-        "summary": "बिहार के खगौल से झारखंड के रांची बारात में शामिल होने जा रहे चार दोस्तों की कार हजारीबाग के चौपारण में दुर्घटनाग्रस्त हो गई।",
-        "link": "https://www.amarujala.com/bihar/khagaul-friends-car-accident-hazaribagh-two-killed-two-injured-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797044215.0
-      },
-      {
-        "title": "बिहार न्यूज: भीषण सड़क हादसे में दो दोस्तों की मौत, स्कॉर्पियो की टक्कर से बाइक सवारों ने तोड़ा दम",
-        "summary": "गोपालगंज के थावे थाना क्षेत्र के भगवानपुर गांव के पास तेज रफ्तार स्कॉर्पियो की टक्कर से बाइक सवार दो युवकों की मौत हो गई। दोनों घायलों ने सदर अस्पताल में इलाज के दौरान दम तोड़ दिया।",
-        "link": "https://www.amarujala.com/bihar/saran/gopalganj-a-speeding-scorpio-hit-a-motorcycle-two-young-men-died-while-undergoing-treatment-bihar-news-saran-news-c-1-1-noi1232-5026068-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797039183.0
-      },
-      {
-        "title": "Bihar News: 12 दिसंबर को बिहार पुलिस को मिलेगा राष्ट्रपति कलर अवॉर्ड, गृह मंत्री अमित शाह करेंगे सम्मानित",
-        "summary": "12 दिसंबर 2026 को बिहार पुलिस को राष्ट्रपति का कलर अवार्ड दिया जाएगा, जिसे गृह मंत्री पेश करेंगे। इसमें BISAP-5 परेड और 25 साल की उत्कृष्ट सेवा को खास तौर पर दिखाया जाएगा।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-police-receive-presidents-colour-award-2026-012-1702179.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796974267.0
       }
     ],
     "market": [
       {
-        "title": "अजी गुन्नु और युग्गु की मम्मी…संभावना सेठ को पति ने खास अंदाज किया बर्थ विश, शेयर की तस्वीरें",
-        "summary": "संभावना सेठ भोजपुरी की पॉपुलर एक्ट्रेस हैं. इस वक्त वो अपना मदरहुड एंजॉय कर रही हैं. आज संभावना अपना जन्मदिन मना रही हैं.",
-        "link": "https://www.tv9hindi.com/entertainment/bhojpuri/sambhavna-seth-birthday-husband-avinash-dwivedi-shares-special-wish-and-photos-3991090.html",
+        "title": "कानपुर में वायुसेना को सौंपा गया ओवरहॉल AN-32 विमान, राजनाथ सिंह ने बताया भारत का लक्ष्य",
+        "summary": "कानपुर के 1 बेस रिपेयर डिपो में ओवरहॉल AN-32 विमान वायुसेना को सौंपा गया. रक्षा मंत्री राजनाथ सिंह ने 2047 तक भारत को प्रमुख रक्षा निर्यातक बनाने का लक्ष्य दोहराया.",
+        "link": "https://www.tv9hindi.com/india/rajnath-singh-hands-over-overhauled-an-32-aircraft-to-indian-air-force-in-kanpur-3991809.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797094009.0
+        "ts": 1797169561.0
+      },
+      {
+        "title": "बिहार: प्रखंड कर्मी के बंद घर को चोरों ने बनाया निशाना, छह लाख के गहने और एक लाख नकद उड़ाए",
+        "summary": "पटना के बख्तियारपुर स्थित करनौती गांव में चोरों ने प्रखंड कर्मी के बंद घर का ताला तोड़कर करीब छह लाख रुपये के सोने-चांदी के गहने और एक लाख रुपये नकद चोरी कर लिए।",
+        "link": "https://www.amarujala.com/bihar/patna/theft-locked-house-block-employee-bakhtiyarpur-thieves-flee-jewellery-and-cash-patna-news-c-1-1-noi1474-5028978-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797142816.0
+      },
+      {
+        "title": "India-Canada Trade Deal: भारतीय सामान पर कनाडा में Zero Duty! डील से टेक्सटाइल, ज्वेलरी,फार्मा को कितना फायदा?",
+        "summary": "India Canada CEPA Deal Explained: भारत और कनाडा के बीच रिश्तों में अब एक नया आर्थिक अध्याय शुरू हो गया है। दोनों देशों ने लंबे वक्त से चल रही व्यापार समझौते की बातचीत पूरी कर ली है। इस डील के बाद",
+        "link": "https://hindi.oneindia.com/news/india/india-canada-cepa-deal-zero-duty-indian-exports-dairy-excluded-modi-mark-carney-2026-explained-1703311.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797128604.0
+      },
+      {
+        "title": "भारत-कनाडा CEPA डील: कपड़ा, जूते, तेल से लेकर आभूषण तक क्या-क्या होगा सस्ता?",
+        "summary": "भारत-कनाडा CEPA डील: कपड़ा, जूते, तेल से लेकर आभूषण तक क्या-क्या होगा सस्ता?",
+        "link": "https://www.amarujala.com/video/india-news/india-canada-cepa-deal-what-will-become-cheaper-from-textiles-footwear-and-oils-to-jewellery-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797121679.0
       },
       {
         "title": "'एक बिहारी सब पर भारी...सीधा मोतिहारी', 16 लाख की कार जीतने के लिए अंसारी का दावा वायरल",
@@ -124,29 +145,50 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur-touch-the-car-and-win-challenge-six-contestants-16-lakh-car-final-fight-2026-12-12",
         "source": "अमर उजाला",
         "ts": 1797025088.0
-      },
-      {
-        "title": "अच्छी खबर: बिहार में 6,600 करोड़ रुपये से अधिक का निवेश, रिलायंस और अमृत सीमेंट समेत 14 कंपनियों ने किए एमओयू",
-        "summary": "बिहार में औद्योगिक निवेश को बढ़ावा देने के लिए दिल्ली में आयोजित एंबेसडर्स एंड इन्वेस्टर्स मीट में 6,600 करोड़ रुपये से अधिक के 14 एमओयू हुए। इस दौरान एआई और बायोफ्यूल नीतियां लॉन्च की गईं।",
-        "link": "https://www.amarujala.com/bihar/patna/over-6-600-crore-investment-in-bihar-14-companies-including-reliance-and-amrit-cement-sign-mous-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796866003.0
       }
     ],
     "entertainment": [
       {
-        "title": "कौन हैं रघुराज किशोर तिवारी? फिर चुने गए ABVP के अध्यक्ष; श्रवण बी राज बने राष्ट्रीय महामंत्री",
-        "summary": "एबीवीपी (ABVP) ने ने 2026-27 के लिए अपनी नेशनल लीडरशिप की घोषणा कर दी है, जिसमें रघुराज किशोर तिवारी को अध्यक्ष बनाए रखा गया है और श्रवण बी. राज को राष्ट्रीय महामंत्री चुना गया है.",
-        "link": "https://www.tv9hindi.com/india/abvp-re-elects-raghuraj-kishore-tiwari-as-president-names-shravan-b-raj-secretary-3991086.html",
+        "title": "Year Ender 2026: 10 शादियां, 5 तलाक…इस साल किसका टूटा और किसने बसाया घर, चर्चा में रहीं ये जोड़ियां",
+        "summary": "Year Ender 2026: मनोरंजन जगत के लिए 2026 सेलिब्रिटीज के लिए उतार-चढ़ाव भरा रहा. जानिए किन सितारों की शादी हुई और किन सितारों का बसा बसाया घर टूट गया.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/film-tv-industry-2026-celebrity-weddings-divorces-breakups-marriages-separations-year-ender-3991744.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797090464.0
+        "ts": 1797168200.0
       },
       {
-        "title": "Neelam Giri-Ritesh Pandey Bhojpuri Song: रितेश पांडे-नीलम गिरी की जोड़ी ने उड़ाया गर्दा, भोजपुरी गाने 'मेला में झमेला' में गूंजी प्रियंका सिंह की आवाज",
-        "summary": "Mela Me Jhamela Bhojpuri Song: नीलम गिरी और रितेश पांडे के भोजपुरी गाने की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/mela-mein-jhamela-bhojpuri-song-neelam-giri-ritesh-pandey-song-goes-viral-in-priyanka-singh-voice-echoes-on-youtube-12454399#publisher=newsstand",
+        "title": "BJP की नई राष्ट्रीय कार्यकारिणी में बिहार का दबदबा: गिरिराज सिंह समेत 6 नेताओं को जगह, पवन सिंह भी शामिल",
+        "summary": "बीजेपी की नई राष्ट्रीय कार्यकारिणी में बिहार से 6 नेताओं को जगह मिली है.",
+        "link": "https://ndtv.in/bihar-news/bjp-national-executive-team-6-leaders-from-bihar-pawan-singh-also-got-major-responsibility-12457892#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797088792.0
+        "ts": 1797165167.0
+      },
+      {
+        "title": "इडली डोसा भोजपुरी गाने में यूट्यूब पर जलवा, अंजना सिंह बनीं दक्षिण भारतीय बहू, प्रियंका सिंह की आवाज में 2026 में पॉपुलर",
+        "summary": "इडली डोसा भोजपुरी गाने में अंजना सिंह की धूम, ससुराल में दक्षिण भारतीय बहू बन जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/idli-dosa-bhojpuri-song-anjana-singh-dakshin-bharatiya-bahu-new-bhojpuri-film-song-viral-12457272#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797149008.0
+      },
+      {
+        "title": "Piyariya Panhi Ke Bhojpuri Song: खेसारी लाल यादव का 2016 का भोजपुरी गाना, ज्वाला के पियरिया पनही के में दिखी रोमांटिक जोड़ी फिर हुई पॉपुलर",
+        "summary": "Piyariya Panhi Ke Bhojpuri Song: खेसारी लाल यादव का 2016 का पॉपुलर भोजपुरी गाना, खुशबू जैन के साथ रोमांटिक कैमेस्ट्री वायरल",
+        "link": "https://ndtv.in/bhojpuri-cinema/khesari-lal-yadav-piyariya-panhi-ke-bhojpuri-hit-songs-2016-still-popular-on-youtube-with-khushbu-jain-12456684#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797147059.0
+      },
+      {
+        "title": "गुरु रंधावा के दिल्ली कॉन्सर्ट पवन सिंह ने मचाया धमाल, भोजपुरी गाने लॉलीपॉप लागेलु पर पंजाबी सिंगर ने भी लगाए ठुमके",
+        "summary": "पंजाबी सिंगर गुरु रंधावा का दिल्ली में कॉन्सर्ट, भोजपुरी गाने पर पवन सिंह संग लगाए ठुमके",
+        "link": "https://ndtv.in/bollywood/guru-randhawa-delhi-concert-danced-with-pawan-singh-on-bhojpuri-song-lolipop-lagelu-escapes-injury-punjabi-singer-12456930#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797146979.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 13 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797129045.0
       },
       {
         "title": "Vikram Bhatt Father Death: विक्रम भट्ट के पिता का निधन, 90 साल की उम्र में दुनिया को कहा अलविदा",
@@ -154,27 +196,6 @@
         "link": "https://hindi.oneindia.com/news/entertainment/vikram-bhatt-father-death-dies-at-the-age-of-90-1703157.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1797088198.0
-      },
-      {
-        "title": "NDTV BIHAR SAMVAAD 2026: 'बिहार में ऐसे कलाकार भी हैं...', जब डिंपल भूमि की गायकी सुनकर राजस्थान में हैरान रह गए लोग",
-        "summary": "डिंपल भूमि ने बताया कैसे बदल रही बिहार के लोकसंगीत की दुनिया",
-        "link": "https://ndtv.in/bhojpuri-cinema/dimpal-bhumi-reveals-how-singing-performance-in-rajasthan-leaves-audience-surprised-and-changes-perception-of-bihar-folk-music-12455147#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797086760.0
-      },
-      {
-        "title": "NDTV Bihar Samvaad 2026: 'अश्लीलता से दूर रहने के लिए ठुकराईं दर्जनों फिल्में', स्मृति सिन्हा ने खोले भोजपुरी इंडस्ट्री के राज",
-        "summary": "स्मृति सिन्हा ने बताई भोजपुरी इंडस्ट्री में महिलाओं की स्थिति",
-        "link": "https://ndtv.in/bollywood/smrity-sinha-reveals-dark-secrets-of-bhojpuri-industry-says-rejected-dozens-of-films-over-vulgarity-ndtv-exclusive-12454913#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797084776.0
-      },
-      {
-        "title": "Jodi Siya Ram Ke Bhojpuri Song: शिल्पी राज की आवाज में सुनिए सीता-राम की जोड़ी की महिमा, नीलम गिरी के अंदाज ने बनाया जबरदस्त",
-        "summary": "Jodi Siya Ram Ke Bhojpuri Song: राम-सीता के पवित्र रिश्ते पर बना ये भोजपुरी गाना, शिल्पी राज की आवाज ने बनाया खास",
-        "link": "https://ndtv.in/bhojpuri-cinema/jodi-siya-ram-ke-bhojpuri-song-celebrating-divine-duo-of-sita-ram-shilpi-raj-voice-neelam-giri-dance-made-it-hit-12454481#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797076054.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 12 दिसंबर के मुख्य और ताजा समाचार",
@@ -191,90 +212,83 @@
         "ts": 1797052736.0
       },
       {
-        "title": "रिपोर्ट: PM मोदी, मैक्रों और बिल गेट्स समेत लाखों के पासपोर्ट डेटा लीक, 6 देशों के सिस्टम में क्या मिली खामी?",
-        "summary": "दुनिया के कई बड़े नेताओं और चर्चित हस्तियों के निजी दस्तावेजों की सुरक्षा पर बड़ा सवाल खड़ा हो गया है। प्रधानमंत्री नरेंद्र मोदी समेत कई विश्व नेताओं, शाही परिवारों के सदस्यों, कारोबारियों और फिल्मी सितारों के पासपोर्ट…",
-        "link": "https://hindi.oneindia.com/news/international/global-data-breach-pm-modi-top-leaders-royals-passport-data-exposed-six-countries-1702143.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796973318.0
-      },
-      {
-        "title": "Janhvi Kapoor के बेडरूम में घुसा अनजान शख्स, देखते ही बोला 'My Wife', एक्ट्रेस के घर में बिताए 2 घंटे",
-        "summary": "Janhvi Kapoor: बॉलीवुड एक्ट्रेस जाह्नवी कपूर की सुरक्षा से जुड़ा एक चौंकाने वाला मामला सामने आया है। कुछ दिन पहले एक अनजान शख्स उनकी प्रॉपर्टी में स्क्रिप्ट राइटर बनकर दाखिल हो गया था। अब इस मामले में नए खुलासे हुए हैं।",
-        "link": "https://hindi.oneindia.com/news/entertainment/janhvi-kapoor-bedroom-an-unknown-man-entered-said-my-wife-upon-seeing-her-spent-2-hours-1702161.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1796972620.0
+        "title": "बिहार: लीची के बागान में पेड़ से लटका मिला आर्केस्ट्रा डांसर का शव, परिजनों ने जताई हत्या की आशंका",
+        "summary": "मुजफ्फरपुर के मीनापुर में लीची के बागान में पेड़ से लटका आर्केस्ट्रा डांसर बलराम महतो का शव मिला। वह सीतामढ़ी का रहने वाला था और शादी समारोह में कार्यक्रम करने आया था।",
+        "link": "https://www.amarujala.com/bihar/bihar-body-of-an-orchestra-dancer-found-hanging-from-a-tree-in-a-litchi-orchard-2026-12-10",
+        "source": "अमर उजाला",
+        "ts": 1796868730.0
       }
     ],
     "politics": [
       {
-        "title": "कर्नाटक में गोहत्या कानून पर सियासी संग्राम, मंड्या में भाजपा का प्रदर्शन; पुलिस से हुई झड़प",
-        "summary": "कर्नाटक में गोहत्या निषेध कानून को लेकर कांग्रेस और भाजपा के बीच टकराव तेज हो गया है। राज्य सरकार के गो-संरक्षण एवं पशु-संरक्षण कानून में बदलाव के कथित कदम के विरोध में शनिवार को मंड्या में भाजपा कार्यकर्ताओं ने…",
-        "link": "https://www.jagran.com/news/national-political-battle-over-the-anti-cow-slaughter-law-in-karnataka-bjp-holds-protest-in-mandya-40466845.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797120921.0
-      },
-      {
-        "title": "विदेश से बिना लिमिट मंगा सकेंगे कच्ची चीनी, सप्लाई बढ़ाने के लिए सरकार ने दी छूट",
-        "summary": "विदेश व्यापार महानिदेशालय (डीजीएफटी) की ओर से शनिवार को जारी अधिसूचना के अनुसार, कच्ची चीनी की आयात नीति को अब 'फ्री' श्रेणी में रखा गया है। हालांकि, आयातकों को इसके लिए पंजीकरण प्रमाणपत्र लेना अनिवार्य होगा। यह…",
-        "link": "https://www.jagran.com/news/national-raw-sugar-can-be-imported-from-abroad-without-any-limits-40466888.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797120701.0
-      },
-      {
-        "title": "हेलिकॉप्टर से हो रही थी पुष्प वर्षा, बैलेंस बिगड़ा और गिर गया लोहे का पिलर… सामूहिक विवाह के दौरान 3 जोड़े घायल",
-        "summary": "मध्य प्रदेश के ओरछा में एक सामूहिक विवाह सम्मेलन में हेलिकॉप्टर से पुष्प वर्षा के दौरान बड़ा हादसा हो गया. तेज हवा के दबाव से मंच का एक हिस्सा ढह गया, जिससे तीन नवविवाहित जोड़े घायल हो गए.",
-        "link": "https://www.tv9hindi.com/state/madhya-pradesh/orchha-mass-marriage-accident-helicopter-wind-collapses-stage-three-couples-injured-3991110.html",
+        "title": "चलती स्कूटी पर हीरो बनने चला शख्स, दोस्त को मारी टक्कर; वायरल हुआ खतरनाक स्टंट का वीडियो",
+        "summary": "चलती स्कूटी पर खड़े होकर दोनों हाथ हवा में उठाना एक बंदा को भारी पड़ गया. स्टंट के दौरान उसका बैलेंस बिगड़ा और वह दोस्त की स्कूटी से टकरा गया. हादसे का वीडियो सोशल मीडिया पर वायरल हो रहा है.",
+        "link": "https://www.tv9hindi.com/trending/man-attempts-bollywood-style-stunt-on-moving-scooter-crashes-into-friend-3991846.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797095704.0
+        "ts": 1797172742.0
       },
       {
-        "title": "क्या निशांत को डिप्टी CM बनायेंगे? सम्राट चौधरी ने कहा ‘नीतीश जी का आदेश आएगा आधे मिनट में चिट्ठी निकाल देंगे’",
-        "summary": "बिहार के मुख्यमंत्री सम्राट चौधरी ने नीतीश कुमार के बेटे निशांत कुमार को डिप्टी सीएम बनाए जाने की चर्चाओं पर बड़ा बयान दिया है. उन्होंने कहा कि यह फैसला नीतीश कुमार की पार्टी को लेना है. नीतीश कुमार का फरमान आते ही आधे…",
-        "link": "https://ndtv.in/india/samrat-chaudhary-says-decision-on-nitish-kumar-son-as-deputy-cm-lies-with-jd-u-and-nitish-kumar-12455595#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797094852.0
-      },
-      {
-        "title": "ममता की कार पर फेंके अंडे, अभिषेक के ड्राइवर-साथी पर FIR…सीएम शुभेंदु की चेतावनी से सियासी संग्राम",
-        "summary": "कोलकाता के न्यू अलीपुर में ममता बनर्जी की कार को करीब 40 मिनट तक रोके जाने का मामला गरमा गया है. वहीं मुख्यमंत्री शुभेंदु अधिकारी ने कानूनी कार्रवाई की चेतावनी दी है.",
-        "link": "https://www.tv9hindi.com/india/mamata-banerjee-car-stopped-kolkata-abhishek-attacked-eggs-suvendu-adhikari-warns-of-action-3991099.html",
+        "title": "इंडोनेशिया में बड़ा हादसा, ट्रेनिंग के दौरान सेना का हेलिकॉप्टर क्रैश; 6 जवानों की मौत",
+        "summary": "इंडोनेशिया के वेस्ट जावा में ट्रेनिंग एक्सरसाइज के दौरान सेना का बेल-412EP हेलीकॉप्टर क्रैश हो गया. हादसे में छह सैनिकों की मौत हो गई, जबकि एक जवान घायल है. सैन्य नियमों के तहत दुर्घटना की जांच होगी.",
+        "link": "https://www.tv9hindi.com/world/indonesia-army-helicopter-crash-six-soldiers-killed-in-west-java-3991839.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797094638.0
+        "ts": 1797171797.0
       },
       {
-        "title": "SA-W vs IND-W: भारत-साउथ अफ्रीका टेस्ट मैच ड्रॉ पर खत्म, महिला क्रिकेट में 4 साल बाद हुआ ऐसा",
-        "summary": "SA-W vs IND-W Only Test Match: भारत और साउथ अफ्रीका की महिला क्रिकेट टीमों के बीच खेला गया इकलौता टेस्ट मैच ड्रॉ पर खत्म हुआ. मुकाबले के आखिरी दिन रोमांचक टक्कर देखने को मिली.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/south-africa-women-vs-india-women-only-test-gqeberha-match-drawn-harmanpreet-kaur-3991101.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797094153.0
-      },
-      {
-        "title": "‘वो 20 हजार करोड़ रुपए कचरे में जाए, मुझे फर्क नहीं पड़ता’, शराबबंदी से राजस्व नुकसान के सवाल पर बोले सम्राट चौधरी",
-        "summary": "NDTV बदलता बिहार कार्यक्रम में अपनी बात रखते सीएम सम्राट चौधरी.",
-        "link": "https://ndtv.in/india/bihar-cm-samrat-choudhary-on-prohibition-said-i-dont-think-about-revenue-loss-due-to-liquor-ban-12455491#publisher=newsstand",
+        "title": "संजय झा के बहाने नीतीश की बड़ी रणनीति, गठबंधन, सामाजिक समीकरण और जेडीयू का भविष्य",
+        "summary": "जेडीयू की आज पटना में हुई बैठक में संजय कुमार झा को पार्टी का नया राष्ट्रीय अध्यक्ष चुना गया. वो पार्टी के संस्थापक नीतीश कुमार की जगह लेंगे.",
+        "link": "https://ndtv.in/blogs/why-nitish-kumar-chose-sanjay-jha-as-jdu-president-bjp-alliance-and-political-legacy-12457815#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797093384.0
+        "ts": 1797160047.0
       },
       {
-        "title": "लालू जी की उत्पत्ति में ही भाजपा का सहयोग रहा है... RJD को लेकर पूछे गए सवाल पर बोले CM सम्राट चौधरी",
-        "summary": "पटना में एनडीटीवी के कार्यक्रम में बिहार के मुख्यमंत्री सम्राट चौधरी से बातचीत करते राहुल कंवल.",
-        "link": "https://ndtv.in/india/cm-samrat-chaudhary-spoke-in-response-to-a-question-about-the-rjd-12455148#publisher=newsstand",
+        "title": "JDU के राष्ट्रीय अध्यक्ष बने संजय झा, नीतीश कुमार ने कहा - अब सब कुछ आपको ही देखना है",
+        "summary": "बिहार के पूर्व मुख्यमंत्री नीतीश कुमार के साथ संजय झा.",
+        "link": "https://ndtv.in/india/sanjay-jha-becomes-jdu-national-president-12457662#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797090154.0
+        "ts": 1797158729.0
       },
       {
-        "title": "UP: बेसमेंट में खड़ी कार से मिली युवक की सड़ी-गली लाश, बदबू आने से खुला राज",
-        "summary": "गाजियाबाद की प्रतीक ग्रैंड सिटी सोसाइटी में एक कार के अंदर युवक का शव मिलने से हड़कंप मच गया. शव 4-5 दिन पुराना बताया जा रहा है, जिससे दुर्गंध आ रही थी. मृतक राहुल यादव, हरियाणा का रहने वाला था.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ghaziabad-man-found-dead-in-car-in-society-parking-3991079.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797089415.0
+        "title": "Chennai Tiger Rescue: कैसे दबोचा गया 9वें दिन आदमखोर बाघ? चिड़ियाघर नहीं तो कहां गुजरेगी जिंदगी? सजा मिलेगी?",
+        "summary": "Tiger T-37 Rescue Operation: तमिलनाडु के चेन्नई स्थित वंडालूर बचाव एवं पुनर्वास केंद्र से भागे 12 साल के बाघ T-37 को आठ दिनों की तलाश के बाद रविवार, 13 दिसंबर 2026 की सुबह जिंदा पकड़ लिया गया। सुबह 4:31 बजे उसे",
+        "link": "https://hindi.oneindia.com/news/india/chennai-tiger-rescue-timeline-how-man-eater-tiger-captured-on-day-9-what-happens-next-explained-1703451.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797158378.0
       },
       {
-        "title": "'AI कभी गुरुजी की जगह नहीं ले सकता क्योंकि उसमें दिल नहीं होता' पटना में बोले सुपर 30 के आनंद कुमार",
-        "summary": "आनंद कुमार ने मंच से घोषणा करते हुए कहा कि सुपर 30 के मॉडल की सफलता के बाद अब उन्होंने इसे पूरी तरह से ऑनलाइन करने की कोशिश की है.",
-        "link": "https://ndtv.in/education/ndtv-badalta-bihar-anand-kumar-super-30-on-ai-threat-to-teachers-bihar-education-reforms-12455295#publisher=newsstand",
+        "title": "Andhra Pradesh Accident: हाईवे पर कार और सरकारी बस की जोरदार भिड़ंत, 5 की मौत-2 गंभीर, कैसे हुआ हादसा?",
+        "summary": "Andhra Pradesh Accident: आंध्र प्रदेश के अनाकापल्ले जिले में रविवार (13 दिसंबर) तड़के चेन्नई-कोलकाता नेशनल हाईवे-16 पर भीषण सड़क हादसा हो गया। गलत दिशा से आ रही एक कार सामने से आ रही आंध्र प्रदेश राज्य सड़क परिवहन निगम…",
+        "link": "https://hindi.oneindia.com/news/india/andhra-pradesh-accident-reason-5-killed-2-seriously-injured-car-bus-collision-highway-anakapalli-1703391.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797150179.0
+      },
+      {
+        "title": "भाजपा ने घोषित की राष्ट्रीय कार्यकारिणी, आडवाणी और मुरली मनोहर जोशी भी शामिल; 95 सदस्यों में कौन-कौन",
+        "summary": "पीएम मोदी, आडवाणी और जोशी समेत राष्ट्रीय स्तर के 7 नेता सूची में हैं. इसके अलावा यूपी, बिहार, गुजरात, मध्य प्रदेश समेत तमाम राज्यों से अलग-अलग नेताओं को राष्ट्रीय कार्यकारिणी में जगह दी गई है.",
+        "link": "https://ndtv.in/india/bjp-national-executive-narendra-modi-lk-advani-and-murli-manohar-joshi-among-95-leaders-12457300#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797089177.0
+        "ts": 1797149453.0
+      },
+      {
+        "title": "ऐलान से पहले ही संजय झा की बधाई के लगे पोस्टर, बाद में हटाए, दोपहर में नीतीश की बड़ी मीटिंग",
+        "summary": "पटना में संजय झा को बधाई के लगे पोस्टर",
+        "link": "https://ndtv.in/bihar-news/sanjay-jha-as-jdu-national-president-appointment-of-congratulatory-poster-put-up-in-patna-12457176#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797147300.0
+      },
+      {
+        "title": "बौद्ध सम्मेलन: विदेशी मेहमानों ने देखी भगवान बुद्ध की विरासत, कुटागारशाला विहार में निकली हेरिटेज वॉक",
+        "summary": "बिहार के इस ऐतिहासिक शहर में रविवार को दुनिया भर से आए मेहमानों का ऐसा जमावड़ा लगा कि हर कोई यहां के अतीत को जानने के लिए उत्सुक दिखा। किसी ने प्राचीन विरासत को कैमरे में कैद किया तो कोई इतिहास की कहानियां सुनकर हैरान…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-international-buddhist-conference-2026-third-day-heritage-walk-kolhua-kutagarshala-vihar-muzaffarpur-news-c-1-1-noi1236-5028977-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797145339.0
+      },
+      {
+        "title": "बिहार: CTET परीक्षा में दूसरे अभ्यर्थी की जगह दे रहा था एग्जाम, बायोमेट्रिक जांच में पकड़ा गया सॉल्वर",
+        "summary": "मुजफ्फरपुर के अहियापुर स्थित चिल्ड्रन पैराडाइज पब्लिक स्कूल परीक्षा केंद्र पर CTET में दूसरे अभ्यर्थी की जगह परीक्षा दे रहे चंदन कुमार को पकड़ा गया।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-fraud-exposed-during-ctet-exam-solver-caught-attempting-on-behalf-of-another-candidate-muzaffarpur-news-c-1-1-noi1376-5028963-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797143428.0
       }
     ]
   }
