@@ -1,81 +1,123 @@
 {
-  "updated_at": "2026-12-14T05:33:13+05:30",
-  "sources_ok": 8,
+  "updated_at": "2026-12-14T21:47:16+05:30",
+  "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "उदयपुर में युवक की हत्या के बाद तनाव, 24 घंटे के लिए इंटरनेट बंद",
-        "summary": "उदयपुर में युवक की हत्या के बाद तनाव फैल गया है. प्रशासन ने 24 घंटे के लिए इंटरनेट बंद किया और कई इलाकों में धारा 163 लागू की. मुख्य आरोपी अरमान पुलिस मुठभेड़ में घायल हुआ.",
-        "link": "https://www.tv9hindi.com/videos/udaipur-tension-in-after-youth-murder-internet-suspended-for-24-hours-3992026.html",
+        "title": "बुढापे में चढ़ी सनक! ऑटोरिक्शा में पर्दा लगाकर बच्चों से किया कुकर्म, केरल पुलिस ने पहुंचाया जेल",
+        "summary": "केरल के कन्नूर में एक शर्मनाक घटना सामने आई है, जहां 66 वर्षीय इब्राहिम टी को मासूम बच्चों के यौन शोषण के आरोप में गिरफ्तार किया गया है. पुलिस ने POCSO एक्ट के तहत मामला दर्ज किया है.",
+        "link": "https://www.tv9hindi.com/state/kerala-child-abuse-elderly-arrest-pocso-kannur-auto-rickshaw-3992877.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797186593.0
+        "ts": 1797259832.0
       },
       {
-        "title": "दिल्ली: नरेला में एक घर से दो मासूम बच्चों के शव मिलने से सनसनी, एक महिला और बच्ची गंभीर हालत में मिलीं",
-        "summary": "दिल्ली के नरेला में एक घर के अंदर दो मासूम बच्चों के शव मिलने से हड़कंप मच गया है. घर में एक महिला और एक अन्य बच्ची भी घायल अवस्था में मिलीं. पुलिस ने घायलों को अस्पताल पहुंचाया.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/narela-two-children-found-dead-woman-and-a-child-injured-in-house-3991986.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797181354.0
+        "title": "Gangster Amandeep Singh Purewal कौन है? US में छिपा, टिम्मी चावला मर्डर केस में इंटरपोल का रेड कॉर्नर नोटिस",
+        "summary": "Gangster Amandeep Singh Purewal Red Corner Notice: पंजाब के नकोदर में कपड़ा कारोबारी भूपिंदर सिंह उर्फ टिम्मी चावला और उनके पुलिस सुरक्षाकर्मी मंदीप सिंह की हत्या के मामले में बड़ा मोड़ आ गया है। इंटरपोल ने अमेरिका में…",
+        "link": "https://hindi.oneindia.com/news/india/who-is-gangster-amandeep-singh-purewal-interpol-red-corner-notice-in-timmy-chawla-murder-case-1704041.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797248302.0
       },
       {
-        "title": "बिहार: गोलगप्पे के पैसे मांगना दुकानदार को पड़ा भारी, युवकों ने घेरकर पीट-पीटकर अधमरा किया; जानिए पूरा मामला",
-        "summary": "सीवान के सराय थाना क्षेत्र के चाप गांव स्थित रेलवे क्रॉसिंग के पास गोलगप्पे के पैसे मांगना एक दुकानदार को भारी पड़ गया। गोलगप्पे खाने के बाद पैसे मांगने पर कुछ युवकों ने दुकानदार को घेर लिया और बेरहमी से पिटाई कर अधमरा…",
-        "link": "https://www.amarujala.com/bihar/saran/siwan-golgappa-vendor-brutally-beaten-over-money-demand-youths-flee-saran-news-c-1-1-noi1591-5028973-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797144955.0
+        "title": "Bihar News: अमित शाह के बिहार दौरे में 20,412 करोड़ की योजनाओं की सौगात, पुलिस सम्मान से लेकर 8 लाख आवासों तक बड़े ऐलान",
+        "summary": "दो दिवसीय बिहार दौरे पर, अमित शाह ने पुलिस, सहकारिता, बैंकों और ग्रामीण आवास के लिए 20,412 करोड़ रुपये की परियोजनाओं का शुभारंभ और शिलान्यास किया।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-projects-amid-shah-visit-cooperatives-police-housing-012-1703907.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797237922.0
       },
       {
-        "title": "बिहार क्राइम: घर में घुसकर मां-बेटी की हत्या, भाई-बहन गंभीर रूप से घायल; एक आरोपी गिरफ्तार",
-        "summary": "रोहतास के बिक्रमगंज में घर में घुसकर धारदार हथियार से हमला किए जाने से 70 वर्षीय अमरावती देवी और उनकी बेटी रीता देवी की मौत हो गई। सोनू गुप्ता और उनकी बहन गंभीर रूप से घायल हैं।",
-        "link": "https://www.amarujala.com/bihar/patna/one-accused-arrested-in-bikramganj-double-murder-case-rohtas-bihar-news-patna-news-c-1-1-noi1396-5028975-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797135163.0
-      },
-      {
-        "title": "बिहार: पेड़ काटने के विवाद में दो भाइयों के परिवारों के बीच मारपीट, घायल महिला की मौत",
-        "summary": "मुजफ्फरपुर के मोतीपुर थाना क्षेत्र में साझी जमीन पर लगे पेड़ को काटने के विवाद में दो भाइयों के परिवारों के बीच मारपीट हुई। हमले में घायल विजय राम की पत्नी कुंती देवी की पटना ले जाते समय मौत हो गई।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-woman-dies-following-assault-over-dispute-regarding-tree-felling-on-shared-land-muzaffarpur-news-c-1-1-noi1376-5028383-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797128573.0
-      },
-      {
-        "title": "बिहार: ऑर्केस्ट्रा की आड़ में चल रहा था देह व्यापार, तीन ठिकानों पर छापेमारी कर सात नाबालिगों का रेस्क्यू",
-        "summary": "पश्चिम चंपारण के शिकारपुर थाना क्षेत्र में ऑर्केस्ट्रा की आड़ में चल रहे देह व्यापार के धंधे का भंडाफोड़ हुआ है। प्रशासन और सामाजिक संगठनों की संयुक्त टीम ने तीन ठिकानों पर छापेमारी कर सात नाबालिग बच्चियों का रेस्क्यू…",
-        "link": "https://www.amarujala.com/bihar/west-champaran-human-trafficking-racket-busted-seven-minor-girls-rescued-five-suspects-detained-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797112397.0
-      },
-      {
-        "title": "बिहार: सीएम सम्राट चौधरी ने बताया कितनी देर में पहुंच रही पुलिस, हत्या-डकैती और लूट के मामलों पर क्या बोले?",
-        "summary": "बिहार पुलिस को राष्ट्रीय स्तर पर मिले बड़े सम्मान के बाद राज्य सरकार ने सुरक्षा व्यवस्था को लेकर अपनी प्राथमिकताएं सामने रखीं। समारोह में मुख्यमंत्री ने पुलिस की उपलब्धियों के साथ भविष्य की चुनौतियों का भी जिक्र किया।",
-        "link": "https://www.amarujala.com/bihar/bihar-police-gets-president-s-colour-award-cm-samrat-choudhary-highlights-security-reforms-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797060354.0
-      },
-      {
-        "title": "अमित शाह का बिहार दौरा: बिहार पुलिस को सम्मान देकर गृह मंत्री ने क्या कहा, 2005 से किन चीजों की तुलना की?",
-        "summary": "बिहार पुलिस को राष्ट्रपति निशान से सम्मानित किया जाना राज्य के लिए बड़ी उपलब्धि है। इस सम्मान के बीच केंद्रीय गृह मंत्री अमित शाह ने पुलिस के सामने भविष्य की कई चुनौतियां भी रखीं।",
-        "link": "https://www.amarujala.com/bihar/bihar-police-receives-president-s-colour-award-amit-shah-highlights-future-security-challenges-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797058811.0
-      },
-      {
-        "title": "मधेपुरा में दो सड़क हादसों से मचा हड़कंप, तीन की मौत और आठ घायल",
-        "summary": "मधेपुरा जिले में शनिवार (12 दिसंबर 2026) को दो अलग-अलग सड़क हादसों ने लोगों को दहला दिया. अरार थाना क्षेत्र में कार और ऑटो की आमने-सामने टक्कर में तीन लोगों की मौके पर मौत हो गई. हादसे में पांच लोग घायल हुए हैं. वहीं…",
-        "link": "https://www.abplive.com/states/bihar/madhepura-news-two-road-accidents-three-dead-eight-injured-ann-3226203",
+        "title": "मुजफ्फरपुर में मुठभेड़, 9 केसों का आरोपी रोशन सहनी पुलिस की गोली से घायल",
+        "summary": "बिहार में अपराधियों के खिलाफ पुलिस की कार्रवाई तेज हो गई है. मुजफ्फरपुर में सोमवार (14 दिसंबर 2026) तड़के पुलिस और अपराधियों के बीच मुठभेड़ हुई. इसमें तीन जिलों के 9 आपराधिक मामलों में वांछित रोशन सहनी गोली लगने से घायल…",
+        "link": "https://www.abplive.com/states/bihar/muzaffarpur-police-encounter-roshan-sahni-injured-bihar-news-ann-3226994",
         "source": "ABP लाइव",
-        "ts": 1797056248.0
+        "ts": 1797237657.0
       },
       {
-        "title": "बिहार न्यूज: शादी के 17 दिन बाद पति पर जानलेवा हमला! पत्नी पर गला दबाने और जीभ काटने का आरोप",
-        "summary": "भोजपुर के नरही गांव में शादी के महज 17 दिन बाद नवविवाहित दंपती के बीच विवाद का गंभीर मामला सामने आया है। पति ने पत्नी पर गला दबाकर हत्या की कोशिश करने और विरोध करने पर दांतों से उसकी जीभ काटकर अलग कर देने का आरोप लगाया…",
-        "link": "https://www.amarujala.com/bihar/patna/newlywed-woman-accused-of-biting-off-husbands-tongue-17-days-after-marriage-patna-news-c-1-1-noi1565-5027632-2026-12-12",
+        "title": "बिहार: सरकारी कर्मी की गोली मारकर हत्या, बड़े भाई हिरासत में; अनुकंपा की नौकरी और पैसों को लेकर था विवाद",
+        "summary": "अररिया में सोमवार तड़के एक सरकारी कर्मी की गोली मारकर हत्या कर दी गई। घटना के बाद इलाके में हड़कंप मच गया। पुलिस की शुरुआती जांच में हत्या के पीछे पारिवारिक विवाद की बात सामने आई है।",
+        "link": "https://www.amarujala.com/bihar/araria-murder-compassionate-job-dispute-suspected-behind-clerk-s-killing-brother-in-police-custody-2026-12-14",
         "source": "अमर उजाला",
-        "ts": 1797049773.0
+        "ts": 1797231092.0
+      },
+      {
+        "title": "बिहार: मुंगेर के धरहरा रेलवे स्टेशन पर ताबड़तोड़ फायरिंग, टिकट संचालक को घेरकर पीटा, सीसीटीवी फुटेज सामने आया",
+        "summary": "धरहरा रेलवे स्टेशन पर टिकट संचालक पर आधा दर्जन लोगों ने हमला कर दिया। मारपीट के बाद दहशत फैलाने के लिए तीन राउंड फायरिंग की गई। पुलिस को मौके से खोखा और CCTV फुटेज मिले हैं।",
+        "link": "https://www.amarujala.com/bihar/munger/ticket-operator-assaulted-at-dharhara-station-three-rounds-fired-munger-news-c-1-1-noi1377-5031830-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797230041.0
+      },
+      {
+        "title": "भोजपुरी और मगही गायक रोशन रोही गिरफ्तार, SP के निर्देश पर SIT की कार्रवाई",
+        "summary": "भोजपुरी और मगही के चर्चित गायक रोशन रोही को नवादा की पुलिस ने हाजीपुर से गिरफ्तार किया है. यह कार्रवाई बीते रविवार (13 दिसंबर, 2026) की रात हुई है. नवादा के एसपी के निर्देश पर एसआईटी ने एक्शन लिया है. पूरा मामला पेट्रोल…",
+        "link": "https://www.abplive.com/states/bihar/bhojpuri-and-magahi-singer-rashan-rohi-arrested-by-sit-nawada-police-ann-3226903",
+        "source": "ABP लाइव",
+        "ts": 1797227201.0
+      },
+      {
+        "title": "मुजफ्फरपुर में पुलिस मुठभेड़: 25 हजार के इनामी बदमाश रोशन सहनी के पैर में लगी गोली, होमगार्ड जवान भी घायल",
+        "summary": "तीन जिलों में नौ आपराधिक मामलों में वांछित 25 हजार का इनामी रोशन सहनी मुजफ्फरपुर में पुलिस मुठभेड़ के दौरान घायल हो गया। जवाबी फायरिंग में उसके पैर में गोली लगी, जबकि एक होमगार्ड जवान भी घायल हुआ।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-police-encounter-with-criminal-25000-reward-wanted-in-three-districts-jawan-injured-muzaffarpur-news-c-1-1-noi1376-5032060-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797222363.0
+      },
+      {
+        "title": "बिहार: शराब के लिए मां से मांगे पैसे, इनकार करने पर कर दी हत्या; दो साल बाद बेटे को आजीवन कारावास",
+        "summary": "शराब पीने के लिए पैसे नही देने पर बेटे ने मां की हत्या कर दी थी। इसी मामले में सोमवार को औरंगाबाद व्यवहार न्यायालय की जिला जज-4 दिव्या वशिष्ठ की अदालत ने बेटे को आजीवन कारावास की सजा सुनाई।",
+        "link": "https://www.amarujala.com/bihar/gaya/mother-refused-give-money-for-alcohol-son-killed-aurangabad-bihar-court-convicted-life-imprisonment-gaya-news-c-1-1-noi1244-5033537-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797219561.0
+      },
+      {
+        "title": "बिहार: वैशाली में बंगाल पुलिस की बड़ी कार्रवाई, काजू व्यवसायी का अपहरण करने वाले पांच बदमाश धराए, कार भी बरामद",
+        "summary": "पश्चिम बंगाल के काजू कारोबारी और उसके अकाउंटेंट के अपहरण के मामले में पुलिस ने वैशाली से पांच आरोपियों को गिरफ्तार किया है। दोनों अपहृतों को पहले ही सकुशल बरामद किया जा चुका है। पुलिस ने वारदात में इस्तेमाल वैगनार कार…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-west-bengal-cashew-trader-kidnapping-five-accused-arrested-vaishali-hajipur-news-muzaffarpur-news-c-1-1-noi1236-5030338-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797215563.0
       }
     ],
     "market": [
+      {
+        "title": "रेको डिक हमले में पाकिस्तान की स्क्रिप्ट पर दुनिया को नहीं आ रहा यकीन, टूट गया असीम मुनीर का वादा",
+        "summary": "इस हमले ने निवेशकों का भरोसा पाकिस्तान के साथ-साथ असीम मुनीर से भी तोड़ दिया है. (फोटो-AFP)",
+        "link": "https://ndtv.in/world-news/why-world-not-buying-pakistan-narrative-on-reko-diq-attack-asim-munir-promise-broken-12462793#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797255517.0
+      },
+      {
+        "title": "Microsoft Azure की तरह साल 2026 में हुए सबसे बड़े आउटेज, टेक्निकल ग्लिच ने कब-कब रोकी दुनिया की रफ्तार?",
+        "summary": "माइक्रोसॉफ्ट एज्योर की तरह दुनिया में इस साल कई बड़े आउटेज हुए, जिससे दुनियाभर में कई उड़ानें प्रभावित हुईं, कामकाज ठप पड़ गया और सोशल मीडिया एप्स भी कुछ समय के लिए बंद हो गए।",
+        "link": "https://www.jagran.com/news/national-global-outage-in-2026-like-microsoft-azure-technical-glitch-outlook-to-meta-youtube-discord-whatsapp-facebook-instagram-40468580.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797255287.0
+      },
+      {
+        "title": "बिहार के निवेश के लिए गुजरात में अभियान, अहमदाबाद और सूरत में इन्वेस्टर्स मीट; 17-18 फरवरी को पटना में होगा ग्लोबल समिट",
+        "summary": "बिहार ने वस्त्र, एफएमसीजी और विनिर्माण के अवसरों को रेखांकित करते हुए अहमदाबाद और सूरत में निवेशक मीट आयोजित की और फरवरी 2027 में पटना में कंपनियों को आमंत्रित किया।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-investment-outreach-gujarat-meets-ahead-of-patna-summit-2027-012-1704017.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797246123.0
+      },
+      {
+        "title": "अनंत सिंह की बेटी शिवांगी के मामले में सामने आए बड़े दामाद, बताई सच्चाई",
+        "summary": "अनंत सिंह की छोटी बेटी शिवांगी की शादी के बाद सोशल मीडिया पर आई तलाक की खबरों ने पूरे परिवार को गहरा सदमा दिया है. खुद अनंत सिंह की ओर से ऐसी खबरों का खंडन किया गया और कहा गया कि जो भी सोशल मीडिया पर चल रहा है वो गलत…",
+        "link": "https://www.abplive.com/states/bihar/anant-singh-eldest-son-in-law-kumar-punit-speaks-on-shivangi-singh-divorce-matter-3226940",
+        "source": "ABP लाइव",
+        "ts": 1797231285.0
+      },
+      {
+        "title": "बिहार: अनंत सिंह के दामाद ने शिवांगी-ऋषिकेश के तलाक की खबरों पर क्या कहा, किस पर हमला बोला?",
+        "summary": "सोशल मीडिया पर एक चर्चित परिवार को लेकर ऐसी बातें सामने आने लगीं, जिसने रिश्तों और जिम्मेदारियों को लेकर नई बहस छेड़ दी। मामला बढ़ा तो परिवार के एक करीबी सदस्य ने खुलकर नाराजगी जताई।",
+        "link": "https://www.amarujala.com/bihar/patna/shivangi-singh-s-marriage-in-spotlight-kumar-puneet-slams-social-media-rumours-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797230663.0
+      },
+      {
+        "title": "बिहार: सीतामढ़ी में 3 मंजिला मकान के गोदाम में भीषण आग, हारमोनियम-ढोलक समेत लाखों का सामान राख, बड़ा हादसा टला",
+        "summary": "एक तीन मंजिला मकान के गोदाम में भीषण आग लगने से हारमोनियम, ढोलक समेत लाखों का सामान जलकर राख हो गया। दो दमकल गाड़ियों ने मशक्कत के बाद आग पर काबू पाया। राहत की बात रही कि कोई हताहत नहीं हुआ।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/sitamarhi-fire-warehouse-three-storey-building-property-loss-muzaffarpur-news-c-1-1-noi1241-5031308-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797217772.0
+      },
       {
         "title": "बिहार: प्रखंड कर्मी के बंद घर को चोरों ने बनाया निशाना, छह लाख के गहने और एक लाख नकद उड़ाए",
         "summary": "पटना के बख्तियारपुर स्थित करनौती गांव में चोरों ने प्रखंड कर्मी के बंद घर का ताला तोड़कर करीब छह लाख रुपये के सोने-चांदी के गहने और एक लाख रुपये नकद चोरी कर लिए।",
@@ -91,13 +133,6 @@
         "ts": 1797131261.0
       },
       {
-        "title": "India-Canada Trade Deal: भारतीय सामान पर कनाडा में Zero Duty! डील से टेक्सटाइल, ज्वेलरी,फार्मा को कितना फायदा?",
-        "summary": "India Canada CEPA Deal Explained: भारत और कनाडा के बीच रिश्तों में अब एक नया आर्थिक अध्याय शुरू हो गया है। दोनों देशों ने लंबे वक्त से चल रही व्यापार समझौते की बातचीत पूरी कर ली है। इस डील के बाद",
-        "link": "https://hindi.oneindia.com/news/india/india-canada-cepa-deal-zero-duty-indian-exports-dairy-excluded-modi-mark-carney-2026-explained-1703311.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797128604.0
-      },
-      {
         "title": "भारत-कनाडा CEPA डील: कपड़ा, जूते, तेल से लेकर आभूषण तक क्या-क्या होगा सस्ता?",
         "summary": "भारत-कनाडा CEPA डील: कपड़ा, जूते, तेल से लेकर आभूषण तक क्या-क्या होगा सस्ता?",
         "link": "https://www.amarujala.com/video/india-news/india-canada-cepa-deal-what-will-become-cheaper-from-textiles-footwear-and-oils-to-jewellery-2026-12-13",
@@ -105,83 +140,41 @@
         "ts": 1797121679.0
       },
       {
-        "title": "'एक बिहारी सब पर भारी...सीधा मोतिहारी', 16 लाख की कार जीतने के लिए अंसारी का दावा वायरल",
-        "summary": "बिहार के मुजफ्फरपुर में 16 लाख रुपये की कार जीतने के लिए चल रहा 'टच द कार एंड विन' चैलेंज अब चर्चा में है. इस बीच प्रतियोगिता का एक वीडियो सोशल मीडिया पर वायरल हो रहा है. इसमें एक शख्स पूरे आत्मविश्वास के साथ कहता नजर आ…",
-        "link": "https://www.abplive.com/states/bihar/muzaffarpur-touch-the-car-challenge-ansari-viral-video-3226253",
-        "source": "ABP लाइव",
-        "ts": 1797063178.0
-      },
-      {
         "title": "बिहार न्यूज: मोहन भागवत के कार्यक्रम को लेकर मुजफ्फरपुर में तैयारी तेज, 31 जिलों से आएंगे स्वयंसेवक",
         "summary": "मुजफ्फरपुर के सिकंदरपुर स्थित नेहरू स्टेडियम में रविवार को राष्ट्रीय स्वयंसेवक संघ का अभ्युदय संघ समागम आयोजित होगा। इसमें उत्तर बिहार के 31 सांगठनिक जिलों से करीब 25 हजार स्वयंसेवकों के शामिल होने की संभावना है।",
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-rss-head-mohan-bhagwat-will-visit-tomorrow-address-25000-rss-volenteer-muzaffarpur-news-c-1-1-noi1376-5025953-2026-12-12",
         "source": "अमर उजाला",
         "ts": 1797049334.0
-      },
-      {
-        "title": "बिहार: बक्सर लोक अदालत में 1,342 मामलों का निपटारा, 5.94 करोड़ रुपये की समझौता राशि पर बनी सहमति",
-        "summary": "बक्सर व्यवहार न्यायालय परिसर में आयोजित वर्ष 2026 की चौथी राष्ट्रीय लोक अदालत में 1,342 मामलों का सुलह-समझौते के आधार पर निष्पादन किया गया। इन मामलों में कुल 5.94 करोड़ रुपये की समझौता राशि तय हुई। इसके लिए आठ बेंचों का…",
-        "link": "https://www.amarujala.com/bihar/patna/national-lok-adalat-buxar-1342-cases-settled-5-94-crore-compromise-amount-bihar-news-patna-news-c-1-1-noi1581-5027807-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797047839.0
-      },
-      {
-        "title": "बिहार: एक दिन में 18 हजार ट्रैफिक चालानों का निपटारा, जुर्माने के रूप में जमा हुए 1.31 करोड़ रुपये",
-        "summary": "मुजफ्फरपुर में इस वर्ष की अंतिम राष्ट्रीय लोक अदालत में ट्रैफिक चालानों के निपटारे के लिए 16 विशेष बेंच बनाई गईं। शाम पांच बजे तक 18 हजार चालानों का निष्पादन किया गया और जुर्माने के रूप में 1.31 करोड़ रुपये सरकारी खजाने…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-crowd-gathered-to-settle-traffic-challans-national-lok-adalat-more-than-1-crore-collect-muzaffarpur-news-c-1-1-noi1376-5026450-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797046745.0
-      },
-      {
-        "title": "सोने-चांदी के भाव: क्यों गिर रहे सोने-चांदी के दाम? असली वजह जान चौंक जाएंगे!",
-        "summary": "सोना-चांदी खरीदने का सोच रहे हैं तो एक मिनट रुक जाइए... क्योंकि बाजार से एक ऐसी खबर आई है, जिसने सबको चौंका दिया है। दिल्ली के सर्राफा बाजार में शुक्रवार को कुछ ऐसा हुआ, जिसका इंतजार लोग काफी दिनों से कर रहे थे।",
-        "link": "https://www.amarujala.com/video/india-news/gold-and-silver-prices-why-are-the-prices-of-gold-and-silver-falling-you-ll-be-surprised-to-learn-the-real-r-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797035495.0
-      },
-      {
-        "title": "बिहार: यहां 80 घंटे से कार पर टिके हैं हाथ, 16 लाख की गाड़ी के लिए अब छह के बीच आर-पार की जंग!",
-        "summary": "मुजफ्फरपुर के एक मॉल में 16 लाख रुपये की कार जीतने के लिए चल रहा 'टच द कार एंड विन चैलेंज' अब रोमांचक मोड़ पर पहुंच गया है। सात दिनों से जारी इस मुकाबले में 10 प्रतिभागियों में से चार बाहर हो गए हैं।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur-touch-the-car-and-win-challenge-six-contestants-16-lakh-car-final-fight-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797025088.0
       }
     ],
     "entertainment": [
       {
-        "title": "आप तो मेरे लिए परिवार की तरह हैं… आम्रपाली दुबे से बोले गोविंदा, क्या कनेक्शन है?",
-        "summary": "Bigg Boss 20: बॉलीवुड एक्टर गोविंदा ने 'बिग बॉस 20' में भोजपुरी एक्ट्रेस आम्रपाली दुबे से कहा कि आप तो मेरे लिए परिवार की तरह हैं. जानिए दोनों के बीच क्या कनेक्शन है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/bigg-boss-20-contestant-aamprali-dubey-and-govinda-connection-actor-revealed-on-salman-khan-show-3992003.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797183769.0
+        "title": "दीवाना आई लव यू बोलेला भोजपुरी गाना फिर यूट्यूब पर वायरल,पवन सिंह और खुशबू जैन को मिल रहा प्यार",
+        "summary": "पवन सिंह और खुशबू जैन की आवाज में सजा था 'दीवाना आई लव यू बोलेला', 2017 से मचा रहा धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-deewana-i-love-you-bolela-takes-youtube-by-storm-pawan-singh-and-khushboo-jains-vocals-win-hearts-12461330#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797254580.0
       },
       {
-        "title": "सरसों के साग भोजपुरी गाने की यूट्यूब पर धूम, अरविंद अकेला कल्लू और काजल राघवानी ने जीता दिल, शिल्पी राज की छाई आवाज",
-        "summary": "यूट्यूब पर छाया सरसों के साग भोजपुरी गाना, प्रेम विवाह में अरविंद अकेला कल्लू-काजल की कैमेस्ट्री",
-        "link": "https://ndtv.in/bhojpuri-cinema/sarso-ke-saag-bhojpuri-song-arvind-akela-kallu-kajal-raghwani-prem-vivah-film-song-viral-12453030#publisher=newsstand",
+        "title": "पिया काली साड़ी भोजपुरी गाने का यूट्यूब पर रिकॉर्ड, माही श्रीवास्तव और गोल्डी यादव की कैमेस्ट्री ने जीता दिल",
+        "summary": "यूट्यूब पर पिया काली साड़ी को 350 मिलियन व्यूज, माही श्रीवास्तव गोल्डी यादव के भोजपुरी गाने की धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/piya-kala-sadi-bhojpuri-song-get-350-million-views-on-youtube-mahi-shrivastava-goldi-yadav-bhojpuri-hit-song-12461342#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797177420.0
+        "ts": 1797239947.0
       },
       {
-        "title": "Bhojpuri Song Mela Me Jhamela: रितेश पांडे-नीलम गिरी की जोड़ी ने उड़ाया गर्दा, भोजपुरी गाने 'मेला में झमेला' में गूंजी प्रियंका सिंह की आवाज",
-        "summary": "Bhojpuri Song Mela Me Jhamela: नीलम गिरी और रितेश पांडे के भोजपुरी गाने की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/mela-mein-jhamela-bhojpuri-song-neelam-giri-ritesh-pandey-song-goes-viral-in-priyanka-singh-voice-echoes-on-youtube-12454399#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797173241.0
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 14 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797220830.0
       },
       {
-        "title": "Idli Dosa Bhojpuri Song: भोजपुरी सॉन्ग 'इडली डोसा' की यूट्यूब पर धूम, अंजना-प्रियंका की एक्टिंग-आवाज की जायकेदार चटनी",
-        "summary": "Idli Dosa Bhojpuri Song: इडली डोसा भोजपुरी गाने में अंजना सिंह की धूम, ससुराल में दक्षिण भारतीय बहू बन जीता दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/idli-dosa-bhojpuri-song-anjana-singh-dakshin-bharatiya-bahu-new-bhojpuri-film-song-viral-12457272#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797173037.0
-      },
-      {
-        "title": "BJP की नई राष्ट्रीय कार्यकारिणी में बिहार का दबदबा: गिरिराज सिंह समेत 6 नेताओं को जगह, पवन सिंह भी शामिल",
-        "summary": "बीजेपी की नई राष्ट्रीय कार्यकारिणी में बिहार से 6 नेताओं को जगह मिली है.",
-        "link": "https://ndtv.in/bihar-news/bjp-national-executive-team-6-leaders-from-bihar-pawan-singh-also-got-major-responsibility-12457892#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797165167.0
+        "title": "बिहार: सोनपुर दंगल में बिहार के पहलवानों का जलवा, तीन जिलों के खिलाड़ियों ने जीते बड़े खिताब",
+        "summary": "सोनपुर मेला-2026 में आयोजित भव्य दंगल प्रतियोगिता में बिहार के पहलवानों ने दमखम दिखाया। कैमूर के सुभाष कुमार ने बिहार केसरी, बेतिया के सुमन कुमार ने बिहार किशोर और भोजपुर के राहुल कुमार ने बिहार कुमार का खिताब अपने नाम…",
+        "link": "https://www.amarujala.com/bihar/saran/sonpur-mela-2026-bihar-kesari-dangal-subhash-kumar-saran-news-c-1-1-noi1590-5032093-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797197082.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 13 दिसंबर के मुख्य और ताजा समाचार",
@@ -189,106 +182,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-13",
         "source": "अमर उजाला",
         "ts": 1797141628.0
-      },
-      {
-        "title": "Vikram Bhatt Father Death: विक्रम भट्ट के पिता का निधन, 90 साल की उम्र में दुनिया को कहा अलविदा",
-        "summary": "Vikram Bhatt Father Death: बॉलीवुड फिल्ममेकर विक्रम भट्ट के परिवार से एक दुखद खबर सामने आई है। उनके पिता और दिग्गज सिनेमैटोग्राफर प्रवीण भट्ट का 90 साल की उम्र में निधन हो गया है। उनके जाने से हिंदी फिल्म इंडस्ट्री में",
-        "link": "https://hindi.oneindia.com/news/entertainment/vikram-bhatt-father-death-dies-at-the-age-of-90-1703157.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797088198.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 12 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797055231.0
-      },
-      {
-        "title": "Bharath GS Dies: फिल्म देखते-देखते चली गई तमिल एक्टर भरत जीएस की जान, बेंगलुरु के थिएटर में बिगड़ी तबीयत",
-        "summary": "Tamil Actor Bharath GS Dies: तमिल फिल्म इंडस्ट्री से दुखद खबर सामने आई है। अभिनेता और फिल्ममेकर भरत जीएस (Bharath GS) का बेंगलुरु में निधन हो गया। वह शुक्रवार (11 दिसंबर) शाम एक सिनेमा हॉल में फिल्म देख रहे थे, तभी",
-        "link": "https://hindi.oneindia.com/news/entertainment/tamil-actor-filmmaker-bharath-gs-dies-heart-attack-while-watching-film-in-bengaluru-1702745.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797052736.0
-      },
-      {
-        "title": "बिहार: लीची के बागान में पेड़ से लटका मिला आर्केस्ट्रा डांसर का शव, परिजनों ने जताई हत्या की आशंका",
-        "summary": "मुजफ्फरपुर के मीनापुर में लीची के बागान में पेड़ से लटका आर्केस्ट्रा डांसर बलराम महतो का शव मिला। वह सीतामढ़ी का रहने वाला था और शादी समारोह में कार्यक्रम करने आया था।",
-        "link": "https://www.amarujala.com/bihar/bihar-body-of-an-orchestra-dancer-found-hanging-from-a-tree-in-a-litchi-orchard-2026-12-10",
-        "source": "अमर उजाला",
-        "ts": 1796868730.0
       }
     ],
     "politics": [
       {
-        "title": "संजय झा को जेडीयू की कमान, अब नीतीश के बेटे निशांत का क्या होगा? INSIDE STORY",
-        "summary": "sanjay jha jdu new national president nitish kumar son nishant kumar political future bihar",
-        "link": "https://ndtv.in/bihar-news/sanjay-jha-jdu-new-national-president-nitish-kumar-son-nishant-kumar-political-future-bihar-12459175#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797186811.0
+        "title": "Bihar News : प्रतियोगी परीक्षाओं में गड़बड़ी रोकने के लिए सख्त व्यवस्था पर जोर, हाई पावर्ड टास्क फोर्स के साथ सीएम सम्राट चौधरी ने की बैठक",
+        "summary": "बिहार के सीएम सम्राट चौधरी ने पटना में नंदन नीलेकणी के नेतृत्व वाली HPTF से मुलाकात कर सार्वजनिक परीक्षा सुरक्षा, पेपर गोपनीयता, परीक्षा केंद्र की सुरक्षा और निगरानी की समीक्षा की।",
+        "link": "https://hindi.oneindia.com/news/india/public-exam-security-bihar-talks-with-hptf-nilekani-012-1704321.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797264067.0
       },
       {
-        "title": "बंगाल की कोयला खदान में भीषण धमाका, एक की मौत; कई मजदूरों के फंसे होने की आशंका, रेस्क्यू ऑपरेशन जारी",
-        "summary": "बंगाल की कोयला खदान में धमाके के बाद कई मजदूर फंसे हैं, रेस्क्यू शुरू कर दिया गया है.",
-        "link": "https://ndtv.in/india/explosion-at-a-coal-mine-in-west-bengal-several-workers-feared-trapped-12458819#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797184517.0
-      },
-      {
-        "title": "भारत को विश्व गुरु बनाने के लिए हिंदू समाज को सशक्त करना जरूरी…मुजफ्फरपुर में बोले मोहन भागवत",
-        "summary": "मुजफ्फरपुर में आरएसएस प्रमुख मोहन भागवत ने भारत को हिंदू राष्ट्र बताते हुए कहा कि दुनिया को विकास, शांति और मानवता के कल्याण का रास्ता भारत दिखाएगा.",
-        "link": "https://www.tv9hindi.com/india/mohan-bhagwat-says-india-is-a-hindu-rashtra-will-show-new-path-to-world-3991997.html",
+        "title": "Year Ender 2026: 11 क्रिकेट खिलाड़ियों का संन्यास, 6 खिलाड़ियों का निधन",
+        "summary": "साल 2026 कई क्रिकेट फैंस को बड़ा झटका भी दे गया क्योंकि इस साल कई इंटरनेशनल क्रिकेटर्स का करियर खत्म हो गया वहीं कई खिलाड़ियों का इसी साल निधन हो गया. आइए आपको बताते हैं कौन से हैं वो खिलाड़ी.",
+        "link": "https://www.tv9hindi.com/photo-gallery/cricket-photos/year-ender-2026-cricketers-retirement-and-death-3992913.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797183035.0
+        "ts": 1797261621.0
       },
       {
-        "title": "जेटली ने कराया था नीतीश से परिचय, कैसे भाजपा से आकर JDU में राष्ट्रीय अध्यक्ष बने संजय झा",
-        "summary": "संजय झा को राष्ट्रीय अध्यक्ष बनाने के बाद उन्हें गुलदस्ता देते पूर्व सीएम नीतीश कुमार.",
-        "link": "https://ndtv.in/india/jdu-national-president-sanjay-jha-political-journey-how-nitish-kumar-believe-so-12459015#publisher=newsstand",
+        "title": "बेकाबू हुआ ट्रैक्टर तो जान बचाने के लिए लगाई छलांग, फिर भी आ गया पहिये के नीचे; जमशेदपुर में ड्राइवर की दर्दनाक मौत",
+        "summary": "जमशेदपुर में दाईगुट्टू इलाके में एक दर्दनाक सड़क हादसे में ट्रैक्टर चालक की मौके पर ही मौत हो गई. ब्रेक फेल होने से बेकाबू हुए ट्रैक्टर से कूदने के बाद चालक उसके पहिए के नीचे आ गया.",
+        "link": "https://www.tv9hindi.com/state/jharkhand/jamshedpur-tractor-accident-driver-dies-after-brake-failure-vehicles-damaged-3992899.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797261558.0
+      },
+      {
+        "title": "नीतीश कुमार रेड्डी क्यों हैं टीम इंडिया की कमजोर कड़ी? सुनील गावस्कर ने बताया सच",
+        "summary": "विशाखापत्तनम में खेले गए पहले मैच में भारतीय टीम को हार मिली जिसके बाद सुनील गावस्कर ने नीतीश कुमार रेड्डी पर सवाल खड़ा किया है.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/sunil-gavaskar-nitish-kumar-reddy-india-vs-sri-lanka-3992883.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797258544.0
+      },
+      {
+        "title": "बिहार के फुलवारीशरीफ गजवा-ए-हिंद केस में मर्गूब अहमद को 6 साल की सजा, NIA की स्पेशल कोर्ट का फैसला",
+        "summary": "बिहार के चर्चित फुलवारीशरीफ गजवा-ए-हिंद मामले में NIA की विशेष अदालत ने मर्गूब अहमद डेनिश को छह साल की सश्रम कैद सुनाई है. NIA के मुताबिक, सोशल मीडिया और व्हाट्सऐप ग्रुप के जरिए भारत में खलीफा शासन स्थापित करने की साजिश…",
+        "link": "https://ndtv.in/india/nia-special-court-sentences-margub-ahmed-danish-to-six-years-imprisonment-in-gajwa-e-hind-case-12462981#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797182675.0
+        "ts": 1797257727.0
       },
       {
-        "title": "समस्तीपुर के श्याम ने जीती 16 लाख की चमचमाती कार, मुजफ्फपुर के मॉल में चल रहा टच द कार का फाइनल रिजल्ट आउट",
-        "summary": "मुजफ्फरपुर के टच द कार चैलेंज को समस्तीपुर के श्याम ने जीत लिया है.",
-        "link": "https://ndtv.in/zara-hatke/muzaffarpur-touch-the-car-challenge-winner-samastipur-shyam-won-16-lakh-car-in-icon-plaza-mall-12458594#publisher=newsstand",
+        "title": "Bihar News: मिथिला की चित्रकला में साकार हुई भगवान बुद्ध की जीवन गाथा, अंतरराष्ट्रीय बौद्ध सम्मेलन में कलाकृतियां बनीं आकर्षण का केंद्र",
+        "summary": "2026 में बिहार में होने वाले अंतर्राष्ट्रीय बौद्ध सम्मेलन में, मिथिला पेंटिंग संस्थान बुद्ध के जीवन, शांति, करुणा और अहिंसा पर कलाकृतियाँ प्रदर्शित करेगा।",
+        "link": "https://hindi.oneindia.com/news/india/mithila-painting-exhibit-at-international-buddhist-conference-2026-012-1704161.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797255064.0
+      },
+      {
+        "title": "Bihar School Holiday: बिहार के छात्रों की मौज! स्कूलों में 7 दिन की छुट्टी, जानें कब से कब तक",
+        "summary": "यह छुट्टी शेड्यूल बिहार के सरकारी स्कूलों के लिए बताया गया है. स्कूल दोबारा खुलने की तारीख की पुष्टि संबंधित स्कूल से जरूर कर लें.",
+        "link": "https://ndtv.in/education/bihar-school-holiday-2026-winter-vacation-december-25-to-31-school-reopening-date-12462674#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797177699.0
+        "ts": 1797254938.0
       },
       {
-        "title": "Chennai Tiger Rescue: कैसे दबोचा गया 9वें दिन आदमखोर बाघ? चिड़ियाघर नहीं तो कहां गुजरेगी जिंदगी? सजा मिलेगी?",
-        "summary": "Tiger T-37 Rescue Operation: तमिलनाडु के चेन्नई स्थित वंडालूर बचाव एवं पुनर्वास केंद्र से भागे 12 साल के बाघ T-37 को आठ दिनों की तलाश के बाद रविवार, 13 दिसंबर 2026 की सुबह जिंदा पकड़ लिया गया। सुबह 4:31 बजे उसे",
-        "link": "https://hindi.oneindia.com/news/india/chennai-tiger-rescue-timeline-how-man-eater-tiger-captured-on-day-9-what-happens-next-explained-1703451.html",
+        "title": "MP News: राज्यपाल से मुलाकात के लिए तय समय पर लोकभवन नहीं पहुंचे उमंग सिंघार, अधिकारी के जरिए भेजा ज्ञापन",
+        "summary": "विपक्ष के नेता उमंग सिंघार 14 दिसंबर को भोपाल में मध्य प्रदेश के राज्यपाल से अपनी मुलाकात में शामिल नहीं हुए; उनका ज्ञापन अधिकारियों के माध्यम से भेजा गया।",
+        "link": "https://hindi.oneindia.com/news/india/umang-singhar-misses-governor-meeting-sends-memorandum-in-bhopal-012-1704131.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1797158378.0
+        "ts": 1797253266.0
       },
       {
-        "title": "Andhra Pradesh Accident: हाईवे पर कार और सरकारी बस की जोरदार भिड़ंत, 5 की मौत-2 गंभीर, कैसे हुआ हादसा?",
-        "summary": "Andhra Pradesh Accident: आंध्र प्रदेश के अनाकापल्ले जिले में रविवार (13 दिसंबर) तड़के चेन्नई-कोलकाता नेशनल हाईवे-16 पर भीषण सड़क हादसा हो गया। गलत दिशा से आ रही एक कार सामने से आ रही आंध्र प्रदेश राज्य सड़क परिवहन निगम…",
-        "link": "https://hindi.oneindia.com/news/india/andhra-pradesh-accident-reason-5-killed-2-seriously-injured-car-bus-collision-highway-anakapalli-1703391.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797150179.0
+        "title": "बिहार का अनोखा झरना भीमबांध, प्रकृति खुद करती है ठंडे पानी को गर्म, मिनटों में अंडा-चावल उबल जाने का दावा",
+        "summary": "एक तरफ बहती है ठंडे पानी की धारा और दूसरी तरफ खौलता है कुदरत का गर्म पानी.",
+        "link": "https://ndtv.in/zara-hatke/bhimbandh-hot-water-springs-eggs-rice-boil-bihar-tourism-mystery-12462425#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797252628.0
       },
       {
-        "title": "बौद्ध सम्मेलन: विदेशी मेहमानों ने देखी भगवान बुद्ध की विरासत, कुटागारशाला विहार में निकली हेरिटेज वॉक",
-        "summary": "बिहार के इस ऐतिहासिक शहर में रविवार को दुनिया भर से आए मेहमानों का ऐसा जमावड़ा लगा कि हर कोई यहां के अतीत को जानने के लिए उत्सुक दिखा। किसी ने प्राचीन विरासत को कैमरे में कैद किया तो कोई इतिहास की कहानियां सुनकर हैरान…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-international-buddhist-conference-2026-third-day-heritage-walk-kolhua-kutagarshala-vihar-muzaffarpur-news-c-1-1-noi1236-5028977-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797145339.0
-      },
-      {
-        "title": "बिहार: CTET परीक्षा में दूसरे अभ्यर्थी की जगह दे रहा था एग्जाम, बायोमेट्रिक जांच में पकड़ा गया सॉल्वर",
-        "summary": "मुजफ्फरपुर के अहियापुर स्थित चिल्ड्रन पैराडाइज पब्लिक स्कूल परीक्षा केंद्र पर CTET में दूसरे अभ्यर्थी की जगह परीक्षा दे रहे चंदन कुमार को पकड़ा गया।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-fraud-exposed-during-ctet-exam-solver-caught-attempting-on-behalf-of-another-candidate-muzaffarpur-news-c-1-1-noi1376-5028963-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797143428.0
-      },
-      {
-        "title": "बिहार: मोहन भागवत के कार्यक्रम को लेकर ट्रैफिक प्लान जारी, ढाई घंटे तक इन रास्तों पर वाहनों की नो एंट्री",
-        "summary": "मुजफ्फरपुर में मोहन भागवत के प्रस्तावित कार्यक्रम को देखते हुए रविवार को दोपहर 12 से 2:30 बजे तक लक्ष्मी चौक से मरीन ड्राइव, सिकंदरपुर स्टेडियम होते हुए कर्बला मोड़ तक सामान्य वाहनों की आवाजाही प्रतिबंधित रहेगी।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-traffic-in-the-city-will-be-altered-with-event-featuring-rss-head-mohan-bhagwat-muzaffarpur-news-c-1-1-noi1376-5028961-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797142945.0
+        "title": "लो शुरू हो गया गाजीपुर बॉर्डर पर बैरियर फ्री टोल सिस्टम, जाम का झंझट खत्म, गड़बड़ी पर लगेगा 5 गुना जुर्माना",
+        "summary": "Ghazipur border Barrier free toll system start",
+        "link": "https://ndtv.in/utility-news/ghazipur-border-barrier-free-toll-system-start-no-need-to-stop-violations-will-attract-penalty-five-times-toll-amount-12462398#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797251390.0
       }
     ]
   }
