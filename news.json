@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-13T20:26:03+05:30",
-  "sources_ok": 9,
+  "updated_at": "2026-12-14T05:33:13+05:30",
+  "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "उदयपुर हत्याकांड के आरोपी का एनकाउंटर, क्राइम सीन से भाग रहा था अरमान; पैर में लगी गोली",
-        "summary": "उदयपुर के राहुल गायरी हत्याकांड में मुख्य आरोपी अरमान पुलिस की गोली से घायल हो गया, जब उसने मौका तस्दीक के दौरान भागने का प्रयास किया. इस घटना के बाद शहर में तनाव बढ़ गया है.",
-        "link": "https://www.tv9hindi.com/state/rajasthan/udaipur-rahul-gayri-murder-main-accused-armaan-shot-by-police-during-escape-bid-3991850.html",
+        "title": "उदयपुर में युवक की हत्या के बाद तनाव, 24 घंटे के लिए इंटरनेट बंद",
+        "summary": "उदयपुर में युवक की हत्या के बाद तनाव फैल गया है. प्रशासन ने 24 घंटे के लिए इंटरनेट बंद किया और कई इलाकों में धारा 163 लागू की. मुख्य आरोपी अरमान पुलिस मुठभेड़ में घायल हुआ.",
+        "link": "https://www.tv9hindi.com/videos/udaipur-tension-in-after-youth-murder-internet-suspended-for-24-hours-3992026.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797173318.0
+        "ts": 1797186593.0
       },
       {
-        "title": "'नशा मुक्त भारत' की ओर बड़ा कदम: थाईलैंड से डिपोर्ट किए गए 2 ड्रग तस्कर; अमित शाह ने दी जानकारी",
-        "summary": "केंद्रीय गृह मंत्री अमित शाह ने बताया कि 2024 से थाईलैंड में छिपे दो वांछित ड्रग तस्करों, मुस्तफा पनिकरकाथ और मुहम्मद रईस कीट्टुकंडी को भारत वापस लाया गया है।",
-        "link": "https://www.jagran.com/news/national-thailand-drug-traffickers-deported-to-india-said-amit-shah-40467556.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797169466.0
+        "title": "दिल्ली: नरेला में एक घर से दो मासूम बच्चों के शव मिलने से सनसनी, एक महिला और बच्ची गंभीर हालत में मिलीं",
+        "summary": "दिल्ली के नरेला में एक घर के अंदर दो मासूम बच्चों के शव मिलने से हड़कंप मच गया है. घर में एक महिला और एक अन्य बच्ची भी घायल अवस्था में मिलीं. पुलिस ने घायलों को अस्पताल पहुंचाया.",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/narela-two-children-found-dead-woman-and-a-child-injured-in-house-3991986.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797181354.0
       },
       {
         "title": "बिहार: गोलगप्पे के पैसे मांगना दुकानदार को पड़ा भारी, युवकों ने घेरकर पीट-पीटकर अधमरा किया; जानिए पूरा मामला",
@@ -77,18 +77,18 @@
     ],
     "market": [
       {
-        "title": "कानपुर में वायुसेना को सौंपा गया ओवरहॉल AN-32 विमान, राजनाथ सिंह ने बताया भारत का लक्ष्य",
-        "summary": "कानपुर के 1 बेस रिपेयर डिपो में ओवरहॉल AN-32 विमान वायुसेना को सौंपा गया. रक्षा मंत्री राजनाथ सिंह ने 2047 तक भारत को प्रमुख रक्षा निर्यातक बनाने का लक्ष्य दोहराया.",
-        "link": "https://www.tv9hindi.com/india/rajnath-singh-hands-over-overhauled-an-32-aircraft-to-indian-air-force-in-kanpur-3991809.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797169561.0
-      },
-      {
         "title": "बिहार: प्रखंड कर्मी के बंद घर को चोरों ने बनाया निशाना, छह लाख के गहने और एक लाख नकद उड़ाए",
         "summary": "पटना के बख्तियारपुर स्थित करनौती गांव में चोरों ने प्रखंड कर्मी के बंद घर का ताला तोड़कर करीब छह लाख रुपये के सोने-चांदी के गहने और एक लाख रुपये नकद चोरी कर लिए।",
         "link": "https://www.amarujala.com/bihar/patna/theft-locked-house-block-employee-bakhtiyarpur-thieves-flee-jewellery-and-cash-patna-news-c-1-1-noi1474-5028978-2026-12-13",
         "source": "अमर उजाला",
         "ts": 1797142816.0
+      },
+      {
+        "title": "बिहार: RSS के अभ्युदय समागम में दिखा लघु पाटलिपुत्र का स्वरूप, 31 जिलों से पहुंचे 25 हजार स्वयंसेवक",
+        "summary": "मुजफ्फरपुर में राष्ट्रीय स्वयंसेवक संघ के अभ्युदय संघ समागम में संघ प्रमुख मोहन भागवत ने समाज के विकास, सेवा भाव और भारत की सांस्कृतिक पहचान पर जोर दिया। उन्होंने कहा कि स्वार्थ के बजाय समाज और राष्ट्रहित को प्राथमिकता…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-rss-head-mohan-bhagwat-attended-abhyudaya-samagam-says-india-will-show-way-world-muzaffarpur-news-c-1-1-noi1376-5029336-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797131261.0
       },
       {
         "title": "India-Canada Trade Deal: भारतीय सामान पर कनाडा में Zero Duty! डील से टेक्सटाइल, ज्वेलरी,फार्मा को कितना फायदा?",
@@ -149,11 +149,32 @@
     ],
     "entertainment": [
       {
-        "title": "Year Ender 2026: 10 शादियां, 5 तलाक…इस साल किसका टूटा और किसने बसाया घर, चर्चा में रहीं ये जोड़ियां",
-        "summary": "Year Ender 2026: मनोरंजन जगत के लिए 2026 सेलिब्रिटीज के लिए उतार-चढ़ाव भरा रहा. जानिए किन सितारों की शादी हुई और किन सितारों का बसा बसाया घर टूट गया.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/film-tv-industry-2026-celebrity-weddings-divorces-breakups-marriages-separations-year-ender-3991744.html",
+        "title": "आप तो मेरे लिए परिवार की तरह हैं… आम्रपाली दुबे से बोले गोविंदा, क्या कनेक्शन है?",
+        "summary": "Bigg Boss 20: बॉलीवुड एक्टर गोविंदा ने 'बिग बॉस 20' में भोजपुरी एक्ट्रेस आम्रपाली दुबे से कहा कि आप तो मेरे लिए परिवार की तरह हैं. जानिए दोनों के बीच क्या कनेक्शन है.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/bigg-boss-20-contestant-aamprali-dubey-and-govinda-connection-actor-revealed-on-salman-khan-show-3992003.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797168200.0
+        "ts": 1797183769.0
+      },
+      {
+        "title": "सरसों के साग भोजपुरी गाने की यूट्यूब पर धूम, अरविंद अकेला कल्लू और काजल राघवानी ने जीता दिल, शिल्पी राज की छाई आवाज",
+        "summary": "यूट्यूब पर छाया सरसों के साग भोजपुरी गाना, प्रेम विवाह में अरविंद अकेला कल्लू-काजल की कैमेस्ट्री",
+        "link": "https://ndtv.in/bhojpuri-cinema/sarso-ke-saag-bhojpuri-song-arvind-akela-kallu-kajal-raghwani-prem-vivah-film-song-viral-12453030#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797177420.0
+      },
+      {
+        "title": "Bhojpuri Song Mela Me Jhamela: रितेश पांडे-नीलम गिरी की जोड़ी ने उड़ाया गर्दा, भोजपुरी गाने 'मेला में झमेला' में गूंजी प्रियंका सिंह की आवाज",
+        "summary": "Bhojpuri Song Mela Me Jhamela: नीलम गिरी और रितेश पांडे के भोजपुरी गाने की धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/mela-mein-jhamela-bhojpuri-song-neelam-giri-ritesh-pandey-song-goes-viral-in-priyanka-singh-voice-echoes-on-youtube-12454399#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797173241.0
+      },
+      {
+        "title": "Idli Dosa Bhojpuri Song: भोजपुरी सॉन्ग 'इडली डोसा' की यूट्यूब पर धूम, अंजना-प्रियंका की एक्टिंग-आवाज की जायकेदार चटनी",
+        "summary": "Idli Dosa Bhojpuri Song: इडली डोसा भोजपुरी गाने में अंजना सिंह की धूम, ससुराल में दक्षिण भारतीय बहू बन जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/idli-dosa-bhojpuri-song-anjana-singh-dakshin-bharatiya-bahu-new-bhojpuri-film-song-viral-12457272#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797173037.0
       },
       {
         "title": "BJP की नई राष्ट्रीय कार्यकारिणी में बिहार का दबदबा: गिरिराज सिंह समेत 6 नेताओं को जगह, पवन सिंह भी शामिल",
@@ -163,32 +184,11 @@
         "ts": 1797165167.0
       },
       {
-        "title": "इडली डोसा भोजपुरी गाने में यूट्यूब पर जलवा, अंजना सिंह बनीं दक्षिण भारतीय बहू, प्रियंका सिंह की आवाज में 2026 में पॉपुलर",
-        "summary": "इडली डोसा भोजपुरी गाने में अंजना सिंह की धूम, ससुराल में दक्षिण भारतीय बहू बन जीता दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/idli-dosa-bhojpuri-song-anjana-singh-dakshin-bharatiya-bahu-new-bhojpuri-film-song-viral-12457272#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797149008.0
-      },
-      {
-        "title": "Piyariya Panhi Ke Bhojpuri Song: खेसारी लाल यादव का 2016 का भोजपुरी गाना, ज्वाला के पियरिया पनही के में दिखी रोमांटिक जोड़ी फिर हुई पॉपुलर",
-        "summary": "Piyariya Panhi Ke Bhojpuri Song: खेसारी लाल यादव का 2016 का पॉपुलर भोजपुरी गाना, खुशबू जैन के साथ रोमांटिक कैमेस्ट्री वायरल",
-        "link": "https://ndtv.in/bhojpuri-cinema/khesari-lal-yadav-piyariya-panhi-ke-bhojpuri-hit-songs-2016-still-popular-on-youtube-with-khushbu-jain-12456684#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797147059.0
-      },
-      {
-        "title": "गुरु रंधावा के दिल्ली कॉन्सर्ट पवन सिंह ने मचाया धमाल, भोजपुरी गाने लॉलीपॉप लागेलु पर पंजाबी सिंगर ने भी लगाए ठुमके",
-        "summary": "पंजाबी सिंगर गुरु रंधावा का दिल्ली में कॉन्सर्ट, भोजपुरी गाने पर पवन सिंह संग लगाए ठुमके",
-        "link": "https://ndtv.in/bollywood/guru-randhawa-delhi-concert-danced-with-pawan-singh-on-bhojpuri-song-lolipop-lagelu-escapes-injury-punjabi-singer-12456930#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797146979.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 13 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-13",
         "source": "अमर उजाला",
-        "ts": 1797129045.0
+        "ts": 1797141628.0
       },
       {
         "title": "Vikram Bhatt Father Death: विक्रम भट्ट के पिता का निधन, 90 साल की उम्र में दुनिया को कहा अलविदा",
@@ -221,32 +221,39 @@
     ],
     "politics": [
       {
-        "title": "चलती स्कूटी पर हीरो बनने चला शख्स, दोस्त को मारी टक्कर; वायरल हुआ खतरनाक स्टंट का वीडियो",
-        "summary": "चलती स्कूटी पर खड़े होकर दोनों हाथ हवा में उठाना एक बंदा को भारी पड़ गया. स्टंट के दौरान उसका बैलेंस बिगड़ा और वह दोस्त की स्कूटी से टकरा गया. हादसे का वीडियो सोशल मीडिया पर वायरल हो रहा है.",
-        "link": "https://www.tv9hindi.com/trending/man-attempts-bollywood-style-stunt-on-moving-scooter-crashes-into-friend-3991846.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797172742.0
-      },
-      {
-        "title": "इंडोनेशिया में बड़ा हादसा, ट्रेनिंग के दौरान सेना का हेलिकॉप्टर क्रैश; 6 जवानों की मौत",
-        "summary": "इंडोनेशिया के वेस्ट जावा में ट्रेनिंग एक्सरसाइज के दौरान सेना का बेल-412EP हेलीकॉप्टर क्रैश हो गया. हादसे में छह सैनिकों की मौत हो गई, जबकि एक जवान घायल है. सैन्य नियमों के तहत दुर्घटना की जांच होगी.",
-        "link": "https://www.tv9hindi.com/world/indonesia-army-helicopter-crash-six-soldiers-killed-in-west-java-3991839.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797171797.0
-      },
-      {
-        "title": "संजय झा के बहाने नीतीश की बड़ी रणनीति, गठबंधन, सामाजिक समीकरण और जेडीयू का भविष्य",
-        "summary": "जेडीयू की आज पटना में हुई बैठक में संजय कुमार झा को पार्टी का नया राष्ट्रीय अध्यक्ष चुना गया. वो पार्टी के संस्थापक नीतीश कुमार की जगह लेंगे.",
-        "link": "https://ndtv.in/blogs/why-nitish-kumar-chose-sanjay-jha-as-jdu-president-bjp-alliance-and-political-legacy-12457815#publisher=newsstand",
+        "title": "संजय झा को जेडीयू की कमान, अब नीतीश के बेटे निशांत का क्या होगा? INSIDE STORY",
+        "summary": "sanjay jha jdu new national president nitish kumar son nishant kumar political future bihar",
+        "link": "https://ndtv.in/bihar-news/sanjay-jha-jdu-new-national-president-nitish-kumar-son-nishant-kumar-political-future-bihar-12459175#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797160047.0
+        "ts": 1797186811.0
       },
       {
-        "title": "JDU के राष्ट्रीय अध्यक्ष बने संजय झा, नीतीश कुमार ने कहा - अब सब कुछ आपको ही देखना है",
-        "summary": "बिहार के पूर्व मुख्यमंत्री नीतीश कुमार के साथ संजय झा.",
-        "link": "https://ndtv.in/india/sanjay-jha-becomes-jdu-national-president-12457662#publisher=newsstand",
+        "title": "बंगाल की कोयला खदान में भीषण धमाका, एक की मौत; कई मजदूरों के फंसे होने की आशंका, रेस्क्यू ऑपरेशन जारी",
+        "summary": "बंगाल की कोयला खदान में धमाके के बाद कई मजदूर फंसे हैं, रेस्क्यू शुरू कर दिया गया है.",
+        "link": "https://ndtv.in/india/explosion-at-a-coal-mine-in-west-bengal-several-workers-feared-trapped-12458819#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797158729.0
+        "ts": 1797184517.0
+      },
+      {
+        "title": "भारत को विश्व गुरु बनाने के लिए हिंदू समाज को सशक्त करना जरूरी…मुजफ्फरपुर में बोले मोहन भागवत",
+        "summary": "मुजफ्फरपुर में आरएसएस प्रमुख मोहन भागवत ने भारत को हिंदू राष्ट्र बताते हुए कहा कि दुनिया को विकास, शांति और मानवता के कल्याण का रास्ता भारत दिखाएगा.",
+        "link": "https://www.tv9hindi.com/india/mohan-bhagwat-says-india-is-a-hindu-rashtra-will-show-new-path-to-world-3991997.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797183035.0
+      },
+      {
+        "title": "जेटली ने कराया था नीतीश से परिचय, कैसे भाजपा से आकर JDU में राष्ट्रीय अध्यक्ष बने संजय झा",
+        "summary": "संजय झा को राष्ट्रीय अध्यक्ष बनाने के बाद उन्हें गुलदस्ता देते पूर्व सीएम नीतीश कुमार.",
+        "link": "https://ndtv.in/india/jdu-national-president-sanjay-jha-political-journey-how-nitish-kumar-believe-so-12459015#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797182675.0
+      },
+      {
+        "title": "समस्तीपुर के श्याम ने जीती 16 लाख की चमचमाती कार, मुजफ्फपुर के मॉल में चल रहा टच द कार का फाइनल रिजल्ट आउट",
+        "summary": "मुजफ्फरपुर के टच द कार चैलेंज को समस्तीपुर के श्याम ने जीत लिया है.",
+        "link": "https://ndtv.in/zara-hatke/muzaffarpur-touch-the-car-challenge-winner-samastipur-shyam-won-16-lakh-car-in-icon-plaza-mall-12458594#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797177699.0
       },
       {
         "title": "Chennai Tiger Rescue: कैसे दबोचा गया 9वें दिन आदमखोर बाघ? चिड़ियाघर नहीं तो कहां गुजरेगी जिंदगी? सजा मिलेगी?",
@@ -263,20 +270,6 @@
         "ts": 1797150179.0
       },
       {
-        "title": "भाजपा ने घोषित की राष्ट्रीय कार्यकारिणी, आडवाणी और मुरली मनोहर जोशी भी शामिल; 95 सदस्यों में कौन-कौन",
-        "summary": "पीएम मोदी, आडवाणी और जोशी समेत राष्ट्रीय स्तर के 7 नेता सूची में हैं. इसके अलावा यूपी, बिहार, गुजरात, मध्य प्रदेश समेत तमाम राज्यों से अलग-अलग नेताओं को राष्ट्रीय कार्यकारिणी में जगह दी गई है.",
-        "link": "https://ndtv.in/india/bjp-national-executive-narendra-modi-lk-advani-and-murli-manohar-joshi-among-95-leaders-12457300#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797149453.0
-      },
-      {
-        "title": "ऐलान से पहले ही संजय झा की बधाई के लगे पोस्टर, बाद में हटाए, दोपहर में नीतीश की बड़ी मीटिंग",
-        "summary": "पटना में संजय झा को बधाई के लगे पोस्टर",
-        "link": "https://ndtv.in/bihar-news/sanjay-jha-as-jdu-national-president-appointment-of-congratulatory-poster-put-up-in-patna-12457176#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797147300.0
-      },
-      {
         "title": "बौद्ध सम्मेलन: विदेशी मेहमानों ने देखी भगवान बुद्ध की विरासत, कुटागारशाला विहार में निकली हेरिटेज वॉक",
         "summary": "बिहार के इस ऐतिहासिक शहर में रविवार को दुनिया भर से आए मेहमानों का ऐसा जमावड़ा लगा कि हर कोई यहां के अतीत को जानने के लिए उत्सुक दिखा। किसी ने प्राचीन विरासत को कैमरे में कैद किया तो कोई इतिहास की कहानियां सुनकर हैरान…",
         "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-international-buddhist-conference-2026-third-day-heritage-walk-kolhua-kutagarshala-vihar-muzaffarpur-news-c-1-1-noi1236-5028977-2026-12-13",
@@ -289,6 +282,13 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-fraud-exposed-during-ctet-exam-solver-caught-attempting-on-behalf-of-another-candidate-muzaffarpur-news-c-1-1-noi1376-5028963-2026-12-13",
         "source": "अमर उजाला",
         "ts": 1797143428.0
+      },
+      {
+        "title": "बिहार: मोहन भागवत के कार्यक्रम को लेकर ट्रैफिक प्लान जारी, ढाई घंटे तक इन रास्तों पर वाहनों की नो एंट्री",
+        "summary": "मुजफ्फरपुर में मोहन भागवत के प्रस्तावित कार्यक्रम को देखते हुए रविवार को दोपहर 12 से 2:30 बजे तक लक्ष्मी चौक से मरीन ड्राइव, सिकंदरपुर स्टेडियम होते हुए कर्बला मोड़ तक सामान्य वाहनों की आवाजाही प्रतिबंधित रहेगी।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-traffic-in-the-city-will-be-altered-with-event-featuring-rss-head-mohan-bhagwat-muzaffarpur-news-c-1-1-noi1376-5028961-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797142945.0
       }
     ]
   }
