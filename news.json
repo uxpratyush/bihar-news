@@ -1,9 +1,65 @@
 {
-  "updated_at": "2026-12-15T11:03:59+05:30",
+  "updated_at": "2026-12-16T02:20:42+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "कौन है लॉरेंस गैंग का ‘मैनेजर’ रितिक बॉक्सर? जिसने एकता कपूर के ऑफिस के बाहर फायरिंग की ली जिम्मेदारी",
+        "summary": "रितिक बॉक्सर, लॉरेंस बिश्नोई गैंग का मुख्य ऑपरेटर है. जयपुर के G-Club फायरिंग और गोवा कैसीनो हमले जैसी घटनाओं के पीछे उसका हाथ था. इसी साल वह जेल से पैरोल पर निकलते ही विदेश भाग गया था.",
+        "link": "https://www.tv9hindi.com/india/ritik-boxer-lawrence-gang-manager-claims-firing-at-ekta-kapoor-office-3993960.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797356308.0
+      },
+      {
+        "title": "ग्रेटर नोएडा में यूनिवर्सिटी के हॉस्टल की 7वीं मंजिल से कूदा B.Tech छात्र, अस्पताल में मौत; पुलिस जांच में जुटी",
+        "summary": "ग्रेटर नोएडा की एक निजी यूनिवर्सिटी में बीटेक के छात्र अनंत वाट ने हॉस्टल की सातवीं मंजिल से कूदकर आत्महत्या कर ली. घटना के बाद यूनिवर्सिटी में हड़कंप मच गया.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/greater-noida-university-student-suicide-btech-student-jumps-from-7th-floor-3993978.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797355556.0
+      },
+      {
+        "title": "गैंगरेप की कोशिश, फिर गला दबाकर हत्या… मुजफ्फरनगर में जलाया शव; 3 सगे भाई समेत 4 अरेस्ट",
+        "summary": "दिल्ली-देहरादून हाईवे पर मिली युवती की जली लाश का खुलासा हो गया है. पुलिस ने दिल्ली के चार आरोपियों को गिरफ्तार किया है, जिनमें तीन सगे भाई हैं.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/muzaffarnagar-burnt-body-murder-solved-delhi-accused-arrested-for-killing-woman-3993908.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797347210.0
+      },
+      {
+        "title": "जमुई कांड के पांचों आरोपी दोषी करार, लड़की से छेड़छाड़ का वायरल हुआ था वीडियो, अगले हफ्ते सजा",
+        "summary": "अदालत ने सभी पांच आरोपियों को पॉक्सो एक्ट और भारतीय न्याय संहिता (BNS) की संबंधित धाराओं के तहत दोषी करार दिया है.",
+        "link": "https://ndtv.in/india/jammu-special-pocso-court-convicts-five-accused-in-harassment-case-12468038#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797342436.0
+      },
+      {
+        "title": "जमुई वायरल वीडियो मामला: 5 अभियुक्त दोषी करार, 21 को सजा पर फैसला",
+        "summary": "बिहार के जमुई में 19 सितंबर की शाम एक लड़की के साथ कुछ लफंगों ने बदसलूकी की थी. वह अपने दोस्त के साथ मड़वा पहाड़ पर घूमने गई थी. इसका वीडियो वायरल हुआ था. अब इस मामले में पांच अभियुक्तों को दोषी करार दिया गया है. 21…",
+        "link": "https://www.abplive.com/states/bihar/jamui-viral-video-case-5-accused-convicted-verdict-on-21st-december-3227568",
+        "source": "ABP लाइव",
+        "ts": 1797337421.0
+      },
+      {
+        "title": "सुपौल: थाने से 200 मीटर दूर लुटेरों का तांडव, स्वर्ण व्यवसायी से 15 लाख की लूट",
+        "summary": "बिहार के सुपौल शहर में अपराधियों ने पुलिस को खुली चुनौती दी है. सोमवार (14 दिसंबर 2026) रात सदर थाना से महज 200 मीटर की दूरी पर हथियारबंद बदमाशों ने स्वर्ण व्यवसायी से लाखों रुपये के जेवरात और नकदी लूट ली. वारदात मल्लिक…",
+        "link": "https://www.abplive.com/states/bihar/supaul-robbery-with-gold-trader-of-15-lakh-jewellery-cash-bihar-ann-3227525",
+        "source": "ABP लाइव",
+        "ts": 1797335811.0
+      },
+      {
+        "title": "बिहार: जबरन निकाह का विरोध करने पर किशोरी की हत्या का आरोप, पिता और सौतेली मां गिरफ्तार",
+        "summary": "बिहार के एक परिवार से जुड़ा ऐसा मामला सामने आया है, जिसने रिश्तों और सामाजिक परंपराओं पर कई सवाल खड़े कर दिए हैं। एक किशोरी की जिंदगी से जुड़ा विवाद अचानक गंभीर मोड़ पर पहुंच गया।",
+        "link": "https://www.amarujala.com/bihar/minor-girl-murdered-for-opposing-forced-marriage-father-and-stepmother-arrested-in-bihar-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797319668.0
+      },
+      {
+        "title": "बिहार: एमवीआई शैलेंद्र कुमार सिंह के ठिकानों पर ईओयू की छापेमारी, आय से अधिक संपत्ति का आरोप",
+        "summary": "बिहार की आर्थिक अपराध इकाई ने मंगलवार सुबह मोटर व्हीकल इंस्पेक्टर शैलेंद्र कुमार सिंह के बेगूसराय स्थित पैतृक आवास पर छापेमारी की।",
+        "link": "https://www.amarujala.com/bihar/munger/eou-raids-mvi-ancestral-residence-in-begusarai-bihar-news-munger-news-c-1-1-noi1563-5035430-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797319425.0
+      },
       {
         "title": "बिहार न्यूज: सड़क किनारे पॉलीथिन में मिला नवजात का शव, महिला पर छोड़कर जाने का शक, CCTV खंगालेगी पुलिस",
         "summary": "बिहार के मुजफ्फरपुर में सदर थाना क्षेत्र के भगवानपुर ओवरब्रिज के नीचे सब्जी मंडी के पास सड़क किनारे एक नवजात शिशु का शव मिला। नवजात को काली पॉलीथिन में रखकर ऊपर से तौलिया लपेटा गया था।",
@@ -12,76 +68,20 @@
         "ts": 1797312026.0
       },
       {
-        "title": "कानपुर: ‘पति को बहू-बेटे ने मारा…’ विनीत हत्याकांड में सास ने लगाए गंभीर आरोप, पुलिस को क्या-क्या बताया?",
-        "summary": "कानपुर के दवा कारोबारी विनीत मिनोचा हत्याकांड में नया मोड़ आ गया है. अब पत्नी पुनीता मिनोचा ने पुलिस के सामने बयान देकर शालू और बेटे सुब्रत को पति की हत्या के लिए जिम्मेदार ठहराया है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/kanpur-businessman-vineet-manocha-murder-case-puneeta-accuses-daughter-in-law-shalu-and-son-subrat-3993192.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797310928.0
-      },
-      {
-        "title": "उदयपुर में आगजनी वाली जगह सारणेश्वर महादेव मंदिर होने का दावा, मेवाड़ का 250 साल पुराना इतिहास आया सामने",
-        "summary": "उदयपुर मर्डर आगजनी के बाद विवादित संपत्ति के पीछे प्राचीन मंदिर होने का दावा.",
-        "link": "https://ndtv.in/rajasthan-news/udaipur-rahul-gayari-murder-claimed-saraneshwar-mahadev-temple-exists-behind-the-shops-250-year-old-history-of-mewar-come-to-light-12465316#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797308916.0
-      },
-      {
-        "title": "छत्तीसगढ़: पत्नी के गले में रस्सी बांधकर सड़क पर घसीटने वाला हैवान पति अरेस्ट, किस बात से था नाराज?",
-        "summary": "धमतरी जिले में घरेलू विवाद के बाद पत्नी के सिर पर पत्थर से हमला और गले में रस्सी बांधकर घसीटने वाले पति को गिरफ्तार कल लिया गया है. आरोपी को जेल भेज दिया गया है. मंहिला की हालत गंभीर है.",
-        "link": "https://www.tv9hindi.com/state/chhattisgarh/dhamtari-husband-attacks-wife-drags-130-meters-police-arrested-accused-3993124.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797308298.0
-      },
-      {
-        "title": "बिहार क्राइम: बड़े भाई ने छोटे भाई की पत्नी की निर्मम हत्या, मां को बचाने आई बेटी भी घायल",
-        "summary": "बिहार के सिंहपुर चौधरी टोला में पारिवारिक विवाद के दौरान एक व्यक्ति ने अपने छोटे भाई की पत्नी सरिता देवी की धारदार हथियार से गला रेतकर हत्या कर दी।",
-        "link": "https://www.amarujala.com/bihar/munger/elder-brother-kills-younger-brothers-wife-injures-four-daughters-accused-had-murdered-first-wife-in-1988-munger-news-c-1-1-noi1377-5034423-2026-12-14",
+        "title": "बिहार: विदेश भेजने के नाम पर चल रहा था खेल! पुलिस की छापेमारी में 18 पासपोर्ट बरामद, लैपटॉप-प्रिंटर भी जब्त",
+        "summary": "सीवान के मैरवा में विदेश भेजने के नाम पर चल रही गतिविधियों को लेकर पुलिस ने एक कार्यालय में छापेमारी की। इस दौरान 18 पासपोर्ट, प्रिंटर और लैपटॉप बरामद किए गए।",
+        "link": "https://www.amarujala.com/bihar/saran/illegal-overseas-recruitment-racket-busted-in-siwan-18-passports-recovered-in-police-raid-laptop-and-printer-seized-saran-news-c-1-1-noi1591-5036415-2026-12-15",
         "source": "अमर उजाला",
-        "ts": 1797306046.0
-      },
-      {
-        "title": "घर के बाहर खेल रही 5 साल की आरुषि को उठा ले गया था गुलदार, 40 दिन बाद मारी गोली, दहशत खत्‍म",
-        "summary": "3 नवंबर को गुलदार ने 5 साल की आरुषि पर किया था हमला. (फाइल फोटो)",
-        "link": "https://ndtv.in/uttarakhand-news/pauri-man-eater-leopard-killed-40-days-after-aarushi-death-12465074#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797304488.0
-      },
-      {
-        "title": "बिहार: अपराध के खिलाफ कैसे जुटाएं साक्ष्य? पुलिस मुख्यालय में बनी 'रणनीति'",
-        "summary": "बिहार पुलिस मुख्यालय में सोमवार (14 दिसंबर, 2026) को 'फॉरेंसिक इंटरफेस इन क्राइम इन्वेस्टिगेशन' विषय पर दो दिवसीय कार्यशाला का शुभारंभ हुआ. इस मौके पर चर्चा हुई कि कैसे अपराध के खिलाफ साक्ष्य जुटाएं, कैसे पुलिस और…",
-        "link": "https://www.abplive.com/states/bihar/bihar-news-how-to-gather-evidence-against-crime-strategy-made-at-police-headquarter-3227148",
-        "source": "ABP लाइव",
-        "ts": 1797255503.0
-      },
-      {
-        "title": "Gangster Amandeep Singh Purewal कौन है? US में छिपा, टिम्मी चावला मर्डर केस में इंटरपोल का रेड कॉर्नर नोटिस",
-        "summary": "Gangster Amandeep Singh Purewal Red Corner Notice: पंजाब के नकोदर में कपड़ा कारोबारी भूपिंदर सिंह उर्फ टिम्मी चावला और उनके पुलिस सुरक्षाकर्मी मंदीप सिंह की हत्या के मामले में बड़ा मोड़ आ गया है। इंटरपोल ने अमेरिका में…",
-        "link": "https://hindi.oneindia.com/news/india/who-is-gangster-amandeep-singh-purewal-interpol-red-corner-notice-in-timmy-chawla-murder-case-1704041.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797248302.0
-      },
-      {
-        "title": "Bihar News: अमित शाह के बिहार दौरे में 20,412 करोड़ की योजनाओं की सौगात, पुलिस सम्मान से लेकर 8 लाख आवासों तक बड़े ऐलान",
-        "summary": "दो दिवसीय बिहार दौरे पर, अमित शाह ने पुलिस, सहकारिता, बैंकों और ग्रामीण आवास के लिए 20,412 करोड़ रुपये की परियोजनाओं का शुभारंभ और शिलान्यास किया।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-projects-amid-shah-visit-cooperatives-police-housing-012-1703907.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797237922.0
-      },
-      {
-        "title": "मुजफ्फरपुर में मुठभेड़, 9 केसों का आरोपी रोशन सहनी पुलिस की गोली से घायल",
-        "summary": "बिहार में अपराधियों के खिलाफ पुलिस की कार्रवाई तेज हो गई है. मुजफ्फरपुर में सोमवार (14 दिसंबर 2026) तड़के पुलिस और अपराधियों के बीच मुठभेड़ हुई. इसमें तीन जिलों के 9 आपराधिक मामलों में वांछित रोशन सहनी गोली लगने से घायल…",
-        "link": "https://www.abplive.com/states/bihar/muzaffarpur-police-encounter-roshan-sahni-injured-bihar-news-ann-3226994",
-        "source": "ABP लाइव",
-        "ts": 1797237657.0
+        "ts": 1797308303.0
       }
     ],
     "market": [
       {
-        "title": "भारत के भविष्य का कर दिया सौदा? US से ट्रेड डील पर राहुल गांधी ने पीएम मोदी से पूछे 5 सवाल",
-        "summary": "भारत-अमेरिका व्यापार समझौते पर राहुल गांधी ने पीएम मोदी से तीखे सवाल पूछे हैं. उन्होंने पूछा कि क्या भारत के डिजिटल नियमों, कृषि उत्पादों और आर्थिक हितों से समझौता किया गया है?",
-        "link": "https://www.tv9hindi.com/india/trade-deal-with-us-has-indias-future-been-traded-away-rahul-gandhi-asks-pm-modi-5-questions-3993177.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797307164.0
+        "title": "बिहार बिजनेस कनेक्ट 2027 की तैयारी तेज, अब तक करीब 3 लाख करोड़ रुपये के MoU पर हस्ताक्षर",
+        "summary": "पटना में 17-18 फरवरी को बिहार बिजनेस कनेक्ट 2027, 5-10 लाख करोड़ रुपये के लक्ष्य के साथ; लगभग 3 लाख करोड़ रुपये के समझौता ज्ञापन पर हस्ताक्षर, नौकरियों पर ध्यान केंद्रित।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-business-connect-2027-patna-summit-inr-5-10-lakh-crore-012-1705153.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797352272.0
       },
       {
         "title": "बिहार न्यूज: मुजफ्फरपुर में पेट्रोल-डीजल से भरे टैंकर में लगी भीषण आग, दो गांव खाली कराए; रोका गया ट्रैफिक",
@@ -91,18 +91,18 @@
         "ts": 1797301715.0
       },
       {
-        "title": "बिहार के निवेश के लिए गुजरात में अभियान, अहमदाबाद और सूरत में इन्वेस्टर्स मीट; 17-18 फरवरी को पटना में होगा ग्लोबल समिट",
-        "summary": "बिहार ने वस्त्र, एफएमसीजी और विनिर्माण के अवसरों को रेखांकित करते हुए अहमदाबाद और सूरत में निवेशक मीट आयोजित की और फरवरी 2027 में पटना में कंपनियों को आमंत्रित किया।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-investment-outreach-gujarat-meets-ahead-of-patna-summit-2027-012-1704017.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797246123.0
+        "title": "बिहार में बड़ा सड़क हादसा: सोनो में ट्रक और ऑटो की आमने-सामने टक्कर, तीन की मौत, दो गंभीर; ट्रक चालक",
+        "summary": "जमुई के सोनो में एनएच-333 पर भीठरा पेट्रोल पंप के पास तेज रफ्तार ट्रक ने यात्रियों से भरे ऑटो को टक्कर मार दी। हादसे में ऑटो चालक रविंद्र यादव समेत तीन लोगों की मौत हो गई, जबकि दो यात्री घायल हैं। मृत महिला और युवक की…",
+        "link": "https://www.amarujala.com/bihar/munger/bihar-news-jamui-sono-truck-auto-accident-three-dead-two-injured-driver-arrested-in-jamui-news-munger-news-c-1-1-noi1245-5035578-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797292522.0
       },
       {
-        "title": "बेटे-बहू पर अनंत सिंह के समधी की प्रतिक्रिया, 'हमसे इस बारे में…'",
-        "summary": "मोकामा के बाहुबली विधायक अनंत सिंह की बेटी शिवांगी और उनके दामाद ऋषिकेश को लेकर सोशल मीडिया पर अफवाहों का बाजार गर्म है. शिवांग के इंस्टाग्राम से जैसे ही तलाक की बात सामने आई उसके बाद खलबली मच गई. इस पर परिवार की ओर से…",
-        "link": "https://www.abplive.com/states/bihar/anant-singh-daughter-shivangi-singh-relationship-rumours-samdhi-reaction-3227015",
-        "source": "ABP लाइव",
-        "ts": 1797240570.0
+        "title": "नवादा में महिला ने पेट्रोल डालकर लगाई आग, मौत से मचा हड़कंप!",
+        "summary": "नवादा में महिला ने पेट्रोल डालकर लगाई आग, मौत से मचा हड़कंप!",
+        "link": "https://www.amarujala.com/video-shots/short-videos/in-nawada-a-woman-set-herself-on-fire-after-dousing-herself-with-petrol-her-death-has-caused-a-stir-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797292146.0
       },
       {
         "title": "बिहार: अनंत सिंह के दामाद ने शिवांगी-ऋषिकेश के तलाक की खबरों पर क्या कहा, किस पर हमला बोला?",
@@ -149,18 +149,39 @@
     ],
     "entertainment": [
       {
+        "title": "King OTT: ‘जवान’ की राह पर शाहरुख खान की ‘किंग’, ओटीटी रिलीज को लेकर बड़ा अपडेट मिल गया",
+        "summary": "King OTT Platform: शाहरुख खान की फिल्म 'किंग' का ट्रेलर रिलीज हो चुका है. ट्रेलर के जरिए ये जानकारी सामने आई कि थिएट्रिकल रन के बाद ये फिल्म किस ओटीटी ऐप पर स्ट्रीम होगी.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-and-suhana-khan-king-ott-platform-netflix-like-jawan-3993962.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797356385.0
+      },
+      {
+        "title": "41 साल पहले आशा भोसले और किशोर कुमार के इस गाने के दीवाने हो गए थे गर्लफ्रेंड-बॉयफ्रेंड, अमिताभ बच्चन और माधवी के रोमांस को खूब किया गया था पसंद",
+        "summary": "41 साल पहले आशा भोसले और किशोर कुमार के दीवाने हो गए थे गर्लफ्रेंड-बॉयफ्रेंड",
+        "link": "https://ndtv.in/bollywood/asha-bhosle-and-kishore-kumar-41-years-old-song-dhoop-mein-nikla-na-karo-amitabh-bachchan-and-madhavi-did-romance-12468412#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797345368.0
+      },
+      {
+        "title": "Nandita Thakur Death: 'कयामत से कयामत तक' की एक्ट्रेस नंदिता ठाकुर का निधन, 3 दिसंबर को दुनिया को कहा अलविदा",
+        "summary": "Nandita Thakur Death: हिंदी सिनेमा की वरिष्ठ अभिनेत्री नंदिता ठाकुर का निधन हो गया है। उन्होंने 3 दिसंबर 2026 को आखिरी सांस ली। हालांकि उनके निधन की खबर अब सामने आई है। एक्ट्रेस के जाने से फिल्म और टेलीविजन जगत में",
+        "link": "https://hindi.oneindia.com/news/entertainment/nandita-thakur-death-qayamat-se-qayamat-tak-actress-passed-away-on-3rd-december-2026-1704899.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797340307.0
+      },
+      {
+        "title": "सलमान खान और चांदनी का 35 साल पुराना गाना, ना चूड़ी ने दिया मजा ना कंगन ने, लता मंगेशकर ने मनाया साजन तो हो गया सुपरहिट",
+        "summary": "चांदनी और सलमान खान का यह गाना आज भी है सुपरहिट",
+        "link": "https://ndtv.in/bollywood/lata-mangeshkar-35-year-old-this-romantic-song-chandni-salman-khan-amazing-chemistry-remain-evergreen-for-every-couple-12466716#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797339359.0
+      },
+      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 15 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-15",
         "source": "अमर उजाला",
-        "ts": 1797312632.0
-      },
-      {
-        "title": "निरहुआ के 99 वोट भी आम्रपाली दुबे को नहीं कर पाए सेव, बिग बॉस 20 में खत्म हुआ भोजपुरी यूट्यूब क्वीन का सफर",
-        "summary": "सलमान खान की फटकार के बाद बिग बॉस 20 से आम्रपाली दुबे की छुट्टी?",
-        "link": "https://ndtv.in/television/bigg-boss-20-mid-week-eviction-amrapali-dubey-out-of-house-nirahua-vote-could-not-save-aamarapali-12465255#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797307797.0
+        "ts": 1797314426.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 14 दिसंबर के मुख्य और ताजा समाचार",
@@ -168,92 +189,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-14",
         "source": "अमर उजाला",
         "ts": 1797228032.0
-      },
-      {
-        "title": "बिहार: सोनपुर दंगल में बिहार के पहलवानों का जलवा, तीन जिलों के खिलाड़ियों ने जीते बड़े खिताब",
-        "summary": "सोनपुर मेला-2026 में आयोजित भव्य दंगल प्रतियोगिता में बिहार के पहलवानों ने दमखम दिखाया। कैमूर के सुभाष कुमार ने बिहार केसरी, बेतिया के सुमन कुमार ने बिहार किशोर और भोजपुर के राहुल कुमार ने बिहार कुमार का खिताब अपने नाम…",
-        "link": "https://www.amarujala.com/bihar/saran/sonpur-mela-2026-bihar-kesari-dangal-subhash-kumar-saran-news-c-1-1-noi1590-5032093-2026-12-14",
-        "source": "अमर उजाला",
-        "ts": 1797197082.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 13 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797141628.0
       }
     ],
     "politics": [
       {
-        "title": "LIVE: आसनसोल हादसे में 57 लोगों को रेस्क्यू करने की जद्दोजहद के बीच 5 बचावकर्मी घायल, अस्पताल ले जाया गया",
-        "summary": "बंगाल के आसनसोल में खदान के अंदर धमाका.",
-        "link": "https://ndtv.in/west-bengal/asansol-coal-mine-blast-live-updates-west-bengal-chinakuri-colliery-explosion-trapped-workers-rescue-cm-suvendu-12464934#publisher=newsstand",
+        "title": "'हिम्मत मत हारना तेजस्वी, बड़ा भाई साथ है'... कांग्रेस-RJD में खटास के बीच तेज प्रताप की भावुक चिट्ठी",
+        "summary": "कांग्रेस-RJD गठबंधन टूटने की अटकलों के बीच तेज प्रताप का भाई को भावुक संदेश",
+        "link": "https://ndtv.in/bihar-news/tej-pratap-yadav-writes-emotional-letter-to-tejashwi-yadav-amid-congress-rjd-alliance-rift-urges-dialogue-12469517#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797310019.0
+        "ts": 1797358893.0
       },
       {
-        "title": "जयपुर में पुलिया से गिरा नमक से भरा ट्रक, बोरियों के नीचे दबे 3 लोगों की मौके पर मौत",
-        "summary": "एंबुलेंस से घायलों और मृतकों को ले जाया गया अस्‍पताल.",
-        "link": "https://ndtv.in/rajasthan-news/jaipur-salt-loaded-truck-falls-from-bridge-three-killed-muhana-ring-road-12465351#publisher=newsstand",
+        "title": "बिहार में जमीन के बदले मिलेगा मुआवजा और आवासीय भूमि, जानें सैटेलाइट टाउनशिप में किस साइज का मिलेगा प्लॉट",
+        "summary": "Bihar Greenfield Satellite Township Land Exchange",
+        "link": "https://ndtv.in/utility-news/bihar-satellite-township-land-exchange-receive-compensation-and-residential-land-both-know-what-size-plots-will-be-available-12469369#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797309577.0
+        "ts": 1797356199.0
       },
       {
-        "title": "Jammu Kashmir Weather Update: जम्मू-कश्मीर में बढ़ी ठंड, गुलमर्ग में -9.2 डिग्री, श्रीनगर में सीजन की सबसे सर्द रात",
-        "summary": "श्रीनगर में न्यूनतम तापमान गिरकर माइनस 4.5 डिग्री सेल्सियस पहुंच गया, जो इस सीजन की सबसे ठंडी रात है. गुलमर्ग में पारा माइनस 9.2 और पहलगाम में माइनस 8 डिग्री दर्ज किया गया.",
-        "link": "https://www.tv9hindi.com/state/jammu-and-kashmir/jammu-kashmir-weather-srinagar-records-seasons-coldest-night-3993176.html",
+        "title": "छत्तीसगढ़ विधानसभा में बवाल के बाद सरकार का एक्शन, ADG इंटेलिजेंस समेत कलेक्टर-SP हटाए गए",
+        "summary": "छत्तीसगढ़ की विधानसभा में हुए हंगामे के बाद विष्णु देव सरकार ने बड़ी कार्रवाई की है. एसपी श्वेता सिन्हा की जगह 2018 बैच के IPS अधिकारी प्रभात कुमार को रायपुर ग्रामीण का SP नियुक्त किया गया है.",
+        "link": "https://www.tv9hindi.com/india/chhattisgarh-legislative-assembly-vandalism-government-takes-action-collector-and-sp-removed-3993970.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797307773.0
+        "ts": 1797353250.0
       },
       {
-        "title": "बिहार के 15 जिलों में घने कोहरे का यलो अलर्ट, ठंड और कितनी बढ़ेगी; पटना का मौसम कैसा रहेगा?",
-        "summary": "बिहार में कोहरे से राहगीर परेशान हैं। रात को ठंड बढ़ने का सिलसिला जारी है। इस बीच मौसम विभाग ने आज भी कई जिलों में कोहरे का अलर्ट जारी किया है। पटना में तीन डिग्री तक ठंड बढ़ने के आसार हैं। जानिए कहां-कैसा रहेगा मौसम?",
-        "link": "https://www.amarujala.com/bihar/yellow-alert-for-dense-fog-in-several-districts-of-bihar-cold-to-intensify-weather-in-patna-today-temperature-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797302473.0
+        "title": "परिसीमन बिल पर RJD के रुख से भड़की कांग्रेस, गंठबंधन तोड़ने का प्रस्ताव; अब राहुल गांधी लेंगे फैसला",
+        "summary": "बिहार कांग्रेस अध्यक्ष राजेश राम ने कहा कि हमारे सहयोगी RJD ने जिस तरह भाजपा-RSS गठबंधन का साथ दिया और सरकार के सामने घुटने टेक दिए, वह स्वीकार्य नहीं है.",
+        "link": "https://www.tv9hindi.com/india/congress-irked-rjd-stance-delimitation-bill-propose-break-alliance-rahul-gandhi-final-decision-3993958.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797352470.0
       },
       {
-        "title": "दिल्ली-यूपी सहित 14 राज्यों में छाया रहेगा घना कोहरा, राजस्थान और उत्तराखंड में चलेगी शीतलहर",
-        "summary": "भारतीय मौसम विज्ञान विभाग ने उत्तर भारत में घने कोहरे, शीतलहर और बारिश का अलर्ट जारी किया है। दिल्ली-एनसीआर, यूपी, बिहार समेत कई राज्यों में घना कोहरा छाएगा, जबकि राजस्थान और उत्तराखंड में शीतलहर चलेगी।",
-        "link": "https://www.jagran.com/news/national-imd-weather-alert-dense-fog-cold-wave-across-north-india-40469109.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797301301.0
-      },
-      {
-        "title": "अनाज-डेयरी बाहर, चाय-कॉफी को मिली जगह; ट्रेड डील में भारत ने सुरक्षित रखे किसानों के हित",
-        "summary": "भारत और अमेरिका ट्रेड डील में भारतीय किसानों के हितों की पूरी तरह रक्षा की गई है, कृषि उत्पादों को बाहर रखा गया है, जबकि चाय, कॉफी जैसे भारतीय निर्यात के लिए अमेरिकी बाजार खुले हैं।",
-        "link": "https://www.jagran.com/news/national-grains-and-dairy-excluded-tea-and-coffee-included-how-did-india-safeguard-the-interests-of-its-farmers-in-the-us-trade-deal-40469112.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797300534.0
-      },
-      {
-        "title": "पूर्व केंद्रीय मंत्री RK सिंह ने नई पार्टी बनाने का किया ऐलान, नाम और एजेंडा भी बताया",
-        "summary": "पूर्व केंद्रीय मंत्री आरके सिंह नई पार्टी बनाने जा रहे हैं. सोमवार (14 दिसंबर, 2026) को उन्होंने इसका ऐलान किया. उन्होंने कहा कि इस पार्टी में सिर्फ ईमानदार और पढ़े-लिखे लोग रहेंगे. यही भी कहा कि कोई भेदभाव नहीं होगा…",
-        "link": "https://www.abplive.com/states/bihar/rk-singh-announces-to-form-new-party-he-also-declared-name-and-agenda-3227233",
-        "source": "ABP लाइव",
-        "ts": 1797269980.0
-      },
-      {
-        "title": "Bihar News : प्रतियोगी परीक्षाओं में गड़बड़ी रोकने के लिए सख्त व्यवस्था पर जोर, हाई पावर्ड टास्क फोर्स के साथ सीएम सम्राट चौधरी ने की बैठक",
-        "summary": "बिहार के सीएम सम्राट चौधरी ने पटना में नंदन नीलेकणी के नेतृत्व वाली HPTF से मुलाकात कर सार्वजनिक परीक्षा सुरक्षा, पेपर गोपनीयता, परीक्षा केंद्र की सुरक्षा और निगरानी की समीक्षा की।",
-        "link": "https://hindi.oneindia.com/news/india/public-exam-security-bihar-talks-with-hptf-nilekani-012-1704321.html",
+        "title": "Bihar News: जमुई पॉक्सो मामले में पांच अभियुक्त दोषी करार, 21 दिसंबर को सजा पर सुनवाई",
+        "summary": "बिहार के जमुई में एक विशेष पोक्सो अदालत ने बाल संरक्षण मामले में पांच आरोपियों को दोषी पाया है। 21 दिसंबर 2026 को सजा का फैसला किया जाएगा।",
+        "link": "https://hindi.oneindia.com/news/india/jamui-pocso-case-special-court-convicts-five-sentencing-date-012-1705111.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1797264067.0
+        "ts": 1797350478.0
       },
       {
-        "title": "अस्पताल में भर्ती खान सर का वीडियो, आंख पर पट्टी, हाथ जोड़ बोले- 'हम…'",
-        "summary": "चर्चित शिक्षक खान सर सड़क हादसे में घायल होने के बाद इलाज के लिए भर्ती हैं. उन्हें 35 टांके लगे हैं. इससे समझा जा सकता है कि उन्हें हादसे में कैसी चोट लगी है. खान सर की टीम की ओर से कई बार तस्वीरें सामने आती रही हैं. इस…",
-        "link": "https://www.abplive.com/states/bihar/khan-sir-health-update-first-video-from-hospital-he-said-he-is-fine-3227164",
+        "title": "बिहार में कांग्रेस का एक मात्र जिलाध्यक्ष कौन? जिसने कहा- RJD से रिश्ता तोड़ हम BJP को पहुंचाएंगे फायदा",
+        "summary": "पटना में कांग्रेस की बैठक में शामिल जिलाध्यक्ष सहित अन्य नेता.",
+        "link": "https://ndtv.in/india/rjd-congress-alliance-in-bihar-what-happen-in-congress-meeting-in-patna-today-12468791#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797349070.0
+      },
+      {
+        "title": "दरभंगा एयरपोर्ट विस्तार पर बड़ा अपडेट! नया टर्मिनल भवन कब तक बनकर होगा तैयार? DM ने बता दिया पूरा टाइमलाइन",
+        "summary": "दरभंगा एयरपोर्ट के विस्तार के काम में तेजी",
+        "link": "https://ndtv.in/india/darbhanga-airport-new-terminal-update-5-aerobridges-40-check-in-counters-12468724#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797348321.0
+      },
+      {
+        "title": "सर्किल रेट बढ़ने के बाद दिल्ली में कितनी बढ़ी जमीनों की कीमत? 3042 कॉलोनियों का सर्वे भी कराएगी सरकार",
+        "summary": "दिल्ली सरकार ने प्रॉपर्टी के सर्किल रेट में 20% तक बढ़ोतरी को मंजूरी दी है. खेती की जमीन का सरकारी रेट 53 लाख से बढ़ाकर 2 करोड़ रुपए प्रति एकड़ कर दिया गया है. रिहायशी निर्माण लागत 40% बढ़ाई गई है.",
+        "link": "https://www.tv9hindi.com/business/delhi-circle-rate-hike-property-agricultural-land-rates-2026-3993924.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797348296.0
+      },
+      {
+        "title": "दिल्ली में रेखा सरकार का हेल्थ प्लान, नवजात से किशोरियों तक के लिए 6 नई योजनाएं लॉन्च",
+        "summary": "मुख्यमंत्री रेखा गुप्ता ने दिल्ली में 6 नई स्वास्थ्य योजनाएं शुरू की हैं. इनमें बच्चों के लिए SAANS और अनमोल योजना के साथ, महिलाओं में एनीमिया की पहचान और किशोरियों के स्वास्थ्य पर भी जोर दिया गया.",
+        "link": "https://www.tv9hindi.com/india/delhi-cm-rekha-gupta-6-new-health-schemes-children-women-saans-anmol-hpv-3993875.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797345820.0
+      },
+      {
+        "title": "बिहार कांग्रेस ने RJD से गठबंधन तोड़ने पर लिया फैसला, आलाकमान को भेजा प्रस्ताव",
+        "summary": "बिहार में कांग्रेस और आरजेडी के बीच गठबंधन टूट गया है. मंगलवार (15 दिसंबर, 2026) को पार्टी दफ्तर में बैठक हुई. सर्वसम्मति से फैसला हुआ कि गठबंधन नहीं रखना है. गठबंधन तोड़ने का प्रस्ताव शीर्ष नेतृत्व को भेज दिया गया है…",
+        "link": "https://www.abplive.com/states/bihar/bihar-congress-president-rajesh-ram-announces-decision-to-break-alliance-with-rjd-3227610",
         "source": "ABP लाइव",
-        "ts": 1797257106.0
-      },
-      {
-        "title": "Bihar News: मिथिला की चित्रकला में साकार हुई भगवान बुद्ध की जीवन गाथा, अंतरराष्ट्रीय बौद्ध सम्मेलन में कलाकृतियां बनीं आकर्षण का केंद्र",
-        "summary": "2026 में बिहार में होने वाले अंतर्राष्ट्रीय बौद्ध सम्मेलन में, मिथिला पेंटिंग संस्थान बुद्ध के जीवन, शांति, करुणा और अहिंसा पर कलाकृतियाँ प्रदर्शित करेगा।",
-        "link": "https://hindi.oneindia.com/news/india/mithila-painting-exhibit-at-international-buddhist-conference-2026-012-1704161.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797255064.0
+        "ts": 1797342710.0
       }
     ]
   }
