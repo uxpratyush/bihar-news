@@ -1,36 +1,22 @@
 {
-  "updated_at": "2026-12-16T02:20:42+05:30",
+  "updated_at": "2026-12-16T09:23:06+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "कौन है लॉरेंस गैंग का ‘मैनेजर’ रितिक बॉक्सर? जिसने एकता कपूर के ऑफिस के बाहर फायरिंग की ली जिम्मेदारी",
-        "summary": "रितिक बॉक्सर, लॉरेंस बिश्नोई गैंग का मुख्य ऑपरेटर है. जयपुर के G-Club फायरिंग और गोवा कैसीनो हमले जैसी घटनाओं के पीछे उसका हाथ था. इसी साल वह जेल से पैरोल पर निकलते ही विदेश भाग गया था.",
-        "link": "https://www.tv9hindi.com/india/ritik-boxer-lawrence-gang-manager-claims-firing-at-ekta-kapoor-office-3993960.html",
+        "title": "दिल्ली के सदर बाजार में शाहनवाज का क्यों हुआ मर्डर? बीच सड़क पर 3 युवकों ने पेट में घोंपा चाकू",
+        "summary": "दिल्ली के सदर बाजार में 19 वर्षीय शाहनवाज की चाकू घोंपकर हत्या कर दी गई. एक मामूली बहस में झगड़ा इतना बढ़ गया कि 3 युवकों ने उसे मौत के घाट उतार दिया. पुलिस मामले की जांच कर रही है.",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/sadar-bazar-murder-shahnawaz-alam-stabbed-dispute-police-arrests-3994141.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797356308.0
+        "ts": 1797392189.0
       },
       {
-        "title": "ग्रेटर नोएडा में यूनिवर्सिटी के हॉस्टल की 7वीं मंजिल से कूदा B.Tech छात्र, अस्पताल में मौत; पुलिस जांच में जुटी",
-        "summary": "ग्रेटर नोएडा की एक निजी यूनिवर्सिटी में बीटेक के छात्र अनंत वाट ने हॉस्टल की सातवीं मंजिल से कूदकर आत्महत्या कर ली. घटना के बाद यूनिवर्सिटी में हड़कंप मच गया.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/greater-noida-university-student-suicide-btech-student-jumps-from-7th-floor-3993978.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797355556.0
-      },
-      {
-        "title": "गैंगरेप की कोशिश, फिर गला दबाकर हत्या… मुजफ्फरनगर में जलाया शव; 3 सगे भाई समेत 4 अरेस्ट",
-        "summary": "दिल्ली-देहरादून हाईवे पर मिली युवती की जली लाश का खुलासा हो गया है. पुलिस ने दिल्ली के चार आरोपियों को गिरफ्तार किया है, जिनमें तीन सगे भाई हैं.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/muzaffarnagar-burnt-body-murder-solved-delhi-accused-arrested-for-killing-woman-3993908.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797347210.0
-      },
-      {
-        "title": "जमुई कांड के पांचों आरोपी दोषी करार, लड़की से छेड़छाड़ का वायरल हुआ था वीडियो, अगले हफ्ते सजा",
-        "summary": "अदालत ने सभी पांच आरोपियों को पॉक्सो एक्ट और भारतीय न्याय संहिता (BNS) की संबंधित धाराओं के तहत दोषी करार दिया है.",
-        "link": "https://ndtv.in/india/jammu-special-pocso-court-convicts-five-accused-in-harassment-case-12468038#publisher=newsstand",
+        "title": "हरियाणा के सोनीपत में पुलिस एनकाउंटर, 1 लाख का इनामी बदमाश अमन बिहारी ढेर, ढाबा संचालक हत्याकांड में था फरार",
+        "summary": "Sonipat police Encounter: हरियाणा के सोनीपत में पुलिस एनकाउंटर में मारा गया अमन बिहारी",
+        "link": "https://ndtv.in/india/haryana-sonipat-police-encounter-aman-bihari-killed-kundli-dhaba-owner-murder-accused-12470434#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797342436.0
+        "ts": 1797391227.0
       },
       {
         "title": "जमुई वायरल वीडियो मामला: 5 अभियुक्त दोषी करार, 21 को सजा पर फैसला",
@@ -73,6 +59,20 @@
         "link": "https://www.amarujala.com/bihar/saran/illegal-overseas-recruitment-racket-busted-in-siwan-18-passports-recovered-in-police-raid-laptop-and-printer-seized-saran-news-c-1-1-noi1591-5036415-2026-12-15",
         "source": "अमर उजाला",
         "ts": 1797308303.0
+      },
+      {
+        "title": "बिहार क्राइम: बड़े भाई ने छोटे भाई की पत्नी की निर्मम हत्या, मां को बचाने आई बेटी भी घायल",
+        "summary": "बिहार के सिंहपुर चौधरी टोला में पारिवारिक विवाद के दौरान एक व्यक्ति ने अपने छोटे भाई की पत्नी सरिता देवी की धारदार हथियार से गला रेतकर हत्या कर दी।",
+        "link": "https://www.amarujala.com/bihar/munger/elder-brother-kills-younger-brothers-wife-injures-four-daughters-accused-had-murdered-first-wife-in-1988-munger-news-c-1-1-noi1377-5034423-2026-12-14",
+        "source": "अमर उजाला",
+        "ts": 1797306046.0
+      },
+      {
+        "title": "बाटा चौक पर बैग की दुकान में भीषण आग: आसपास की दुकानों तक पहुंचीं लपटें; दमकल की चार गाड़ियां जुटीं",
+        "summary": "कोतवाली थाना क्षेत्र के बाटा चौक के पास मंगलवार को लेदर बैग और अन्य सामान की दुकान में भीषण आग लग गई। आग की लपटें आसपास की दुकानों तक पहुंचने लगीं।",
+        "link": "https://www.amarujala.com/bihar/munger/fire-breaks-out-at-bag-shop-near-bata-chowk-flames-spread-to-several-shops-munger-news-c-1-1-noi1377-5035463-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797283842.0
       }
     ],
     "market": [
@@ -149,11 +149,25 @@
     ],
     "entertainment": [
       {
-        "title": "King OTT: ‘जवान’ की राह पर शाहरुख खान की ‘किंग’, ओटीटी रिलीज को लेकर बड़ा अपडेट मिल गया",
-        "summary": "King OTT Platform: शाहरुख खान की फिल्म 'किंग' का ट्रेलर रिलीज हो चुका है. ट्रेलर के जरिए ये जानकारी सामने आई कि थिएट्रिकल रन के बाद ये फिल्म किस ओटीटी ऐप पर स्ट्रीम होगी.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-and-suhana-khan-king-ott-platform-netflix-like-jawan-3993962.html",
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 16 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797391833.0
+      },
+      {
+        "title": "दीवाना आई लव यू बोलेला भोजपुरी गाना फिर यूट्यूब पर वायरल,पवन सिंह और खुशबू जैन को मिल रहा प्यार",
+        "summary": "Bhojpuri Song: पवन सिंह और खुशबू जैन की आवाज में सजा था 'दीवाना आई लव यू बोलेला', 2017 से मचा रहा धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-deewana-i-love-you-bolela-takes-youtube-by-storm-pawan-singh-and-khushboo-jains-vocals-win-hearts-12461330#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797391484.0
+      },
+      {
+        "title": "Hero Ki Horrorine: ये मां-बेटे का डेब्यू… 59 की उम्र में सुनीता आहूजा ने बॉलीवुड में मारी एंट्री, ‘हीरो की हॉरॉरोइन’ से फर्स्ट लुक OUT",
+        "summary": "Hero Ki Horrorine: फिल्म 'हीरो की हॉरॉरोइन' से गोविंदा की पत्नी सुनीता आहूजा का फर्स्ट लुक सामने आ गया है. यह उनकी पहली फिल्म है, जिसमें वो अपने बेटे के साथ नजर आएंगी.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/hero-ki-horrorine-govinda-wife-sunita-ahuja-bollywood-debut-first-look-out-from-film-3994080.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797356385.0
+        "ts": 1797387525.0
       },
       {
         "title": "41 साल पहले आशा भोसले और किशोर कुमार के इस गाने के दीवाने हो गए थे गर्लफ्रेंड-बॉयफ्रेंड, अमिताभ बच्चन और माधवी के रोमांस को खूब किया गया था पसंद",
@@ -168,13 +182,6 @@
         "link": "https://hindi.oneindia.com/news/entertainment/nandita-thakur-death-qayamat-se-qayamat-tak-actress-passed-away-on-3rd-december-2026-1704899.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1797340307.0
-      },
-      {
-        "title": "सलमान खान और चांदनी का 35 साल पुराना गाना, ना चूड़ी ने दिया मजा ना कंगन ने, लता मंगेशकर ने मनाया साजन तो हो गया सुपरहिट",
-        "summary": "चांदनी और सलमान खान का यह गाना आज भी है सुपरहिट",
-        "link": "https://ndtv.in/bollywood/lata-mangeshkar-35-year-old-this-romantic-song-chandni-salman-khan-amazing-chemistry-remain-evergreen-for-every-couple-12466716#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797339359.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 15 दिसंबर के मुख्य और ताजा समाचार",
@@ -193,6 +200,48 @@
     ],
     "politics": [
       {
+        "title": "मुजफ्फरपुर में ठंड का डबल अटैक: 11.1 डिग्री पहुंचा पारा, 25 मीटर तक सिमटी विजिबिलिटी",
+        "summary": "बिहार के मुजफ्फरपुर में ठंड और कोहरे का असर लगातार बढ़ रहा है। बुधवार को न्यूनतम तापमान 11.1 डिग्री सेल्सियस दर्ज किया गया, जबकि अधिकतम तापमान 19.8 डिग्री के आसपास रहने का अनुमान है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-temperature-fall-down-visibility-dropped-due-to-dense-fog-people-face-trouble-muzaffarpur-news-c-1-1-noi1376-5039078-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797393177.0
+      },
+      {
+        "title": "Year Ender 2026: छोटे शहरों को नई उड़ान, एयरपोर्ट-मेट्रो से कितना बदला सफर?",
+        "summary": "New Airports in India-Metro Expansion: में जेवर, दमन और भोगापुरम जैसे शहरों में हवाई कनेक्टिविटी का विस्तार हुआ, जबकि मेरठ, पुणे, बेंगलुरु और पटना में मेट्रो नेटवर्क आगे बढ़ा.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/year-ender-2026-new-airports-metro-expansion-india-jewar-daman-patna-metro-3993066.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797392121.0
+      },
+      {
+        "title": "‘हताश-निराश मत होइए’, कांग्रेस-RJD गठबंधन टूटने की चर्चा पर बोले तेज प्रताप, तेजस्वी को दी ये सलाह",
+        "summary": "बिहार में कांग्रेस से आरजेडी गठबंधन टूटने की चर्चा के बीच तेज प्रताप यादव ने तेजस्वी यादव को जरूरी सलाह दी है. तेज प्रताप ने कहा कि आप आपसी संवाद के माध्यम से मतभेदों को दूर करने का प्रयास करें.",
+        "link": "https://www.tv9hindi.com/india/tej-pratap-yadav-speaks-on-talk-of-congress-rjd-alliance-breaking-offers-advice-to-tejashwi-yadav-3994116.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797391232.0
+      },
+      {
+        "title": "RJD-Congress Alliance: 30 साल की दोस्ती खत्म? कांग्रेस के प्रस्ताव पर भड़की RJD का पलटवार - 'न वोट, न ताकत'",
+        "summary": "RJD-Congress Alliance: बिहार की सियासत में करीब तीन दशक पुराना राजद-कांग्रेस महागठबंधन अब शायद अपने सबसे नाजुक और निर्णायक मोड़ पर पहुंच गया है। मंगलवार, 15 दिसंबर 2026 को बिहार प्रदेश कांग्रेस कमेटी (BPCC) ने सभी 38…",
+        "link": "https://hindi.oneindia.com/news/india/rjd-congress-alliance-ends-bihar-politics-30-year-friendship-over-1705299.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797391213.0
+      },
+      {
+        "title": "बिहार के भागलपुर में 210 एकड़ में बनेगा पहला एयरोस्पेस पार्क, 500 करोड़ खर्च, ट्रेनर एयरक्राफ्ट से ड्रोन तक सब बनेगा, झारखंड-बंगाल तक फायदा",
+        "summary": "बिहार में बनेगा पहला एयरोस्पेस पार्क.",
+        "link": "https://ndtv.in/india/bihar-first-aerospace-park-built-at-cost-of-500-crore-in-bhagalpur-trainer-aircraft-to-drones-manufacturing-jharkhand-bengal-and-odisha-also-benefits-12470376#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797390188.0
+      },
+      {
+        "title": "बिहार: सीवान में बाइक सवार दो युवकों को कार ने मारी टक्कर, पेड़ से टकराकर कार के उड़े परखच्चे",
+        "summary": "सीवान-छपरा मुख्य मार्ग पर एनएच-531 पर कमसड़ा गांव के पास तेज रफ्तार कार ने बाइक में टक्कर मार दी। हादसे में बाइक सवार आले हुसैन उर्फ गुड्डू शेख और युवराज तिवारी गंभीर रूप से घायल हो गए।",
+        "link": "https://www.amarujala.com/bihar/saran/car-runs-amok-in-siwan-hits-two-bike-riders-before-crashing-into-tree-saran-news-c-1-1-noi1591-5037909-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797388594.0
+      },
+      {
         "title": "'हिम्मत मत हारना तेजस्वी, बड़ा भाई साथ है'... कांग्रेस-RJD में खटास के बीच तेज प्रताप की भावुक चिट्ठी",
         "summary": "कांग्रेस-RJD गठबंधन टूटने की अटकलों के बीच तेज प्रताप का भाई को भावुक संदेश",
         "link": "https://ndtv.in/bihar-news/tej-pratap-yadav-writes-emotional-letter-to-tejashwi-yadav-amid-congress-rjd-alliance-rift-urges-dialogue-12469517#publisher=newsstand",
@@ -207,20 +256,6 @@
         "ts": 1797356199.0
       },
       {
-        "title": "छत्तीसगढ़ विधानसभा में बवाल के बाद सरकार का एक्शन, ADG इंटेलिजेंस समेत कलेक्टर-SP हटाए गए",
-        "summary": "छत्तीसगढ़ की विधानसभा में हुए हंगामे के बाद विष्णु देव सरकार ने बड़ी कार्रवाई की है. एसपी श्वेता सिन्हा की जगह 2018 बैच के IPS अधिकारी प्रभात कुमार को रायपुर ग्रामीण का SP नियुक्त किया गया है.",
-        "link": "https://www.tv9hindi.com/india/chhattisgarh-legislative-assembly-vandalism-government-takes-action-collector-and-sp-removed-3993970.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797353250.0
-      },
-      {
-        "title": "परिसीमन बिल पर RJD के रुख से भड़की कांग्रेस, गंठबंधन तोड़ने का प्रस्ताव; अब राहुल गांधी लेंगे फैसला",
-        "summary": "बिहार कांग्रेस अध्यक्ष राजेश राम ने कहा कि हमारे सहयोगी RJD ने जिस तरह भाजपा-RSS गठबंधन का साथ दिया और सरकार के सामने घुटने टेक दिए, वह स्वीकार्य नहीं है.",
-        "link": "https://www.tv9hindi.com/india/congress-irked-rjd-stance-delimitation-bill-propose-break-alliance-rahul-gandhi-final-decision-3993958.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797352470.0
-      },
-      {
         "title": "Bihar News: जमुई पॉक्सो मामले में पांच अभियुक्त दोषी करार, 21 दिसंबर को सजा पर सुनवाई",
         "summary": "बिहार के जमुई में एक विशेष पोक्सो अदालत ने बाल संरक्षण मामले में पांच आरोपियों को दोषी पाया है। 21 दिसंबर 2026 को सजा का फैसला किया जाएगा।",
         "link": "https://hindi.oneindia.com/news/india/jamui-pocso-case-special-court-convicts-five-sentencing-date-012-1705111.html",
@@ -233,34 +268,6 @@
         "link": "https://ndtv.in/india/rjd-congress-alliance-in-bihar-what-happen-in-congress-meeting-in-patna-today-12468791#publisher=newsstand",
         "source": "NDTV इंडिया",
         "ts": 1797349070.0
-      },
-      {
-        "title": "दरभंगा एयरपोर्ट विस्तार पर बड़ा अपडेट! नया टर्मिनल भवन कब तक बनकर होगा तैयार? DM ने बता दिया पूरा टाइमलाइन",
-        "summary": "दरभंगा एयरपोर्ट के विस्तार के काम में तेजी",
-        "link": "https://ndtv.in/india/darbhanga-airport-new-terminal-update-5-aerobridges-40-check-in-counters-12468724#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797348321.0
-      },
-      {
-        "title": "सर्किल रेट बढ़ने के बाद दिल्ली में कितनी बढ़ी जमीनों की कीमत? 3042 कॉलोनियों का सर्वे भी कराएगी सरकार",
-        "summary": "दिल्ली सरकार ने प्रॉपर्टी के सर्किल रेट में 20% तक बढ़ोतरी को मंजूरी दी है. खेती की जमीन का सरकारी रेट 53 लाख से बढ़ाकर 2 करोड़ रुपए प्रति एकड़ कर दिया गया है. रिहायशी निर्माण लागत 40% बढ़ाई गई है.",
-        "link": "https://www.tv9hindi.com/business/delhi-circle-rate-hike-property-agricultural-land-rates-2026-3993924.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797348296.0
-      },
-      {
-        "title": "दिल्ली में रेखा सरकार का हेल्थ प्लान, नवजात से किशोरियों तक के लिए 6 नई योजनाएं लॉन्च",
-        "summary": "मुख्यमंत्री रेखा गुप्ता ने दिल्ली में 6 नई स्वास्थ्य योजनाएं शुरू की हैं. इनमें बच्चों के लिए SAANS और अनमोल योजना के साथ, महिलाओं में एनीमिया की पहचान और किशोरियों के स्वास्थ्य पर भी जोर दिया गया.",
-        "link": "https://www.tv9hindi.com/india/delhi-cm-rekha-gupta-6-new-health-schemes-children-women-saans-anmol-hpv-3993875.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797345820.0
-      },
-      {
-        "title": "बिहार कांग्रेस ने RJD से गठबंधन तोड़ने पर लिया फैसला, आलाकमान को भेजा प्रस्ताव",
-        "summary": "बिहार में कांग्रेस और आरजेडी के बीच गठबंधन टूट गया है. मंगलवार (15 दिसंबर, 2026) को पार्टी दफ्तर में बैठक हुई. सर्वसम्मति से फैसला हुआ कि गठबंधन नहीं रखना है. गठबंधन तोड़ने का प्रस्ताव शीर्ष नेतृत्व को भेज दिया गया है…",
-        "link": "https://www.abplive.com/states/bihar/bihar-congress-president-rajesh-ram-announces-decision-to-break-alliance-with-rjd-3227610",
-        "source": "ABP लाइव",
-        "ts": 1797342710.0
       }
     ]
   }
