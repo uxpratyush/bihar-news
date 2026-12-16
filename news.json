@@ -1,22 +1,57 @@
 {
-  "updated_at": "2026-12-16T09:23:06+05:30",
+  "updated_at": "2026-12-16T18:20:20+05:30",
   "sources_ok": 9,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "दिल्ली के सदर बाजार में शाहनवाज का क्यों हुआ मर्डर? बीच सड़क पर 3 युवकों ने पेट में घोंपा चाकू",
-        "summary": "दिल्ली के सदर बाजार में 19 वर्षीय शाहनवाज की चाकू घोंपकर हत्या कर दी गई. एक मामूली बहस में झगड़ा इतना बढ़ गया कि 3 युवकों ने उसे मौत के घाट उतार दिया. पुलिस मामले की जांच कर रही है.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/sadar-bazar-murder-shahnawaz-alam-stabbed-dispute-police-arrests-3994141.html",
+        "title": "कौन हैं नगमा शेख, जिन्हें 45 लाख के ड्रग्स के साथ मुंबई पुलिस ने गिरफ्तार किया",
+        "summary": "Who Is Nagma Shaikh: सोशल मीडिया इन्फ्लुएंसर नगमा शेख को 45 लाख के ड्रग्स के साथ गिरफ्तार किया गया है. जांच चल रही है. नगमा इंस्टाग्राम पर काफी एक्टिव हैं और रील्स बनाती हैं.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/who-is-nagma-shaikh-mumbai-drug-case-45-lakh-mephedrone-arrest-3994838.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797392189.0
+        "ts": 1797422183.0
       },
       {
-        "title": "हरियाणा के सोनीपत में पुलिस एनकाउंटर, 1 लाख का इनामी बदमाश अमन बिहारी ढेर, ढाबा संचालक हत्याकांड में था फरार",
-        "summary": "Sonipat police Encounter: हरियाणा के सोनीपत में पुलिस एनकाउंटर में मारा गया अमन बिहारी",
-        "link": "https://ndtv.in/india/haryana-sonipat-police-encounter-aman-bihari-killed-kundli-dhaba-owner-murder-accused-12470434#publisher=newsstand",
+        "title": "अंदर मीटिंग ले रहे थे केसी वेणुगोपाल, बाहर कांग्रेस नेता का हो गया मर्डर",
+        "summary": "पंजाब कांग्रेस नेता कमल किशोर की हत्या हो गई है.",
+        "link": "https://ndtv.in/india/chandigarh-congress-leader-kamal-kishore-murder-outside-punjab-congress-office-kc-venugopal-meeting-12472503#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797391227.0
+        "ts": 1797419733.0
+      },
+      {
+        "title": "बिहार न्यूज: किशनगंज में DPM मुनाजिम आलम के ठिकानों पर EOU की छापेमारी, आय से 122% अधिक संपत्ति का मामला",
+        "summary": "बिहार के किशनगंज में जिला स्वास्थ्य समिति के जिला कार्यक्रम प्रबंधक डॉ. मुनाजिम आलम के आवास और कार्यालय पर आर्थिक अपराध इकाई (EOU) ने एक साथ छापेमारी की।",
+        "link": "https://www.amarujala.com/bihar/kosi/eou-raids-kishanganj-dpm-dr-munazim-alam-in-122-disproportionate-assets-case-kosi-news-c-1-1-noi1578-5039093-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797400334.0
+      },
+      {
+        "title": "बिहार क्राइम: 43 लाख रुपये देखकर भाई की बदली नीयत? बहन के साथ सफर के दौरान रची लूट की साजिश, चार गिरफ्तार",
+        "summary": "झारखंड के कोडरमा में तैनात रेंजर की पत्नी के साथ सफर कर रहे उनके भाई पर 43 लाख रुपये लूटने की साजिश रचने का आरोप है।",
+        "link": "https://www.amarujala.com/bihar/gaya/kodarma-forest-ranger-wife-40-lakh-robbery-plot-brother-arrested-barachatti-gaya-today-bihar-news-gaya-news-c-1-1-noi1233-5038301-2026-12-15",
+        "source": "अमर उजाला",
+        "ts": 1797395398.0
+      },
+      {
+        "title": "बिहार: पांच बेटियों ने मां की अर्थी को दिया कंधा, बेटे ने की इंसाफ की मांग; अंतिम यात्रा में भर आईं आंखें",
+        "summary": "मुंगेर के हवेली खड़गपुर में मां की हत्या के बाद पांच बेटियों ने उनकी अर्थी को कंधा देकर अंतिम विदाई दी। वहीं, आठ वर्षीय बेटे आयुष ने रुंधे गले से मां के हत्यारे को फांसी देने की मांग की। इस मार्मिक दृश्य ने हर किसी की…",
+        "link": "https://www.amarujala.com/bihar/munger/five-daughters-shoulder-mothers-bier-as-8-year-old-son-demands-justice-in-munger-munger-news-c-1-1-noi1377-5039286-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797379032.0
+      },
+      {
+        "title": "बिहार: किशनगंज के DPM पर EOU का शिकंजा, आय से 72.52 लाख अधिक संपत्ति का खुलासा; तीन ठिकानों पर छापेमारी",
+        "summary": "बिहार के किशनगंज जिला स्वास्थ्य समिति में पदस्थापित डीपीएम मोहम्मद मोनाजिम के खिलाफ आर्थिक अपराध इकाई (ईओयू) ने आय से अधिक संपत्ति के मामले में बड़ी कार्रवाई की है। ईओयू की तीन टीमों ने उनके पैतृक आवास, कार्यालय और निजी…",
+        "link": "https://www.amarujala.com/bihar/kosi/eou-raids-three-premises-of-kishanganj-dpm-in-12648-disproportionate-assets-case-kosi-news-c-1-1-noi1578-5039170-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797377421.0
+      },
+      {
+        "title": "बिहार क्राइम: मशरख में आधी रात फायरिंग, युवक को लगी गोली; पूर्व सांसद के भतीजे सुधीर सिंह हिरासत मेंं",
+        "summary": "बिहार के सारण जिले के मशरख में मंगलवार और बुधवार की दरमियानी रात गोलीबारी में पवन नाम का व्यक्ति गंभीर रूप से घायल हो गया। उसे प्राथमिक इलाज के बाद बेहतर उपचार के लिए पटना रेफर किया गया है।",
+        "link": "https://www.amarujala.com/bihar/saran/mashrakh-firing-pawan-yuvraj-sudhir-singh-saran-news-c-1-1-noi1590-5039089-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797369664.0
       },
       {
         "title": "जमुई वायरल वीडियो मामला: 5 अभियुक्त दोषी करार, 21 को सजा पर फैसला",
@@ -38,44 +73,44 @@
         "link": "https://www.amarujala.com/bihar/minor-girl-murdered-for-opposing-forced-marriage-father-and-stepmother-arrested-in-bihar-2026-12-15",
         "source": "अमर उजाला",
         "ts": 1797319668.0
-      },
-      {
-        "title": "बिहार: एमवीआई शैलेंद्र कुमार सिंह के ठिकानों पर ईओयू की छापेमारी, आय से अधिक संपत्ति का आरोप",
-        "summary": "बिहार की आर्थिक अपराध इकाई ने मंगलवार सुबह मोटर व्हीकल इंस्पेक्टर शैलेंद्र कुमार सिंह के बेगूसराय स्थित पैतृक आवास पर छापेमारी की।",
-        "link": "https://www.amarujala.com/bihar/munger/eou-raids-mvi-ancestral-residence-in-begusarai-bihar-news-munger-news-c-1-1-noi1563-5035430-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797319425.0
-      },
-      {
-        "title": "बिहार न्यूज: सड़क किनारे पॉलीथिन में मिला नवजात का शव, महिला पर छोड़कर जाने का शक, CCTV खंगालेगी पुलिस",
-        "summary": "बिहार के मुजफ्फरपुर में सदर थाना क्षेत्र के भगवानपुर ओवरब्रिज के नीचे सब्जी मंडी के पास सड़क किनारे एक नवजात शिशु का शव मिला। नवजात को काली पॉलीथिन में रखकर ऊपर से तौलिया लपेटा गया था।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-body-newborn-found-near-the-vegetable-market-under-the-overbridge-police-investigation-muzaffarpur-news-c-1-1-noi1376-5035408-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797312026.0
-      },
-      {
-        "title": "बिहार: विदेश भेजने के नाम पर चल रहा था खेल! पुलिस की छापेमारी में 18 पासपोर्ट बरामद, लैपटॉप-प्रिंटर भी जब्त",
-        "summary": "सीवान के मैरवा में विदेश भेजने के नाम पर चल रही गतिविधियों को लेकर पुलिस ने एक कार्यालय में छापेमारी की। इस दौरान 18 पासपोर्ट, प्रिंटर और लैपटॉप बरामद किए गए।",
-        "link": "https://www.amarujala.com/bihar/saran/illegal-overseas-recruitment-racket-busted-in-siwan-18-passports-recovered-in-police-raid-laptop-and-printer-seized-saran-news-c-1-1-noi1591-5036415-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797308303.0
-      },
-      {
-        "title": "बिहार क्राइम: बड़े भाई ने छोटे भाई की पत्नी की निर्मम हत्या, मां को बचाने आई बेटी भी घायल",
-        "summary": "बिहार के सिंहपुर चौधरी टोला में पारिवारिक विवाद के दौरान एक व्यक्ति ने अपने छोटे भाई की पत्नी सरिता देवी की धारदार हथियार से गला रेतकर हत्या कर दी।",
-        "link": "https://www.amarujala.com/bihar/munger/elder-brother-kills-younger-brothers-wife-injures-four-daughters-accused-had-murdered-first-wife-in-1988-munger-news-c-1-1-noi1377-5034423-2026-12-14",
-        "source": "अमर उजाला",
-        "ts": 1797306046.0
-      },
-      {
-        "title": "बाटा चौक पर बैग की दुकान में भीषण आग: आसपास की दुकानों तक पहुंचीं लपटें; दमकल की चार गाड़ियां जुटीं",
-        "summary": "कोतवाली थाना क्षेत्र के बाटा चौक के पास मंगलवार को लेदर बैग और अन्य सामान की दुकान में भीषण आग लग गई। आग की लपटें आसपास की दुकानों तक पहुंचने लगीं।",
-        "link": "https://www.amarujala.com/bihar/munger/fire-breaks-out-at-bag-shop-near-bata-chowk-flames-spread-to-several-shops-munger-news-c-1-1-noi1377-5035463-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797283842.0
       }
     ],
     "market": [
+      {
+        "title": "भारतीय मानक ब्यूरो की क्या है सामाजिक जिम्मेदारी… मेरठ में जागरुकता कार्यक्रम संपन्न",
+        "summary": "लघु उद्योग भारती मेरठ महानगर के सहयोग से BIS ने जागरुकता कार्यक्रम का आयोजन किया. इस दौरान भारतीय मानक ब्यूरो की कार्यप्रणाली के उद्देश्यों पर प्रकाश डाला गया.",
+        "link": "https://www.tv9hindi.com/india/bureau-of-indian-standards-consumer-awareness-programme-in-bylaghu-udyog-bharati-3994955.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797424838.0
+      },
+      {
+        "title": "मटर आलू की घुघरी कैसे बनाएं? यूपी-बिहार की चटपटी मटर आलू की घुघरी बनाने की सिंपल ट्रिक",
+        "summary": "मटर आलू की घुघरी.",
+        "link": "https://ndtv.in/food/matar-aloo-ki-ghughri-kaise-banayein-how-to-make-up-bihar-special-ghughri-recipe-12473001#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797424222.0
+      },
+      {
+        "title": "31 दिसंबर से पहले निपटा लें आधार कार्ड से जुड़ा ये काम, बाद में अपडेट के लगेंगे 75 रुपये",
+        "summary": "आधार कार्ड से ईमेल आईडी लिंक करना अब अनिवार्य हो गया है ताकि आपके आधार के गलत इस्तेमाल पर तुरंत अलर्ट मिल सके। UIDAI ऐप के जरिए 31 दिसंबर तक यह सेवा मुफ्त है, जिसके बाद 75 रुपये का शुल्क लगेगा।",
+        "link": "https://www.jagran.com/news/national-link-email-to-aadhaar-free-before-31-december-instant-alerts-40470977.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797422888.0
+      },
+      {
+        "title": "चीन में खाने का संकट, बीमार सूअरों का मांस खा रहे बीजिंग के लोग",
+        "summary": "चीन में मांस की सप्लाई और गुणवत्ता को लेकर सवाल खड़ा हो गया है. यहां बीमार सूअरों का मांस बाजार में बेचने का आरोप लगा है. जांच में सूअरों के अंगों में PRRS वायरस के अंश मिलने की बात सामने आई है.",
+        "link": "https://www.tv9hindi.com/world/china-sale-diseased-pork-meat-shortage-food-safety-dangerous-virus-3994754.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797420671.0
+      },
+      {
+        "title": "अब आ गया 10 किलो का सस्ता गैस सिलेंडर, जानिए भारत, इंडेन और एचपी का भाव और रिफिल चार्ज",
+        "summary": "सरकारी तेल कंपनियों ने घरेलू उपभोक्ताओं के लिए किफायती 10 किलोग्राम के कंपोजिट एलपीजी सिलेंडर की सुविधा शुरू की है.",
+        "link": "https://ndtv.in/utility-news/10-kg-composite-lpg-cylinder-price-know-indane-hp-gas-bharatgas-composite-cylinder-booking-process-and-lpg-e-kyc-rules-12472028#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797412607.0
+      },
       {
         "title": "बिहार बिजनेस कनेक्ट 2027 की तैयारी तेज, अब तक करीब 3 लाख करोड़ रुपये के MoU पर हस्ताक्षर",
         "summary": "पटना में 17-18 फरवरी को बिहार बिजनेस कनेक्ट 2027, 5-10 लाख करोड़ रुपये के लक्ष्य के साथ; लगभग 3 लाख करोड़ रुपये के समझौता ज्ञापन पर हस्ताक्षर, नौकरियों पर ध्यान केंद्रित।",
@@ -110,71 +145,50 @@
         "link": "https://www.amarujala.com/bihar/patna/shivangi-singh-s-marriage-in-spotlight-kumar-puneet-slams-social-media-rumours-2026-12-14",
         "source": "अमर उजाला",
         "ts": 1797230663.0
-      },
-      {
-        "title": "बिहार: सीतामढ़ी में 3 मंजिला मकान के गोदाम में भीषण आग, हारमोनियम-ढोलक समेत लाखों का सामान राख, बड़ा हादसा टला",
-        "summary": "एक तीन मंजिला मकान के गोदाम में भीषण आग लगने से हारमोनियम, ढोलक समेत लाखों का सामान जलकर राख हो गया। दो दमकल गाड़ियों ने मशक्कत के बाद आग पर काबू पाया। राहत की बात रही कि कोई हताहत नहीं हुआ।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/sitamarhi-fire-warehouse-three-storey-building-property-loss-muzaffarpur-news-c-1-1-noi1241-5031308-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797217772.0
-      },
-      {
-        "title": "बिहार: प्रखंड कर्मी के बंद घर को चोरों ने बनाया निशाना, छह लाख के गहने और एक लाख नकद उड़ाए",
-        "summary": "पटना के बख्तियारपुर स्थित करनौती गांव में चोरों ने प्रखंड कर्मी के बंद घर का ताला तोड़कर करीब छह लाख रुपये के सोने-चांदी के गहने और एक लाख रुपये नकद चोरी कर लिए।",
-        "link": "https://www.amarujala.com/bihar/patna/theft-locked-house-block-employee-bakhtiyarpur-thieves-flee-jewellery-and-cash-patna-news-c-1-1-noi1474-5028978-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797142816.0
-      },
-      {
-        "title": "बिहार: RSS के अभ्युदय समागम में दिखा लघु पाटलिपुत्र का स्वरूप, 31 जिलों से पहुंचे 25 हजार स्वयंसेवक",
-        "summary": "मुजफ्फरपुर में राष्ट्रीय स्वयंसेवक संघ के अभ्युदय संघ समागम में संघ प्रमुख मोहन भागवत ने समाज के विकास, सेवा भाव और भारत की सांस्कृतिक पहचान पर जोर दिया। उन्होंने कहा कि स्वार्थ के बजाय समाज और राष्ट्रहित को प्राथमिकता…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-rss-head-mohan-bhagwat-attended-abhyudaya-samagam-says-india-will-show-way-world-muzaffarpur-news-c-1-1-noi1376-5029336-2026-12-13",
-        "source": "अमर उजाला",
-        "ts": 1797131261.0
-      },
-      {
-        "title": "बिहार न्यूज: मोहन भागवत के कार्यक्रम को लेकर मुजफ्फरपुर में तैयारी तेज, 31 जिलों से आएंगे स्वयंसेवक",
-        "summary": "मुजफ्फरपुर के सिकंदरपुर स्थित नेहरू स्टेडियम में रविवार को राष्ट्रीय स्वयंसेवक संघ का अभ्युदय संघ समागम आयोजित होगा। इसमें उत्तर बिहार के 31 सांगठनिक जिलों से करीब 25 हजार स्वयंसेवकों के शामिल होने की संभावना है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-rss-head-mohan-bhagwat-will-visit-tomorrow-address-25000-rss-volenteer-muzaffarpur-news-c-1-1-noi1376-5025953-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797049334.0
-      },
-      {
-        "title": "बिहार: बक्सर लोक अदालत में 1,342 मामलों का निपटारा, 5.94 करोड़ रुपये की समझौता राशि पर बनी सहमति",
-        "summary": "बक्सर व्यवहार न्यायालय परिसर में आयोजित वर्ष 2026 की चौथी राष्ट्रीय लोक अदालत में 1,342 मामलों का सुलह-समझौते के आधार पर निष्पादन किया गया। इन मामलों में कुल 5.94 करोड़ रुपये की समझौता राशि तय हुई। इसके लिए आठ बेंचों का…",
-        "link": "https://www.amarujala.com/bihar/patna/national-lok-adalat-buxar-1342-cases-settled-5-94-crore-compromise-amount-bihar-news-patna-news-c-1-1-noi1581-5027807-2026-12-12",
-        "source": "अमर उजाला",
-        "ts": 1797047839.0
       }
     ],
     "entertainment": [
+      {
+        "title": "पाकिस्तानी वेब सीरीज देखने के लिए VPN का सब्सक्रिप्शन लेंगी Swara Bhasker? भारत में बैन पर देखना चाहती हैं वो",
+        "summary": "Swara Bhasker: पाकिस्तानी वेब सीरीज 'जो बचे हैं संग समेट लो' इन दिनों चर्चा में है। ओटीटी प्लेटफॉर्म नेटफ्लिक्स पर रिलीज हुई इस सीरीज को भारत में उपलब्ध नहीं कराया गया है। इस बीच बॉलीवुड एक्ट्रेस स्वरा भास्कर ने इसे…",
+        "link": "https://hindi.oneindia.com/news/entertainment/swara-bhasker-subscribe-vpn-to-watch-pakistani-web-series-which-banned-in-india-1705587.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797417956.0
+      },
+      {
+        "title": "बिहार की मेहमाननवाजी ने जीता विदेशी बौद्ध भिक्षुओं का दिल, वैशाली के आयोजन को बताया यादगार",
+        "summary": "बिहार के वैशाली में 2026 में अंतर्राष्ट्रीय बौद्ध सम्मेलन का आयोजन हुआ, जिसमें 22 देशों के 1,200 प्रतिनिधि शामिल हुए; सीएम सम्राट चौधरी ने कहा कि बौद्ध पर्यटन को बढ़ावा देने के लिए यह सालाना आयोजित किया जाएगा।",
+        "link": "https://hindi.oneindia.com/news/india/international-buddhist-conference-vaishali-bihar-annual-plan-012-1705575.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797417081.0
+      },
+      {
+        "title": "गोरिल्ला डांसर को सामने देख डर गया मदारी का बंदर, जान बचाने के लिए जो किया वो देख छूट जाएगी हंसी",
+        "summary": "गोरिल्ला डांसर को बंदर इधर-उधर भागने लगा.",
+        "link": "https://ndtv.in/zara-hatke/monkey-gets-scared-after-seeing-gorilla-dancer-his-reaction-goes-viral-12472243#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797415316.0
+      },
+      {
+        "title": "Bhojpuri Song Re Sautiniya: भोजपुरी गाना 'रे सौतिनिया' में दो सौतनों की नोकझोंक, इंदु सोनाली और प्रभा राज ने जमाया रंग",
+        "summary": "Bhojpuri Song Re Sautiniya: 'रे सौतिनिया' में पति को लेकर भिड़ीं दो सौतनें, इंदु सोनाली और प्रभा राज की आवाज ने बनाया गाने को मजेदार",
+        "link": "https://ndtv.in/bhojpuri-cinema/re-sautiniya-bhojpuri-song-fight-between-two-wifes-indu-sonali-prabha-raj-voice-made-it-cult-12471402#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797415134.0
+      },
+      {
+        "title": "काजल राघवानी की भोजपुरी फिल्म 'मेरी बीवी का जवाब नहीं' का यूट्यूब पर गदर, 48 घंटे में 50 लाख के पार, सास के डंडे से नहीं डरी बहू",
+        "summary": "काजल राघवानी की फिल्म 'मेरी बीवी का जवाब नहीं' ने रिलीज होते ही मचाई धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/kajal-raghwani-bhojpuri-film-meri-biwi-ka-jawab-nahin-50-lakh-views-in-2-days-12472206#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797414698.0
+      },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 16 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-16",
         "source": "अमर उजाला",
-        "ts": 1797391833.0
-      },
-      {
-        "title": "दीवाना आई लव यू बोलेला भोजपुरी गाना फिर यूट्यूब पर वायरल,पवन सिंह और खुशबू जैन को मिल रहा प्यार",
-        "summary": "Bhojpuri Song: पवन सिंह और खुशबू जैन की आवाज में सजा था 'दीवाना आई लव यू बोलेला', 2017 से मचा रहा धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-song-deewana-i-love-you-bolela-takes-youtube-by-storm-pawan-singh-and-khushboo-jains-vocals-win-hearts-12461330#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797391484.0
-      },
-      {
-        "title": "Hero Ki Horrorine: ये मां-बेटे का डेब्यू… 59 की उम्र में सुनीता आहूजा ने बॉलीवुड में मारी एंट्री, ‘हीरो की हॉरॉरोइन’ से फर्स्ट लुक OUT",
-        "summary": "Hero Ki Horrorine: फिल्म 'हीरो की हॉरॉरोइन' से गोविंदा की पत्नी सुनीता आहूजा का फर्स्ट लुक सामने आ गया है. यह उनकी पहली फिल्म है, जिसमें वो अपने बेटे के साथ नजर आएंगी.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/hero-ki-horrorine-govinda-wife-sunita-ahuja-bollywood-debut-first-look-out-from-film-3994080.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797387525.0
-      },
-      {
-        "title": "41 साल पहले आशा भोसले और किशोर कुमार के इस गाने के दीवाने हो गए थे गर्लफ्रेंड-बॉयफ्रेंड, अमिताभ बच्चन और माधवी के रोमांस को खूब किया गया था पसंद",
-        "summary": "41 साल पहले आशा भोसले और किशोर कुमार के दीवाने हो गए थे गर्लफ्रेंड-बॉयफ्रेंड",
-        "link": "https://ndtv.in/bollywood/asha-bhosle-and-kishore-kumar-41-years-old-song-dhoop-mein-nikla-na-karo-amitabh-bachchan-and-madhavi-did-romance-12468412#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797345368.0
+        "ts": 1797381058.0
       },
       {
         "title": "Nandita Thakur Death: 'कयामत से कयामत तक' की एक्ट्रेस नंदिता ठाकुर का निधन, 3 दिसंबर को दुनिया को कहा अलविदा",
@@ -189,85 +203,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-15",
         "source": "अमर उजाला",
         "ts": 1797314426.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 14 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-14",
-        "source": "अमर उजाला",
-        "ts": 1797228032.0
       }
     ],
     "politics": [
+      {
+        "title": "बांग्लादेशः शेख हसीना की वापसी के ऐलान से खौफ में तारिक सरकार, बॉर्डर पर किलेबंदी से ड्रोन निगरानी तक फुल तैयारी",
+        "summary": "तारिक सरकार ने बॉर्डर पर सुरक्षा बलों की तैनाती भी बढ़ा दी है. BGB की 4 अतिरिक्त प्लाटून को तैनात किए जाने की खबर है. 600 किलोमीटर लंबी दक्षिण-पश्चिमी बॉर्डर को हाई अलर्ट पर रखा गया है.",
+        "link": "https://www.tv9hindi.com/world/ex-pm-sheikh-hasina-amid-vows-return-home-tarique-rahman-govt-tension-india-border-heavy-security-drone-surveillance-3994939.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797424148.0
+      },
+      {
+        "title": "पानी को 'जहर' मुक्त बनाकर बचाई करोड़ों की जान, IIT मद्रास के इस प्रोफेसर को अमेरिका ने दिया देश का सबसे बड़ा सम्मान!",
+        "summary": "प्रोफेसर प्रदीप ने इस अंतरराष्ट्रीय सम्मान पर खुशी जताते हुए कहा कि वह बेहद खुश हैं कि उनके काम को वैश्विक मंच पर सराहा गया है.",
+        "link": "https://ndtv.in/education/iit-madras-professor-thalappil-pradeep-elected-fellow-us-national-academy-of-inventors-12472240#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797416419.0
+      },
+      {
+        "title": "बिहार में टूटने की कगार पर है महागठबंधन? कांग्रेस के बाद अब आरजेडी से भाकपा माले ने पूछे तीखे सवाल",
+        "summary": "परिसीमन बिल के पक्ष में मतदान करने पर भाकपा-माले से पहले कांग्रेस ने भी राजद पर उठाए थे सवाल.",
+        "link": "https://ndtv.in/india/bihar-politics-rjd-faces-india-bloc-crisis-over-delimitation-bill-congress-eyes-prashant-kishor-12472338#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797416379.0
+      },
+      {
+        "title": "दरभंगा एयरपोर्ट के नए टर्मिनल का 82% काम पूरा, DM ने बता दी तैयार होने की डेडलाइन",
+        "summary": "दरभंगा एयरपोर्ट के विस्तार के काम में तेजी",
+        "link": "https://ndtv.in/india/darbhanga-airport-new-terminal-update-5-aerobridges-40-check-in-counters-12468724#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797416123.0
+      },
+      {
+        "title": "CJP-Saurav Das: सौरव दास के पासपोर्ट पर RPO का सनसनीखेज खुलासा, नहीं मिले पिता - जन्मस्थान में भी गड़बड़ी",
+        "summary": "कॉकरोच जनता पार्टी (CJP) के सह-संयोजक और प्रवक्ता सौरव दास के पासपोर्ट से जुड़ा विवाद अब और गहरा गया है। क्षेत्रीय पासपोर्ट कार्यालय (RPO), चेन्नई ने दिल्ली हाईकोर्ट में एक संक्षिप्त हलफनामा दाखिल कर बड़ा दावा किया है।…",
+        "link": "https://hindi.oneindia.com/news/india/cjp-leader-saurav-das-passport-row-rpo-chennai-tells-delhi-hc-could-not-verify-father-birthplace-1705479.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797411392.0
+      },
+      {
+        "title": "भाजपा ने यूपी में चुनाव समिति का किया ऐलान, लिस्ट में सीएम योगी समेत जानें कौन-से 15 नेता",
+        "summary": "भाजपा ने उत्तर प्रदेश विधानसभा चुनाव के लिए समिति का गठन कर दिया है. इस चुनाव समिति में सीएम योगी आदित्यनाथ समेत कुल 15 नेताओं को शामिल किया गया है.",
+        "link": "https://ndtv.in/india/up-election-bjp-announces-election-committee-in-20-leaders-including-cm-yogi-12471827#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797411026.0
+      },
+      {
+        "title": "बिहार: गुरु गोबिंद सिंह के प्रकाश पर्व पर रेलवे की तैयारी, पटना साहिब के लिए चलेंगी 30 से अधिक स्पेशल ट्रेनें",
+        "summary": "पटना साहिब में 13 से 16 जनवरी 2027 तक गुरु गोबिंद सिंह जी महाराज का 360वां प्रकाश पर्व मनाया जाएगा।",
+        "link": "https://www.amarujala.com/bihar/guru-gobind-singh-360th-prakash-parv-patna-sahib-2027-special-trains-indian-railways-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797397158.0
+      },
+      {
+        "title": "लालू परिवार: राजद-कांग्रेस के रिश्तों में आई दरार के बीच तेज प्रताप आए तेजस्वी के साथ, सलाह देते हुए क्या कहा?",
+        "summary": "महागठबंधन में राष्ट्रीय जनता दल और कांग्रेस के बीच कलह जारी है। बिहार प्रदेश कांग्रेस ने गठबंधन तोड़ने की बात कह दी है। इन सब के बीच अब तेज प्रताप यादव खुलकर तेजस्वी यादव के साथ आ गए हैं।",
+        "link": "https://www.amarujala.com/bihar/tej-pratap-advises-tejashwi-to-resolve-differences-as-congress-rjd-alliance-faces-uncertainty-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797396987.0
+      },
+      {
+        "title": "बिहार: आज 19 जिलों में घना कोहरा, सर्द पछुआ हवा ने बढ़ाई कनकनी; पटना का मौसम कैसा रहेगा?",
+        "summary": "बिहार में ठिठुरन बढ़ गई है। पिछले 24 घंटे में पछुआ हवा ने तापमान में गिरावट ला दी है। कोहरा भी राहगीरों को परेशान कर रहा है। आज मौसम विभाग ने कई जिलों में अलर्ट जारी किया है। आईये जानते हैं कहां का मौसम कैसा रहेगा?",
+        "link": "https://www.amarujala.com/bihar/bihar-weather-update-cold-westerly-winds-intensify-chill-dense-fog-alert-in-19-districts-2026-12-16",
+        "source": "अमर उजाला",
+        "ts": 1797395271.0
+      },
       {
         "title": "मुजफ्फरपुर में ठंड का डबल अटैक: 11.1 डिग्री पहुंचा पारा, 25 मीटर तक सिमटी विजिबिलिटी",
         "summary": "बिहार के मुजफ्फरपुर में ठंड और कोहरे का असर लगातार बढ़ रहा है। बुधवार को न्यूनतम तापमान 11.1 डिग्री सेल्सियस दर्ज किया गया, जबकि अधिकतम तापमान 19.8 डिग्री के आसपास रहने का अनुमान है।",
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-temperature-fall-down-visibility-dropped-due-to-dense-fog-people-face-trouble-muzaffarpur-news-c-1-1-noi1376-5039078-2026-12-16",
         "source": "अमर उजाला",
         "ts": 1797393177.0
-      },
-      {
-        "title": "Year Ender 2026: छोटे शहरों को नई उड़ान, एयरपोर्ट-मेट्रो से कितना बदला सफर?",
-        "summary": "New Airports in India-Metro Expansion: में जेवर, दमन और भोगापुरम जैसे शहरों में हवाई कनेक्टिविटी का विस्तार हुआ, जबकि मेरठ, पुणे, बेंगलुरु और पटना में मेट्रो नेटवर्क आगे बढ़ा.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/year-ender-2026-new-airports-metro-expansion-india-jewar-daman-patna-metro-3993066.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797392121.0
-      },
-      {
-        "title": "‘हताश-निराश मत होइए’, कांग्रेस-RJD गठबंधन टूटने की चर्चा पर बोले तेज प्रताप, तेजस्वी को दी ये सलाह",
-        "summary": "बिहार में कांग्रेस से आरजेडी गठबंधन टूटने की चर्चा के बीच तेज प्रताप यादव ने तेजस्वी यादव को जरूरी सलाह दी है. तेज प्रताप ने कहा कि आप आपसी संवाद के माध्यम से मतभेदों को दूर करने का प्रयास करें.",
-        "link": "https://www.tv9hindi.com/india/tej-pratap-yadav-speaks-on-talk-of-congress-rjd-alliance-breaking-offers-advice-to-tejashwi-yadav-3994116.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797391232.0
-      },
-      {
-        "title": "RJD-Congress Alliance: 30 साल की दोस्ती खत्म? कांग्रेस के प्रस्ताव पर भड़की RJD का पलटवार - 'न वोट, न ताकत'",
-        "summary": "RJD-Congress Alliance: बिहार की सियासत में करीब तीन दशक पुराना राजद-कांग्रेस महागठबंधन अब शायद अपने सबसे नाजुक और निर्णायक मोड़ पर पहुंच गया है। मंगलवार, 15 दिसंबर 2026 को बिहार प्रदेश कांग्रेस कमेटी (BPCC) ने सभी 38…",
-        "link": "https://hindi.oneindia.com/news/india/rjd-congress-alliance-ends-bihar-politics-30-year-friendship-over-1705299.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797391213.0
-      },
-      {
-        "title": "बिहार के भागलपुर में 210 एकड़ में बनेगा पहला एयरोस्पेस पार्क, 500 करोड़ खर्च, ट्रेनर एयरक्राफ्ट से ड्रोन तक सब बनेगा, झारखंड-बंगाल तक फायदा",
-        "summary": "बिहार में बनेगा पहला एयरोस्पेस पार्क.",
-        "link": "https://ndtv.in/india/bihar-first-aerospace-park-built-at-cost-of-500-crore-in-bhagalpur-trainer-aircraft-to-drones-manufacturing-jharkhand-bengal-and-odisha-also-benefits-12470376#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797390188.0
-      },
-      {
-        "title": "बिहार: सीवान में बाइक सवार दो युवकों को कार ने मारी टक्कर, पेड़ से टकराकर कार के उड़े परखच्चे",
-        "summary": "सीवान-छपरा मुख्य मार्ग पर एनएच-531 पर कमसड़ा गांव के पास तेज रफ्तार कार ने बाइक में टक्कर मार दी। हादसे में बाइक सवार आले हुसैन उर्फ गुड्डू शेख और युवराज तिवारी गंभीर रूप से घायल हो गए।",
-        "link": "https://www.amarujala.com/bihar/saran/car-runs-amok-in-siwan-hits-two-bike-riders-before-crashing-into-tree-saran-news-c-1-1-noi1591-5037909-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797388594.0
-      },
-      {
-        "title": "'हिम्मत मत हारना तेजस्वी, बड़ा भाई साथ है'... कांग्रेस-RJD में खटास के बीच तेज प्रताप की भावुक चिट्ठी",
-        "summary": "कांग्रेस-RJD गठबंधन टूटने की अटकलों के बीच तेज प्रताप का भाई को भावुक संदेश",
-        "link": "https://ndtv.in/bihar-news/tej-pratap-yadav-writes-emotional-letter-to-tejashwi-yadav-amid-congress-rjd-alliance-rift-urges-dialogue-12469517#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797358893.0
-      },
-      {
-        "title": "बिहार में जमीन के बदले मिलेगा मुआवजा और आवासीय भूमि, जानें सैटेलाइट टाउनशिप में किस साइज का मिलेगा प्लॉट",
-        "summary": "Bihar Greenfield Satellite Township Land Exchange",
-        "link": "https://ndtv.in/utility-news/bihar-satellite-township-land-exchange-receive-compensation-and-residential-land-both-know-what-size-plots-will-be-available-12469369#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797356199.0
-      },
-      {
-        "title": "Bihar News: जमुई पॉक्सो मामले में पांच अभियुक्त दोषी करार, 21 दिसंबर को सजा पर सुनवाई",
-        "summary": "बिहार के जमुई में एक विशेष पोक्सो अदालत ने बाल संरक्षण मामले में पांच आरोपियों को दोषी पाया है। 21 दिसंबर 2026 को सजा का फैसला किया जाएगा।",
-        "link": "https://hindi.oneindia.com/news/india/jamui-pocso-case-special-court-convicts-five-sentencing-date-012-1705111.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797350478.0
-      },
-      {
-        "title": "बिहार में कांग्रेस का एक मात्र जिलाध्यक्ष कौन? जिसने कहा- RJD से रिश्ता तोड़ हम BJP को पहुंचाएंगे फायदा",
-        "summary": "पटना में कांग्रेस की बैठक में शामिल जिलाध्यक्ष सहित अन्य नेता.",
-        "link": "https://ndtv.in/india/rjd-congress-alliance-in-bihar-what-happen-in-congress-meeting-in-patna-today-12468791#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797349070.0
       }
     ]
   }
