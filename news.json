@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-17T13:12:00+05:30",
-  "sources_ok": 9,
+  "updated_at": "2026-12-17T20:49:37+05:30",
+  "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "Balaji Telefilms Firing: एकता कपूर के ऑफिस पर ताबड़तोड़ फायरिंग का मामला, राजस्थान से पकड़ा गया एक शूटर",
-        "summary": "Balaji Telefilms Firing: एकता कपूर के ऑफिस 'बालाजी टेलीफिल्म्स' के बाहर हुई फायरिंग के मामले में राजस्थान AGTF को बड़ी कामयाबी मिली. टीम ने शूटर को हिरासत में ले लिया है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/balaji-telefilms-firing-case-shooter-detained-by-rajasthan-agtf-ritik-boxer-link-3995586.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797492183.0
-      },
-      {
-        "title": "एकता कपूर के ऑफिस पर फायरिंग करने वाला शूटर जयपुर से गिरफ्तार, गुजरात का रहने वाला है आरोपी",
-        "summary": "मुंबई में टीवी प्रोड्यूसर एकता कपूर के दफ्तर पर फायरिंग के मामले में एक शूटर तुषार को जयपुर से गिरफ्तार किया गया है।",
-        "link": "https://www.jagran.com/news/national-ekta-kapoor-mumbai-office-balaji-telefilms-firing-one-shooter-from-gujarat-arrested-in-jaipur-40471764.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797491983.0
-      },
-      {
-        "title": "एकता कपूर के ऑफिस पर फायरिंग करने वाला एक शूटर पकड़ा गया, राजस्थान से गिरफ्तार",
-        "summary": "बालाजी टेलीफिल्म्स पर फायरिंग के मामले में एक शूटर को राजस्थान पुलिस ने पकड़ा. राजस्थान की एंटी गैंगस्टर टास्क फोर्स ने गुजरात के रहने वाले तुषार को हिरासत में लिया है.",
-        "link": "https://ndtv.in/india/ekta-kapoor-balaji-telefilms-firing-case-rajasthan-police-arrested-one-shooter-from-rajasthan-12476639#publisher=newsstand",
+        "title": "डेटिंग ऐप पर महिला बनकर शख्स ने लगा दिया 5 लाख का चूना, पीड़ित समझता रहा- लड़की से बात हो रही",
+        "summary": "डेटिंग ऐप पर लड़की बनकर युवक से रुपये ठगने वाला आरोपी गिरफ्तार हो गया.",
+        "link": "https://ndtv.in/india/mumbai-dating-app-19-year-old-boy-posed-girl-on-ensnare-man-managed-swindle-out-rs-4-63-lakh-12479332#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797490708.0
+        "ts": 1797519663.0
+      },
+      {
+        "title": "Ekta Kapoor के ऑफिस पर गोलियां चलाने वाला शूटर गिरफ्तार, राजस्थान से पकड़ा गया 22 साल का आरोपी",
+        "summary": "Ekta Kapoor Firing Case: मशहूर टीवी और फिल्म निर्माता एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के ऑफिस पर हुई फायरिंग के मामले में पुलिस को बड़ी कामयाबी मिली है। मुंबई के अंधेरी स्थित ऑफिस के बाहर गोलीबारी करने…",
+        "link": "https://hindi.oneindia.com/news/entertainment/ekta-kapoor-firing-case-shooter-arrested-22-year-old-accused-caught-in-rajasthan-1706607.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797514857.0
+      },
+      {
+        "title": "तालाब में नीला ड्रम, ड्रम में महिला की लाश... ठाणे पुलिस को अब कातिलों की तलाश",
+        "summary": "महाराष्ट्र के ठाणे जिले में एक तालाब में पानी के अंदर एक नीले रंग के ड्रम से महिला का शव बरामद हुआ है. शुरुआती जांच में आशंका जताई जा रही है कि महिला की हत्या करने के बाद सबूत मिटाने के इरादे से शव को ड्रम में बंद कर…",
+        "link": "https://ndtv.in/maharashtra-news/thane-crime-unidentified-woman-body-found-inside-blue-drum-in-padale-dam-police-suspect-murder-12477901#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797508946.0
+      },
+      {
+        "title": "थाईलैंड में पकड़ी गई 'हनीट्रैप' वाली जाह्नवी, केशव शिवाला भी साथ पकड़ा गया... रोहतक शूटआउट में था बड़ा रोल",
+        "summary": "थाईलैंड से गिरफ्तार हुई जाह्नवी.",
+        "link": "https://ndtv.in/india/rohtak-milan-dhaba-shootout-jahnvi-keshav-shivalla-caught-thailand-haryana-stf-deport-12477585#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797502952.0
       },
       {
         "title": "बिहार: ट्रांसफॉर्मर के पास मिला युवक का शव, हाथ में पिलास और बगल में दो गैलन; तेल चोरी की कोशिश में गई जान?",
@@ -33,25 +40,11 @@
         "ts": 1797489799.0
       },
       {
-        "title": "पाकिस्तान बॉर्डर से एक्ट्रेस अंजली वर्मा हथियार तस्करी केस का मुख्य सप्लायर गिरफ्तार; अब सुल्तान पठान की तलाश",
-        "summary": "अंजली वर्मा हथियार तस्करी केस में अजय सिंह गिरफ्तार, पाकिस्तान सीमा से पकड़ा गया आरोपी",
-        "link": "https://ndtv.in/maharashtra-news/actress-anjali-verma-arms-smuggling-case-main-supplier-ajay-singh-arrested-near-pakistan-border-drugs-drone-hawala-probe-12476336#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797487661.0
-      },
-      {
         "title": "बिहार पुलिस: दरोगा भर्ती की प्रारंभिक परीक्षा रद्द नहीं, फर्जी खबर की जगह जानिए हकीकत क्या है?",
         "summary": "Bihar Daroga Recruitment: बिहार पुलिस में 1,799 दरोगा पदों पर भर्ती को लेकर एक बार फिर असमंजस की स्थिति बन गई है। सोशल मीडिया पर बिहार पुलिस अवर सेवा आयोग (BPSSC) के नाम से एक पत्र वायरल हुआ।",
         "link": "https://www.amarujala.com/bihar/bihar-police-preliminary-examination-for-si-recruitment-not-cancelled-bpssc-news-bihar-daroga-pt-exam-news-2026-12-17",
         "source": "अमर उजाला",
         "ts": 1797484938.0
-      },
-      {
-        "title": "अमेरिका में करोड़ों के घर में भारतीय मूल के ट्रेडर ने पत्नी- बेटी को गोली मार की हत्या, खुद भी खुदकुशी कर ली",
-        "summary": "अमेरिका में उजड़ गया भारतीय मूल का एक परिवार (फोटो- गो फंड मी)",
-        "link": "https://ndtv.in/world-news/indian-origin-investor-killed-wife-daughter-in-us-california-home-then-shoot-self-sandip-deb-sandhya-rao-12475817#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797477422.0
       },
       {
         "title": "बिक्रमगंज दोहरे हत्याकांड का खुलासा: शाम 8 बजे घर में घुसा था आरोपी, स्टोर रूम में छिपकर आधी रात को किया हमला",
@@ -61,11 +54,18 @@
         "ts": 1797474401.0
       },
       {
-        "title": "ऊंचाई पर परीक्षण के लिए ग्लोबमास्टर विमान से लेह पहुंचाया गया 'जोरावर', दुर्गम पहाड़ी सीमाओं पर बढ़ेगी सेना की ताकत",
-        "summary": "डीआरडीओ के युद्धक वाहन अनुसंधान एवं विकास प्रतिष्ठान (सीवीआरडीई) ने जोरावर को तैयार किया है। यह पारंपरिक मुख्य युद्धक टैंकों से काफी हल्का है। अधिकारी ने कहा कि इसका छोटा और हल्का डिजाइन सी-17 के जरिये हवाई परिवहन को…",
-        "link": "https://www.jagran.com/news/national-zorawar-transported-to-leh-via-globemaster-aircraft-for-highaltitude-testing-40471467.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797473557.0
+        "title": "बिहार न्यूज: 15 हजार घूस लेते अंचल अमीन रंगेहाथ गिरफ्तार, परिमार्जन के बदले रिश्वत लेते धराया, मचा हड़कंप",
+        "summary": "पूर्णिया के केनगर अंचल कार्यालय में निगरानी विभाग ने कार्रवाई कर अमीन रोशन कुमार को 15 हजार रुपये रिश्वत लेते रंगेहाथ गिरफ्तार किया। आरोप है कि उन्होंने जमीन के परिमार्जन के लिए पहले 20 हजार रुपये मांगे थे।",
+        "link": "https://www.amarujala.com/bihar/purnea/vigilance-traps-amin-cum-in-charge-panchayat-employee-taking-rs-15000-bribe-for-land-mutation-in-purnias-k-nagar-purnea-news-c-1-1-noi1375-5043169-2026-12-17",
+        "source": "अमर उजाला",
+        "ts": 1797469646.0
+      },
+      {
+        "title": "बिहार क्राइम: नवविवाहित पत्नी का खौफनाक कांड, शादी के महज 10 दिन में प्रेमी संग मिलकर पति को मौत के घाट उतारा",
+        "summary": "शादी के महज 10 दिन बाद पति की हत्या के मामले में पुलिस ने उसकी पत्नी को साजिश का मास्टरमाइंड बताया है। पुलिस के अनुसार इंस्टाग्राम पर शुरू हुए प्रेम संबंध के बाद उसने प्रेमी के साथ मिलकर पति की हत्या की योजना बनाई।",
+        "link": "https://www.amarujala.com/bihar/purnea/bihar-crime-newlywed-wife-accused-of-plotting-husband-s-murder-with-lover-just-10-days-after-wedding-2026-12-17",
+        "source": "अमर उजाला",
+        "ts": 1797467469.0
       },
       {
         "title": "जीजा के 42 लाख पर थी साले की नजर, लूट के लिए लगाया गजब का दिमाग",
@@ -77,18 +77,11 @@
     ],
     "market": [
       {
-        "title": "जिंदा है पति, फिर भी 10 साल तक महिला ने लिया विधवा पेंशन, अब पैसे लौटाने का आदेश",
-        "summary": "बिहार के गया में एक महिला ने अपने जीवित पति को सरकारी दस्तावेजों में मृत दिखाकर वर्ष 2016 से विधवा पेंशन का लाभ लिया. जांच में मामला सामने आने के बाद प्रशासन ने 58,900 रुपये वापस करने का आदेश दिया है.",
-        "link": "https://www.tv9hindi.com/state/bihar/gaya-ji-widow-pension-fraud-woman-asked-to-return-rs-58900-3995589.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797492778.0
-      },
-      {
-        "title": "670 रुपए से शुरू की नौकरी, फिर बने कंपनी के बॉस, ऐसा था L&T के AM नाइक का सफर!",
-        "summary": "L&T के पूर्व चेयरमैन एमेरिटस एएम नाइक का 84 साल की उम्र में निधन हो गया. नाइक ने 670 रुपये महीने की सैलरी पर जूनियर इंजीनियर के रूप में करियर शुरू किया था. इसके बाद वह कंपनी के चेयरमैन बने.",
-        "link": "https://www.tv9hindi.com/business/lnt-former-chairman-am-naik-death-biography-career-3995522.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797490978.0
+        "title": "इटली ने 13 साल से कम उम्र के बच्चों के लिए सोशल मीडिया पर रोक लगाई",
+        "summary": "बच्चों पर सोशल मीडिया के पड़ते प्रभाव को देखते हुए ये निर्णय लिया गया है. (फोटो-एनडीटीवी)",
+        "link": "https://ndtv.in/world-news/italy-bans-social-media-for-under-thirteen-total-20-countries-have-banned-yet-12478222#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797508516.0
       },
       {
         "title": "Bihar Saras Mela 2026: कचरे से बन रहे पेवर टाइल्स, गमले और फर्नीचर, 4 दिनों में करीब 5 लाख का कारोबार",
@@ -98,27 +91,6 @@
         "ts": 1797490935.0
       },
       {
-        "title": "फैक्ट्री से गोदाम तक मौत का मंजर… 2026 में आग ने कैसे छिनीं 130 जिंदगियां? हर हादसे ने उठाए सुरक्षा पर सवाल",
-        "summary": "किसी फैक्ट्री में आग लगने के बाद प्रशासन और सरकार की ओर से जांच और मुआवजे की घोषणा की जाती है. लेकिन सवाल यह है कि जिस परिवार का कमाने वाला सदस्य चला गया, उसकी आगे की जिंदगी कैसे चलेगी?",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/year-ender-2026-major-fire-and-explosion-accidents-india-3995472.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797488712.0
-      },
-      {
-        "title": "गया में बनेगा नया औद्योगिक शहर, 4,200 करोड़ के निवेश और 16 हजार रोजगार का रास्ता साफ, दिल्‍ली-अमृतसर-कोलकाता तक कनेक्टिविटी",
-        "summary": "गया में बनेगा बिहार का बड़ा मैन्युफैक्चरिंग हब, दिल्ली कोलकाता रेल और एयरपोर्ट से मिलेगी कनेक्टिविटी",
-        "link": "https://ndtv.in/business-news/bihar-gaya-new-city-16000-jobs-govt-approves-amritsar-kolkata-industrial-corridor-integrated-manufacturing-cluster-12461719#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797487824.0
-      },
-      {
-        "title": "Gold ETF और EGR निवेशकों के लिए बड़ी खबर: 7 जनवरी से लागू होंगे SEBI के नए वॉल्ट नियम, नुकसान पर 30 दिन में भरपाई",
-        "summary": "SEBI Tightens Bullion Vault Norms: SEBI का यह नया फ्रेमवर्क फिजिकल गोल्ड की स्टोरेज व्यवस्था में सिक्योरिटी, ट्रांसपेरेंसी और जवाबदेही बढ़ाने के मकसद से लाया गया है.",
-        "link": "https://ndtv.in/business-news/sebi-new-gold-vault-rules-for-electronic-gold-receipts-and-gold-etf-investors-from-january-7-30-day-compensation-daily-reconciliation-and-strict-secur-12475659#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797473049.0
-      },
-      {
         "title": "बिहार न्यूज: मुजफ्फरपुर में पेट्रोल-डीजल से भरे टैंकर में लगी भीषण आग, दो गांव खाली कराए; रोका गया ट्रैफिक",
         "summary": "बिहार के मुजफ्फरपुर में सीतामढ़ी जा रहे भारत पेट्रोलियम के टैंकर में आग लग गई। टैंकर में करीब 9 हजार लीटर पेट्रोल और 3 हजार लीटर डीजल होने की जानकारी है।",
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-massive-fire-in-oil-tanker-villages-evacuated-and-traffic-halted-due-to-risk-of-explosion-muzaffarpur-news-c-1-1-noi1376-5035041-2026-12-14",
@@ -126,69 +98,48 @@
         "ts": 1797301715.0
       },
       {
-        "title": "बिहार में बड़ा सड़क हादसा: सोनो में ट्रक और ऑटो की आमने-सामने टक्कर, तीन की मौत, दो गंभीर; ट्रक चालक",
-        "summary": "जमुई के सोनो में एनएच-333 पर भीठरा पेट्रोल पंप के पास तेज रफ्तार ट्रक ने यात्रियों से भरे ऑटो को टक्कर मार दी। हादसे में ऑटो चालक रविंद्र यादव समेत तीन लोगों की मौत हो गई, जबकि दो यात्री घायल हैं। मृत महिला और युवक की…",
-        "link": "https://www.amarujala.com/bihar/munger/bihar-news-jamui-sono-truck-auto-accident-three-dead-two-injured-driver-arrested-in-jamui-news-munger-news-c-1-1-noi1245-5035578-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797292522.0
-      },
-      {
-        "title": "नवादा में महिला ने पेट्रोल डालकर लगाई आग, मौत से मचा हड़कंप!",
-        "summary": "नवादा में महिला ने पेट्रोल डालकर लगाई आग, मौत से मचा हड़कंप!",
-        "link": "https://www.amarujala.com/video-shots/short-videos/in-nawada-a-woman-set-herself-on-fire-after-dousing-herself-with-petrol-her-death-has-caused-a-stir-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797292146.0
-      },
-      {
         "title": "बिहार: अनंत सिंह के दामाद ने शिवांगी-ऋषिकेश के तलाक की खबरों पर क्या कहा, किस पर हमला बोला?",
         "summary": "सोशल मीडिया पर एक चर्चित परिवार को लेकर ऐसी बातें सामने आने लगीं, जिसने रिश्तों और जिम्मेदारियों को लेकर नई बहस छेड़ दी। मामला बढ़ा तो परिवार के एक करीबी सदस्य ने खुलकर नाराजगी जताई।",
         "link": "https://www.amarujala.com/bihar/patna/shivangi-singh-s-marriage-in-spotlight-kumar-puneet-slams-social-media-rumours-2026-12-14",
         "source": "अमर उजाला",
         "ts": 1797230663.0
+      },
+      {
+        "title": "बिहार: सीतामढ़ी में 3 मंजिला मकान के गोदाम में भीषण आग, हारमोनियम-ढोलक समेत लाखों का सामान राख, बड़ा हादसा टला",
+        "summary": "एक तीन मंजिला मकान के गोदाम में भीषण आग लगने से हारमोनियम, ढोलक समेत लाखों का सामान जलकर राख हो गया। दो दमकल गाड़ियों ने मशक्कत के बाद आग पर काबू पाया। राहत की बात रही कि कोई हताहत नहीं हुआ।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/sitamarhi-fire-warehouse-three-storey-building-property-loss-muzaffarpur-news-c-1-1-noi1241-5031308-2026-12-13",
+        "source": "अमर उजाला",
+        "ts": 1797217772.0
       }
     ],
     "entertainment": [
       {
-        "title": "बथुअवा के साग भोजपुरी गाना यूट्यूब पर छाया, नीलम गिरी और शिल्पी राज की जुगलबंदी ने जीता दिल",
-        "summary": "भोजपुरी गाना बथुअवा के साग यूट्यूब पर छाया, नीलम गिरी की एक्टिंग और शिल्पी राज की सिंगिंग ने जीता दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/bathuawa-ke-saag-bhojpuri-song-viral-by-neelam-giri-and-shilpi-raj-wins-hearts-on-youtube-12475651#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797490278.0
-      },
-      {
-        "title": "Samuk First Look: हमारी नजर दूसरी दुनिया पर थी… आ गया अक्षय कुमार की ‘सामुक’ का फर्स्ट लुक, कब रिलीज होगी फिल्म?",
-        "summary": "Samuk First Look: हर साल की तरह 2027 में भी अक्षय कुमार बड़ा धमाका करने वाले हैं. इस वक्त जिन बड़ी फिल्मों पर काम चल रहा है, उनमें 'सामुक' शामिल हैं, जिसका फर्स्ट लुक आ गया है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/samuk-first-look-akshay-kumar-sci-fi-thriller-release-date-may-28-2027-3995531.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797489819.0
-      },
-      {
         "title": "बाल विधवा नई भोजपुरी फिल्म का ट्रेलर रिलीज, मणि भट्टाचार्य और पंकज मेहता ने दिखाया विधवा महिलाओं का संघर्ष",
-        "summary": "बाल विधवा नई भोजपुरी फिल्म का ट्रेलर रिलीज हो गया है, जिसमें विधवा महिलाओं की कहानी दिखाई गई है",
+        "summary": "Baal Vidhwa Trailer: बाल विधवा नई भोजपुरी फिल्म का ट्रेलर रिलीज हो गया है, जिसमें विधवा महिलाओं की कहानी दिखाई गई है",
         "link": "https://ndtv.in/bhojpuri-cinema/baal-vidhwa-trailer-new-bhojpuri-movie-first-glimpse-released-mani-bhattacharya-pankaj-mehta-shows-widowed-women-struggle-12476559#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797489548.0
+        "ts": 1797514408.0
+      },
+      {
+        "title": "बथुअवा के साग भोजपुरी गाना यूट्यूब पर छाया, नीलम गिरी और शिल्पी राज की जुगलबंदी ने जीता दिल",
+        "summary": "Bathuawa Ke Saag Bhojpuri Song: भोजपुरी गाना बथुअवा के साग यूट्यूब पर छाया, नीलम गिरी की एक्टिंग और शिल्पी राज की सिंगिंग ने जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/bathuawa-ke-saag-bhojpuri-song-viral-by-neelam-giri-and-shilpi-raj-wins-hearts-on-youtube-12475651#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797514179.0
+      },
+      {
+        "title": "Sarkari Dulha Bhojpuri Song: पापा को चाहिए सरकारी दूल्हा, लड़के ने मांग लिए 20 लाख और गाड़ी, भोजपुरी गाने ने मचाई धूम",
+        "summary": "Sarkari Dulha Bhojpuri Song: सरकारी नौकरी के बदले 20 लाख और गाड़ी की डिमांड, इस भोजपुरी गाने में शादी की मजेदार नोकझोंक ने जीता दिल",
+        "link": "https://ndtv.in/bhojpuri-cinema/sarkari-dulha-bhojpuri-song-father-want-government-groom-demands-20-lakhs-and-car-surabhi-kashyap-shailendra-dwivedi-bhojpuri-song-superhit-12478443#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797510543.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 17 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-17",
         "source": "अमर उजाला",
-        "ts": 1797449441.0
-      },
-      {
-        "title": "पाकिस्तानी वेब सीरीज देखने के लिए VPN का सब्सक्रिप्शन लेंगी Swara Bhasker? भारत में बैन पर देखना चाहती हैं वो",
-        "summary": "Swara Bhasker: पाकिस्तानी वेब सीरीज 'जो बचे हैं संग समेट लो' इन दिनों चर्चा में है। ओटीटी प्लेटफॉर्म नेटफ्लिक्स पर रिलीज हुई इस सीरीज को भारत में उपलब्ध नहीं कराया गया है। इस बीच बॉलीवुड एक्ट्रेस स्वरा भास्कर ने इसे…",
-        "link": "https://hindi.oneindia.com/news/entertainment/swara-bhasker-subscribe-vpn-to-watch-pakistani-web-series-which-banned-in-india-1705587.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797417956.0
-      },
-      {
-        "title": "बिहार की मेहमाननवाजी ने जीता विदेशी बौद्ध भिक्षुओं का दिल, वैशाली के आयोजन को बताया यादगार",
-        "summary": "बिहार के वैशाली में 2026 में अंतर्राष्ट्रीय बौद्ध सम्मेलन का आयोजन हुआ, जिसमें 22 देशों के 1,200 प्रतिनिधि शामिल हुए; सीएम सम्राट चौधरी ने कहा कि बौद्ध पर्यटन को बढ़ावा देने के लिए यह सालाना आयोजित किया जाएगा।",
-        "link": "https://hindi.oneindia.com/news/india/international-buddhist-conference-vaishali-bihar-annual-plan-012-1705575.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797417081.0
+        "ts": 1797476446.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 16 दिसंबर के मुख्य और ताजा समाचार",
@@ -196,85 +147,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-16",
         "source": "अमर उजाला",
         "ts": 1797400827.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 15 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-15",
-        "source": "अमर उजाला",
-        "ts": 1797314426.0
       }
     ],
     "politics": [
       {
-        "title": "कितना बदल गया बिहार… जानें मुख्यमंत्री उद्यमी योजना कैसे लिख रही आत्मनिर्भरता की नई कहानी?",
-        "summary": "बिहार में माहौल बदल गया है. IT, AI, डेटा सेंटर, ग्लोबल कैपेबिलिटी सेंटर जैसे क्षेत्रों में भी निवेश बढ़ रहा है. इंडिया एआई इम्पैक्ट समिट में लगभग 468 करोड़ रुपये के समझौते हुए हैं.",
-        "link": "https://www.tv9hindi.com/india/mukhyamantri-udyami-yojana-scripting-a-new-story-of-self-reliance-in-bihar-samrat-choudhary-3995587.html",
+        "title": "बजट में होगी आम लोगों की भागीदारी, बीजेपी के 150 कार्यकर्ताओं से मंथन, किसान मोर्चा ने भी दिए सुझाव",
+        "summary": "बैठक में शामिल एक नेता का कहना है कि पार्टी की तरफ से वित्त मंत्री को दिए गए सुझाव में युवाओं, छोटे और मझौले कारोबारी, इंडस्ट्री, जैसे तमाम क्षेत्र से मिले फीडबैक को उन तक पहुंचाया गया.",
+        "link": "https://www.tv9hindi.com/india/budget-2027-fm-nirmala-sitharaman-meeting-bjp-workers-your-take-in-union-session-kisan-morcha-suggestions-3996108.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797492418.0
+        "ts": 1797519717.0
       },
       {
-        "title": "80 की उम्र में भी हवा में उड़े दादा-दादी, थाईलैंड के बीच पर की पैरासेलिंग, वीडियो देखकर लोग बोले – यही है असली कपल गोल्स",
-        "summary": "थाईलैंड के पटॉन्ग बीच पर बुजुर्ग कपल ने पैरासेलिंग की. हवा में उड़ते दादा-दादी का वीडियो वायरल हो गया. लोग बोले - उम्र सिर्फ एक नंबर है.",
-        "link": "https://www.tv9hindi.com/trending/elderly-couple-parasailing-patong-beach-thailand-viral-3995459.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797492390.0
+        "title": "'मैं बार-बार वीटो करूंगा', एपस्टीन फाइलों से जुड़े बिल पर ट्रंप ने कांग्रेस को दी चुनौती",
+        "summary": "अमेरिकी राष्ट्रपति डोनल्ड ट्रंप ने 'एपस्टीन फाइल्स ट्रांसपेरेंसी एक्ट 2' पर वीटो लगा दिया है, जिससे यौन अपराधी जेफ्री एपस्टीन से जुड़े दस्तावेजों को सार्वजनिक करने की मांग पर अड़ंगा लग गया है।",
+        "link": "https://www.jagran.com/news/national-trump-vetoes-epstein-files-bill-challenges-congress-40472300.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797518865.0
       },
       {
-        "title": "यूपी में 15 करोड़ लोगों को मिलेगा मुफ्त 1-1 किलो तेल-नमक और चना, चुनाव से पहले योगी सरकार का बड़ा ऐलान",
-        "summary": "यूपी कैबिनेट की बैठक में यह फैसला लिया गया कि उत्तर प्रदेश में 15 करोड़ से अधिक लाभार्थियों को मुफ्त गेहूं और चावल के साथ-साथ अब 1 लीटर रिफाइंड सोयाबीन तेल, 1 किलो आयोडीन युक्त नमक मिलेगा.",
-        "link": "https://www.tv9hindi.com/india/up-cabinet-meeting-ahead-of-second-supplementary-budget-manoj-kumar-pandey-cm-yogi-adityanath-3995566.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797490954.0
-      },
-      {
-        "title": "संजय निषाद के प्रदर्शन के बीच मत्स्य विभाग की DG धनलक्ष्मी के. हटाई गईं",
-        "summary": "संजय निषाद के प्रदर्शन के बीच मत्स्य विभाग की महानिदेशक IAS धनलक्ष्मी को पद से हटाया गया. IAS गौरी शंकर प्रियदर्शी को महानिदेशक मत्स्य का अतिरिक्त प्रभार सौंपा गया है.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/sanjay-nishad-fisheries-department-ias-dhanalakshmi-transfer-ias-gauri-shankar-priyadarshi-3995554.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797490655.0
-      },
-      {
-        "title": "मुजफ्फरपुर में हाथ रखकर 16 लाख की कार जीतने वाले श्याम को जेब से देने होंगे 4 लाख रुपए, वरना नहीं मिलेगी गाड़ी",
-        "summary": "मुजफ्फरपुर में टच द कार चैलेंज जीतने के बाद कार की चाबी लेते हुए श्याम और उनकी पत्नी की तस्वीर.",
-        "link": "https://ndtv.in/zara-hatke/muzaffarpur-car-challenge-winner-shyam-kumar-must-pay-rs-4-lakh-tax-to-claim-rs-16-lakh-car-12476487#publisher=newsstand",
+        "title": "मां ने सुबह चार बच्चों को तैयार कर भेजा स्कूल, कुछ देर बाद पंखे से लटकी मिली लाश, मधेपुरा के बंद कमरे में क्या हुआ?",
+        "summary": "बिहार में एक महिला की मौत बड़ा रहस्य बन गई है.",
+        "link": "https://ndtv.in/india/bihar-mother-got-her-four-children-ready-and-sent-them-school-in-the-morning-shortly-after-her-body-was-found-hanging-ceiling-fan-12478956#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797488395.0
+        "ts": 1797516087.0
       },
       {
-        "title": "कैबिनेट बैठक में नहीं पहुंचे संजय निषाद, अपनी ही सरकार के विरोध में उतरे",
-        "summary": "कैबिनेट बैठक में नहीं पहुंचे संजय निषाद, अपनी ही सरकार के विरोध में उतरे",
-        "link": "https://www.amarujala.com/video/india-news/sanjay-nishad-did-not-attend-the-cabinet-meeting-he-has-come-out-in-opposition-to-his-own-government-2026-12-17",
-        "source": "अमर उजाला",
-        "ts": 1797488225.0
-      },
-      {
-        "title": "बिहार: हाड़ कंपाने वाली ठंड में पारा गिरकर पांच डिग्री पहुंचा, सभी जिलों में कोहरे का अलर्ट; पटना का हाल जानिए",
-        "summary": "Bihar Weather News: बिहार में सर्दी का सितम जारी है। पटना समेत कई जिलों का तापमान 10 डिग्री से नीचे चला गया है। दिन में भी कनकनी महससू हो रही है। मौसम विभाग ने आज कई जिलों में कोहरे का अलर्ट जारी किया है। आईए जानते हैं…",
-        "link": "https://www.amarujala.com/bihar/bihar-weather-update-temperatures-drop-below-10-c-in-several-cities-patna-to-remain-foggy-till-december-21-2026-12-17",
-        "source": "अमर उजाला",
-        "ts": 1797488208.0
-      },
-      {
-        "title": "बिहार दरोगा भर्ती प्रीलिम्स परीक्षा नहीं हुई रद्द, चेयरमैन ने नोटिस को बताया गलत",
-        "summary": "बिहार दरोगा भर्ती परीक्षा को लेकर बड़ी खबर",
-        "link": "https://ndtv.in/jobs/bihar-police-daroga-pre-exam-cancelled-bpssc-si-prelims-new-date-to-be-announced-1799-posts-12475816#publisher=newsstand",
+        "title": "कल का मौसम: दिल्ली-NCR में ठंड और प्रचंड कोहरा, UP-बिहार-राजस्थान में कोल्ड डे का अलर्ट, 8 राज्यों में बारिश",
+        "summary": "कल का मौसम: जानिए कहां होगी बारिश Weather Update",
+        "link": "https://ndtv.in/india/weather-forecast-kal-ka-mausam-18-december-2026-imd-dense-fog-alert-delhi-up-cold-day-in-bihar-rajasthan-aqi-pollution-update-12478847#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797487319.0
+        "ts": 1797515683.0
       },
       {
-        "title": "प्रेमानंद महाराज वृंदावन के राधा केली कुंज आश्रम वापस लौटे, 18 दिन बाद खुला ताला, सुलझ गया विवाद",
-        "summary": "वृंदावन में प्रेमानंद महाराज के राधा केली कुंज आश्रम का ताला खुला.",
-        "link": "https://ndtv.in/india/premanand-maharaj-returns-to-radha-keli-kunj-ashram-in-vrindavan-dispute-resolved-12476304#publisher=newsstand",
+        "title": "Z+ सिक्योरिटी के बाद अब लालू यादव को सरकारी बंगला भी वापस मिलेगा... बिहार सरकार ऐसा क्या करने जा रही है?",
+        "summary": "लालू परिवार से जुलाई में बंगला ले लिया गया था.",
+        "link": "https://ndtv.in/bihar-news/lalu-yadav-government-bungalow-patna-bihar-building-construction-department-rabri-devi-12478855#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797486112.0
+        "ts": 1797515437.0
       },
       {
-        "title": "बिहार: सेवा पुस्तिका में दर्ज जन्मतिथि बिना सुनवाई बदली तो कार्रवाई अवैध, HC ने रद्द किया समयपूर्व रिटायरमेंट",
-        "summary": "पटना उच्च न्यायालय ने भोजपुर के सरकारी कर्मचारी अरुण कुमार सिंह को चार साल पहले सेवानिवृत्त करने की विभागीय कार्रवाई को अवैध करार दिया।",
-        "link": "https://www.amarujala.com/bihar/patna/patna-high-court-date-of-birth-change-service-book-premature-retirement-illegal-2026-12-17",
-        "source": "अमर उजाला",
-        "ts": 1797485407.0
+        "title": "चिराग पासवान के बाद नीतीश कुमार की JDU भी यूपी चुनाव में उतरेगी! 40-45 सीटों पर नजर, जानिए पार्टी का प्‍लान",
+        "summary": "चिराग पासवान के बाद JDU भी यूपी चुनाव लड़ने की तैयारी में, क्या है पार्टी का प्लान?",
+        "link": "https://ndtv.in/india/jdu-up-election-2027-nitish-kumar-chirag-paswan-seats-nda-strategy-12478872#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797515192.0
+      },
+      {
+        "title": "तमिलनाडु SUV विवाद: विधायकों को मिलीं महंगी गाड़ियां, विपक्षी दलों ने ठुकराया CM विजय का तोहफा",
+        "summary": "तमिलनाडु में मुख्यमंत्री विजय द्वारा 123 विधायकों को नई महिंद्रा स्कॉर्पियो SUV दिए जाने पर विवाद छिड़ गया है",
+        "link": "https://www.tv9hindi.com/videos/tamil-nadu-cm-vijay-mla-suv-controversy-opposition-rejects-cars-financial-burden-123-scorpios-3996054.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797514824.0
+      },
+      {
+        "title": "अमित शाह संभालेंगे 2030 CWG की कमान, मंत्रियों के पैनल का गठन",
+        "summary": "कॉमनवेल्थ गेम्स के लिए भारत की तैयारियां शुरू हो गई हैं. साल 2030 में होने वाले खेलों के लिए गृहमंत्री अमित शाह की कमान में मंत्रियों का स्पेशल पैनल गठित किया गया है.",
+        "link": "https://www.tv9hindi.com/photo-gallery/sports-photos/amit-shah-to-head-ministerial-panel-for-ahmedabad-commonwealth-games-2030-3996027.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797514777.0
+      },
+      {
+        "title": "PEKB Project: पारसा खदान किसे और कैसे मिली? राहुल गांधी के आरोप और छत्तीसगढ़ के खनन नियमों का सच",
+        "summary": "छत्तीसगढ़ विधानसभा परिसर में मंगलवार, 15 दिसंबर 2026 को सर्व आदिवासी समाज का प्रदर्शन हिंसक हो गया। प्रदर्शनकारी परिसर में घुस गए और मुख्यमंत्री के कक्ष समेत विधानसभा परिसर में तोड़फोड़ की। अगले दिन बुधवार, 16 दिसंबर को…",
+        "link": "https://hindi.oneindia.com/news/india/rahul-gandhi-jal-jungle-zameen-chhattisgarh-adani-allegations-facts-on-mining-rules-other-companies-1706567.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797512736.0
+      },
+      {
+        "title": "Bengal Coal Mine Blast: आसनसोल में मौत का आंकड़ा 33 पहुंचा, 29 मजदूर अब भी फंसे, 5वें दिन रेस्क्यू जारी",
+        "summary": "Bengal Coal Mine Blast: पश्चिम बंगाल के आसनसोल में कोयला खदान के अंदर हुआ धमाका अब बड़े हादसे में बदल चुका है। रविवार शाम हुए विस्फोट के बाद मौतों का आंकड़ा 33 तक पहुंच गया है। गुरुवार को खदान के अंदर",
+        "link": "https://hindi.oneindia.com/news/india/west-bengal-coal-mine-blast-asansol-chinakuri-33-dead-workers-trapped-rescue-operation-1706365.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797501491.0
       }
     ]
   }
