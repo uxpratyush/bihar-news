@@ -1,22 +1,57 @@
 {
-  "updated_at": "2026-12-21T23:38:46+05:30",
+  "updated_at": "2026-12-22T13:23:23+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "क्या बिहार में खत्म होगी शराबबंदी? JDU चीफ संजय झा के बयान के बाद चर्चा तेज",
-        "summary": "बिहार में शराबबंदी कानून की समीक्षा को लेकर जेडीयू के राष्ट्रीय अध्यक्ष संजय झा के बयान से नई बहस छिड़ गई है. हालांकि, मुख्यमंत्री सम्राट चौधरी ने शराबबंदी खत्म करने से साफ इनकार किया है. इस बीच कानून के सामाजिक असर…",
-        "link": "https://ndtv.in/bihar-news/bihar-liquor-prohibition-law-faces-review-calls-from-jdu-leadership-amid-revenue-loss-concerns-12494938#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797858930.0
+        "title": "बालाजी टेलीफिल्म पर गोली चलाने वाला मुख्य शूटर गिरफ्तार, गोवा क्लब फायरिंग में भी था वांटेड",
+        "summary": "मुंबई में एकता कपूर के ऑफिस बालाजी टेलीफिल्म्स के बाहर फायरिंग मामले में मुख्य शूटर गिरफ्तार हो गया है. वह गोवा के एक क्लब में फायरिंग मामले में भी वांटेड था.",
+        "link": "https://www.tv9hindi.com/india/balaji-telefilms-office-firing-main-accused-himanshu-arrested-in-guwahati-4000088.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797924860.0
       },
       {
-        "title": "जमुई मड़वा पहाड़ कांड: छात्रा से बदसलूकी करने वाले नंदन यादव को 10 साल और बाकी आरोपियों को 5-5 साल की सजा",
-        "summary": "जमुई मड़वा पहाड़ कांड में कोर्ट ने मुख्य आरोपी नंदन यादव को 10 साल और बाकी चार आरोपियों को 5-5 साल की सजा सुनाई है. स्पीडी ट्रायल में चार्जशीट के 26 दिन में फैसला आया.",
-        "link": "https://ndtv.in/bihar-news/jamui-madwa-hill-case-10-years-sentence-for-the-person-who-mistreated-student-12493042#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797858714.0
+        "title": "एकता कपूर के ऑफिस के बाहर फायरिंग का मुख्य आरोपी गुवाहाटी से गिरफ्तार, लॉरेंस बिश्नोई गैंग के इशारे पर चलाई थी गोली",
+        "summary": "मुंबई में एकता कपूर के बालाजी टेलीफिल्म्स ऑफिस के बाहर गोलीबारी के मुख्य आरोपी हिमांशु को गिरफ्तार कर लिया गया है।",
+        "link": "https://www.jagran.com/news/national-main-accused-in-firing-outside-ekta-kapoor-office-in-mumbai-arrested-40477151.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797924528.0
+      },
+      {
+        "title": "बिहार में एक्टिव हुआ ठगी का नया गिरोह! खुद को EOU अफसर बताकर इंजीनियरों से मांग रहे रंगदारी, एक गिरफ्तार",
+        "summary": "बिहार में एक नया ठगी गिरोह सक्रिय हो गया है, जो खुद को आर्थिक अपराध इकाई (EOU) का अधिकारी बताकर इंजीनियरों से रंगदारी मांग रहा है. एक इंजीनियर की शिकायत पर एक ठग को अरेस्ट किया गया है.",
+        "link": "https://www.tv9hindi.com/state/bihar/eou-fraud-engineers-extortion-gang-fake-officer-arrest-scam-targets-crime-4000045.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797922617.0
+      },
+      {
+        "title": "बिहार: ईओयू का अधिकारी बनकर 20 लाख की रंगदारी मांगने वाला कौन, इको पार्क में कैसे पकड़ा गया आरोपी? जानिए",
+        "summary": "दरभंगा के कार्यपालक अभियंता से 20 लाख की रंगदारी मांगने वाला फर्जी ईओयू अधिकारी गिरफ्तार हो गया।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/several-executive-engineers-darbhanga-eou-radar-fake-eou-officer-arrested-dramatic-operation-darbhanga-news-c-1-1-noi1239-5059422-2026-12-22",
+        "source": "अमर उजाला",
+        "ts": 1797915993.0
+      },
+      {
+        "title": "बिहार: नवविवाहिता की संदिग्ध परिस्थितियों में मौत, मायके वालों ने दहेज के लिए हत्या का लगाया आरोप",
+        "summary": "मुजफ्फरपुर जिले में संदिग्ध स्थिति में गर्भवती एक नव विवाहिता की मौत, परिजनों का आरोप बेटा नहीं होने और दहेज की डिमांड नहीं हुई पूरी तो मार डाला है।घटना के बाद मौके पर पहुंची पुलिस मामले की जांच पड़ताल कर रही है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-new-married-women-died-in-suspicious-condition-family-says-murder-in-dowry-demand-muzaffarpur-news-c-1-1-noi1376-5058708-2026-12-21",
+        "source": "अमर उजाला",
+        "ts": 1797910301.0
+      },
+      {
+        "title": "बिहार: मुजफ्फरपुर में नरेंद्र मोदी पथ के नामपट्ट पर कालिख पोतने का आरोप, दोषियों पर कड़ी कार्रवाई की मांग",
+        "summary": "बिहार के मुजफ्फरपुर जिले में नरेंद्र मोदी पथ के नामपट्ट पर कालिख पोतने का आरोप,पुलिस से की कड़ी कार्रवाई की मांग।इसको लेकर गिरिराज सिंह फैंस क्लब ने आरोपी के खिलाफ में करवाई कि मांग किया है और दोषी को सजा देने की मांग।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-allegation-of-blackening-nameplate-of-narendra-modi-path-demand-police-action-muzaffarpur-news-c-1-1-noi1376-5059120-2026-12-21",
+        "source": "अमर उजाला",
+        "ts": 1797909501.0
+      },
+      {
+        "title": "पटना में युवक की हत्या से हड़कंप: मोबाइल ठीक कराने के बहाने किसने-किसे बुलाया, मारकर कहां फेंका शव? जानिए",
+        "summary": "चार दिनों से लापता युवक का शव नदी किनारे मिला तो इलाके में हड़कंप मच गया। पुलिस ने छानबीन की तो पता चला कि रिश्तेदार ने ही इस वारदात को अंजाम दिया है। वजह बहुत छोटी थी। आईए जानते हैं क्या है पूरा मामला...",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-news-youth-murdered-in-patna-family-members-accuse-brother-in-law-police-investigating-2026-12-22",
+        "source": "अमर उजाला",
+        "ts": 1797906313.0
       },
       {
         "title": "बेतिया में छात्रा की हत्या, स्कूल जा रही थी, रास्ते में लड़कों ने रोका, फिर...",
@@ -38,50 +73,29 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-speeding-car-rammed-young-byte-on-the-spot-driver-fled-police-investigate-muzaffarpur-news-c-1-1-noi1376-5057457-2026-12-21",
         "source": "अमर उजाला",
         "ts": 1797827024.0
-      },
-      {
-        "title": "बिहार न्यूज: पत्नी और दो मासूम बच्चों की हत्या में पति समेत तीन को उम्रकैद, चार साल बाद आया फैसला",
-        "summary": "रोहतास जिले के गोड़ारी में पत्नी और दो मासूम बच्चों की हत्या के मामले में बिक्रमगंज व्यवहार न्यायालय ने बड़ा फैसला सुनाया है। अदालत ने दोषी पति और उसके माता-पिता को आजीवन कारावास की सजा सुनाई है। तीनों पर 10-10 हजार…",
-        "link": "https://www.amarujala.com/bihar/patna/husband-and-in-laws-get-life-imprisonment-court-decision-murder-case-rohtas-bihar-news-patna-news-c-1-1-noi1396-5057251-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797822701.0
-      },
-      {
-        "title": "पटना की बड़ी खबरें: लालू-राबड़ी और तेजस्वी पर आरोप तय, नेता प्रतिपक्ष क्या बोले, दिनदहाड़े कहां-किससे हुई लूट?",
-        "summary": "राजधानी में सोमवार को कुछ ऐसी घटनाएं सामने आईं, जिन्होंने सियासी गलियारों से लेकर आम लोगों तक का ध्यान खींचा। एक पुराने मामले में अदालत के फैसले ने बिहार की राजनीति में हलचल बढ़ा दी, तो दूसरी ओर आधी रात का मंजर देखकर…",
-        "link": "https://www.amarujala.com/bihar/patna/patna-news-today-charges-framed-against-lalu-family-in-irctc-case-massive-fire-at-rajendra-park-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797817979.0
-      },
-      {
-        "title": "बिहार: एक साल बाद फिर अतिक्रमण पर चला बुलडोजर, दुकानदारों के कब्जे से मुक्त कराई गई सड़क",
-        "summary": "सीवान के बसंतपुर बाजार में बढ़ते अतिक्रमण और जाम की समस्या से निजात दिलाने के लिए प्रशासन ने बुलडोजर कार्रवाई की। भारी पुलिस बल की मौजूदगी में जेसीबी से सड़क किनारे बने अवैध कब्जों को हटाया गया।",
-        "link": "https://www.amarujala.com/bihar/saran/siwan-anti-encroachment-drive-bulldozers-roll-campaign-to-continue-for-two-days-saran-news-c-1-1-noi1591-5056160-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797811201.0
-      },
-      {
-        "title": "बिहार: मड़वा कांड में कोर्ट का बड़ा फैसला, मुख्य आरोपी नंदन यादव को 10 साल की सजा; चार अन्य को 5-5 साल की कैद",
-        "summary": "जमुई के चर्चित मड़वा पहाड़ छात्रा छेड़खानी मामले में विशेष पॉक्सो कोर्ट ने सोमवार को ऐतिहासिक फैसला सुनाया। मुख्य आरोपी नंदन यादव को 10 साल और हरेराम यादव समेत चार अन्य आरोपियों को पांच-पांच साल की सजा दी गई।",
-        "link": "https://www.amarujala.com/bihar/munger/bihar-news-marwa-kand-court-verdict-nandan-yadav-10-years-imprisonment-in-jamui-news-munger-news-c-1-1-noi1245-5056145-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797809803.0
-      },
-      {
-        "title": "बिहार: पांच दिनों से लापता 24 वर्षीय युवक का बछराजा नदी में मिला शव, जांच में जुटी पुलिस",
-        "summary": "बिहार न्यूज:बछराजा नदी में मिला पांच दिन से लापता 24 वर्षीय युवक का शव, इलाके में सनसनी सब मिलने की सूचना मिलते ही पुलिस मौके पर पहुंची, सबको कब्जे में लेकर पोस्टमार्टम के लिए सदर अस्पताल मधुबनी भेज जांच में जुटी",
-        "link": "https://www.amarujala.com/bihar/darbhanga/the-body-of-missing-youth-found-in-river-after-5-days-in-madhubani-bihar-news-darbhanga-news-c-1-1-noi1452-5056122-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797801433.0
       }
     ],
     "market": [
       {
-        "title": "5 राज्यों में फ्लैट-जमीन, 3 गाड़ियां और सोना-चांदी... बिहार में सरकारी इंजीनियर के घर पर छापे में क्या मिला?",
-        "summary": "सरकारी इंजीनियर के यहां छापा करती SVU की टीम.",
-        "link": "https://ndtv.in/bihar-news/bihar-engineer-manoj-kumar-svu-raid-4-crore-property-5-states-patna-nawada-12493841#publisher=newsstand",
+        "title": "गंगासागर मेला हेलीकॉप्टर से जाने वालों को 2,000 रुपये की सब्सिडी, बसों की संख्या होगी 600 और किराया आधा; रेल कनेक्टिविटी के लिए 4000 करोड़ रुपये",
+        "summary": "गंगा साहर मेले के लिए बसों की संख्या दोगुनी के करीब, किराया किया गया आधा.",
+        "link": "https://ndtv.in/utility-news/gangasagar-mela-2027-rs-2-000-helicopter-subsidy-600-buses-half-fares-and-rs-4-000-crore-rail-link-announced-12498007#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797847680.0
+        "ts": 1797925343.0
+      },
+      {
+        "title": "TCS-Infosys समेत बड़े IT शेयर फिर टूटे, 9 दिन में 7.5% गिरावट के पीछे ये हैं बड़ी वजहें",
+        "summary": "शेयर बाजार की कमजोरी के बीच मंगलवार को भारतीय IT शेयरों में फिर भारी दबाव दिखा. विदेशी निवेशकों की बिकवाली, मजबूत रुपये और ग्लोबल चिंता से Nifty IT इंडेक्स टूटकर 32,515.95 के निचले स्तर तक फिसल गया.",
+        "link": "https://www.tv9hindi.com/business/indian-it-stocks-crash-tcs-infosys-wipro-mphasis-fall-nifty-it-down-key-reasons-4000023.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797921630.0
+      },
+      {
+        "title": "सोने के गहनों में रेनियम-टंगस्टन की मिलावट पकड़ेगा AI डिवाइस GoldSense, सोना असली है या नकली? मिनटों में फोन पर आएगी रिपोर्ट",
+        "summary": "Gold Purity Check: आ गया AI-पावर्ड 'GoldSense' डिवाइस, सेकंडों में बताएगा सोना असली है या नकली?",
+        "link": "https://ndtv.in/business-news/gold-adulteration-ai-device-goldsense-launched-to-detect-hidden-rhenium-in-seconds-real-or-fake-checks-gold-purity-14mm-deep-without-scratching-your-j-12497487#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797917317.0
       },
       {
         "title": "बिहार न्यूज: पति-पत्नी की एक घंटे के अंतराल में मौत, एक ही आंगन से उठीं दो अर्थियां; गांव में पसरा मातम",
@@ -107,32 +121,46 @@
     ],
     "entertainment": [
       {
-        "title": "IPL vs PSL: इरफान पठान को लेकर फैलाया गया झूठ, भारतीय ऑलराउंडर ने खोली पाकिस्तानी फैंस की पोल",
-        "summary": "IPL और PSL को लेकर छिड़ी बहस के कारण सोशल मीडिया पर दोनों देशों के क्रिकेट फैंस के बीच घमासान मचा हुआ है. मगर इस बीच पाकिस्तानी क्रिकेट फैंस ने एक घटिया हरकत की है, जिसकी पोल खुल गई है.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/irfan-pathan-statement-on-his-fake-viral-video-criticising-ipl-shared-by-pakistani-handles-3999688.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797870055.0
+        "title": "शिल्पी राज का नया भोजपुरी सॉन्ग 'कमाल लागेल' रिलीज, प्रिया रघुवंशी के डांस ने मचा डाली धूम",
+        "summary": "Shilpi Raj New Bhojpuri Song: शिल्पी राज का नया भोजपुरी सॉन्ग 'कमाल लागेल' रिलीज",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-new-bhojpuri-song-kamal-lagela-priya-raghuwanshi-dance-make-it-hit-12497910#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797923153.0
       },
       {
-        "title": "रानी चटर्जी के नाम पर आया भोजपुरी सॉन्ग 'हम हई रानी चटर्जी', शिल्पी-लाडो की आवाज ने उड़ाया गर्दा",
-        "summary": "Rani Chatterjee Bhojpuri Song: रानी चटर्जी के सॉन्ग 'हम हई रानी चटर्जी' की धूम, शिल्पी राज की शानदार गायकी",
-        "link": "https://ndtv.in/bhojpuri-cinema/rani-chatterjee-bhojpuri-song-ham-hayi-rani-chatterjee-singer-shilpi-raj-lado-madheshiya-shailesh-yadav-lala-winning-hearts-12493196#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797866213.0
+        "title": "'ट्रॉफी तो मेरा पति ही है', बिग बॉस 20 हारने पर काजी तौकीर की पत्नी हिफ्सा का छलका दर्द, लिख दी ऐसी बात",
+        "summary": "Qazi Touqeer: 'बिग बॉस 20' का ग्रैंड फिनाले भले ही खत्म हो गया हो लेकिन काजी तौकीर की हार को लेकर चर्चाएं लगातार जारी हैं। शो की ट्रॉफी यंग डीएसए ने अपने नाम की जबकि काजी को फर्स्ट रनरअप बनकर संतोष",
+        "link": "https://hindi.oneindia.com/news/entertainment/qazi-touqeer-wife-hifsa-expressed-pain-after-losing-bigg-boss-20-said-husband-is-the-trophy-1709431.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797921325.0
       },
       {
-        "title": "पंचायत के बिनोद का भोजपुरी सॉन्ग सुगा, काजल राघवानी संग जोरदार कैमिस्ट्री, यूट्यूब पर मचा रहा धमाल",
-        "summary": "पंचायत एक्टर अशोक पाठक काजल राघवानी का सुगा भोजपुरी गाना, यूट्यूब पर मचा रहा धमाल",
-        "link": "https://ndtv.in/bhojpuri-cinema/panchayat-binod-aka-ashok-pathak-suga-bhojpuri-song-with-kajal-raghwani-alok-kumar-singing-make-viral-in-2025-on-youtube-12492799#publisher=newsstand",
+        "title": "Akshara Singh Song: प्यार में धोखा खाकर अक्षरा सिंह ने उठाया ऐसा कदम, 48 लाख से ज्यादा बार देखा गया वीडियो",
+        "summary": "Akshara Singh Bhojpuri Song: दिल टूटा तो अक्षरा सिंह ने बांधे घुंघरू, ग्लैमरस अंदाज और डांस ने मचाया धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/akshara-singh-bhojpuri-song-ghungroo-being-betrayed-in-love-akshara-singh-dance-amit-soni-video-got-4-8-million-views-on-youtube-12497658#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797866029.0
+        "ts": 1797919607.0
       },
       {
-        "title": "पटना में गंगा किनारे 100 एकड़ रेत पर प्रकाश पर्व का आयोजन, लंगर से लेकर 20000 लोगों के लिए बना टेंट सिटी, 1000 ड्रोन शो",
-        "summary": "Prakash Parv organized in Patna",
-        "link": "https://ndtv.in/utility-news/prakash-parv-organized-on-100-acres-sandy-land-ganges-in-patna-langar-to-tent-city-for-20000-people-and-1000-drone-show-12495354#publisher=newsstand",
+        "title": "Bhojpuri Song: भोजपुरी सॉन्ग 'सेंट गमकउवा जरूर चाही' यूट्यूब पर रिलीज, गोल्डी यादव की मधुर आवाज और खुशी के ताबड़तोड़ डांस ने जीता दिल",
+        "summary": "Bhojpuri Song: गोल्डी यादव का भोजपुरी सॉन्ग 'सेंट गमकउवा जरूर चाही'",
+        "link": "https://ndtv.in/bhojpuri-cinema/sent-gamkauwa-jarur-chahi-bhojpuri-song-goldi-yadav-voice-and-khushi-kathayat-dance-on-youtube-12497291#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797863037.0
+        "ts": 1797918737.0
+      },
+      {
+        "title": "अंकुश राजा और अंतरा सिंह प्रियंका का भोजपुरी गाना 'बरेली के बाजार' रिलीज, इस बार झुमका नहीं बिजलियां गिराते नजर आ रहे हीरो हीरोइन",
+        "summary": "अंकुश राज और अंतरा सिंह प्रियंका के 'बरैली के बाजार' गाने ने मचाई धूम",
+        "link": "https://ndtv.in/bollywood/ankush-raja-and-antara-singh-priyanka-bhojpuri-song-bareilly-ke-bazaar-released-going-viral-on-youtube-12497532#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797917921.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 22 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-22",
+        "source": "अमर उजाला",
+        "ts": 1797881439.0
       },
       {
         "title": "Mahiya Mahi कौन हैं? भारत से बांग्लादेश लौटते ही 5 माह की गर्भवती एक्ट्रेस अरेस्ट, शेख हसीना का किया था समर्थन",
@@ -140,13 +168,6 @@
         "link": "https://hindi.oneindia.com/news/international/who-is-mahiya-mahi-pregnant-bangladeshi-actress-arrested-for-supported-sheikh-hasina-1708965.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1797855693.0
-      },
-      {
-        "title": "Umiriya Bhojpuri Song: कल्पना पटवारी का भोजपुरी गाना उमरिया रिलीज, आस्था सिंह और लाडो मधेसिया ने जीता दिल, यूट्यूब पर छाया",
-        "summary": "Umiriya Bhojpuri Song: कल्पना पटवारी का भोजपुरी गाना उमरिया रिलीज",
-        "link": "https://ndtv.in/bhojpuri-cinema/kalpana-patowary-bhojpuri-virah-song-umiriya-released-feat-astha-singh-and-lado-madesiya-new-bhojpuri-song-2026-viral-on-youtube-12493169#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797849285.0
       },
       {
         "title": "'तुम निकलो, गाना-वाना गवा दूंगा', काजी तौकीर से ये क्या बोले सलमान खान? सुपरस्टार पर भड़के लोग, क्या है मामला?",
@@ -168,85 +189,78 @@
         "link": "https://www.amarujala.com/bihar/munger/ashok-dham-temple-silver-argha-theft-lakhisarai-bihar-munger-news-c-1-1-noi1517-5056047-2026-12-21",
         "source": "अमर उजाला",
         "ts": 1797832796.0
-      },
-      {
-        "title": "कौन है Bigg Boss 20 का विजेता Yung DSA?BPO में काम करने से पुणे के रैपर तक, इमोशनल है 22 साल के लड़के की कहानी",
-        "summary": "Bigg Boss 20 Winner Yung DSA: सलमान खान के रियलिटी शो बिग बॉस 20 को अपना विजेता मिल गया है। पुणे के रैपर यंग डीएसए (Yung DSA) ने फिनाले में बाजी मार ली। उन्होंने काजी तौकीर को पीछे छोड़ते हुए ट्रॉफी",
-        "link": "https://hindi.oneindia.com/news/entertainment/who-is-yung-dsa-bigg-boss-20-winner-his-real-name-bpo-job-journey-all-details-about-bb-youngest-ever-1708625.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797794778.0
       }
     ],
     "politics": [
       {
-        "title": "कबड्डी मैच देखते समय टूटी गैलरी, नीचे दबे दर्शक; 22 घायल… Video वायरल",
-        "summary": "महाराष्ट्र के चंद्रपुर में कबड्डी प्रतियोगिता के दौरान बड़ा हादसा हो गया. हरियाणा स्टीलर्स और जबलपुर की टीमों के बीच मैच के दौरान दर्शकों से भरी लोहे की गैलरी ढह गई. हादसे में करीब 22 लोग घायल हो गए.",
-        "link": "https://www.tv9hindi.com/state/maharashtra/maharashtra-chandrapur-warora-kabaddi-tournament-gallery-collapse-22-injured-3999722.html",
+        "title": "CM Kamal Yojana First Installment: सीएम कमल योजना की पहली किस्त पर लाभार्थी महिलाओं ने क्या कहा?",
+        "summary": "मुरादाबाद, उत्तर प्रदेश: मुख्यमंत्री कमल योजना के तहत मुरादाबाद जिले के पंचायत भवन में एक महत्वपूर्ण कार्यक्रम का आयोजन किया गया, जहाँ लाभार्थी महिलाओं को योजना की पहली किस्त प्रदान की गई. इस योजना के अंतर्गत लगभग 1000…",
+        "link": "https://www.tv9hindi.com/videos/cm-kamal-yojana-first-installment-moradabad-women-beneficiaries-empowerment-scheme-india-4000119.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797875947.0
+        "ts": 1797925762.0
       },
       {
-        "title": "यूपी की सीएम कमल योजना में महिलाओं का उत्साह, रजिस्ट्रेशन 2.79 करोड़ के पार",
-        "summary": "सीएम कमल योजना के तहत पंजीकरण का आंकड़ा तेजी से बढ़ते हुए 2.79 करोड़ के पार पहुंच गया है. पात्र महिलाओं को दो किस्तों में कुल 20 हजार रुपये की अनुदान राशि प्रदान की जाएगी.",
-        "link": "https://www.tv9hindi.com/india/up-cm-kamal-yojana-women-show-great-registrations-cross-2-79-crore-3999712.html",
+        "title": "BSEB 12th Board Exam 2027 Date Sheet: बिहार बोर्ड 12वीं एग्जाम 1 फरवरी से होंगे शुरू, जानें किस दिन कौन सी परीक्षा",
+        "summary": "बिहार बोर्ड 12वीं एग्जाम 2027 को लेकर बड़ा अपडेट है. बिहार बोर्ड ने 12वीं एग्जाम 2027 की डेटशीट जारी कर दी है. बिहार बोर्ड की तरफ से 1 फरवरी 2027 से 12वीं बोर्ड एग्जाम 2027 आयोजित किए जाएंगे.",
+        "link": "https://www.tv9hindi.com/education/bseb-12th-board-exam-2027-date-sheet-check-subject-wise-schedule-4000073.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797873378.0
+        "ts": 1797925483.0
       },
       {
-        "title": "कौन हैं अजय भाई ब्रह्मभट्ट? जिन्हें भाजपा ने सौंपी गुजरात प्रदेश अध्यक्ष की कमान",
-        "summary": "गुजरात BJP में बड़ा संगठनात्मक बदलाव हुआ है. अजय भाई ब्रह्मभट्ट को नया प्रदेश अध्यक्ष नियुक्त किया गया है. जानिए कौन हैं अजय भाई ब्रह्मभट्ट और कैसा रहा उनका राजनीतिक सफर.",
-        "link": "https://www.tv9hindi.com/india/who-is-ajay-brahmbhatt-appointed-gujarat-bjp-president-replaces-jagdish-vishwakarma-3999694.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797871637.0
+        "title": "बिहार को सुशासन और पर्यटन के क्षेत्र में राष्ट्रीय पहचान, बिहार स्टेट डेटा लैब और राजगीर सफारी को मिला स्कॉच अवॉर्ड",
+        "summary": "SKOCH अवार्ड्स डेटा-आधारित शासन के लिए बिहार स्टेट डेटा लैब और इको-टूरिज्म व वन्यजीव संरक्षण के लिए राजगीर जू सफारी और नेचर सफारी को मान्यता देते हैं।",
+        "link": "https://hindi.oneindia.com/news/india/skoch-awards-bihar-state-data-lab-rajgir-zoo-nature-safari-012-1709467.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1797924728.0
       },
       {
-        "title": "सिद्धार्थनगर की नौगढ़ तहसील में महिला यूट्यूबर से बदसलूकी, जूते से पीटा; खड़े देखते रहे लोग",
-        "summary": "उत्तर प्रदेश के सिद्धार्थनगर जिले की नौगढ़ तहसील में एक महिला को जूते से पीटने का वीडियो वायरल हुआ है. इस घटना से तहसील परिसर में हड़कंप मच गया.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/siddharthnagar-man-beats-woman-with-shoe-in-tehsil-complex-3999647.html",
+        "title": "6 परिवार को ही क्यों मिलेगी नौकरी? चिनाकुरी कोल माइन हादसे में मिले 42 शव; अभी 20 और मजदूरों के फंसे होने की आशंका",
+        "summary": "चिनाकुरी कोल माइन हादसे में मृत 6 मजदूरों के परिवारों को ECL में स्थायी नौकरी मिलेगी. कंपनी और परिजनों के बीच मुआवजे को लेकर चले गतिरोध के बाद यह फैसला लिया गया. अब तक 42 शव निकाले जा चुके हैं.",
+        "link": "https://www.tv9hindi.com/state/west-bengal/chinakuri-disaster-jobs-families-rescue-asansol-coal-mine-accident-compensation-update-4000093.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797868265.0
+        "ts": 1797924646.0
       },
       {
-        "title": "DTC हादसे का खौफनाक VIDEO, तेज रफ्तार बस रोकने की कोशिश भी नहीं की; रेड लाइट पर उड़ाता चला गया",
-        "summary": "दिल्ली डीटीसी बस हादसे का सीसीटीवी वीडियो आया सामने",
-        "link": "https://ndtv.in/india/delhi-dtc-bus-accident-cctv-video-bus-plows-through-vehicles-stopped-at-red-light-12494880#publisher=newsstand",
+        "title": "बिहार: स्वास्थ्य सेवाओं में लापरवाही पर डीएम सख्त, सदर अस्पताल अधीक्षक समेत सात एमओआईसी का वेतन रोका",
+        "summary": "मुजफ्फरपुर में स्वास्थ्य सेवाओं में लापरवाही और खराब प्रदर्शन को लेकर डीएम कुमार गौरव ने सख्त कार्रवाई की है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-dm-takes-major-action-against-negligence-salaries-of-many-moic-stopped-show-cause-muzaffarpur-news-c-1-1-noi1376-5059442-2026-12-22",
+        "source": "अमर उजाला",
+        "ts": 1797923677.0
+      },
+      {
+        "title": "'आरएसएस स्वयंसेवक', राज्यसभा के सभापति राधाकृष्णन को लेकर खरगे की टिप्पणी पर सदन में हंगामा",
+        "summary": "कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे ने राज्यसभा में उपराष्ट्रपति और सभापति सीपी राधाकृष्णन को 'आरएसएस स्वयंसेवक' कहा, जिससे सदन में हंगामा हो गया।",
+        "link": "https://www.jagran.com/news/national-mallikarjun-kharge-rss-volunteer-remark-on-rajya-sabha-chairman-cp-radhakrishnan-triggers-uproar-40477167.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797923667.0
+      },
+      {
+        "title": "बिना सिम और GPS के कैसे ट्रैक हो गया ब्रिटिश जंगी जहाज? नेवी जांच के बीच समझें Apple AirTag का पूरा खेल",
+        "summary": "ब्रिटिश नौसेना के युद्धपोत को Apple AirTag से ट्रैक किए जाने के दावे ने सुरक्षा व्यवस्था पर बड़े सवाल उठा दिए हैं. आखिर बिना GPS और सिम कार्ड के यह छोटा डिवाइस लोकेशन कैसे बताता है?",
+        "link": "https://www.tv9hindi.com/technology/how-apple-airtag-tracks-without-sim-or-gps-british-navy-ship-tracking-case-4000056.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1797922866.0
+      },
+      {
+        "title": "कांग्रेस और सपा में हो गया गठबंधन? तीन इमोजी पोस्ट ने कर दिया 'ऐलान'",
+        "summary": "यूपी में गठबंधन को लेकर कांग्रेस का पोस्ट",
+        "link": "https://ndtv.in/india/congress-and-samajwadi-party-alliance-done-in-up-election-2027-know-what-inc-post-says-on-x-12497738#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797861681.0
+        "ts": 1797922324.0
       },
       {
-        "title": "RJD से अलग होने की तारीख तय? बिहार कांग्रेस ने बुलाई बड़ी बैठक",
-        "summary": "बिहार में क्या कांग्रेस ने आरजेडी से अलग होने की तारीख तय कर ली है? कुछ दिनों पहले ही रणदीप सुरजेवाला ने बिहार का दौरा किया था. यहां पार्टी नेताओं के साथ उन्होंने बैठक की थी और फीडबैक लेकर गए थे. रिपोर्ट शीर्ष नेतृत्व…",
-        "link": "https://www.abplive.com/states/bihar/bihar-congress-meeting-on-23rd-december-suspense-on-alliance-with-rjd-3230071",
-        "source": "ABP लाइव",
-        "ts": 1797861006.0
+        "title": "'सवाल पूछना भी गुनाह है', संसद में दो नोटिस खारिज होने पर राहुल गांधी का केंद्र पर आरोप",
+        "summary": "लोकसभा में अपने दो नोटिस खारिज होने के बाद राहुल गांधी ने केंद्र सरकार पर तीखा हमला बोला है। उन्होंने आरोप लगाया कि सरकार संसद में असहमति की आवाज को दबा रही है और अब सवाल पूछना भी एक अपराध बन गया है।",
+        "link": "https://www.jagran.com/news/national-rahul-gandhi-alleges-asking-questions-is-a-crime-after-two-lok-sabha-notices-rejected-40477117.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797919858.0
       },
       {
-        "title": "CLAT UG 2027:आंसर-की विवाद के बीच काउंसलिंग पर रोक, 5 हाईकोर्ट में केस, AI से पेपर बनने का भी आरोप!",
-        "summary": "कॉमन लॉ एडमिशन टेस्ट (CLAT) UG 2027 के नतीजे आने के बाद अब परीक्षा की फाइनल आंसर-की पर विवाद गहरा गया है। कई सवालों के जवाब गलत होने का आरोप लगाते हुए उम्मीदवारों ने कोर्ट का रुख किया है। इस बीच",
-        "link": "https://hindi.oneindia.com/news/india/clat-ug-2027-answer-key-dispute-delhi-high-court-counselling-stay-common-law-admission-test-1709057.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797860500.0
-      },
-      {
-        "title": "लोकसभा में कल्याण बनर्जी ने यूसुफ पठान को ऐसा क्या कहा कि मच गया बवाल?",
-        "summary": "कल्याण बनर्जी और यूसुफ पठान.",
-        "link": "https://ndtv.in/india/kalyan-banerjee-yusuf-pathan-gaddar-row-parliament-winter-session-tmc-ncpi-12494985#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797860450.0
-      },
-      {
-        "title": "MP News: चित्रकूट में मोहन कैबिनेट ने किया ‘भारत का विचार’ पत्रिका का विमोचन, भारतीय सभ्यता और ज्ञान परंपरा पर केंद्रित है पहला अंक",
-        "summary": "डॉ. मोहन यादव ने चित्रकूट में वीर भारत न्यास की पत्रिका 'भारत का विचार' का विमोचन किया, जिसमें भारतीय सभ्यता, संस्कृति और ज्ञान परंपराओं पर प्रकाश डाला गया।",
-        "link": "https://hindi.oneindia.com/news/india/bharat-ka-vichar-magazine-launch-chitrakoot-mohan-yadav-012-1709005.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797858128.0
-      },
-      {
-        "title": "बिहार में सिंचाई क्षमता बढ़ाने की तैयारी, जलस्रोतों और मौसमी नदियों की होगी पहचान",
-        "summary": "बिहार सिंचाई क्षमता बढ़ाने के लिए जल निकायों का नक्शा बनाएगा, मौसमी नदी भंडारण का आकलन करेगा, गंगा के प्रवाह की सालभर निगरानी करेगा, गाद का अध्ययन करेगा और पूरे राज्य में संपत्तियों का ऑडिट करेगा।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-irrigation-plans-waterbody-mapping-river-flow-monitoring-012-1708981.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797856281.0
+        "title": "'अराजकता के सपने', बीजेपी और सपा ने छत्तीसगढ़ जैसी चेतावनी वाले बयान पर कांग्रेस सांसद को घेरा",
+        "summary": "कांग्रेस सांसद प्रणीति शिंदे के छत्तीसगढ़ में अशांति संसद तक पहुंचने की चेतावनी पर राजनीतिक विवाद खड़ा हो गया है। भाजपा के साथ-साथ कांग्रेस की सहयोगी समाजवादी पार्टी ने भी उनके बयान की कड़ी निंदा की है।",
+        "link": "https://www.jagran.com/news/national-congress-lok-sabha-mp-praniti-shinde-chhattisgarh-like-warning-bjp-congress-ally-slam-mp-40477108.html",
+        "source": "दैनिक जागरण",
+        "ts": 1797919708.0
       }
     ]
   }
