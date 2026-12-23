@@ -1,81 +1,88 @@
 {
-  "updated_at": "2026-12-22T21:35:15+05:30",
+  "updated_at": "2026-12-23T13:14:58+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "गुजरात के पूर्व IAS अधिकारी एसके लांगा को 7 साल की जेल, कोर्ट ने 20 लाख का जुर्माना भी लगाया",
-        "summary": "गुजरात में पूर्व आईएएस को सरकारी जमीन में घोटाला करने के लिए दोषी माना गया है.",
-        "link": "https://ndtv.in/india/former-gujarat-ias-officer-sk-langa-sentenced-to-7-years-in-jail-court-also-imposes-fine-rs-20-lakh-12499265#publisher=newsstand",
+        "title": "वैशाली ट्रिपल मर्डर के बाद सरकार का बड़ा एक्शन, SSP शुभांक मिश्रा सस्पेंड",
+        "summary": "बिहार के वैशाली के सिंहमा कल्याण गांव में हुए तिहरे हत्याकांड के बाद एसएसपी शुभांक मिश्रा को निलंबित कर दिया गया है. इस गोलीबारी में ठेकेदार विपिन कुमार सिंह समेत तीन लोगों की हत्या हुई थी.",
+        "link": "https://www.tv9hindi.com/state/bihar/vaishali-triple-murder-case-ssp-shubhang-mishra-suspended-by-bihar-government-4001095.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798011122.0
+      },
+      {
+        "title": "खोजने आए थे मकान मालिक को… बेगूसराय में किरायेदार को गोली मारकर चले गए बदमाश",
+        "summary": "बिहार के बेगूसराय में हथियारबंद अपराधियों ने एक मकान में घुसकर मकान मालिक बिट्टू कुमार की तलाश की. उनके नहीं मिलने पर अपराधियों ने फायरिंग कर दी, जिसमें एक किराएदार युवक गंभीर रूप से घायल हो गया.",
+        "link": "https://www.tv9hindi.com/state/bihar/begusarai-firing-tenant-shot-after-armed-men-search-house-for-landlord-4001090.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798010477.0
+      },
+      {
+        "title": "MP: पिस्टल कनपटी पर लगाकर पति को बनाया बंधक, फिर पत्नी से किया गैंगरेप… मेले से लौट रहे थे दंपती",
+        "summary": "शिवपुरी जिले में 27 वर्षीय नवविवाहिता से कथित तौर पर गैंगरेप किया गया है. पति को पिस्टल दिखाकर चार युवकों ने बंधक बनाया और महिला को पास की नर्सरी में ले जाकर गैंगरेप किया. दोनों मेले से लौट रहे थे.",
+        "link": "https://www.tv9hindi.com/state/madhya-pradesh/shivpuri-newly-married-woman-allegedly-gang-raped-by-four-young-men-mp-crime-4000904.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798009548.0
+      },
+      {
+        "title": "सैलून में फेशियल करवा रहा था वैशाली ट्रिपल मर्डर केस का आरोपी, STF ने फिल्मी अंदाज में किया गिरफ्तार",
+        "summary": "बिहार के वैशाली ट्रिपल मर्डर केस में एसटीएफ ने बड़ी कार्रवाई करते हुए आकाश कुमार को समस्तीपुर के दलसिंहसराय से गिरफ्तार किया है. आरोपी सैलून में फेशियल करा रहा था. आकाश हत्याकांड का सह-साजिशकर्ता है.",
+        "link": "https://www.tv9hindi.com/state/bihar/vaishali-triple-murder-case-stf-arrests-co-conspirator-akash-kumar-from-salon-4001038.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798008332.0
+      },
+      {
+        "title": "16 साल बाद शिकंजे में 'नेफेड घोटाले' का आरोपी: फिलीपींस से भारत लाया गया 239 करोड़ की ठगी का मास्टरमाइंड ऋषि लेवी",
+        "summary": "239 करोड़ रुपये के NAFED बैंक घोटाले का आरोपी ऑस्ट्रेलियाई नागरिक फिलीपींस से भारत लाया गया, 16 साल से था फरार",
+        "link": "https://ndtv.in/india/nafed-scam-fugitive-rishi-levi-brought-from-philippines-after-16-years-cbi-big-success-12502679#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797939390.0
+        "ts": 1798007038.0
       },
       {
-        "title": "बिहार: ईओयू का अधिकारी बनकर 20 लाख की रंगदारी मांगने वाला कौन, इको पार्क में कैसे पकड़ा गया आरोपी? जानिए",
-        "summary": "दरभंगा के कार्यपालक अभियंता से 20 लाख की रंगदारी मांगने वाला फर्जी ईओयू अधिकारी गिरफ्तार हो गया।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/several-executive-engineers-darbhanga-eou-radar-fake-eou-officer-arrested-dramatic-operation-darbhanga-news-c-1-1-noi1239-5059422-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797915993.0
+        "title": "16 साल बाद CBI के हत्थे चढ़ा 239 करोड़ के घोटाले का आरोपी ऋषि लेवी, फिलीपींस से लाया गया भारत",
+        "summary": "केंद्रीय जांच ब्यूरो (CBI) ने 239 करोड़ रुपये के NAFED घोटाले के आरोपी ऋषि लेवी को 16 साल बाद फिलीपींस से भारत वापस लाया है।",
+        "link": "https://www.jagran.com/news/national-cbi-nabs-rishi-levy-in-239-cr-nafed-scam-after-16-years-40478282.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798006376.0
       },
       {
-        "title": "बिहार में शराबबंदी पर छिड़ी बहस: मांझी बोले- कानून लागू नहीं हो पा रहा, खत्म करें; ललन सिंह ने क्या जवाब दिया?",
-        "summary": "बिहार में शराबबंदी को लेकर सत्ता पक्ष के नेताओं के अलग-अलग बयान ने सियासी हलचल बढ़ा दी है। एक केंद्रीय मंत्री ने कानून खत्म करने तक की बात कह दी तो दूसरे नेता ने इसे सरकार का ऐतिहासिक फैसला बताया।",
-        "link": "https://www.amarujala.com/bihar/bihar-prohibition-row-jitan-ram-manjhi-demands-scrapping-liquor-ban-lalan-singh-defends-nitish-kumar-s-polic-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797912304.0
-      },
-      {
-        "title": "बिहार: नवविवाहिता की संदिग्ध परिस्थितियों में मौत, मायके वालों ने दहेज के लिए हत्या का लगाया आरोप",
-        "summary": "मुजफ्फरपुर जिले में संदिग्ध स्थिति में गर्भवती एक नव विवाहिता की मौत, परिजनों का आरोप बेटा नहीं होने और दहेज की डिमांड नहीं हुई पूरी तो मार डाला है।घटना के बाद मौके पर पहुंची पुलिस मामले की जांच पड़ताल कर रही है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-new-married-women-died-in-suspicious-condition-family-says-murder-in-dowry-demand-muzaffarpur-news-c-1-1-noi1376-5058708-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797910301.0
-      },
-      {
-        "title": "बिहार: निगरानी विभाग का बड़ा एक्शन, तीन लाख 50 हजार रुपये रिश्वत लेते आरडब्ल्यूडी का अकाउंटेंट गिरफ्तार",
-        "summary": "पूर्वी चंपारण में निगरानी विभाग ने बड़ी कार्रवाई करते हुए आरडब्ल्यूडी के अकाउंटेंट करुणा निधि सौरभ को 3.5 लाख रुपये रिश्वत लेते रंगे हाथ गिरफ्तार किया है। उनके आवास से 1.25 लाख रुपये नकद भी बरामद हुए हैं।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/rwd-accountant-arrested-while-accepting-a-bribe-of-rs-35-lakh-motihari-bihar-news-muzaffarpur-news-c-1-1-noi1371-5059567-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797909697.0
-      },
-      {
-        "title": "बिहार: मुजफ्फरपुर में नरेंद्र मोदी पथ के नामपट्ट पर कालिख पोतने का आरोप, दोषियों पर कड़ी कार्रवाई की मांग",
-        "summary": "बिहार के मुजफ्फरपुर जिले में नरेंद्र मोदी पथ के नामपट्ट पर कालिख पोतने का आरोप,पुलिस से की कड़ी कार्रवाई की मांग।इसको लेकर गिरिराज सिंह फैंस क्लब ने आरोपी के खिलाफ में करवाई कि मांग किया है और दोषी को सजा देने की मांग।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-allegation-of-blackening-nameplate-of-narendra-modi-path-demand-police-action-muzaffarpur-news-c-1-1-noi1376-5059120-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797909501.0
-      },
-      {
-        "title": "बिहार: हर हाल में आरोपी चाहता था नाबालिग लड़की पर कब्जा; प्यार के धोखे में नहीं पड़ी तो अगवा कर मार डाला",
-        "summary": "एकतरफा जुनून: प्रेम होता तो ऐसा नहीं होता। कब्जा करने का जुनून ही कह सकते हैं। पहले प्रेम के झांसे में लाना चाहा, लेकिन लड़की नहीं तैयार हुई। तब साबिर ने भाई के साथ मिल उसके शरीर पर कब्जा करना चाहा। असफल रहा तो मार डाला।",
-        "link": "https://www.amarujala.com/bihar/west-champaran-crime-minor-girl-killed-in-alleged-one-sided-love-dispute-two-accused-on-the-run-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797907363.0
-      },
-      {
-        "title": "बिहार: वैशाली तिहरे हत्याकांड में एसआईटी को बड़ी सफलता, सह-साजिशकर्ता आकाश कुमार गिरफ्तार",
-        "summary": "बिहार के वैशाली में तिहरे हत्याकांड की जांच कर रही एसआईटी को बड़ी सफलता मिली है। पुलिस ने तीन लोगों की हत्या के मामले में सह-साजिशकर्ता के रूप में एक और आरोपी आकाश कुमार को गिरफ्तार किया है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-triple-murder-case-sit-arrest-akash-kumar-hajipur-news-muzaffarpur-news-c-1-1-noi1236-5060033-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797907137.0
-      },
-      {
-        "title": "पटना में युवक की हत्या से हड़कंप: मोबाइल ठीक कराने के बहाने किसने-किसे बुलाया, मारकर कहां फेंका शव? जानिए",
-        "summary": "चार दिनों से लापता युवक का शव नदी किनारे मिला तो इलाके में हड़कंप मच गया। पुलिस ने छानबीन की तो पता चला कि रिश्तेदार ने ही इस वारदात को अंजाम दिया है। वजह बहुत छोटी थी। आईए जानते हैं क्या है पूरा मामला...",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-news-youth-murdered-in-patna-family-members-accuse-brother-in-law-police-investigating-2026-12-22",
-        "source": "अमर उजाला",
-        "ts": 1797906313.0
-      },
-      {
-        "title": "बेतिया में छात्रा की हत्या, स्कूल जा रही थी, रास्ते में लड़कों ने रोका, फिर...",
-        "summary": "बिहार में आपराधिक घटनाएं लगातार कानून-व्यवस्था पर सवाल खड़े कर रही हैं. अब पश्चिम चंपारण के बेतिया में बेखौफ बदमाशों ने स्कूल जा रही 16 साल की छात्रा की हत्या कर दी. सिकटा थाना क्षेत्र में सोमवार, 21 दिसंबर की सुबह दो…",
-        "link": "https://www.abplive.com/states/bihar/bihar-crime-news-murder-of-school-going-girl-in-bettiah-ann-3229982",
+        "title": "मोतिहारी में घूसखोर अकाउंटेंट गिरफ्तार, 3.50 लाख लेते रंगेहाथ पकड़ाया",
+        "summary": "मोतिहारी में निगरानी अन्वेषण ब्यूरो ने रिश्वतखोरी के खिलाफ मंगलवार (22 दिसंबर, 2026) को बड़ी कार्रवाई की है. टीम ने ग्रामीण कार्य विभाग के एक लेखापाल (अकाउंटेंट) को 3 लाख 50 हजार रुपये रिश्वत लेते रंगे हाथ गिरफ्तार किया…",
+        "link": "https://www.abplive.com/states/bihar/motihari-news-vigilance-arrested-accountant-with-3-lac-50-thousand-bribe-ann-3230495",
         "source": "ABP लाइव",
-        "ts": 1797851900.0
+        "ts": 1797957503.0
+      },
+      {
+        "title": "वैशाली ट्रिपल मर्डर: एक संदिग्ध को STF ने समस्तीपुर से उठाया, करवा रहा था फेशियल",
+        "summary": "वैशाली के चर्चित ट्रिपल मर्डर केस में पुलिस ने बड़ी कार्रवाई की है. एसटीएफ की टीम ने मंगलवार (22 दिसंबर, 2026) को समस्तीपुर के दलसिंहसराय थाना क्षेत्र के रहने वाले आकाश कुमार को उठाया. आकाश दलसिंहसराय के मालगोदाम स्थित…",
+        "link": "https://www.abplive.com/states/bihar/bihar-vaishali-triple-murder-case-stf-arrested-accused-aaksh-while-doing-facial-ann-3230572",
+        "source": "ABP लाइव",
+        "ts": 1797955349.0
+      },
+      {
+        "title": "PFI केस में NIA की पटना में बड़ी कार्रवाई, आरोपी जलालुद्दीन का कार्यालय अटैच",
+        "summary": "पीएफआई (पॉपुलर फ्रंट ऑफ इंडिया) से जुड़े मामले में राष्ट्रीय जांच एजेंसी (NIA) ने पटना के फुलवारीशरीफ में मंगलवार (22 दिसंबर, 2026) को बड़ी कार्रवाई की. टीम ने फुलवारीशरीफ के नया टोला स्थित मोहम्मद जलालुद्दीन के…",
+        "link": "https://www.abplive.com/states/bihar/patna-news-nia-attached-office-of-accused-mohammad-jalaluddin-in-pfi-case-ann-3230519",
+        "source": "ABP लाइव",
+        "ts": 1797946571.0
+      },
+      {
+        "title": "मधुबनी में युवती को दिनदहाड़े मारी गोली, बाइक से पहुंचे थे 3 बदमाश, हड़कंप",
+        "summary": "बिहार के मधुबनी में मंगलवार (22 दिसंबर, 2026) की दोपहर करीब एक बजे बदमाशों ने एक युवती को गोली मार दी. लड़की की उम्र 18-20 साल के करीब है. पूरी घटना बेनीपट्टी थाना क्षेत्र की है. बाइक से तीन लोग पहुंचे थे. घायल युवती को…",
+        "link": "https://www.abplive.com/states/bihar/bihar-crime-news-girl-shot-in-madhubani-sit-formed-for-investigation-ann-3230475",
+        "source": "ABP लाइव",
+        "ts": 1797940995.0
       }
     ],
     "market": [
+      {
+        "title": "बिहार: मसाला दुकान में लगी भीषण आग, मशीनों समेत 10 लाख रुपये का सामान जलकर राख; शॉर्ट सर्किट की आशंका",
+        "summary": "मुजफ्फरपुर जिले के सदर थाना क्षेत्र में आग लगने से मसाला दुकान जल कर खाक मशीन भी जली 10 लाख से ज्यादा का नुकसान,शॉर्ट सर्किट से आग की आशंका। सूचना के बाद मौके पर पहुंची अग्निशमन विभाग की टीम ने आग पर काबू पाया है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-space-shop-reduced-to-ashes-in-fire-machinery-also-destroyed-loss-more-10-lakh-rupees-muzaffarpur-news-c-1-1-noi1376-5062977-2026-12-23",
+        "source": "अमर उजाला",
+        "ts": 1798001625.0
+      },
       {
         "title": "बिहार: सिरिंज फैक्ट्री में भीषण आग से मची अफरातफरी, कर्मियों ने भागकर बचाई जान; एक व्यक्ति झुलसा",
         "summary": "मुजफ्फरपुर जिले में एक सिरिंज फैक्ट्री में लगी भीषण आग से बनी अफरातफरी,कर्मियों ने भागकर बचाई अपनी जान,एक झुलसा।",
@@ -114,32 +121,46 @@
     ],
     "entertainment": [
       {
-        "title": "बिग बॉस 20 के विनर यंग डीएसए के फैंस पर FIR, पुणे में मचा दिया ट्रैफिक जाम",
-        "summary": "बिग बॉस 20 के विनर यंग डीएसए बने हैं. उनके फैंस ने उन्हें काफी सपोर्ट किया और जीत के बाद ऐसा जश्न मनाया कि ट्रैफिक जाम हो गया, जिसकी वजह से फैंस पर FIR हो गई है.",
-        "link": "https://www.tv9hindi.com/entertainment/television/bigg-boss-20-winner-yung-dsa-fans-fir-pune-traffic-jam-4000616.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1797954889.0
+        "title": "'केक न लगावे देबू गलिया में' भोजपुरी सॉन्ग की धूम, खेसारी लाल यादव और रक्षा गुप्ता के धांसू अंदाज ने लूटी महफिल",
+        "summary": "केक न लगावे देबू गलिया में'... खेसारी लाल यादव और रक्षा गुप्ता का रोमांटिक अंदाज",
+        "link": "https://ndtv.in/bhojpuri-cinema/cake-na-lagave-debu-galiyan-mein-khesari-lal-yadav-bhojpuri-song-creates-buzz-raksha-gupta-dance-steal-the-show-12502979#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798010867.0
       },
       {
-        "title": "एक्टिंग के बाद सान्या मल्होत्रा ने शुरू की नई पारी, अब बनेंगी प्रोड्यूसर, ऑस्कर से जुड़ा खास कनेक्शन",
-        "summary": "बॉलीवुड अभिनेत्री सान्या मल्होत्रा अब एक्टिंग के बाद फिल्म निर्माण की दुनिया में कदम रख रही हैं. वह राजस्थानी शॉर्ट फिल्म 'चीजकेक' से एग्जीक्यूटिव प्रोड्यूसर के तौर पर जुड़ी हैं. फिल्म को ऑस्कर क्वालिफाइंग फ्लिकरफेस्ट…",
-        "link": "https://ndtv.in/bollywood/sanya-malhotra-turns-executive-producer-with-rajasthani-short-film-cheesecake-selected-for-oscar-qualifying-flickerfest-2027-12500317#publisher=newsstand",
+        "title": "Srishti Bharti Bhojpuri Song: भोजपुरी सॉन्ग 'बलम गइले बहरे' यूट्यूब पर रिलीज, सृष्टि भारती की आवाज और बेबी काजल के डांस ने मचाई धूम",
+        "summary": "Srishti Bharti Bhojpuri Song: भोजपुरी सॉन्ग 'बलम गइले बहरे' रिलीज, सृष्टि भारती और बेबी काजल की धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/srishti-bharti-bhojpuri-song-balam-gaile-bahare-baby-kajal-dance-make-it-popular-12502426#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797951564.0
+        "ts": 1798010490.0
       },
       {
-        "title": "Khesari Lal Yadav Kajal Raghwani Bhojpuri Song: भोजपुरी सॉन्ग 'होरहा के चना' पर खेसारी-काजल का गर्दा, यूट्यूब पर छाई प्रियंका सिंह की आवाज",
-        "summary": "खेसारी लाल यादव और काजल राघवानी के गाने की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/khesari-lal-yadav-kajal-raghwani-bhojpuri-song-horha-ke-chana-trending-on-youtube-priyanka-singh-voice-wins-hearts-12498815#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797948460.0
+        "title": "MC Stan ने कमोड में रख दी 'बिग बॉस 16' की ट्रॉफी! सलमान खान के कमेंट के बाद रैपर का चौंकाने वाला अंदाज",
+        "summary": "MC Stan: टीवी के चर्चित रिएलिटी शो 'बिग बॉस' का सीजन 20 भले ही खत्म हो गया हो लेकिन इसके ग्रैंड फिनाले के बाद भी विवादों का सिलसिला जारी है। इस बार चर्चा के केंद्र में सीजन 16 के विनर एमसी",
+        "link": "https://hindi.oneindia.com/news/entertainment/mc-stan-placed-bigg-boss-16-trophy-in-commode-rapper-shocking-gesture-after-salman-khan-comment-1710271.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798008639.0
       },
       {
-        "title": "Arvind Akela Kallu Bhojpuri Song: अरविंद अकेला कल्लू और सपना चौहान के भोजपुरी सॉन्ग 'बंदूक' ने उड़ाया गर्दा, शिल्पी राज की आवाज की धूम",
-        "summary": "अरविंद अकेला कल्लू और सपना चौहान के गाने की यूट्यूब पर धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/arvind-akela-kallu-sapna-chauhan-bhojpuri-song-bandook-video-viral-shilpi-raj-voice-kallu-south-hero-look-won-hearts-12498613#publisher=newsstand",
+        "title": "नामी शायर की कलम से निकला 'मुझको राणा जी माफ करना', रिश्तों को यूं उलझाया कि गाना रिलीज होते ही मच गया बवाल, ममता कुलकर्णी की यादगार डांस परफॉर्मेंस",
+        "summary": "31 साल पुराना ममता कुलकर्णी का विवादित गाना, जानते हैं किस नामी शायर ने लिखे थे बोल",
+        "link": "https://ndtv.in/bollywood/mamta-kulkarni-31-year-old-controversial-song-mujhko-rana-ji-maaf-karna-was-written-by-indeevar-alka-yagnik-ila-arun-voice-12502380#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797945282.0
+        "ts": 1798002671.0
+      },
+      {
+        "title": "Shilpi Raj Bhojpuri Song: शिल्पी राज का नया भोजपुरी सॉन्ग 'कमाल लागेल' रिलीज, प्रिया रघुवंशी के डांस ने मचा डाली धूम",
+        "summary": "Shilpi Raj Bhojpuri Song: शिल्पी राज का नया भोजपुरी सॉन्ग 'कमाल लागेल' रिलीज, प्रिया के डांस की धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-new-bhojpuri-song-kamal-lagela-priya-raghuwanshi-dance-make-it-hit-12497910#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1797999808.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 23 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-23",
+        "source": "अमर उजाला",
+        "ts": 1797967857.0
       },
       {
         "title": "'दुनिया के सबसे अच्छे पापा', राजा भेरवानी की मौत से टूटा बेटे जहान का दिल, सोशल मीडिया पोस्ट पर लिखी ऐसी बात",
@@ -147,13 +168,6 @@
         "link": "https://hindi.oneindia.com/news/entertainment/raja-bherwani-death-son-jahan-wrote-in-social-media-post-best-dad-in-the-world-1709703.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1797939886.0
-      },
-      {
-        "title": "दिल्ली की लड़कियों ने लगाया था नारा, भोजपुरी सिंगर्स ने बना दिए गाने! यूट्यूबर पर धमाल मचा रहा है 'एक कचौड़ी दो समोसा, मरद पर बा भरोसा'",
-        "summary": "दिल्ली की लड़कियों ने लगाया था नारा, भोजपुरी सिंगर्स ने बना दिए गाने!",
-        "link": "https://ndtv.in/bhojpuri-cinema/ek-kachori-do-samosa-marad-par-ba-bharosa-is-taking-youtube-by-storm-delhi-women-protest-slogan-inspired-a-bhojpuri-music-trend-12498875#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797935327.0
       },
       {
         "title": "'ट्रॉफी तो मेरा पति ही है', बिग बॉस 20 हारने पर काजी तौकीर की पत्नी हिफ्सा का छलका दर्द, लिख दी ऐसी बात",
@@ -167,7 +181,7 @@
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-22",
         "source": "अमर उजाला",
-        "ts": 1797912030.0
+        "ts": 1797919228.0
       },
       {
         "title": "बिहार: लकड़ी चुनने जा रही किशोरी की तेज रफ्तार बाइक की टक्कर से मौत, परिजनों में मचा कोहराम",
@@ -175,85 +189,78 @@
         "link": "https://www.amarujala.com/bihar/saran/12-year-old-girl-dies-after-being-hit-by-a-speeding-bike-in-andar-village-mourns-saran-news-c-1-1-noi1450-5059447-2026-12-22",
         "source": "अमर उजाला",
         "ts": 1797889641.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 21 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-21",
-        "source": "अमर उजाला",
-        "ts": 1797832826.0
       }
     ],
     "politics": [
       {
-        "title": "बिहार में आधी रात अस्पताल पहुंचे DM और विधायक, गायब मिले डॉक्टर-नर्स; बोले- काम नहीं करना तो इस्तीफा दे दीजिए",
-        "summary": "डीएम ने मरीजों के परिजन से बात की",
-        "link": "https://ndtv.in/bihar-news/bihar-munger-sadar-hospital-dm-surprise-inspection-doctors-nurses-absent-12500564#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797954565.0
-      },
-      {
-        "title": "आखिर ये हुआ कैसे? पाकिस्तान के PM शहबाज शरीफ भारत की तारीफ करते नहीं थक रहे",
-        "summary": "पाकिस्तान के प्रधानमंत्री शहबाज शरीफ ने माना कि भारत आर्थिक तरक्की में उनके देश से काफी आगे निकल चुका है और पाकिस्तान बस देखता रह गया.",
-        "link": "https://ndtv.in/world-news/pakistan-prime-minister-shahbaz-sharif-acknowledges-india-surpassing-pakistan-in-economic-growth-12500554#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797953992.0
-      },
-      {
-        "title": "हरियाणा बोर्ड ने जारी की कक्षा 9वीं और 11वीं की डेटशीट, मार्च में शुरू होंगी परीक्षाएं,यहां देखें पूरा शेड्यूल",
-        "summary": "दोनों ही क्लास के जरूरी सब्जेक्ट्स की परीक्षाओं का समय सुबह की पाली में 08:30 बजे से 11:30 बजे तक तय किया गया है.",
-        "link": "https://ndtv.in/education/haryana-board-class-9th-11th-date-sheet-2027-released-bseh-annual-exam-schedule-download-pdf-12500521#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1797953945.0
-      },
-      {
-        "title": "अब स्कूलों में क्रिसमस जश्न पर नहीं होगी रोक-टोक, NHRC ने पलटा अपना फैसला; कहा- पुराने आदेश से बिगड़ सकती है शांति",
-        "summary": "राष्ट्रीय मानवाधिकार आयोग की पूर्ण पीठ ने एकल सदस्यीय पीठ के उस आदेश को रद्द कर दिया है, जिसमें क्रिसमस मनाने वाले स्कूलों को गैर-ईसाई बच्चों की भागीदारी के लिए अभिभावकों की सहमति लेने को कहा गया था।",
-        "link": "https://www.jagran.com/news/national-nhrc-reverses-christmas-parental-consent-order-for-students-40477591.html",
-        "source": "दैनिक जागरण",
-        "ts": 1797951934.0
-      },
-      {
-        "title": "अमेरिकी सीनेट का ऐतिहासिक फैसला: स्टाफ संग यौन संबंध पर प्रतिबंध, जानें क्यों लिया गया यह कदम",
-        "summary": "अमेरिकी सीनेट ने स्टाफ सदस्यों और इंटर्न के साथ सीनेटरों के यौन संबंध बनाने पर सर्वसम्मति से प्रतिबंध लगा दिया है.",
-        "link": "https://www.tv9hindi.com/videos/us-senate-bans-sexual-relations-with-staff-new-rules-workplace-ethics-power-dynamics-3999641.html",
+        "title": "बिहार में बिना सरकारी नौकरी कर रहे थे चुनाव व एग्जाम ड्यूटी, ऐसे पकड़े गए 43 फर्जी शिक्षक",
+        "summary": "बिहार के नालंदा में 43 फर्जी नियोजित शिक्षक चुनाव और परीक्षा ड्यूटी भी कर रहे थे. हाईकोर्ट के हस्तक्षेप के बाद इनके नियोजन की मांग को नियमों के विरुद्ध मानते हुए मामला निस्तारित कर दिया.",
+        "link": "https://www.tv9hindi.com/state/bihar/bihar-fake-teacher-scam-43-fake-teachers-exposed-in-nalanda-after-high-court-intervention-4001123.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797951922.0
+        "ts": 1798011546.0
       },
       {
-        "title": "हाजीपुर में पप्पू यादव की तबीयत बिगड़ी, सड़क किनारे रोकना पड़ा काफिला",
-        "summary": "पप्पू यादव की बिगड़ी तबीयत",
-        "link": "https://ndtv.in/bihar-news/pappu-yadav-health-deteriorates-hajipur-roadside-treatment-injection-video-12500313#publisher=newsstand",
+        "title": "देश में 260 वंदे भारत स्लीपर ट्रेनें चलाने की तैयारी, हर ट्रेन में 16 कोच; दिल्ली से मुंबई-पटना रूट पर फोकस",
+        "summary": "Vande Bharat Sleeper Train: नई वंदे भारत स्लीपर ट्रेनों की तैयारी",
+        "link": "https://ndtv.in/india/vande-bharat-sleeper-trains-to-roll-out-indian-railways-india-russia-kinet-production-120-train-set-know-details-12501813#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1797951620.0
+        "ts": 1798008710.0
       },
       {
-        "title": "चंडीगढ में फिर लोकतंत्र का मजाक न उड़े… निगम चुनाव से पहले भगवंत मान की जनता से अपील",
-        "summary": "सीएम भगवंत मान ने कहा कि पिछले चुनावों में चंडीगढ़ की जनता ने आप को सबसे बड़ी पार्टी बनाया, लेकिन पार्टी बहुमत से कुछ दूर रह गई. इसके बाद जो हुआ, वह पूरी दुनिया ने देखा. लोकतंत्र का मजाक उड़ाया गया.",
-        "link": "https://www.tv9hindi.com/india/cm-bhagwant-mann-appeal-to-aap-workers-for-chandigarh-municipal-corporation-elections-4000589.html",
+        "title": "Korean YouTuber Baby Sleep Trick: रोती बच्ची को 3 मिनट में सुला दिया, ‘कोरियन बिहारी’ यूट्यूबर ने बताया पोडेगी वाला देसी जुगाड़, वीडियो वायरल",
+        "summary": "कोरियन यूट्यूबर येचन सी. ली ने पोडेगी तकनीक से रोती बेटी सोफी को 3 मिनट में सुला दिया, वीडियो वायरल, पेरेंट्स बोले - ये तो कमाल हो गया.",
+        "link": "https://www.tv9hindi.com/trending/korean-youtuber-baby-sleep-3-minutes-podaegi-trick-viral-video-4000992.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797949825.0
+        "ts": 1798008200.0
       },
       {
-        "title": "बेरोजगारी पीक पर! लड़के ने Swiggy के नूडल्स की एक-एक गिनती कर डाली, 19 फीट नूडल्स में निकले सिर्फ 9 पनीर",
-        "summary": "स्विगी से मंगाए पनीर नूडल्स का लड़के ने किया पोस्टमॉर्टम, 19 फीट नूडल्स, 9 पनीर और 23 पत्ता गोभी गिनकर दिखाए. बेरोजगारी पीक वाला वीडियो वायरल हो गया.",
-        "link": "https://www.tv9hindi.com/trending/swiggy-paneer-noodles-19-feet-9-paneer-counting-video-viral-4000312.html",
+        "title": "बांग्लादेश में 5 दिन का लॉकडाउन, शेख हसीना की वापसी रोकने के लिए क्या-क्या कर रही सरकार?",
+        "summary": "शेख हसीना 25 से 27 दिसंबर के बीच ढाका वापस जाने की तैयारी में है. हसीना को रोकने के लिए बांग्लादेश की सरकार ने पूरी ताकत झोंक दी है. हसीना को रोकने के लिए लॉकडाउन लगाया गया है.",
+        "link": "https://www.tv9hindi.com/world/bangladesh-five-days-lockdown-sheikh-hasina-return-dhaka-4001033.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1797948216.0
+        "ts": 1798007963.0
       },
       {
-        "title": "Bihar News: जमुई कांड में 93 दिनों के भीतर पांच दोषियों को सजा, बिहार में महिला सुरक्षा और त्वरित न्याय पर जोर",
-        "summary": "बिहार के जमुई में एक विशेष पोक्सो अदालत ने घटना के 93 दिनों के भीतर पांच लोगों को सजा सुनाई। यह मामला तेज जांच, मुकदमे और महिलाओं की सुरक्षा के कदमों पर प्रकाश डालता है।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-jamui-pocso-case-verdict-in-93-days-fast-track-court-012-1709617.html",
+        "title": "यूरोप से एशिया तक सिर्फ 4 मिनट की ट्रेन यात्रा, समुद्र से 60 मीटर नीचे बनी है मारमाराय सुरंग",
+        "summary": "तुर्किये के इस्तांबुल में समुद्र के नीचे बनी मारमाराय रेल सुरंग के जरिए यात्री महज 4 मिनट में यूरोप से एशिया पहुंच जाते हैं. इस सुरंग का सबसे गहरा हिस्सा समुद्र तल से 60.46 मीटर नीचे है. समुद्र के नीचे बने 1,387 मीटर…",
+        "link": "https://ndtv.in/world-news/world-unique-rail-tunnel-marmaray-connects-europe-to-asia-in-4-minutes-train-route-in-istanbul-12500215#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798005780.0
+      },
+      {
+        "title": "लाल बत्ती के बाद अब किस पर एक्शन?: सीएम सम्राट का एलान, मंत्रियों-विधायकों की गाड़ियों से हटेंगे हूटर-सायरन",
+        "summary": "बिहार में अब सत्ता का रुतबा सड़कों पर नहीं दिखेगा! मुख्यमंत्री सम्राट चौधरी के एक फैसले से मंत्रियों से लेकर बड़े अधिकारियों तक की गाड़ियों का अंदाज बदलने वाला है। जिन गाड़ियों को देखते ही लोग रास्ता छोड़ देते थे, अब…",
+        "link": "https://www.amarujala.com/bihar/samrat-choudhary-takes-strict-action-against-vip-culture-bans-hoovers-and-sirens-on-officials-vehicles-2026-12-23",
+        "source": "अमर उजाला",
+        "ts": 1798005408.0
+      },
+      {
+        "title": "बिहार: चलती कार में लगी भीषण आग, धू-धूकर जला वाहन; सवार लोगों ने समय रहते बाहर निकलकर बचाई जान",
+        "summary": "सारण के सोनपुर बाइपास स्थित लाइन होटल के पास मंगलवार देर शाम कार में अचानक आग लग गई। सवारों ने समय रहते बाहर निकलकर जान बचायी। हादसे में कोई हताहत नहीं।",
+        "link": "https://www.amarujala.com/bihar/saran/sonpur-bypass-car-fire-saran-news-c-1-1-noi1590-5062975-2026-12-23",
+        "source": "अमर उजाला",
+        "ts": 1798002168.0
+      },
+      {
+        "title": "'शेख हसीना ने की बॉर्डर क्रॉस करने की कोशिश, लेकिन वापस भेजा गया', तारिक रहमान के सहयोगी का बड़ा दावा",
+        "summary": "शेख हसीना छात्रों के आंदोलन और सरकार गिरने के बाद से भारत में हैं.",
+        "link": "https://ndtv.in/world-news/bangladesh-sheikh-hasina-tried-slip-past-border-was-returned-claims-pm-tarique-rehman-aide-12502065#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798000671.0
+      },
+      {
+        "title": "आसनसोल के बाद धनबाद कोयला खदान में हादसा, 500 मीटर नीचे फंसे 16 लोगों को किया गया रेश्क्यू",
+        "summary": "झारखंड के धनबाद में बीसीसीएल की मुनीडीह कोलियरी में मंगलवार को भूमिगत खदान के अंदर अचानक धुआं फैलने से अफरा-तफरी मच गई। करीब 500 मीटर गहरी खदान में ट्रांसफॉर्मर में खराबी आने के बाद केबल में आग लग गई। इससे बिजली",
+        "link": "https://hindi.oneindia.com/news/india/dhanbad-bccl-munidih-colliery-cable-fire-smoke-miners-hospitalised-1710213.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1797935469.0
+        "ts": 1798000471.0
       },
       {
-        "title": "बिहार को सुशासन और पर्यटन के क्षेत्र में राष्ट्रीय पहचान, बिहार स्टेट डेटा लैब और राजगीर सफारी को मिला स्कॉच अवॉर्ड",
-        "summary": "SKOCH अवार्ड्स डेटा-आधारित शासन के लिए बिहार स्टेट डेटा लैब और इको-टूरिज्म व वन्यजीव संरक्षण के लिए राजगीर जू सफारी और नेचर सफारी को मान्यता देते हैं।",
-        "link": "https://hindi.oneindia.com/news/india/skoch-awards-bihar-state-data-lab-rajgir-zoo-nature-safari-012-1709467.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1797924728.0
+        "title": "बिहार प्रशासनिक सेवा: अब 17 जनवरी को होगी 72वीं बीपीएससी पीटी, 1186 पदों पर 5.15 लाख अभ्यर्थी देंगे एग्जाम",
+        "summary": "बिहार की सबसे बड़ी प्रतियोगी परीक्षाओं में शामिल एक भर्ती फिर से चर्चा में है। बिहार लोक सेवा आयोग ने दो बार इस परीक्षा की तारीख बदलने के बाद नया शेड्यूल तय किया है। अभ्यर्थियों के पास अब ज्यादा वक्त नहीं बचा है। आईए…",
+        "link": "https://www.amarujala.com/bihar/bpsc-72nd-exam-1-186-vacancies-including-100-sdm-and-22-dsp-posts-check-exam-date-2026-12-23",
+        "source": "अमर उजाला",
+        "ts": 1797993225.0
       }
     ]
   }
