@@ -1,29 +1,64 @@
 {
-  "updated_at": "2026-12-24T13:18:06+05:30",
+  "updated_at": "2026-12-24T21:22:19+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "मौत से पहले बोली छात्रा- जबरदस्ती कर रहा था फूफा, विरोध किया तो मरवा दी गोली",
-        "summary": "बिहार के मधुबनी में ट्यूशन से लौट रही 20 वर्षीय छात्रा की गोली लगने से मौत हो गई. मरने से पहले छात्रा ने अपने फूफा प्रभु कामत पर गंभीर आरोप लगाए थे.",
-        "link": "https://www.tv9hindi.com/state/bihar/madhubani-student-shot-dead-uncle-arrested-after-serious-allegations-in-firing-case-4002064.html",
+        "title": "2 करोड़ की फिरौती मांगी, फिर 20 लाख पर आए बदमाश; पुलिस ने ऐसे बचाई नर्सिंग अधिकारी की जान",
+        "summary": "अलवर में 2 करोड़ की फिरौती के लिए नर्सिंग अधिकारी का अपहरण कर लिया गया. हालांकि पुलिस ने महज 25 घंटे में मामले का खुलासा करते हुए अपहृत नर्सिंग अधिकारी को सकुशल छुड़ा लिया.",
+        "link": "https://www.tv9hindi.com/state/rajasthan/alwar-nursing-officer-kidnapping-two-crore-ransom-four-arrested-rescued-in-25-hours-4002746.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798094798.0
+        "ts": 1798126770.0
       },
       {
-        "title": "चॉकलेट का लालच देकर 5 साल की मासूम के साथ दरिंदगी, भागलपुर में आरोपी गिरफ्तार",
-        "summary": "बिहार के भागलपुर में चॉकलेट का लालच देकर 5 साल की बच्ची के साथ कथित दुष्कर्म का मामला सामने आया है. घटना का आरोप पड़ोस में रहने वाले 22 वर्षीय युवक पर लगा है. देर रात आरोपी को गिरफ्तार कर लिया है.",
-        "link": "https://www.tv9hindi.com/state/bihar/bhagalpur-crime-22-year-old-man-arrested-in-5-year-old-girl-assault-case-4002020.html",
+        "title": "वैशाली में 3 मर्डर से उबाल, मुजफ्फरपुर में कैंडल मार्च; पुलिस-प्रशासन को 10 दिन का अल्टीमेटम",
+        "summary": "वैशाली में हुए ट्रिपल मर्डर के विरोध में मुजफ्फरपुर में सर्व समाज ने कैंडल मार्च निकाला. प्रदर्शनकारियों ने सभी आरोपियों की गिरफ्तारी के लिए पुलिस-प्रशासन को 10 दिनों का अल्टीमेटम दिया है.",
+        "link": "https://www.tv9hindi.com/state/bihar/vaishali-triple-murder-candle-march-muzaffarpur-10-day-ultimatum-accused-arrest-4002707.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798093262.0
+        "ts": 1798123856.0
       },
       {
-        "title": "रेणुकास्वामी मर्डर केस: कोर्ट में चला दर्शन-पवित्रा का वीडियो, हत्या से पहले 'तुम ही हो' पर डांस करते दिखे",
-        "summary": "रेणुकास्वामी हत्याकांड की सुनवाई में कोर्ट में दर्शन और पवित्रा गौड़ा की एक पार्टी का वीडियो दिखाया गया। इस वीडियो में दोनों आरोपी हत्या से पहले 'तुम ही हो' गाने पर डांस करते दिख रहे हैं।",
-        "link": "https://www.jagran.com/news/national-renukaswamy-murder-case-darshanpavithra-dance-video-in-court-40479356.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798090363.0
+        "title": "मुजफ्फरपुर में 15 साल की लड़की से गैंगरेप, 3 युवकों ने की हैवानियत; 2 गिरफ्तार",
+        "summary": "मुजफ्फरपुर में 15 साल की नाबालिग लड़की के साथ गैंगरेप की सनसनीखेज घटना सामने आई है. आरोप है कि घर से शौच के लिए निकली लड़की को तीन युवकों ने दबोच लिया और उसके साथ सामूहिक दुष्कर्म किया.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/muzaffarpur-15-year-old-minor-girl-gang-rape-case-two-accused-arrested-4002630.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798119618.0
+      },
+      {
+        "title": "वैशाली कांड: 3-3 हत्याओं के बाद महापंचायत, चिराग बोले- कोई कसर नहीं छोड़ूंगा",
+        "summary": "18 दिसंबर को वैशाली के भगवानपुर थाना क्षेत्र के सिहमा कल्याण गांव में हुए ट्रिपल मर्डर के मामले में गुरुवार (24 दिसंबर, 2026) को भूमिहार समाज की महापंचायत हुई. मरने वाले तीन लोगों में दो भूमिहार जाति के थे. मृतक विपिन…",
+        "link": "https://www.abplive.com/states/bihar/vaishali-triple-murder-mahapanchayat-organised-chirag-paswan-reaction-3231336",
+        "source": "ABP लाइव",
+        "ts": 1798117171.0
+      },
+      {
+        "title": "Ekta Kapoor फायरिंग केस में नया मोड़, आरोपी तुषार को पुलिस ने क्यों मारी गोली, गाड़ी में क्या हुआ? जानें कहानी",
+        "summary": "Ekta Kapoor Firing Case: मुंबई में फेमस प्रोड्यूसर एकता कपूर के बालाजी टेलीफिल्म्स के दफ्तर के बाहर हुई गोलीबारी के मामले में गिरफ्तार तुषार खोखरिया पुलिस की गोली से घायल हो गया है। क्राइम ब्रांच के मुताबिक आरोपी ने…",
+        "link": "https://hindi.oneindia.com/news/entertainment/ekta-kapoor-firing-case-new-twist-why-police-shoot-accused-tushar-what-happened-know-story-1711243.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798114442.0
+      },
+      {
+        "title": "कौन है TVK नेता, जो 14 साल की छात्रा से यौन उत्पीड़न के आरोप में गिरफ्तार? विजय की पार्टी ने पद से हटाया",
+        "summary": "Tamil Nadu News: तमिलनाडु में अभिनेता से नेता बने विजय की पार्टी तमिलगा वेत्री कझगम (TVK) के एक पदाधिकारी को 14 साल की नाबालिग छात्रा से जुड़े यौन उत्पीड़न के आरोप में गिरफ्तार किया गया है। मामला पुदुकोट्टई जिले के…",
+        "link": "https://hindi.oneindia.com/news/india/tvk-leader-arrested-over-alleged-harassment-of-14-year-old-student-vijay-party-removes-him-1711177.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798110101.0
+      },
+      {
+        "title": "छुट्टी पर थे SSP शुभांक मिश्रा फिर भी सम्राट सरकार ने किया सस्पेंड, RJD भड़की",
+        "summary": "बिहार के वैशाली जिले के वरिष्ठ पुलिस अधीक्षक (एसएसपी) शुभांक मिश्रा के निलंबन को लेकर राष्ट्रीय जनता दल (राजद) ने सरकार पर सवाल खड़े किए हैं. राजद के प्रदेश प्रवक्ता चितरंजन गगन ने गुरुवार (24 दिसंबर, 2026) को कहा कि…",
+        "link": "https://www.abplive.com/states/bihar/rjd-angry-over-samrat-government-on-suspension-of-ssp-shubhank-mishra-3231283",
+        "source": "ABP लाइव",
+        "ts": 1798109469.0
+      },
+      {
+        "title": "मधुबनी गोलीकांड में घायल युवती की PMCH में मौत, दूसरा आरोपी भी गिरफ्तार",
+        "summary": "मधुबनी के बेनीपट्टी थाना क्षेत्र में 22 दिसंबर को कुछ बदमाशों ने अन्नू नाम की एक युवती को गोली मार दी थी. इलाज के दौरान अन्नू की बीते बुधवार (23 दिसंबर, 2026) की रात पटना में मौत हो गई. इलाज के लिए उसे पीएमसीएच में…",
+        "link": "https://www.abplive.com/states/bihar/madhubani-firing-news-young-girl-annu-died-at-patna-pmch-during-treatment-ann-3231253",
+        "source": "ABP लाइव",
+        "ts": 1798107414.0
       },
       {
         "title": "बिहार: पूर्व वार्ड सदस्य की गोली मारकर हत्या, बाइक सवार बदमाशों ने मंदिर के पास बनाया निशाना",
@@ -33,62 +68,34 @@
         "ts": 1798086570.0
       },
       {
-        "title": "एकता कपूर के ऑफिस के बाहर फायरिंग का आरोपी तुषार एनकाउंटर में घायल, मुंबई में पुलिस पर किया था हमला",
-        "summary": "टीवी प्रोड्यूसर एकता कपूर के ऑफिस के बाहर फायरिंग मामले में मुख्य आरोपी तुषार खोखरिया पुलिस एनकाउंटर में घायल हो गया।",
-        "link": "https://www.jagran.com/news/national-ekta-kapoor-office-firing-suspect-tushar-encounter-in-mumbai-police-try-to-escape-40479244.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798081358.0
-      },
-      {
-        "title": "बिहार: प्रखंड प्रमुख के बेटे राजन सिंह की हत्या, दर्ज थे 15 आपराधिक मामले; शराब तस्करी से भी जुड़ा था नाम",
-        "summary": "गोपालगंज में फुलवरिया प्रखंड प्रमुख के बेटे राजन सिंह उर्फ राजन कुशवाहा की गोली मारकर हत्या कर दी गई। पुलिस के मुताबिक, उसके खिलाफ बिहार और यूपी में 15 आपराधिक मामले दर्ज थे।",
-        "link": "https://www.amarujala.com/bihar/saran/son-of-phulwariya-block-chief-rani-devi-shot-dead-in-gopalganj-bihar-news-rajan-singh-kushwaha-saran-news-c-1-1-noi1232-5066403-2026-12-23",
+        "title": "बिहार: उंगलियों से हुई अधजले शव की पहचान, हत्या के विरोध में सड़क पर उतरे परिजन; तीन लोगों पर एफआईआर दर्ज",
+        "summary": "ज़िले के कुमारबाग थाना क्षेत्र में बरामद अधजले शव की शिनाख्त होने के बाद से इलाके में तनाव व्याप्त है।",
+        "link": "https://www.amarujala.com/video/bihar/muzaffarpur/charred-body-identified-via-fingerprints-hours-long-road-protest-erupts-muzaffarpur-news-c-1-1-noi1589-5067850-2026-12-24",
         "source": "अमर उजाला",
-        "ts": 1798077953.0
-      },
-      {
-        "title": "बिहार:नए साल पर राजगीर जाने का प्लान है? 4 जनवरी तक बदला रहेगा ट्रैफिक रूट, जानें कहां होगी पार्किंग",
-        "summary": "नए साल और मकर मेला के दौरान पर्यटकों की भीड़ को देखते हुए नालंदा पुलिस ने राजगीर में चार जनवरी तक नया ट्रैफिक प्लान लागू किया है। बड़े वाहनों के प्रवेश पर रोक लगाई गई है।",
-        "link": "https://www.amarujala.com/bihar/patna/rajgir-new-traffic-plan-till-january-4-drop-gates-parking-drone-surveillance-patna-news-c-1-1-noi1243-5065721-2026-12-23",
-        "source": "अमर उजाला",
-        "ts": 1798077717.0
-      },
-      {
-        "title": "नालंदाः शराब तस्करों को पकड़ने गई पुलिस टीम पर ईंट-पत्थरों से हमला, तस्कर को छुड़ा ली गई भीड़",
-        "summary": "नालंदा में शराब तस्करों को पकड़ने पहुंची पुलिस टीम पर ईंट-पत्थरों से हमला हो गया. जिले के तेलमर थाना क्षेत्र के जगतपुर गांव में शराब बेचने की सूचना पर पुलिस की टीम पहुंची थी. पुलिस टीम ने एक आरोपित को पकड़ लिया था…",
-        "link": "https://www.abplive.com/states/bihar/nalanda-news-attack-on-police-team-by-liquor-smugglers-ann-3230978",
-        "source": "ABP लाइव",
-        "ts": 1798043626.0
-      },
-      {
-        "title": "मधुबनी: फूफा ने दी थी सुपारी, अन्नू को गोली मार दो, अब सामने आई वजह",
-        "summary": "मधुबनी के बेनीपट्टी थाना क्षेत्र में बीते मंगलवार (22 दिसंबर) को दिन के करीब एक बजे बाइक सवार कुछ बदमाशों ने एक युवती को गोली मार दी थी. इस मामले में लड़की के फूफा को पुलिस ने गिरफ्तार किया है. बुधवार (23 दिसंबर, 2026)…",
-        "link": "https://www.abplive.com/states/bihar/madhubani-news-police-arrested-fufa-in-shooting-of-young-girl-ann-3230951",
-        "source": "ABP लाइव",
-        "ts": 1798033488.0
-      },
-      {
-        "title": "बिहार में गजब की लूट! व्यवसायी के घर डकैती, फिर उसी की गाड़ी से भागे अपराधी",
-        "summary": "अररिया के फारबिसगंज में हथियारबंद अपराधियों ने एक बड़े व्यवसायी के घर डकैती की घटना को अंजाम दिया. मंगलवार (22 दिसंबर) की रात आधा दर्जन से अधिक बदमाश पान मसाला कारोबारी महेश भगत के सुल्तान पोखर स्थित घर में घुस गए…",
-        "link": "https://www.abplive.com/states/bihar/araria-news-robbery-at-businessman-house-in-forbesganj-bihar-ann-3230869",
-        "source": "ABP लाइव",
-        "ts": 1798024577.0
+        "ts": 1798082139.0
       }
     ],
     "market": [
       {
-        "title": "22% ने छोड़ा UGC NET 2026 दिसंबर, इंग्लिश का सबसे अधिक कैंडिडेट्स ने दिया एग्जाम",
-        "summary": "UGC NET दिसंबर 2026 का आयोजन हो गया है. NTA की तरफ से 6 दिनों में कुल 87 विषयों का यूजीसी नेट दिसंबर 2026 एग्जाम आयोजित किया गया, जिसकी डेटा अब NTA ने शेयर किया है.",
-        "link": "https://www.tv9hindi.com/education/22-percent-skipped-ugc-net-december-2026-highest-number-of-candidates-appearing-in-english-exam-4002099.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798096847.0
+        "title": "MP News: ग्वालियर में टेलीकॉम मैन्युफैक्चरिंग जोन का भूमि-पूजन, 5,500 करोड़ के निवेश से खुलेंगे रोजगार के नए अवसर",
+        "summary": "ग्वालियर में ₹500 करोड़ के सपोर्ट और मध्य प्रदेश से 170 एकड़ ज़मीन के साथ टेलीकॉम मैन्युफैक्चरिंग ज़ोन लॉन्च किया गया, ₹5,500 करोड़ के प्रस्ताव आये; उत्पादन जून 2028 तक शुरू होगा।",
+        "link": "https://hindi.oneindia.com/news/india/telecom-manufacturing-zone-gwalior-mp-inr-5500-crore-plans-012-1711493.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798126265.0
       },
       {
-        "title": "बिहार में औद्योगिक निवेश को बढ़ावा, बरौनी में ₹650 करोड़ से प्लांट लगाएगी अमृत सीमेंट",
-        "summary": "अम्रित सीमेंट लिमिटेड बरोनी में 650 करोड़ रुपये के निवेश के साथ 20 लाख टन की इकाई स्थापित करने की योजना बना रहा है, क्योंकि बिहार और BIADA नई सीमेंट परियोजनाओं का समर्थन कर रहे हैं।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-barouni-amrit-cement-inr-650-crore-plant-investment-012-1710733.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798041676.0
+        "title": "बुरहानपुर के किसान को लखपति बना गया उसका लाडला बैल 'डुग्गू डॉन', विदाई पर भावुक हुआ पूरा गांव",
+        "summary": "बुरहानपुर के किसान अजमल सिंह राठौड़ ने तीन साल पहले 15 हजार में खरीदे अपने बैल 'डुग्गू डॉन' को 15.51 लाख रुपये में बेचा है. काजू-बादाम और 10 लीटर दूध की डाइट से रेस चैंपियन बने इस बैल की विदाई में पूरा गांव भावुक हो…",
+        "link": "https://ndtv.in/zara-hatke/burhanpur-farmer-sells-pet-bull-duggu-don-for-rs-15-point-51-lakh-village-gives-emotional-farewell-12507723#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798115757.0
+      },
+      {
+        "title": "New Year Destination: नए साल पर घूमें बिहार का 'शिमला', मंदार पर्वत और ओढ़नी डैम तैयार",
+        "summary": "नए साल पर घूमना चाहते हैं और बजट कम है तो बिहार के 'शिमला' का प्लान बना सकते हैं. शिमला जैसी वादियां, रोमांचक रोपवे की सवारी, झील में नौकायन और आध्यात्मिक शांति का अनुभव लेना चाहते हैं तो बांका जिला आपका इंतजार कर रहा…",
+        "link": "https://www.abplive.com/states/bihar/new-year-2027-destination-bihar-banka-visit-mandar-pahar-and-odhni-dam-ann-3231315",
+        "source": "ABP लाइव",
+        "ts": 1798114170.0
       },
       {
         "title": "बिहार: मसाला दुकान में लगी भीषण आग, मशीनों समेत 10 लाख रुपये का सामान जलकर राख; शॉर्ट सर्किट की आशंका",
@@ -128,39 +135,18 @@
     ],
     "entertainment": [
       {
-        "title": "Suhag Ke Taaj Bhojpuri Song: अक्षरा सिंह का भोजपुरी गाना 'सुहाग के ताज' यूट्यूब पर छाया, मां नीलिमा भी आईं नजर, सुहागिनों के दिल को छू जाएंगे बोल",
-        "summary": "अक्षरा सिंह का भोजपुरी तीज का गाना, सुहाग के ताज में मां नीलिमा संग यूट्यूब पर छाईं",
-        "link": "https://ndtv.in/bhojpuri-cinema/suhag-ke-taaj-bhojpuri-song-akshara-singh-sings-with-mother-neelima-in-teej-geet-12493072#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798094255.0
-      },
-      {
-        "title": "तू तू मैं मैं भोजपुरी फिल्म यूट्यूब पर रिलीज, भूतनी से परेशान रितेश पांडे- विक्रांत सिंह राजपूत, क्रिसमस EVE पर देखें हॉरर कॉमेडी मूवी",
-        "summary": "भोजपुरी फिल्म तू तू मैं मैं यूट्यूब पर रिलीज हो गई है, जिसमें भूतनी की कहानी देखने को मिली है",
-        "link": "https://ndtv.in/bhojpuri-cinema/tu-tu-main-main-full-bhojpuri-film-released-on-youtube-ritesh-pandey-madhu-sharma-yamini-singh-new-bhojpuri-film-12507284#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798093840.0
-      },
-      {
-        "title": "केरलम: कार हादसे के बाद बढ़ीं मलयालम एक्टर श्रीनाथ भासी की मुश्किलें, ड्रग टेस्ट में कोकीन लेने की पुष्टि",
-        "summary": "मलयालम अभिनेता श्रीनाथ भासी कोच्चि में एक सड़क हादसे के बाद शुरुआती ड्रग टेस्ट में कोकीन के लिए पॉजिटिव पाए गए हैं। पुलिस ने उन्हें हिरासत में लिया था और अब उनके खिलाफ एनडीपीएस एक्ट के तहत भी मामला दर्ज किया गया है।",
-        "link": "https://www.jagran.com/news/national-sreenath-bhasi-tests-positive-for-cocaine-after-kochi-accident-40479297.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798086561.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 24 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-24",
         "source": "अमर उजाला",
-        "ts": 1798054243.0
+        "ts": 1798083044.0
       },
       {
-        "title": "MC Stan ने कमोड में रख दी 'बिग बॉस 16' की ट्रॉफी! सलमान खान के कमेंट के बाद रैपर का चौंकाने वाला अंदाज",
-        "summary": "MC Stan: टीवी के चर्चित रिएलिटी शो 'बिग बॉस' का सीजन 20 भले ही खत्म हो गया हो लेकिन इसके ग्रैंड फिनाले के बाद भी विवादों का सिलसिला जारी है। इस बार चर्चा के केंद्र में सीजन 16 के विनर एमसी",
-        "link": "https://hindi.oneindia.com/news/entertainment/mc-stan-placed-bigg-boss-16-trophy-in-commode-rapper-shocking-gesture-after-salman-khan-comment-1710271.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798008639.0
+        "title": "बिहार: बदमाशों का आतंक, मिर्ची स्प्रे कर डॉक्टर की कार से बैग उड़ाया; 30 हजार कैश समेत जरूरी दस्तावेज गायब",
+        "summary": "पटना में अपराधियों ने चोरी की वारदात को अंजाम देने के लिए नया तरीका अपनाया है। जीपीओ गोलंबर के पास जाम में फंसी पारस अस्पताल के डॉक्टर की कार को बदमाशों ने निशाना बनाया।",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-doctor-car-targeted-using-pepper-spray-bag-stolen-containing-30000-in-cash-and-important-documents-2026-12-24",
+        "source": "अमर उजाला",
+        "ts": 1798074626.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 23 दिसंबर के मुख्य और ताजा समाचार",
@@ -172,74 +158,74 @@
     ],
     "politics": [
       {
-        "title": "ड्राइंग रूम से बाहर आओ… ऑफिस पर MNS के हमले के बाद मुंबई बीजेपी अध्यक्ष की राज ठाकरे को चुनौती",
-        "summary": "महाराष्ट्र में बीजेपी और मनसे के बीच सियासी टकराव बढ़ गया है. अमित साटम की राज ठाकरे पर टिप्पणी के बाद मनसे कार्यकर्ताओं ने उनके कार्यालय पर हमला कर दिया.",
-        "link": "https://www.tv9hindi.com/india/mns-attacks-bjp-office-maharashtra-political-tensions-rise-between-raj-thackeray-and-amit-satam-4002148.html",
+        "title": "गुलमर्ग की सफेद बर्फ पर दिखे भूरे दाग, लोगों ने समझा गुटखा थूका गया, फिर सामने आई सच्चाई",
+        "summary": "गुलमर्ग की बर्फीली ढलानों पर भूरे रंग के दाग देखकर लोगों ने पर्यटकों पर गुटखा थूकने का आरोप लगाया. हालांकि, पोस्ट करने वाले शख्स ने बाद में सफाई दी कि ये निशान कॉफी के कचरे के हैं.",
+        "link": "https://www.tv9hindi.com/trending/brown-stains-on-gulmarg-snow-spark-gutkha-debate-original-poster-later-offers-different-explanation-4002713.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798097743.0
+        "ts": 1798124424.0
       },
       {
-        "title": "नए साल पर पटना वालों को मिलेगी एक और वॉटर मेट्रो, जानें किराया और टाइमिंग",
-        "summary": "पटना में लोगों को एक और आधुनिक वॉटर मेट्रो की सौगात मिलने जा रही है. 2 जनवरी 2027 को 100 यात्रियों की क्षमता वाली हाइब्रिड इलेक्ट्रिक वॉटर मेट्रो गंगा में पहुंचेगी और 5 जनवरी से परिचालन शुरू होगा.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-water-metro-route-fare-ticket-booking-2027-4002100.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798097195.0
-      },
-      {
-        "title": "खदान का दौरा, गंगाजल से शुद्धिकरण और संसद में हंगामा… राहुल गांधी के साथ आसनसोल में ऐसा क्या हुआ था?",
-        "summary": "राहुल गांधी के आसनसोल दौरे पर भाजपा कार्यकर्ताओं द्वारा सड़क को गंगाजल से धोने का विवाद अब गरमा गया है. लोकसभा में इसे लेकर विपक्ष ने जमकर हंगामा किया और सदन की कार्यवाही स्थगित करनी पड़ी.",
-        "link": "https://www.tv9hindi.com/india/rahul-gandhi-asansol-visit-bjp-performed-purification-with-gangajal-congress-created-ruckus-in-lok-sabha-controversy-explained-4002133.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798096821.0
-      },
-      {
-        "title": "पत्नी को बच्चा देकर बर्तन धोने का काम किया, गले पड़ गया ये फैसला, 24 घंटे में 1 करोड़ बार देखा गया वीडियो",
-        "summary": "पत्नी ने एक-एक कर भर दिया सिंक, 24 घंटे में 1 करोड़ पार हुए व्यूज.",
-        "link": "https://ndtv.in/zara-hatke/husband-thinks-washing-dishes-is-easy-regrets-it-in-viral-video-keshav-shashi-vlogs-12507274#publisher=newsstand",
+        "title": "दार्जिलिंग, सिक्किम जाने वालों की मौज! हाई-टेक हुआ जलपाईगुड़ी रोड स्टेशन, बिहार-बंगाल के यात्रियों को भी फायदा",
+        "summary": "जलपाईगुड़ी रोड रेलवे स्टेशन का करीब 35 करोड़ रुपए की लागत से पुनर्विकास किया है",
+        "link": "https://ndtv.in/utility-news/jalpaiguri-road-railway-station-redevelopment-35-crore-amrit-bharat-station-scheme-12509511#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798095852.0
+        "ts": 1798124092.0
       },
       {
-        "title": "आंध्र प्रदेश: 10 लाख की आबादी वाले सबसे साफ शहर में विशाखापत्तनम अव्वल, किन मानकों पर हुई रैंकिंग?",
-        "summary": "स्वच्छ सर्वेक्षण 2025-26 में शहरों के प्रदर्शन को कई पैमानों पर परखा गया है. इसमें कचरा प्रबंधन, सफाईकर्मियों की सुरक्षा और जलस्रोतों के रखरखाव को खास महत्व दिया गया.",
-        "link": "https://www.tv9hindi.com/state/visakhapatnam-cleanest-city-swacch-survekshan-2025-26-ranking-criteria-4002058.html",
+        "title": "Weather Update: 25 दिसंबर से बिगड़ेगा मौसम, दिल्ली से बिहार तक कोहरे का अलर्ट",
+        "summary": "क्रिसमस पर उत्तर भारत में कोहरा, बारिश और बर्फबारी का ट्रिपल अटैक देखने को मिल सकता है. पहाड़ों में भारी बर्फबारी का अलर्ट है, जबकि दिल्ली-NCR, यूपी और बिहार में कोहरा छाया रहेगा.",
+        "link": "https://www.tv9hindi.com/videos/christmas-weather-update-heavy-snowfall-hills-dense-fog-and-rain-north-india-4002698.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798095224.0
+        "ts": 1798123112.0
       },
       {
-        "title": "बिहार न्यूज: सरकारी स्कूल की बदहाली, न सुरक्षित छत और न चारदीवारी, बच्चों की सुरक्षा पर सवाल",
-        "summary": "सीवान के गोरेयाकोठी प्रखंड स्थित उत्क्रमित मध्य विद्यालय, सामना का भवन जर्जर है। छत से सीलिंग और प्लास्टर गिरने के कारण बच्चों की सुरक्षा पर खतरा बना हुआ है।",
-        "link": "https://www.amarujala.com/bihar/saran/ceiling-debris-falls-on-students-in-siwan-government-school-boundary-wall-missing-saran-news-c-1-1-noi1591-5067078-2026-12-24",
-        "source": "अमर उजाला",
-        "ts": 1798094667.0
-      },
-      {
-        "title": "गले की खराश से हैं परेशान? इन 4 तरीकों से खाएं अदरक, मिलेगा आराम",
-        "summary": "Ginger For Sore Throat",
-        "link": "https://ndtv.in/lifeline/ways-to-eat-ginger-to-get-relief-from-sore-throat-12506790#publisher=newsstand",
+        "title": "पटना NEET छात्रा मौत मामले में CBI की क्लोजर रिपोर्ट खारिज, कोर्ट ने कहा- कई सवालों के जवाब बाकी",
+        "summary": "पटना नीट छात्रा की मौत मामले में सीबीआई की क्लोजर रिपोर्ट को अदालत ने खारिज कर दिया है.",
+        "link": "https://ndtv.in/bihar-news/patna-neet-student-death-case-cbi-closure-report-rejected-by-pocso-court-12509209#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798091077.0
+        "ts": 1798122462.0
       },
       {
-        "title": "सम्राट चौधरी के नए प्रधान सचिव IAS विनय कुमार कौन हैं? समस्तीपुर से है खास कनेक्शन",
-        "summary": "बिहार की प्रशासनिक व्यवस्था में विनय कुमार का अनुभव बेहद समृद्ध रहा है.",
-        "link": "https://ndtv.in/education/who-is-ias-vinay-kumar-appointed-principal-secretary-to-bihar-cm-succeeding-pratyaya-amrit-12505490#publisher=newsstand",
+        "title": "झारखंड में बर्ड फ्लू की दस्तक! 3 KM के दायरे में मुर्गियां-अंडे होंगे नष्ट, 10 KM तक अलर्ट",
+        "summary": "झारखंड के धनबाद में बर्ड फ्लू का खतरा बढ़ गया है. मृत कौवों के सैंपल की जांच में H5N1 वायरस की पुष्टि हुई है. इसके बाद राज्य सरकार ने धनबाद और आसपास के जिलों में अलर्ट जारी किया है.",
+        "link": "https://www.tv9hindi.com/state/jharkhand/jharkhand-dhanbad-bird-flu-alert-h5n1-virus-poultry-eggs-destruction-order-4002664.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798120641.0
+      },
+      {
+        "title": "पप्पू यादव ने पटना में लगाया मेगा जॉब फेयर, कई युवाओं को मिला नियुक्ति पत्र",
+        "summary": "पूर्णिया सांसद पप्पू यादव ने अपने जन्मदिन के मौके पर युवाओं को रोजगार के बेहतर अवसर उपलब्ध कराने के उद्देश्य से पटना के गांधी मैदान स्थित ज्ञान भवन में एक दिवसीय मेगा जॉब फेयर का आयोजन किया. इस रोजगार मेले में देश की 50…",
+        "link": "https://www.abplive.com/states/bihar/patna-job-fair-organized-in-on-the-occasion-of-purnia-mp-pappu-yadav-birthday-ann-3231354",
+        "source": "ABP लाइव",
+        "ts": 1798120331.0
+      },
+      {
+        "title": "Trump Iran War: क्या अमेरिका ईरान से युद्ध करके थक गया? ट्रंप के बयान के पीछे की पूरी कहानी!",
+        "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के ईरान पर नरम बयान ने सबको चौंका दिया है.",
+        "link": "https://www.tv9hindi.com/videos/us-iran-conflict-trump-statement-political-realities-economic-cost-analysis-2026-4002652.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798120091.0
+      },
+      {
+        "title": "बिहार में हर व्यक्ति तक बेहतर स्वास्थ्य सेवाएं पहुंचाने की दिशा में बढ़ते कदम",
+        "summary": "बिहार में 24 घंटे आपातकालीन देखभाल, अधिक आईसीयू बेड और सर्जरी, व्यापक डायलिसिस और आयुष्मान कैशलेस कवर, साथ ही मुफ्त दवाओं का अभियान शुरू।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-healthcare-upgrades-icu-surgeries-ayushman-free-medicines-012-1711295.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798117275.0
+      },
+      {
+        "title": "कल का मौसम: दिल्ली, यूपी, बिहार में कोहरे का रेड अलर्ट, राजस्थान-पंजाब में बारिश-ओले, पहाड़ों पर बर्फबारी",
+        "summary": "कल का मौसम: जानिए कहां होगी बारिश, कहां ठंड Weather Update",
+        "link": "https://ndtv.in/india/weather-forcast-kal-ka-mausam-25-december-2026-imd-rain-alert-delhi-rajasthan-punjab-snowfall-himachal-kashmir-uttarakhand-dense-fog-up-bihar-12508744#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798090725.0
+        "ts": 1798114151.0
       },
       {
-        "title": "NDA संसदीय दल की बैठक में पीएम मोदी का भव्य अभिनंदन, महिला आरक्षण कानून और ट्रेड डील के लिए मिला सम्मान",
-        "summary": "संसद के शीतकालीन सत्र के दौरान एनडीए संसदीय दल की बैठक में पीएम मोदी को महिला आरक्षण कानून लागू करने और हालिया अंतरराष्ट्रीय व्यापार समझौतों के लिए सम्मानित किया गया।",
-        "link": "https://www.jagran.com/news/national-pm-modi-honored-at-nda-meet-for-womens-bill-trade-deals-40479319.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798087844.0
-      },
-      {
-        "title": "बिहार: पटना लौटे खान सर सबसे पहले कहां गए? बोले- यह मेरा नया जन्म है, पूरा जीवन समाज को समर्पित करूंगा",
-        "summary": "हादसे के बाद जब खान सर पटना पहुंचे तो सबसे पहले कहां गए? उनके चेहरे पर राहत थी, लेकिन आवाज में अब भी चोट का असर साफ दिखा। कैमरे के सामने उन्होंने अपनी जिंदगी से जुड़ी ऐसी बात कही, जिसने सबका ध्यान खींचा।",
-        "link": "https://www.amarujala.com/bihar/khan-sir-returns-to-patna-faisal-khan-thanks-supporters-for-prayers-says-he-will-dedicate-his-life-to-society-2026-12-24",
-        "source": "अमर उजाला",
-        "ts": 1798087005.0
+        "title": "बिहार से झारखंड-बंगाल तक नए बुलेट ट्रेन रूट की तैयारी, पटना-देवघर-आसनसोल और पटना-जमालपुर-भागलपुर रूट पर रेल मंत्री ने दिया भरोसा",
+        "summary": "Bullet Train in Bihar Jharkhand Bengal",
+        "link": "https://ndtv.in/india/new-bullet-train-routes-connecting-bihar-to-jharkhand-bengal-patna-jasidih-asansol-and-patna-jamalpur-bhagalpur-route-issue-raised-in-parliament-12508433#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798110559.0
       }
     ]
   }
