@@ -1,94 +1,87 @@
 {
-  "updated_at": "2026-12-28T14:14:33+05:30",
+  "updated_at": "2026-12-29T00:52:17+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "बैंककर्मी पत्नी की हत्या के लिए दी 10 लाख की सुपारी, शूटर्स से कराई फायरिंग… अब पति समेत 5 अरेस्ट",
-        "summary": "जमशेदपुर: बैंककर्मी प्रीति खोसला पर हुए जानलेवा हमले के मामले का पुलिस ने खुलासा किया है. पुलिस के मुताबिक, पत्नी की हत्या की साजिश उनके पति अविनाश पांडेय ने रची थी. पति समेत 5 को अरेस्ट किया गया है.",
-        "link": "https://www.tv9hindi.com/state/jharkhand/jamshedpur-husband-arrested-for-plotting-wife-murder-including-5-accused-4005599.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798444010.0
-      },
-      {
-        "title": "बिहार: दो करोड़ की 557 ग्राम हेरोइन के साथ दो भाई गिरफ्तार, यूपी से जुड़े तस्करी के तार; जांच में जुटी पुलिस",
-        "summary": "दो करोड़ की हेरोइन के साथ दो सगे भाई गिरफ्तार, यूपी से जुड़े तस्करी के तार",
-        "link": "https://www.amarujala.com/bihar/patna/two-brothers-arrested-with-heroin-worth-2-crore-patna-news-c-1-1-noi1565-5077917-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798440229.0
-      },
-      {
-        "title": "बिहार: सीएम के कार्यक्रम में नो फ्लाइंग जोन में उड़ाया ड्रोन, पुलिस ने किया जब्त; तीन लोगों से पूछताछ जारी",
-        "summary": "बिहार: मुख्यमंत्री के सुरक्षा में लगी सेंध, नो फ्लाइंग जोन में ड्रोन उड़ाने पर पुलिस की कार्रवाई, ड्रोन समेत अन्य सामग्री जब्त, 3 लोगों से पूछताछ",
-        "link": "https://www.amarujala.com/bihar/patna/no-fly-zone-drone-seized-during-cm-samrat-choudhary-program-in-buxar-today-bihar-news-patna-news-c-1-1-noi1581-5079923-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798437829.0
-      },
-      {
-        "title": "Bihar Weather: बिहार में मौसम का यू-टर्न! बारिश-ठनका का अलर्ट, नए साल पर पड़ेगी कड़ाके की ठंड",
-        "summary": "बिहार में आज सोमवार, 28 दिसंबर से मौसम का मिजाज बदलने वाला है. मौसम विज्ञान केंद्र पटना ने राज्य के कई जिलों में बारिश और वज्रपात का येलो अलर्ट जारी किया है. उत्तर बिहार के पश्चिमी और पूर्वी इलाकों में बादल छाने के साथ…",
-        "link": "https://www.abplive.com/states/bihar/bihar-weather-rain-thunderstorm-alert-cold-fog-new-year-2027-ann-3232584",
-        "source": "ABP लाइव",
-        "ts": 1798431309.0
-      },
-      {
-        "title": "बिहार: होटल में कथित देह व्यापार का खुलासा, पुलिस ने पांच जोड़ों को पकड़ा; संचालक भी हिरासत में",
-        "summary": "मणिराज होटल में कथित देह व्यापार का भंडाफोड़, पांच जोड़ों समेत संचालक हिरासत में",
-        "link": "https://www.amarujala.com/bihar/munger/five-couples-detained-in-suspected-sex-racket-raid-at-maniraj-hotel-munger-news-c-1-1-noi1377-5078184-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798427787.0
-      },
-      {
-        "title": "गया में अपराधियों के खिलाफ बड़ा एक्शन, पुलिस मुठभेड़ में इनामी गजनी ढेर",
-        "summary": "बिहार के गया में देर रात पुलिस और अपराधियों के बीच मुठभेड़ हो गई. इस एनकाउंटर में 50 हजार रुपये का इनामी अपराधी मोहम्मद शमशाद उर्फ गजनी मारा गया. गजनी पर हत्या, लूट समेत 13 आपराधिक मामले दर्ज थे. पुलिस और एसटीएफ की…",
-        "link": "https://www.abplive.com/states/bihar/gaya-police-encounter-50-thousand-reward-criminal-ghazni-killed-ann-3232548",
-        "source": "ABP लाइव",
-        "ts": 1798425676.0
-      },
-      {
-        "title": "बिहार: एसटीएफ की कार्रवाई में 50 हजार का इनामी अपराधी गजनी ढेर, 13 मुकदमों में था आरोपी; दो साथी गिरफ्तार",
-        "summary": "Crime: गयाजी के बागेश्वरी गुमटी में STF और जिला पुलिस की मुठभेड़ में 50 हजार का इनामी अपराधी गजनी मारा गया। पुलिस ने दो साथियों को गिरफ्तार कर हथियार बरामद किए।",
-        "link": "https://www.amarujala.com/bihar/gaya/gaya-stf-police-encounter-50000-reward-criminal-ghazni-killed-two-accomplices-arrested-bageshwari-gumti-today-bihar-news-gaya-news-c-1-1-noi1233-5079913-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798424575.0
-      },
-      {
-        "title": "तमिलनाडु में महिला IT कर्मी की हत्या के आरोपित ने कबूला जुर्म, रिश्ते में गलतफहमी बनी हत्या की वजह",
-        "summary": "कोयंबटूर में महिला आईटी कर्मी स्वाति की हत्या के मुख्य आरोपित संजय ने अपना जुर्म कबूल कर लिया है, जिसमें रिश्ते में गलतफहमी को वारदात की वजह बताया गया है।",
-        "link": "https://www.jagran.com/news/national-accused-murder-of-a-female-it-worker-in-tamil-nadu-confesses-to-the-crime-misunderstanding-in-their-relationship-led-to-the-killing-40483279.html",
+        "title": "शेख हसीना की वापसी की कोशिश: बांग्लादेश बॉर्डर पर धारदार हथियारों के साथ दिखे लोग, नया CCTV फुटेज आया सामने",
+        "summary": "पूर्व प्रधानमंत्री शेख हसीना के बांग्लादेश लौटने के प्रयास के दौरान भारत-बांग्लादेश सीमा पर भारी तनाव फैल गया। पेट्रापोल-बेनापोल क्रॉसिंग पर तलवारों और लाठियों के साथ लोग देखे गए।",
+        "link": "https://www.jagran.com/news/national-sheikh-hasinas-return-bid-sparks-bangladesh-border-tensions-40484530.html",
         "source": "दैनिक जागरण",
-        "ts": 1798384615.0
+        "ts": 1798482806.0
       },
       {
-        "title": "'शाहरुख खान का कटा सिर लाने वाले को 25 लाख', KING के सीन पर बिट्टू बजरंगी की धमकी, नूंह हिंसा का आरोपी है शख्स",
-        "summary": "Shah Rukh Khan death threat: शाहरुख खान की फिल्म 'किंग' रिलीज होने के साथ ही विवादों में घिर गई है। फिल्म के एक सीन को लेकर हरियाणा के फरीदाबाद में विरोध शुरू हो गया। यहां बजरंग फोर्स के प्रमुख बिट्टू बजरंगी",
-        "link": "https://hindi.oneindia.com/news/entertainment/shah-rukh-khan-death-threat-bittu-bajrangi-25-lakh-reward-king-movie-controversy-1712907.html",
+        "title": "अमेरिका में भारतीय मूल की सीईओ ने वीजा धोखाधड़ी का अपराध स्वीकार किया",
+        "summary": "नम्रता पटनायक की सजा पर सुनवाई 11 मई, 2027 को अमेरिकी जिला न्यायाधीश बेथ एल फ्रीमैन के समक्ष होनी है.",
+        "link": "https://ndtv.in/world-news/indian-origin-ceo-in-the-us-pleads-guilty-to-visa-fraud-12523599#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798480850.0
+      },
+      {
+        "title": "मणिपुर में दो वाहनों पर गोलीबारी, नगा समुदाय के सात लोगों की मौत",
+        "summary": "मणिपुर के कामजोंग जिले में सोमवार शाम उग्रवादियों ने दो वाहनों पर गोलीबारी की, जिसमें नगा समुदाय के सात लोगों की मौत हो गई और एक घायल हो गया। ये लोग एक निगरानी अभियान पर जा रहे थे जब उन पर हमला हुआ।",
+        "link": "https://www.jagran.com/news/national-manipur-firing-7-naga-community-members-killed-in-kamjong-40484510.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798480549.0
+      },
+      {
+        "title": "Patna Crime News: 25 लोगों की भीड़, चाकुओं से ताबड़तोड़ वार… पटना में युवक की बेरहमी से हत्या",
+        "summary": "पटना के नवाबगंज में पुरानी रंजिश और फिरौती के विवाद में एक युवक की चाकू से गोदकर हत्या कर दी गई. परिजनों का आरोप है कि 25 युवकों के समूह ने युवक को घेरकर हमला किया, जिसमें उसकी मौत हो गई.",
+        "link": "https://www.tv9hindi.com/state/bihar/patna-nawabganj-murder-case-abhishek-kumar-singh-stabbed-to-death-over-old-rivalry-extortion-dispute-4006268.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798480322.0
+      },
+      {
+        "title": "Mashrafe Mortaza Arrested: बांग्लादेश के पूर्व कप्तान मशरफे पिता समेत अरेस्ट, Sheikh Hasina से जुड़े तार?",
+        "summary": "Bangladesh Mashrafe Mortaza Arrested: बांग्लादेश के पूर्व क्रिकेट कप्तान और पूर्व सांसद मशरफे बिन मुर्तजा को ढाका में उनके पिता के साथ गिरफ्तार किया गया है। ढाका मेट्रोपॉलिटन पुलिस की डिटेक्टिव ब्रांच (DB) ने सोमवार (28…",
+        "link": "https://hindi.oneindia.com/news/international/bangladesh-mashrafe-mortaza-arrested-with-father-in-dhaka-link-to-sheikh-hasina-explained-1713789.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1798372561.0
+        "ts": 1798479811.0
       },
       {
-        "title": "शराबबंदी पर संजय झा का दो टूक बयान, JDU नेता बोले- 'समीक्षा नहीं...'",
-        "summary": "बिहार में शराबबंदी कानून को लेकर एक बार फिर सियासत तेज हो गई है. जेडीयू के राष्ट्रीय अध्यक्ष संजय झा ने साफ कहा है कि शराबबंदी कानून की समीक्षा की जरूरत नहीं है. सरकार को इसे और ज्यादा सख्ती से लागू करना चाहिए. उन्होंने…",
-        "link": "https://www.abplive.com/states/bihar/sanjay-jha-on-liquor-ban-law-review-statement-bihar-3232330",
-        "source": "ABP लाइव",
-        "ts": 1798359409.0
+        "title": "Jharkhand News: सरायकेला में बंद कमरे में मां-बेटी की मिली लाश, पति था बाहर; हत्या या आत्महत्या?",
+        "summary": "झारखंड के सरायकेला जिले में एक मां और नाबालिग बेटी की संदिग्ध मौत से हड़कंप मच गया है. मीरुडीह बस्ती में उनके शव बंद कमरे से बरामद हुए. पुलिस हत्या, आत्महत्या के एंगल से जांच कर रही है.",
+        "link": "https://www.tv9hindi.com/state/jharkhand/saraikela-mother-daughter-death-police-probe-locked-room-incident-4006233.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798479445.0
+      },
+      {
+        "title": "गिरिडीह में करोड़ों के जेवर लूटकांड का खुलासा, 17 किलो सोना-चांदी के साथ 3 गिरफ्तार, दो बदमाश बिहार के",
+        "summary": "गिरफ्तार बदमाश और बरामद सोना-चांदी के साथ प्रेस कॉफ्रेंस कर पूरी कार्रवाई के बारे में पुलिस अधिकारी.",
+        "link": "https://ndtv.in/jharkhand-news/jewellery-robbery-worth-crores-uncovered-in-giridih-3-arrested-with-17-kg-gold-and-silver-12523522#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798479224.0
+      },
+      {
+        "title": "‘मरने के बाद भी बांग्लादेश में दफन नहीं होने देंगे’, शेख हसीना को तारिक रहमान के करीबी की खुली धमकी",
+        "summary": "बांग्लादेश की राजनीति में शेख हसीना की वापसी को लेकर तनाव और बढ़ गया है। प्रधानमंत्री तारिक रहमान के राजनीतिक सहायक राशेद खान ने साफ कहा है कि हसीना को कभी देश लौटने नहीं दिया जाएगा। उन्होंने यहां तक कह दिया",
+        "link": "https://hindi.oneindia.com/news/international/sheikh-hasina-never-return-to-bangladesh-tarique-rahman-aide-rashed-khan-warning-1713775.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798478437.0
+      },
+      {
+        "title": "UP-बिहार बॉर्डर पर अवैध बालू का खेल! 22 ट्रक सीज, हर महीने 12 करोड़ के राजस्व की चोरी",
+        "summary": "बलिया के नरही थाना क्षेत्र में अवैध खनन माफिया पर पुलिस ने बड़ी कार्रवाई की है. यूपी-बिहार सीमा पर भरौली चेक पोस्ट से अवैध खनन में लिप्त 22 ट्रक जब्त कर 2 आरोपियों को गिरफ्तार किया गया.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ballia-police-busts-illegal-mining-racket-on-up-bihar-border-22-trucks-seized-4006208.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798474802.0
+      },
+      {
+        "title": "US-Cuba War: 'सेना पूरी तरह तैयार'-क्यूबा के राष्ट्रपति के पास US से लड़ने की कितनी ताकत? Trump ने गिराए 32 बम",
+        "summary": "US Attack on Cuba: अमेरिका और क्यूबा के बीच सैन्य टकराव बढ़ गया है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने दावा किया है कि अमेरिकी लड़ाकू विमानों ने क्यूबा पर 32 सटीक निशाने वाले बम गिराए। हमले में राजधानी हवाना के पास",
+        "link": "https://hindi.oneindia.com/news/international/us-cuba-war-cuba-military-ready-after-trump-32-bomb-strike-know-how-strong-1713545.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798464332.0
       }
     ],
     "market": [
       {
-        "title": "साइबर अटैक से हिला बैंकिंग सेक्टर! Axis से SBI तक-किस शेयर पर लगाएं दांव?",
-        "summary": "PSU और प्राइवेट बैंकों से लेकर NBFC तक, बैंकिंग और फाइनेंशियल शेयरों पर सुबह से ही बिकवाली का दबाव है. इन बैंकों के लिए साइबर अटैक एक बड़ी समस्या बन गया है, जिससे शेयर दबाव में हैं.",
-        "link": "https://www.tv9hindi.com/business/banking-cyberattacks-impact-bank-of-india-falls-2-5-pc-axis-and-sbi-slip-which-bank-stock-to-buy-now-4005714.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798445486.0
-      },
-      {
-        "title": "आरा से बलिया की दूरी 100 से घटकर 30 KM होगी, गंगा पर बनेगा 4 लेन का पुल; 20 गांवों की 96 हेक्टेयर जमीन का होगा अधिग्रहण",
-        "summary": "बिहार और उत्तर प्रदेश के बीच सड़क संपर्क मजबूत करने के लिए आरा-बैरिया फोरलेन परियोजना पर काम आगे बढ़ रहा है. 1,564 करोड़ रुपये की इस परियोजना में गंगा नदी पर पुल के साथ नई सड़क बनाई जाएगी.",
-        "link": "https://www.tv9hindi.com/state/bihar/ara-balia-four-lane-bridge-mahuli-ghat-bihar-1564-crore-project-4005702.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798445133.0
+        "title": "मेरठ में चलती कार की छत पर बैठकर नहाया फौजी, 5100 रुपये की शर्त हारने पर किया खतरनाक स्टंट, VIDEO वायरल",
+        "summary": "मेरठ में 5100 रुपये की शर्त हारने पर फुरकान नाम के युवक ने चलती कार की छत पर बैठकर नहाने का खतरनाक स्टंट किया. खुद को सेना का जवान बताने वाले फुरकान का वीडियो सोशल मीडिया पर वायरल हो गया.",
+        "link": "https://ndtv.in/uttar-pradesh-news/meerut-car-roof-bathing-video-viral-police-identify-youth-for-social-media-stunt-12522538#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798466331.0
       },
       {
         "title": "बिहार में पर्यटन बना बच्चों की ‘खुली पाठशाला’, घूमने के साथ मिल रहा व्यावहारिक ज्ञान",
@@ -112,83 +105,41 @@
         "ts": 1798427938.0
       },
       {
-        "title": "पहाड़ों पर बर्फबारी से दिल्ली, यूपी-बिहार में बढ़ी ठंड; नए साल पर कैसा रहेगा मौसम का मिजाज? IMD का नया अपडेट",
-        "summary": "देशभर में पश्चिमी विक्षोभ सक्रिय होने से उत्तर भारत में बारिश, बर्फबारी, ओलावृष्टि और घना कोहरा छाया है। कई राज्यों में अलर्ट जारी, यातायात प्रभावित और दक्षिण भारत में भी भारी बारिश की चेतावनी है।",
-        "link": "https://www.jagran.com/news/national-india-weather-update-rain-snow-fog-cold-wave-alerts-news-in-hindi-40483119.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798385984.0
-      },
-      {
-        "title": "बिहार की बेटी की पीएम मोदी ने की तारीफ: ई-कचरे से खड़ी की साढ़े तीन करोड़ की कंपनी, जानें कौन हैं रंजना राज?",
-        "summary": "बिहार के जहानाबाद की रंजना राज ने ई-कचरे को कारोबार का आधार बनाकर सफलता की नई कहानी लिखी है। महज 15 लाख रुपये की शुरुआती पूंजी से शुरू किए गए उनके स्टार्टअप ‘बीइंग इलेक्ट्रो’ की कीमत तीन साल में साढ़े तीन करोड़ रुपये तक…",
-        "link": "https://www.amarujala.com/bihar/ranjana-raj-builds-crores-startup-from-e-waste-pm-modi-mann-ki-baat-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798326186.0
-      },
-      {
         "title": "बिहार: सुबह में कोहरे की चादर से राहगीर परेशान, अगले चार दिन कैसा रहेगा मौसम, बारिश-वज्रपात के आसार कब?",
         "summary": "बिहार में मौसम का मिजाज अगले चार दिनों में बदल सकता है। कहीं सुबह कोहरा रास्ता रोकेगा तो कहीं बादल बरस सकते हैं। पटना समेत कई जिलों में 28 और 29 दिसंबर को बारिश की संभावना है।",
         "link": "https://www.amarujala.com/bihar/patna/bihar-weather-imd-forecasts-changing-conditions-rain-in-parts-of-the-state-and-fog-in-northern-districts-2026-12-26",
         "source": "अमर उजाला",
         "ts": 1798255641.0
-      },
-      {
-        "title": "बिहार: 13 कंपनियों को 11.27 एकड़ जमीन आवंटित, 134 करोड़ का होगा निवेश; युवाओं के लिए खुलेंगे रोजगार के रास्ते",
-        "summary": "बिहार में औद्योगिक निवेश और रोजगार सृजन को बढ़ावा देने के लिए 13 नई औद्योगिक इकाइयों की स्थापना को मंजूरी दी गई है।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-11-27-acres-of-land-allotted-to-13-companies-an-investment-of-134-crore-expected-2026-12-25",
-        "source": "अमर उजाला",
-        "ts": 1798178927.0
       }
     ],
     "entertainment": [
       {
-        "title": "Shilpi Raj Gunjan Singh Bhojpuri Song: शिल्पी राज और गुंजन सिंह के 'फराक वाली' गाने ने जीता दिल, पूजा के धमाकेदार डांस ने यूट्यूब पर उड़ाया गर्दा",
-        "summary": "Shilpi Raj Gunjan Singh Bhojpuri Song: भोजपुरी सिंगर गुंजन सिंह और शिल्पी राज के फराक वाली (Farak Wali) की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-gunjan-singh-bhojpuri-song-farak-wali-on-youtube-pooja-nishad-dance-winning-hearts-12520133#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798441878.0
-      },
-      {
-        "title": "बंटवारे के बाद आए भारत, बनाया दूरदर्शन का ऐतिहासिक शो, इसकी वजह से हर संडे सड़कों पर पसरा रहता था सन्नाटा",
-        "summary": "दूरदर्शन के इतिहास में स्वर्णिम अक्षरों से लिखा गया है इनके शो का नाम",
-        "link": "https://ndtv.in/television/doordarshan-hit-show-maker-came-to-india-after-partition-created-history-in-television-industry-with-just-one-show-12520268#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798438754.0
-      },
-      {
-        "title": "नेटफ्लिक्स पर नंबर वन बनी साउथ की फिल्म, पत्नी को एस्ट्रोनॉट बनाने के लिए परिवार के खिलाफ गया पति",
-        "summary": "नेटफ्लिक्स की टॉप 10 फिल्मों में नंबर वन बनीं दुलकर सलमान की akasamlo oka tara",
-        "link": "https://ndtv.in/web-series/akasamlo-oka-tara-film-trending-number-one-on-netflix-top-10-movies-husband-help-wife-become-astronaut-12519897#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798437771.0
-      },
-      {
-        "title": "अक्षरा सिंह का गाना 'साल खतम बात खतम' रिलीज, 2027 के स्वागत में देसी नहीं GenZ अंदाज में दिखी भोजपुरी क्वीन",
-        "summary": "अक्षरा सिंह का न्यू ईयर पार्टी सॉन्ग रिलीज, छोटू यादव ने लिखे बोल",
-        "link": "https://ndtv.in/bhojpuri-cinema/akshara-singh-song-saal-khatam-baat-khatam-released-for-2027-bhojpuri-queen-slays-in-genz-style-12520140#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798436789.0
+        "title": "KING Shooting Location: मुंबई से पोलैंड और साउथ अफ्रीका तक… कहां-कहां शूट हुई शाहरुख खान की ‘किंग’",
+        "summary": "शाहरुख खान की एक्शन एंटरटेनर किंग की शूटिंग नेशनल ही नहीं बल्कि इंटरनेशनल लोकेशंस पर भी हुई है. जानिए डैडी कूल गाने से आर्यन खान के इंट्रो सीन तक, सबकुछ कहां फिल्माया गया.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-king-movie-shooting-location-mumbai-poland-to-south-africa-4006216.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798480824.0
       },
       {
         "title": "Naginiya Bhojpuri Song: आम्रपाली दुबे का नागिनिया भोजपुरी गाना, प्रिया मलिक की आवाज में पूरबी अंदाज, ननद-भाभी की जोड़ी की यूट्यूब पर धूम",
         "summary": "Naginiya Bhojpuri Song: नागिनिया भोजपुरी गाना, भाभी आम्रपाली दुबे ने ननद से की पति की शिकायत , प्रिया मलिक की आवाज",
         "link": "https://ndtv.in/bhojpuri-cinema/naginiya-bhojpuri-song-2024-feat-amrapali-dubey-priya-mallick-nanad-bhabhi-jodi-wins-heart-on-youtube-12519504#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798434377.0
+        "ts": 1798470935.0
       },
       {
-        "title": "Gobar Na Pathab Bhojpuri Song: 'गोबर ना पाथब' भोजपुरी गाना, नेहा राज की आवाज और लवली काजल की अदाएं, पति-पत्नी की नोकझोंक ने जीता दिल",
-        "summary": "Gobar Na Pathab Bhojpuri Song: 'गोबर ना पाथब' भोजपुरी गाना, गाय के गोबर पर पति पत्नी की नोकझोंक",
-        "link": "https://ndtv.in/bhojpuri-cinema/gobar-na-pathab-bhojpuri-song-neha-raj-voice-lovely-kajal-acting-wins-husband-wife-fight-over-gaay-ka-gober-12517497#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798426848.0
+        "title": "Bigg Boss Kannada 13 Winner: धनुष मंजुनाथ ने जीती ट्रॉफी, कितनी मिली प्राइज मनी और क्या है खास गिफ्ट?",
+        "summary": "Bigg Boss Kannada 13 Winner: रिएलिटी शो 'बिग बॉस' के कन्नड़ संस्करण का 13वां सीजन आखिरकार अपने मुकाम पर पहुंच गया है। करीब 112 दिनों तक चले इस रोमांचक सफर के बाद शो को उसका विजेता मिल गया है। किच्चा सुदीप",
+        "link": "https://hindi.oneindia.com/news/entertainment/bigg-boss-kannada-13-winner-dhanush-manjunath-wins-trophy-how-much-prize-money-he-receive-1713411.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798455094.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 28 दिसंबर के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-28",
         "source": "अमर उजाला",
-        "ts": 1798403453.0
+        "ts": 1798437628.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 27 दिसंबर के मुख्य और ताजा समाचार",
@@ -214,74 +165,74 @@
     ],
     "politics": [
       {
-        "title": "शेख हसीना या तारिक रहमान बांग्लादेश की सेना किस तरफ है?",
-        "summary": "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की वापसी को लेकर काफी चर्चा थी. इस बीच एक मीडिया रिपोर्ट में दावा किया गया है कि उनकी सुरक्षा की जिम्मेदारी बांग्लादेश की सेना संभाल सकती है.",
-        "link": "https://www.tv9hindi.com/world/sheikh-hasina-bangladesh-return-army-security-preparations-4005601.html",
+        "title": "पीएम मोदी की महिला सांसदों के साथ डिनर बैठक; कनिमोरी और सुप्रिया सुले समेत कई महिला सांसद रहीं मौजूद",
+        "summary": "प्रधानमंत्री नरेंद्र मोदी ने केंद्रीय वित्त मंत्री निर्मला सीतारमण के आवास पर महिला सांसदों के साथ एक अनौपचारिक रात्रिभोज में हिस्सा लिया। यह मुलाकात नारी शक्ति वंदन अधिनियम पारित होने के कुछ हफ्तों बाद हुई, जिसमें…",
+        "link": "https://www.jagran.com/news/national-pm-modi-dines-with-women-mps-after-reservation-bill-passage-40484558.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798485325.0
+      },
+      {
+        "title": "कश्मीर से पत्थरबाजी खत्म, अब पूरे देश से इसे खत्म करने की जरूरत; रेल मंत्री का सख्त संदेश",
+        "summary": "राज्यसभा में 'रेलवे (संशोधन) विधेयक 2026' ध्वनिमत से पारित हो गया, जिसका उद्देश्य यात्री सुरक्षा को मजबूत करना और हाई-स्पीड ट्रेनों के लिए ढांचा तैयार करना है।",
+        "link": "https://www.jagran.com/news/national-stone-pelting-has-ended-in-kashmir-needs-to-be-eradicated-from-the-entire-country-as-well-stern-message-from-railway-minister-40484533.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798482710.0
+      },
+      {
+        "title": "Pranav Venkatesh कौन हैं? वर्ल्ड रैपिड चैंपियन बन रचा इतिहास, भारत का 9 साल का इंतजार खत्म-कार्लसन क्यों चूके?",
+        "summary": "Pranav Venkatesh Creates History: भारतीय शतरंज को एक नया सितारा मिल गया है। 20 साल के ग्रैंडमास्टर वी. प्रणव वेंकटेश ने FIDE वर्ल्ड रैपिड चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। उन्होंने टूर्नामेंट के आखिरी दिन लगातार…",
+        "link": "https://hindi.oneindia.com/news/sports/who-is-pranav-venkatesh-indian-grandmaster-who-beat-carlsen-in-chess-to-world-rapid-glory-news-1713815.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798481384.0
+      },
+      {
+        "title": "यूपी में बीजेपी ने चुनाव प्रबंधन समिति का किया ऐलान, अरुण सिंह को कमान",
+        "summary": "समिति की कमान भाजपा के पूर्व राष्ट्रीय महामंत्री और पूर्व राज्यसभा सांसद अरुण सिंह को सौंपी गई है. उन्हें प्रदेश चुनाव प्रबंधन समिति का संयोजक बनाया गया है.",
+        "link": "https://www.tv9hindi.com/india/bjp-announces-election-management-committee-in-up-arun-singh-lead-and-up-polls-2027-4006265.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798447018.0
+        "ts": 1798479690.0
       },
       {
-        "title": "बिहार में शिक्षकों के सर्टिफिकेट की क्यों हो रही जांच? जानें डिटेल्स",
-        "summary": "बिहार में करीब 5.80 लाख सरकारी शिक्षकों के प्रमाणपत्रों की जांच होगी. शिक्षा विभाग डिग्री, जाति, आधार, टीईटी और बीएड सहित अन्य दस्तावेजों का वेरिफिकेशन करेगा.",
-        "link": "https://www.tv9hindi.com/education/certificates-of-5-80-lakh-teachers-in-bihar-to-be-verified-4005701.html",
+        "title": "'जब तक अफसरों की जवाबदेही तय नहीं होगी, अवैध खनन नहीं रुकेगा', मेघालय खदान धमाके पर NDTV से बोले जस्टिस कटाकी",
+        "summary": "मेघालय में 26 दिसंबर को कोयला खदान में ब्लास्ट हो गया था.",
+        "link": "https://ndtv.in/india/meghalaya-illegal-coal-mine-blast-katakey-10-workers-feared-dead-east-jaintia-hills-12523543#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798479569.0
+      },
+      {
+        "title": "बिहार में बटाईदार किसानों की बनेगी फार्मर आईडी, सरकारी योजनाओं का मिलेगा सीधा लाभ",
+        "summary": "Bihar Tenant farmers Digital ID",
+        "link": "https://ndtv.in/utility-news/bihar-tenant-farmers-will-be-issued-farmer-id-enabling-them-to-receive-direct-benefits-from-government-schemes-12523530#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798479345.0
+      },
+      {
+        "title": "Bangladesh में Sheikh Hasina की एंट्री नाकाम, पार्टी कार्यालय पर चला बुलडोजर-लगाई आग, 5 Point में पूरा हाल",
+        "summary": "Bangladesh Violence News: बांग्लादेश की राजधानी ढाका में पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग के केंद्रीय कार्यालय को बुलडोजर से गिरा दिया गया। सोमवार (28 दिसंबर) को नेशनल सिटिजन पार्टी (NCP) के नेताओं और…",
+        "link": "https://hindi.oneindia.com/news/international/bangladesh-sheikh-hasina-return-blocked-dhaka-awami-league-hq-bulldozed-set-fire-5-key-points-1713767.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798477814.0
+      },
+      {
+        "title": "‘ये भी एक जीव, इसे क्यों मारें?’ बेटे को डसने वाले सांप पर पिता को आया तरस, लेकर पहुंचा अस्पताल",
+        "summary": "बेगूसराय में खेत में काम करते समय एक युवक को सांप ने डस लिया. बेटे की जान बचाने के लिए पिता सांप को मारने के बजाय जिंदा पकड़कर अस्पताल पहुंचा. पिता का कहना था कि यह भी एक जीव है, मारना सही नहीं है.",
+        "link": "https://www.tv9hindi.com/state/bihar/begusarai-father-takes-live-snake-to-hospital-after-son-snake-bite-bihar-news-4006220.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798446640.0
+        "ts": 1798476325.0
       },
       {
-        "title": "वक्फ के नाम सोमेश्वर मंदिर के सामने की जमीन! रिकॉर्ड देखकर मांड्या में भड़के लोग",
-        "summary": "मांड्या में सोमेश्वर मंदिर के सामने की जमीन वक्फ बोर्ड के नाम दर्ज होने से बड़ा विवाद खड़ा हो गया है. राजस्व रिकॉर्ड में जमीन को कब्रिस्तान दिखाया गया है, जबकि वहां कोई मुस्लिम आबादी नहीं है.",
-        "link": "https://www.tv9hindi.com/state/mandya-someswara-temple-waqf-land-dispute-illegal-registration-someswara-4005692.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798444585.0
-      },
-      {
-        "title": "बिहार: सिलेंडर ब्लास्ट से मचा कोहराम, एक ही परिवार के चार लोगों की हुई मौत; पसरा मातम",
-        "summary": "दरभंगा जिले में सिलेंडर ब्लास्ट की एक दर्दनाक घटना सामने आई है।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-chaos-ensues-following-a-cylinder-blast-four-members-of-the-same-family-die-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798442343.0
-      },
-      {
-        "title": "क्रिकेट ग्राउंड में हंसने पर विवाद, नाबालिग ने छात्र पर फेंका टॉयलेट क्लीनर एसिड, दो झुलसे",
-        "summary": "बच्‍चों को इलाज लिए अस्‍पताल में कराया गया था भर्ती.",
-        "link": "https://ndtv.in/uttar-pradesh-news/barabanki-cricket-dispute-acid-attack-two-students-injured-12520448#publisher=newsstand",
+        "title": "नए साल पर पटना से गुजरने वाली 10 ट्रेनों में जुड़ेंगे अतिरिक्त स्लीपर कोच, दिल्ली, लखनऊ और कोलकाता यात्रियों को राहत",
+        "summary": "Extra Coach in Patna Through 10 Trains",
+        "link": "https://ndtv.in/utility-news/extra-sleeper-coaches-in-10-trains-passing-through-patna-for-the-new-year-relief-for-passengers-traveling-delhi-lucknow-and-kolkata-12523016#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798441570.0
+        "ts": 1798471603.0
       },
       {
-        "title": "बिहार: वैशाली में कैबिनेट बैठक को लेकर ट्रैफिक प्लान जारी, 29 दिसंबर की रात से भारी वाहनों की एंट्री पर रोक",
-        "summary": "बिहार न्यूज: वैशाली में मंत्रिपरिषद की बैठक को लेकर यातायात व्यवस्था बदली, 29 दिसंबर रात 8 बजे से भारी वाहनों पर प्रतिबंध",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-cabinet-meeting-traffic-change-heavy-vehicles-banned-from-december-29-muzaffarpur-news-c-1-1-noi1236-5077844-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798441518.0
-      },
-      {
-        "title": "बार-बार यूरिन इंफेक्शन से हैं परेशान? दिन में 2 बार पी लें ये पानी, मिलेगा आराम",
-        "summary": "Urine Infection",
-        "link": "https://ndtv.in/lifeline/barley-water-benefits-for-women-urine-infection-me-kis-chij-ka-pani-pina-chahiye-12520436#publisher=newsstand",
+        "title": "सरकारी सेवाएं मोबाइल पर, लेकिन कितने लोगों तक पहुंच रहा फायदा? जवाब तलाशती एक किताब",
+        "summary": "मोबाइल आज हमारी दिनचर्या का हिस्सा बन गया है, इससे शासन-प्रशासन भी अछूते नहीं हैं.मध्य प्रदेश सरकार की कई योजनाएं अब मोबाइल पर भी उपलब्ध हैं.ऐसे में शासन में मोबाइल के प्रयोगी की पड़ताल करती हैं किताब 'इतिहास, आंकड़े और…",
+        "link": "https://ndtv.in/blogs/from-cm-helpline-to-digital-services-how-madhya-pradesh-is-embracing-mobile-governance-12522160#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798441383.0
-      },
-      {
-        "title": "बिहार: बाबा गरीबनाथ के बाद अब मां चामुंडा देवी शक्तिपीठ को कॉरिडोर के रूप में विकसित करेगी सरकार, कवायद तेज",
-        "summary": "बिहार में बाबा गरीब नाथ के बाद अब बनेगा मां चामुंडा देवी का कॉरिडोर, बिहार सरकार में पर्यटन मंत्री ने दिया बयान। मंत्री ने कहा कि बिहार में इस दिशा में कार्य तेजी से किए जा रहे हैं और आगे भी किया जाता रहेगा।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-corridor-for-maa-chamunda-devi-will-developed-says-bihat-tourism-minister-muzaffarpur-news-c-1-1-noi1376-5079914-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798437352.0
-      },
-      {
-        "title": "बिहार: फ्लाईओवर पर टायर बदल रहे चाचा-भतीजे को ट्रक ने रौंदा, दोनों की मौत; जेसीबी से निकाला गया दूसरा चालक",
-        "summary": "बिहार के नालंदा में एक दर्दनाक सड़क हादसे ने दो परिवारों की खुशियां उजाड़ दीं।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-uncle-and-nephew-changing-a-tire-on-a-flyover-run-over-by-a-truck-both-killed-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798432705.0
-      },
-      {
-        "title": "बच्चा गाली देना सीख गया है तो क्या करें? Parenting Expert ने बताया कैसे छुड़ाएं गलत आदत",
-        "summary": "बच्चे की गाली देने की आदत कैसे छुड़ाएं?",
-        "link": "https://ndtv.in/lifestyle/bacche-ki-gaali-dene-ki-aadat-kaise-chhode-what-to-do-if-child-use-bad-words-know-from-parenting-expert-12514654#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798432348.0
+        "ts": 1798461073.0
       }
     ]
   }
