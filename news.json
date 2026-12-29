@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-29T14:16:39+05:30",
+  "updated_at": "2026-12-29T22:14:03+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "मशरफे मुर्तजा ही नहीं ये खिलाड़ी भी गए हैं आतंकी मामलों में जेल, जानिए नाम",
+        "summary": "मशरफे मुर्तजा की बांग्लादेश में गिरफ्तारी हुई और अब उन्हें पुलिस रिमांड में भेज दिया गया है. जानिए और किन खिलाड़ियों के साथ ऐसा हो चुका है.",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/not-only-mashrafe-mortaza-these-players-also-jailed-in-terror-cases-know-their-names-4007172.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798561156.0
+      },
+      {
+        "title": "यूपी TGT-PGT परीक्षा विवाद गहराया, तड़के 4 बजे पुलिस का एक्शन; कई छात्र नेता गिरफ्तार",
+        "summary": "यूपी में प्रदर्शन कर रहे टीजीटी पीजीटी अभ्यर्थियों को जबरन हटाया गया",
+        "link": "https://ndtv.in/education/upessc-prayagraj-protest-police-action-lathi-charge-students-arrested-conspiracy-charges-12525774#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798538685.0
+      },
+      {
+        "title": "Pakistan Attack: खैबर पख्तूनख्वा में सुरक्षा चौकी पर बड़ा हमला, 5 सैनिकों की मौत, हथियार लेकर भागे हमलावर",
+        "summary": "Pakistan Khyber Pakhtunkhwa Attack: पाकिस्तान के खैबर पख्तूनख्वा प्रांत में सुरक्षा बलों पर एक और बड़ा हमला हुआ है। टैंक जिले में स्थित एक सुरक्षा चौकी को निशाना बनाया गया। इस हमले में फ्रंटियर कॉर्प्स (FC) के पांच…",
+        "link": "https://hindi.oneindia.com/news/international/pakistan-khyber-pakhtunkhwa-attack-five-soldiers-killed-weapons-looted-district-security-checkpost-1714003.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798536320.0
+      },
+      {
+        "title": "सीवान में 2 लोगों की संदिग्थ परिस्थिति में मौत, जहरीली शराब या ठंड लगी?",
+        "summary": "बिहार के सीवान में दो लोगों की संदिग्ध परिस्थिति में मौत हो गई है. मृतकों की पहचान 34 वर्षीय मकरध्वज सिंह और 40 वर्षीय महंत राजभर के रूप में हुई है. घटना असांव थाना क्षेत्र के सिवड़ी गांव की है. मौत कैसे हुई है यह पता…",
+        "link": "https://www.abplive.com/states/bihar/bihar-news-2-people-died-in-siwan-reason-may-be-poisonous-liquor-or-cold-wave-ann-3233182",
+        "source": "ABP लाइव",
+        "ts": 1798535465.0
+      },
+      {
+        "title": "मधेपुरा में गर्भवती पत्नी की हथौड़े से कूचकर हत्या, पति ने भी खाया जहर",
+        "summary": "बिहार के मधेपुरा जिले में घरेलू विवाद के बाद एक दिल दहला देने वाली घटना सामने आई है. उदाकिशुनगंज नगर परिषद के वार्ड नंबर-11 में एक व्यक्ति ने कथित तौर पर हथौड़े से हमला कर बीती रात अपनी गर्भवती पत्नी की हत्या कर दी…",
+        "link": "https://www.abplive.com/states/bihar/madhepura-news-husband-killed-his-wife-and-he-consumed-poison-ann-3233115",
+        "source": "ABP लाइव",
+        "ts": 1798528983.0
+      },
       {
         "title": "बिहार में STF की बड़ी कार्रवाई: 2026 में 2,791 अपराधी गिरफ्तार, 50 मिनीगन फैक्ट्रियों का भंडाफोड़",
         "summary": "बिहार एसटीएफ ने 2026 अभियान में 2,791 गिरफ्तारियों, नक्सली गतिविधि, अवैध हथियार कारखानों, नशीले पदार्थों की बरामदगी और नकदी जब्त करने की सूचना दी है।",
@@ -33,49 +68,21 @@
         "ts": 1798521788.0
       },
       {
-        "title": "बिहार: PNB से डेढ़ लाख रुपये लूटकर भाग रहे बदमाशों का पीछा कर भिड़ा पीड़ित, 500 मीटर बाद एक को दबोचा",
-        "summary": "बिहार:दरभंगा में डेढ़ लाख रुपए लूटकर भाग रहे अपराधी को लोगो ने पकड़ कर जमकर पीटा। लोगों किया पुलिस के हवाले।दूसरा अपराधी पैसा लेकर भागा।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/people-caught-criminal-robbing-15-lakh-rupeeshanded-over-police-darbhanga-news-c-1-1-noi1239-5081539-2026-12-28",
+        "title": "बिहार: सड़क किनारे मिला 38 वर्षीय मजदूर का शव, साथ काम करने वाले चालक पर शक",
+        "summary": "मुजफ्फरपुर के पारू में सड़क किनारे 38 वर्षीय मजदूर का शव मिलने से सनसनी फैल गई। परिजनों ने पैसों के लेनदेन के विवाद में साथ काम करने वाले चालक पर हत्या का आरोप लगाया है। पुलिस मामले की जांच में जुटी है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-suspicious-death-of-labour-died-family-says-murder-police-investigate-muzaffarpur-news-c-1-1-noi1376-5084998-2026-12-29",
         "source": "अमर उजाला",
-        "ts": 1798514824.0
-      },
-      {
-        "title": "Mashrafe Mortaza Arrested: बांग्लादेश के पूर्व कप्तान मशरफे पिता समेत अरेस्ट, Sheikh Hasina से जुड़े तार?",
-        "summary": "Bangladesh Mashrafe Mortaza Arrested: बांग्लादेश के पूर्व क्रिकेट कप्तान और पूर्व सांसद मशरफे बिन मुर्तजा को ढाका में उनके पिता के साथ गिरफ्तार किया गया है। ढाका मेट्रोपॉलिटन पुलिस की डिटेक्टिव ब्रांच (DB) ने सोमवार (28…",
-        "link": "https://hindi.oneindia.com/news/international/bangladesh-mashrafe-mortaza-arrested-with-father-in-dhaka-link-to-sheikh-hasina-explained-1713789.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798479811.0
-      },
-      {
-        "title": "‘मरने के बाद भी बांग्लादेश में दफन नहीं होने देंगे’, शेख हसीना को तारिक रहमान के करीबी की खुली धमकी",
-        "summary": "बांग्लादेश की राजनीति में शेख हसीना की वापसी को लेकर तनाव और बढ़ गया है। प्रधानमंत्री तारिक रहमान के राजनीतिक सहायक राशेद खान ने साफ कहा है कि हसीना को कभी देश लौटने नहीं दिया जाएगा। उन्होंने यहां तक कह दिया",
-        "link": "https://hindi.oneindia.com/news/international/sheikh-hasina-never-return-to-bangladesh-tarique-rahman-aide-rashed-khan-warning-1713775.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798478437.0
-      },
-      {
-        "title": "दरभंगा में एक ही परिवार के 4 लोगों की मौत, TV देख रहे थे तभी...",
-        "summary": "बिहार के दरभंगा जिले में सोमवार (28 दिसंबर, 2026) को एक दर्दनाक अग्निकांड में एक ही परिवार के चार लोगों की झुलसने और दम घुटने से मौत हो गई. घटना मनीगाछी थाना क्षेत्र के कटमा गांव की है, जहां घर में टीवी देख रहे परिवार…",
-        "link": "https://www.abplive.com/states/bihar/darbhanga-news-4-members-of-the-same-family-die-due-to-short-circuit-tv-blast-3232924",
-        "source": "ABP लाइव",
-        "ts": 1798475453.0
-      },
-      {
-        "title": "US-Cuba War: 'सेना पूरी तरह तैयार'-क्यूबा के राष्ट्रपति के पास US से लड़ने की कितनी ताकत? Trump ने गिराए 32 बम",
-        "summary": "US Attack on Cuba: अमेरिका और क्यूबा के बीच सैन्य टकराव बढ़ गया है। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने दावा किया है कि अमेरिकी लड़ाकू विमानों ने क्यूबा पर 32 सटीक निशाने वाले बम गिराए। हमले में राजधानी हवाना के पास",
-        "link": "https://hindi.oneindia.com/news/international/us-cuba-war-cuba-military-ready-after-trump-32-bomb-strike-know-how-strong-1713545.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798464332.0
-      },
-      {
-        "title": "किशनगंज में देह व्यापार के ठिकाने पर छापा, 5 महिलाओं का रेस्क्यू, 8 गिरफ्तार",
-        "summary": "बिहार के किशनगंज में पुलिस ने देह व्यापार और मानव तस्करी के खिलाफ बड़ी कार्रवाई की है. पुलिस ने रामपुर ढेकाबस्ती में एक ठिकाने पर छापेमारी कर पांच महिलाओं को सुरक्षित निकाला. इस दौरान आठ लोगों को गिरफ्तार किया गया…",
-        "link": "https://www.abplive.com/states/bihar/kishanganj-news-police-raid-sex-trade-5-women-rescued-8-arrested-ann-3232827",
-        "source": "ABP लाइव",
-        "ts": 1798459808.0
+        "ts": 1798518389.0
       }
     ],
     "market": [
+      {
+        "title": "पति को वर्दी में देख भावुक हुईं पत्नी काजल, देवर की कामयाबी पर झूम उठीं भाभी नीतू कुमारी",
+        "summary": "ब‍िहार पटना के बिहटा में 96 नए गृह रक्षकों ने ली कर्तव्य की शपथ",
+        "link": "https://ndtv.in/career/bihar-patna-bihta-new-home-guards-passing-out-parade-emotional-moents-12526294#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798545831.0
+      },
       {
         "title": "बिहार: बेगूसराय में आसमानी आफत ने उजाड़े दो गरीब परिवार, ठनका गिरने से छह भैंसों की मौत, 10 लाख तक का नुकसान",
         "summary": "बेगूसराय के तेघड़ा प्रखंड स्थित मधुरापुर दियारा में ठनका गिरने से दो किसानों की छह भैंसों की मौत हो गई। हादसे में आठ से दस लाख रुपये के नुकसान का अनुमान है। जनप्रतिनिधियों ने प्रशासन से जल्द मुआवजे की मांग की है।",
@@ -100,25 +107,39 @@
     ],
     "entertainment": [
       {
-        "title": "Shah Rukh Khan की King पर भारी पड़ा बवाल! रेड चिलीज ने डिलीट किया ट्रेलर, फिल्म से भी हटाया गया विवादित सीन",
-        "summary": "King Trailer: दुर्गा पूजा फाइट सीक्वेंस पर उठे भारी विरोध के बाद शाहरुख खान और रेड चिलीज एंटरटेनमेंट ने फिल्म किंग का ट्रेलर आधिकारिक सोशल मीडिया हैंडल्स से हटा दिया है.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-king-makers-remove-film-trailer-after-controversy-over-the-durga-puja-fight-sequence-4006698.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798532606.0
+        "title": "Khesari Lal Yadav Bhojpuri Song: नए साल के जश्न में छाया खेसारी लाल यादव का भोजपुरी गाना, 'खा के मुर्गा पीके बियर' ने मचाया धमाल",
+        "summary": "Khesari Lal Yadav Bhojpuri Song: खेसारी लाल यादव का गाना यूट्यूब पर 9 साल से मचा रहा धूम",
+        "link": "https://ndtv.in/bhojpuri-cinema/khesari-lal-yadav-bhojpuri-new-year-song-khake-murga-pike-beer-bola-happy-new-year-superhit-song-youtube-viral-again-on-youtube-12525889#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798556981.0
       },
       {
-        "title": "King का ट्रेलर सोशल मीडिया से किया गया डिलीट, विवादों के बीच मेकर्स को लेना पड़ा ये फैसला!",
-        "summary": "क्यों हटाया गया शाहरुख खान की किंग का ट्रेलर?",
-        "link": "https://ndtv.in/bollywood/shah-rukh-khan-king-makers-deleted-trailer-from-youtube-and-social-media-platforms-12525073#publisher=newsstand",
+        "title": "64 साल पुरानी भोजपुरी फिल्म, विधवा विवाह की कहानी ने जीता था दिल, लता-रफी-ऊषा-सुमन कल्याणपुर जैसे सिंगर्स ने गाए 8 गाने, सभी आठ हुए सुपरहिट",
+        "summary": "भोजपुरी फिल्म गंगा मइया तोहे पियरी चढ़इबो को 8 सिंगर्स ने दी थी आवाज",
+        "link": "https://ndtv.in/bhojpuri-cinema/64-year-old-bhojpuri-film-widow-remarriage-centered-story-won-hearts-lata-rafi-usha-suman-singers-8-songs-all-became-superhit-12527225#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798528585.0
+        "ts": 1798556436.0
       },
       {
-        "title": "Khushi Kakkar Bhojpuri Song: खेसारी लाल यादव के साथ 'नागिन' गाकर छाईं खुशी कक्कड़, अब गुजराती रंग में रंगा नया भोजपुरी सॉन्ग ‘ए पिया’ ने जीता दिल",
-        "summary": "Khushi Kakkar Bhojpuri Song: खुशी कक्कड़ का नया भोजपुरी सॉन्ग 'ए पिया' रिलीज, गुजराती रंग में रंगा गाना",
-        "link": "https://ndtv.in/bhojpuri-cinema/khushi-kakkar-bhojpuri-song-ae-piya-brings-fresh-gujarati-twist-after-her-blockbuster-hit-nagin-with-khesari-lal-yadav-12524440#publisher=newsstand",
+        "title": "Gunjan Singh Bhojpuri Song: गुंजन सिंह-सृष्टि भारती के रंगबाज गाने ने उड़ाया गर्दा, काजल कश्यप के डांस ने जीता दिल",
+        "summary": "Gunjan Singh Bhojpuri Song: गुंजन सिंह के नए भोजपुरी गाने ने उड़ाया गर्दा",
+        "link": "https://ndtv.in/bhojpuri-cinema/gunjan-singh-bhojpuri-song-rangbaaz-srishti-bharti-sang-kajal-kashyap-dance-won-hearts-on-youtube-12527079#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798524894.0
+        "ts": 1798554543.0
+      },
+      {
+        "title": "King का ट्रेलर अचानक गायब, YouTube से हटाया गया वीडियो, शाहरुख खान के पोस्‍ट हुए डिलीट, मची हलचल",
+        "summary": "King: बॉलीवुड के सुपरस्टार शाहरुख खान की फिल्म 'किंग' इन दिनों लगातार चर्चा में बनी हुई है। 24 दिसंबर 2026 को सिनेमाघरों में रिलीज हुई इस फिल्म ने बॉक्स ऑफिस पर शानदार शुरुआत की थी लेकिन इसके कुछ सीन्स को लेकर",
+        "link": "https://hindi.oneindia.com/news/entertainment/king-trailer-disappears-video-removed-from-youtube-shah-rukh-khan-posts-deleted-1713985.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798534450.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798518630.0
       },
       {
         "title": "पटना में आज: आचार्य किशोर कुणाल के नाम होगा जंक्शन का सब-वे, थिएटर फेस्टिवल का समापन; जानें अन्य आयोजन",
@@ -128,18 +149,11 @@
         "ts": 1798515092.0
       },
       {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-29",
+        "title": "बिहार न्यूज: आचार्य किशोर कुणाल के नाम पर हुआ पटना जंक्शन के सब-वे का नामकरण, सीएम ने दी श्रद्धांजलि",
+        "summary": "आचार्य किशोर कुणाल की दूसरी पुण्यतिथि पर पटना जंक्शन के पेडेस्ट्रियन सब-वे का नाम बदलकर 'पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ' कर दिया गया।",
+        "link": "https://www.amarujala.com/bihar/acharya-kishor-kunal-second-death-anniversary-patna-junction-pedestrian-subway-renamed-2026-12-29",
         "source": "अमर उजाला",
-        "ts": 1798489874.0
-      },
-      {
-        "title": "Bigg Boss Kannada 13 Winner: धनुष मंजुनाथ ने जीती ट्रॉफी, कितनी मिली प्राइज मनी और क्या है खास गिफ्ट?",
-        "summary": "Bigg Boss Kannada 13 Winner: रिएलिटी शो 'बिग बॉस' के कन्नड़ संस्करण का 13वां सीजन आखिरकार अपने मुकाम पर पहुंच गया है। करीब 112 दिनों तक चले इस रोमांचक सफर के बाद शो को उसका विजेता मिल गया है। किच्चा सुदीप",
-        "link": "https://hindi.oneindia.com/news/entertainment/bigg-boss-kannada-13-winner-dhanush-manjunath-wins-trophy-how-much-prize-money-he-receive-1713411.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798455094.0
+        "ts": 1798514136.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 28 दिसंबर के मुख्य और ताजा समाचार",
@@ -151,74 +165,74 @@
     ],
     "politics": [
       {
-        "title": "बेगूसराय सदर अस्पताल में शव को कुत्तों ने नोचा, वीडियो पर क्या बोले जिम्मेदार?",
-        "summary": "बिहार के बेगूसराय सदर अस्पताल में पोस्टमार्टम रूम के बाहर स्ट्रेचर पर रखे शव को आवारा कुत्तों ने नोच डाला. घटना का वीडियो सामने आने पर अस्पताल प्रशासन और पुलिस की कार्यशैली पर सवाल उठ रहे हैं.",
-        "link": "https://www.tv9hindi.com/state/bihar/begusarai-hospital-stray-dogs-attack-dead-body-outside-postmortem-room-4006727.html",
+        "title": "सरकार का फोकस गरीब-मध्यम वर्ग पर, किफायती और सुविधाजनक हुई रेल यात्रा",
+        "summary": "रेल मंत्री अश्विनी वैष्णव ने संसद में बताया कि मोदी सरकार की प्राथमिकता गरीब और मध्यम वर्ग है, जिसके लिए भारतीय रेल आधुनिक, आरामदायक और किफायती यात्रा सुनिश्चित कर रही है। जनरल और स्लीपर कोच की क्षमता बढ़ाने, अमृत भारत…",
+        "link": "https://www.jagran.com/news/national-indian-railways-focuses-on-affordable-travel-for-middle-class-40485565.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798561661.0
+      },
+      {
+        "title": "राजकोट में खोया पर्स, पुणे में मिला…भारतीय फैन की ईमानदारी ने जीता किस खिलाड़ी का दिल",
+        "summary": "श्रीलंका के ऑलराउंडर जनित लियानागे के लिए भारत दौरा कभी ना भूल पाने वाला रहेगा क्योंकि राजकोट में उनका खोया पर्स पुणे में मिल गया. जानिए क्या है कहानी",
+        "link": "https://www.tv9hindi.com/sports/cricket-news/sri-lankan-cricketer-janith-liyanage-thanks-indian-fan-after-founding-his-purse-in-rajkot-4007162.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798533409.0
+        "ts": 1798560128.0
       },
       {
-        "title": "सरकार ने कंपनियों को दी टैक्स में छूट, मुनाफा 2.5 लाख करोड़ से बढ़कर 7.1 लाख करोड़ हुआ; कर्मचारियों को क्या मिला?",
-        "summary": "कॉर्पोरेट टैक्स में कटौती के बाद कंपनियों का मुनाफा 2020-21 के 2.5 लाख करोड़ रुपये से बढ़कर 2024-25 में 7.1 लाख करोड़ रुपये हो गया. इस दौरान सरकार को मिलने वाला कॉर्पोरेट टैक्स भी बढ़ा.",
-        "link": "https://www.tv9hindi.com/business/corporate-tax-cut-company-profits-jobs-salary-growth-employee-benefit-4006681.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798532909.0
-      },
-      {
-        "title": "73 सीटों की फरमाइश, अमेठी-रायबरेली पर जोर आजमाइश... आखिर कांग्रेस-सपा गठबंधन में कहां फंसा है पेच, इनसाइड स्टोरी",
-        "summary": "समाजवादी पार्टी और कांग्रेस के बीच फंस गया है सीट बंटवारा",
-        "link": "https://ndtv.in/uttar-pradesh-news/why-congress-and-samajwadi-party-seat-sharing-in-up-stuck-know-inside-story-12525359#publisher=newsstand",
+        "title": "दो दिग्गज IT कंपनियों में नौकरियों को लेकर बड़े फैसले, IBM का अल्टीमेटम तो Microsoft का Paid Exit",
+        "summary": "ब्लाइंड के सीईओ सुंगुक मून (Sunguk Moon) ने बताया कि कर्मचारियों को यह फैसला लेने के लिए सिर्फ तीन हफ्ते का समय दिया गया था.",
+        "link": "https://ndtv.in/jobs/ibm-relocate-or-leave-ultimatum-microsoft-voluntary-exit-offer-60000-employees-2026-12527242#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798532874.0
+        "ts": 1798558100.0
       },
       {
-        "title": "प्रयागराज में अचानक ढही दीवार, CCTV में कैद हुई घटना",
-        "summary": "प्रयागराज में बस स्टैंड निर्माण के दौरान दीवार का एक हिस्सा अचानक गिर गया. इसकी चपेट में पास खड़ी कई गाड़ियां आ गईं. घटना का CCTV फुटेज सामने आया है.",
-        "link": "https://www.tv9hindi.com/videos/prayagraj-wall-collapse-construction-accident-damages-vehicles-cctv-4006706.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798532746.0
+        "title": "सपम रंजन सिंह मणिपुर भाजपा के नए प्रदेश अध्यक्ष बने, बीरेन सिंह को चुनाव अभियान समिति की कमान",
+        "summary": "भाजपा ने अगले साल होने वाले विधानसभा चुनाव से पहले मणिपुर में सपम रंजन सिंह को नया प्रदेश अध्यक्ष नियुक्त किया है। वहीं, पूर्व मुख्यमंत्री एन. बीरेन सिंह को चुनाव अभियान समिति का अध्यक्ष बनाया गया है।",
+        "link": "https://www.jagran.com/news/national-s-ranjan-singh-appointed-manipur-bjp-president-biren-singh-to-lead-campaign-40485511.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798558087.0
       },
       {
-        "title": "सर्दी-खांसी में भाप लेने के लिए पानी में मिलाएं नीलगिरी का तेल, मिलेगा आराम",
-        "summary": "Oil for Cold and Cough | नीलगिरी तेल से भाप लेने के फायदे",
-        "link": "https://ndtv.in/lifeline/nilgiri-oil-steam-benefits-for-cold-and-cough-sardi-jukam-ko-kaise-thik-kare-gharelu-upay-12525322#publisher=newsstand",
+        "title": "पूर्णिया में 26000 एकड़ में बसेगी नई टाउनशिप, एक्सप्रेसवे और एयरपोर्ट से होगी पास",
+        "summary": "Purnia Satellite Township",
+        "link": "https://ndtv.in/utility-news/purnia-satellite-township-spanning-26000-acres-will-be-established-located-near-an-patna-expressway-and-an-airport-12527361#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798532126.0
+        "ts": 1798557730.0
       },
       {
-        "title": "2026 में बदल गया दिल्ली-एनसीआर का नक्शा, जेवर एयरपोर्ट से लेकर नमो भारत और बिना रुकावट वाले टोल ने आसान किया सफर",
-        "summary": "Delhi NCR Intrastructure development: दिल्ली-एनसीआर 2026: वो बड़े बदलाव जिन्होंने रफ्तार और सुकून दोनों दिए.",
-        "link": "https://ndtv.in/utility-news/delhi-ncr-infrastructure-developed-in-2026-noida-international-airport-jewar-namo-bharat-rapid-rail-delhi-meerut-nhai-barrier-free-toll-system-mak-tra-12525296#publisher=newsstand",
+        "title": "मणिपुर को छोड़कर देशभर में जनगणना का पहला चरण पूरा, 10 जनवरी से खुलेगी स्व-गणना विंडो",
+        "summary": "देशभर में जनगणना-2027 का पहला चरण मणिपुर को छोड़कर सभी राज्यों में पूरा हो गया है, जिसमें नागरिकों की आवासीय जानकारी दर्ज की गई है।",
+        "link": "https://www.jagran.com/news/national-india-census-2027-first-phase-complete-selfenumeration-option-40485463.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798556246.0
+      },
+      {
+        "title": "देश में 2022 से अब तक 33 चीतों की हुई मौत, जांच के लिए नहीं हुई ऑडिट",
+        "summary": "भारत में 'प्रोजेक्ट चीता' के तहत सितंबर 2022 से अब तक 33 चीतों की मौत हो चुकी है, जिसमें 12 मौतों का कारण अज्ञात है। सरकार ने स्वीकार किया कि इन मौतों की जांच के लिए कोई स्वतंत्र पशु चिकित्सा ऑडिट नहीं कराया गया।",
+        "link": "https://www.jagran.com/news/national-project-cheetah-33-deaths-since-2022-no-independent-audit-done-40485455.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798556015.0
+      },
+      {
+        "title": "Bihar News: जल संरक्षण में बिहार के चार जिलों को राष्ट्रीय सम्मान, राष्ट्रपति द्रौपदी मुर्मु ने किया सम्मानित",
+        "summary": "पूर्वी चंपारण, सारण, भोजपुर और मुजफ्फरपुर ने राष्ट्रीय जल पुरस्कारों में JSJB 2.0 सम्मान अर्जित किया, जो समुदाय-आधारित जल संरक्षण को मान्यता देता है।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-districts-win-national-water-award-jsjb-2-0-recognition-012-1714219.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798549278.0
+      },
+      {
+        "title": "Year Ender 2026: कहीं सत्ता बदली, कहीं गठबंधन टूटा; बंगाल से बिहार तक इन 10 घटनाओं ने बदल दी भारतीय राजनीति",
+        "summary": "साल 2026 भारतीय राजनीति के लिए कई बड़े बदलाव लेकर आया। कहीं सालों से सत्ता में बैठी सरकार को चुनाव में हार का सामना करना पड़ा, तो कहीं पहली बार किसी नई पार्टी ने सरकार बनाने का रास्ता साफ किया। पश्चिम",
+        "link": "https://hindi.oneindia.com/news/india/year-ender-2026-india-top-10-political-events-bjp-bengal-vijay-nitish-kumar-women-reservation-sir-1714203.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798548999.0
+      },
+      {
+        "title": "कल का मौसम: दिल्ली-NCR में बर्फीली हवाएं, यूपी-बिहार में घना कोहरा, हिमाचल-उत्तराखंड में बारिश-बर्फबारी का अलर्ट",
+        "summary": "कल का मौसम: जानिए कहां होगी बारिश, कहां ठंड Weather Update",
+        "link": "https://ndtv.in/india/weather-update-kal-ka-mausam-30-december-2026-delhi-ncr-cold-wave-dense-fog-alert-in-up-bihar-rain-snowfall-uttarakhand-12526496#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798531932.0
-      },
-      {
-        "title": "बिहार के 5.80 लाख शिक्षकों के सर्टिफिकेट की होगी जांच, 1.50 लाख ने अब तक नहीं जमा किए डॉक्यूमेंट्स",
-        "summary": "दस्तावेजों को इकट्ठा करने और उनकी जांच करने की जिम्मेदारी जिला और प्रखंड शिक्षा कार्यालयों (District and Block Education Offices) को सौंपी गई है.",
-        "link": "https://ndtv.in/jobs/bihar-teacher-document-verification-5-80-lakh-teachers-1-50-lakh-yet-to-submit-certificates-12515505#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798531589.0
-      },
-      {
-        "title": "कंबल, बिस्तर और भोजन… बर्फ ने रोका रास्ता तो बारात घर बना 500 लोगों का ठिकाना",
-        "summary": "जम्मू-कश्मीर के गांदरबल में खराब मौसम के बीच रातभर चले बचाव अभियान में करीब 500 फंसे पर्यटकों को सुरक्षित निकाल लिया गया है. जिला प्रशासन ने सभी पर्यटकों को मैरिज हॉल में सुरक्षित ठहराया.",
-        "link": "https://www.tv9hindi.com/state/jammu-and-kashmir/jammu-kashmir-ganderbal-500-tourists-rescued-marriage-hall-4006594.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798531115.0
-      },
-      {
-        "title": "बिहार: पलंग पर कंबल से ढंका पिता, मां के शरीर पर भी निशान नहीं, दो बेटों के शव जले हुए; फिर मौत का कारण क्या?",
-        "summary": "दरभंगा : मौत का पहला कारण सिलेंडर ब्लास्ट बताया गया। वह साबूत मिला। दूसरा कारण टीवी ब्लास्ट बताया गया। परिवार के लोगों का शव अलग कमरे तक में मिला। सोये हुए भी। कमरा भी बंद। सीसीटीवी जला मिला। अब यह मौत की गुत्थी सुलझे…",
-        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-police-investigation-cylinder-blast-or-tv-short-circuit-or-murder-case-conspiracy-darbhanga-bihar-news-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798525674.0
-      },
-      {
-        "title": "बिहार: हादसे में बेटे की गई जान, अब बाइक की तलाश में भटक रहा पिता; चौकीदार पर बाइक हटवाने का आरोप",
-        "summary": "Vaishali News: महुआ के रानीपोखर में 22 दिसंबर को सड़क हादसे में दीपक कुमार की मौत के बाद उसकी KTM बाइक गायब हो गई। पिता देवेंद्र भगत ने चौकीदार रौशन कुमार पर बाइक हटवाने का आरोप लगाया है। चाबी मिलने के बावजूद थाने में…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-mahua-ktm-bike-missing-after-son-death-in-road-accident-vaishali-news-muzaffarpur-news-c-1-1-noi1236-5083232-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798522238.0
+        "ts": 1798547288.0
       }
     ]
   }
