@@ -1,36 +1,43 @@
 {
-  "updated_at": "2026-12-29T00:52:17+05:30",
+  "updated_at": "2026-12-29T14:16:39+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "शेख हसीना की वापसी की कोशिश: बांग्लादेश बॉर्डर पर धारदार हथियारों के साथ दिखे लोग, नया CCTV फुटेज आया सामने",
-        "summary": "पूर्व प्रधानमंत्री शेख हसीना के बांग्लादेश लौटने के प्रयास के दौरान भारत-बांग्लादेश सीमा पर भारी तनाव फैल गया। पेट्रापोल-बेनापोल क्रॉसिंग पर तलवारों और लाठियों के साथ लोग देखे गए।",
-        "link": "https://www.jagran.com/news/national-sheikh-hasinas-return-bid-sparks-bangladesh-border-tensions-40484530.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798482806.0
+        "title": "बिहार में STF की बड़ी कार्रवाई: 2026 में 2,791 अपराधी गिरफ्तार, 50 मिनीगन फैक्ट्रियों का भंडाफोड़",
+        "summary": "बिहार एसटीएफ ने 2026 अभियान में 2,791 गिरफ्तारियों, नक्सली गतिविधि, अवैध हथियार कारखानों, नशीले पदार्थों की बरामदगी और नकदी जब्त करने की सूचना दी है।",
+        "link": "https://hindi.oneindia.com/news/india/bihar-stf-2026-crackdown-arrests-arms-drugs-seizures-012-1713931.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798527723.0
       },
       {
-        "title": "अमेरिका में भारतीय मूल की सीईओ ने वीजा धोखाधड़ी का अपराध स्वीकार किया",
-        "summary": "नम्रता पटनायक की सजा पर सुनवाई 11 मई, 2027 को अमेरिकी जिला न्यायाधीश बेथ एल फ्रीमैन के समक्ष होनी है.",
-        "link": "https://ndtv.in/world-news/indian-origin-ceo-in-the-us-pleads-guilty-to-visa-fraud-12523599#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798480850.0
+        "title": "बिहार एनकाउंटर फाइल्स 2026: कहीं ऑपरेशन लंगड़ा तो कहीं पिंडदान, किन मुठभेड़ों पर सम्राट-तेजस्वी आए आमने-सामने?",
+        "summary": "बिहार में 2026 के दौरान हत्या, लूट, रंगदारी और संगठित अपराध के आरोपियों के खिलाफ पुलिस और एसटीएफ की कई मुठभेड़ हुईं। प्रिंस उर्फ अभिजीत से लेकर मनेर के तीन अपराधियों और गया के गजनी तक कई आरोपी पुलिस की गोली से मारे गए।",
+        "link": "https://www.amarujala.com/bihar/patna/happy-new-year-2027-bihar-encounter-files-2026-full-and-half-encounters-bihar-police-tejashwi-yadav-cm-samrat-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798524855.0
       },
       {
-        "title": "मणिपुर में दो वाहनों पर गोलीबारी, नगा समुदाय के सात लोगों की मौत",
-        "summary": "मणिपुर के कामजोंग जिले में सोमवार शाम उग्रवादियों ने दो वाहनों पर गोलीबारी की, जिसमें नगा समुदाय के सात लोगों की मौत हो गई और एक घायल हो गया। ये लोग एक निगरानी अभियान पर जा रहे थे जब उन पर हमला हुआ।",
-        "link": "https://www.jagran.com/news/national-manipur-firing-7-naga-community-members-killed-in-kamjong-40484510.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798480549.0
+        "title": "बिहार: होटल में बीटेक छात्रा से दुष्कर्म, अश्लील वीडियो बनाकर करने लगा ब्लैकमेल; 20 हजार रुपये की मांग",
+        "summary": "मुजफ्फरपुर में 19 वर्षीय बीटेक छात्रा से दुष्कर्म और अश्लील वीडियो बनाकर ब्लैकमेल करने के आरोप में पुलिस ने 23 वर्षीय युवक को गिरफ्तार किया है। आरोपी के मोबाइल में अन्य लड़कियों की आपत्तिजनक तस्वीरें और वीडियो भी मिले…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-btech-girl-student-abuse-in-hotel-management-student-arrested-police-investigate-muzaffarpur-news-c-1-1-noi1376-5083233-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798522043.0
       },
       {
-        "title": "Patna Crime News: 25 लोगों की भीड़, चाकुओं से ताबड़तोड़ वार… पटना में युवक की बेरहमी से हत्या",
-        "summary": "पटना के नवाबगंज में पुरानी रंजिश और फिरौती के विवाद में एक युवक की चाकू से गोदकर हत्या कर दी गई. परिजनों का आरोप है कि 25 युवकों के समूह ने युवक को घेरकर हमला किया, जिसमें उसकी मौत हो गई.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-nawabganj-murder-case-abhishek-kumar-singh-stabbed-to-death-over-old-rivalry-extortion-dispute-4006268.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798480322.0
+        "title": "बिहार: पति ने हथौड़े से कूचकर गर्भवती पत्नी की हत्या की, वारदात के बाद खुद भी जहर खाकर जान देने की कोशिश",
+        "summary": "मधेपुरा के उदाकिशुनगंज में पति ने हथौड़े से हमला कर गर्भवती पत्नी सोनम खातून (24) की हत्या कर दी। वारदात के बाद उसने जहर खाकर जान देने की कोशिश की। पुलिस ने घटनास्थल से साक्ष्य जुटाकर जांच शुरू कर दी है।",
+        "link": "https://www.amarujala.com/bihar/kosi/husband-killed-pregnant-wife-with-hammer-attempts-suicide-madhepura-bihar-news-kosi-news-c-1-1-noi1373-5083229-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798521788.0
+      },
+      {
+        "title": "बिहार: PNB से डेढ़ लाख रुपये लूटकर भाग रहे बदमाशों का पीछा कर भिड़ा पीड़ित, 500 मीटर बाद एक को दबोचा",
+        "summary": "बिहार:दरभंगा में डेढ़ लाख रुपए लूटकर भाग रहे अपराधी को लोगो ने पकड़ कर जमकर पीटा। लोगों किया पुलिस के हवाले।दूसरा अपराधी पैसा लेकर भागा।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/people-caught-criminal-robbing-15-lakh-rupeeshanded-over-police-darbhanga-news-c-1-1-noi1239-5081539-2026-12-28",
+        "source": "अमर उजाला",
+        "ts": 1798514824.0
       },
       {
         "title": "Mashrafe Mortaza Arrested: बांग्लादेश के पूर्व कप्तान मशरफे पिता समेत अरेस्ट, Sheikh Hasina से जुड़े तार?",
@@ -40,20 +47,6 @@
         "ts": 1798479811.0
       },
       {
-        "title": "Jharkhand News: सरायकेला में बंद कमरे में मां-बेटी की मिली लाश, पति था बाहर; हत्या या आत्महत्या?",
-        "summary": "झारखंड के सरायकेला जिले में एक मां और नाबालिग बेटी की संदिग्ध मौत से हड़कंप मच गया है. मीरुडीह बस्ती में उनके शव बंद कमरे से बरामद हुए. पुलिस हत्या, आत्महत्या के एंगल से जांच कर रही है.",
-        "link": "https://www.tv9hindi.com/state/jharkhand/saraikela-mother-daughter-death-police-probe-locked-room-incident-4006233.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798479445.0
-      },
-      {
-        "title": "गिरिडीह में करोड़ों के जेवर लूटकांड का खुलासा, 17 किलो सोना-चांदी के साथ 3 गिरफ्तार, दो बदमाश बिहार के",
-        "summary": "गिरफ्तार बदमाश और बरामद सोना-चांदी के साथ प्रेस कॉफ्रेंस कर पूरी कार्रवाई के बारे में पुलिस अधिकारी.",
-        "link": "https://ndtv.in/jharkhand-news/jewellery-robbery-worth-crores-uncovered-in-giridih-3-arrested-with-17-kg-gold-and-silver-12523522#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798479224.0
-      },
-      {
         "title": "‘मरने के बाद भी बांग्लादेश में दफन नहीं होने देंगे’, शेख हसीना को तारिक रहमान के करीबी की खुली धमकी",
         "summary": "बांग्लादेश की राजनीति में शेख हसीना की वापसी को लेकर तनाव और बढ़ गया है। प्रधानमंत्री तारिक रहमान के राजनीतिक सहायक राशेद खान ने साफ कहा है कि हसीना को कभी देश लौटने नहीं दिया जाएगा। उन्होंने यहां तक कह दिया",
         "link": "https://hindi.oneindia.com/news/international/sheikh-hasina-never-return-to-bangladesh-tarique-rahman-aide-rashed-khan-warning-1713775.html",
@@ -61,11 +54,11 @@
         "ts": 1798478437.0
       },
       {
-        "title": "UP-बिहार बॉर्डर पर अवैध बालू का खेल! 22 ट्रक सीज, हर महीने 12 करोड़ के राजस्व की चोरी",
-        "summary": "बलिया के नरही थाना क्षेत्र में अवैध खनन माफिया पर पुलिस ने बड़ी कार्रवाई की है. यूपी-बिहार सीमा पर भरौली चेक पोस्ट से अवैध खनन में लिप्त 22 ट्रक जब्त कर 2 आरोपियों को गिरफ्तार किया गया.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/ballia-police-busts-illegal-mining-racket-on-up-bihar-border-22-trucks-seized-4006208.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798474802.0
+        "title": "दरभंगा में एक ही परिवार के 4 लोगों की मौत, TV देख रहे थे तभी...",
+        "summary": "बिहार के दरभंगा जिले में सोमवार (28 दिसंबर, 2026) को एक दर्दनाक अग्निकांड में एक ही परिवार के चार लोगों की झुलसने और दम घुटने से मौत हो गई. घटना मनीगाछी थाना क्षेत्र के कटमा गांव की है, जहां घर में टीवी देख रहे परिवार…",
+        "link": "https://www.abplive.com/states/bihar/darbhanga-news-4-members-of-the-same-family-die-due-to-short-circuit-tv-blast-3232924",
+        "source": "ABP लाइव",
+        "ts": 1798475453.0
       },
       {
         "title": "US-Cuba War: 'सेना पूरी तरह तैयार'-क्यूबा के राष्ट्रपति के पास US से लड़ने की कितनी ताकत? Trump ने गिराए 32 बम",
@@ -73,22 +66,22 @@
         "link": "https://hindi.oneindia.com/news/international/us-cuba-war-cuba-military-ready-after-trump-32-bomb-strike-know-how-strong-1713545.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1798464332.0
+      },
+      {
+        "title": "किशनगंज में देह व्यापार के ठिकाने पर छापा, 5 महिलाओं का रेस्क्यू, 8 गिरफ्तार",
+        "summary": "बिहार के किशनगंज में पुलिस ने देह व्यापार और मानव तस्करी के खिलाफ बड़ी कार्रवाई की है. पुलिस ने रामपुर ढेकाबस्ती में एक ठिकाने पर छापेमारी कर पांच महिलाओं को सुरक्षित निकाला. इस दौरान आठ लोगों को गिरफ्तार किया गया…",
+        "link": "https://www.abplive.com/states/bihar/kishanganj-news-police-raid-sex-trade-5-women-rescued-8-arrested-ann-3232827",
+        "source": "ABP लाइव",
+        "ts": 1798459808.0
       }
     ],
     "market": [
       {
-        "title": "मेरठ में चलती कार की छत पर बैठकर नहाया फौजी, 5100 रुपये की शर्त हारने पर किया खतरनाक स्टंट, VIDEO वायरल",
-        "summary": "मेरठ में 5100 रुपये की शर्त हारने पर फुरकान नाम के युवक ने चलती कार की छत पर बैठकर नहाने का खतरनाक स्टंट किया. खुद को सेना का जवान बताने वाले फुरकान का वीडियो सोशल मीडिया पर वायरल हो गया.",
-        "link": "https://ndtv.in/uttar-pradesh-news/meerut-car-roof-bathing-video-viral-police-identify-youth-for-social-media-stunt-12522538#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798466331.0
-      },
-      {
-        "title": "बिहार में पर्यटन बना बच्चों की ‘खुली पाठशाला’, घूमने के साथ मिल रहा व्यावहारिक ज्ञान",
-        "summary": "बिहार पर्यटन के अपग्रेड से अधिक परिवार और छात्र समूह आकर्षित हो रहे हैं, जो सीखने की यात्राओं, स्वच्छ सुविधाओं और स्थानीय व्यापार वृद्धि का समर्थन करते हैं, जैसा कि आगंतुकों का कहना है।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-tourism-sites-upgrades-boost-family-and-student-visits-012-1713219.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798437663.0
+        "title": "बिहार: बेगूसराय में आसमानी आफत ने उजाड़े दो गरीब परिवार, ठनका गिरने से छह भैंसों की मौत, 10 लाख तक का नुकसान",
+        "summary": "बेगूसराय के तेघड़ा प्रखंड स्थित मधुरापुर दियारा में ठनका गिरने से दो किसानों की छह भैंसों की मौत हो गई। हादसे में आठ से दस लाख रुपये के नुकसान का अनुमान है। जनप्रतिनिधियों ने प्रशासन से जल्द मुआवजे की मांग की है।",
+        "link": "https://www.amarujala.com/bihar/munger/calamity-from-the-sky-snatches-the-livelihood-of-poor-farmers-six-buffaloes-die-due-to-lightning-strike-beusarai-bihar-news-munger-news-c-1-1-noi1563-5083221-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798517259.0
       },
       {
         "title": "बिहार: छात्रा के बेहोश होने पर झाड़-फूंक करना पड़ा भारी, प्रभारी प्रधानाध्यापक तत्काल प्रभाव से सस्पेंड",
@@ -103,29 +96,43 @@
         "link": "https://www.amarujala.com/bihar/patna/bihar-weather-update-rain-and-thunderstorm-alert-in-five-districts-fog-likely-2026-12-28",
         "source": "अमर उजाला",
         "ts": 1798427938.0
-      },
-      {
-        "title": "बिहार: सुबह में कोहरे की चादर से राहगीर परेशान, अगले चार दिन कैसा रहेगा मौसम, बारिश-वज्रपात के आसार कब?",
-        "summary": "बिहार में मौसम का मिजाज अगले चार दिनों में बदल सकता है। कहीं सुबह कोहरा रास्ता रोकेगा तो कहीं बादल बरस सकते हैं। पटना समेत कई जिलों में 28 और 29 दिसंबर को बारिश की संभावना है।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-weather-imd-forecasts-changing-conditions-rain-in-parts-of-the-state-and-fog-in-northern-districts-2026-12-26",
-        "source": "अमर उजाला",
-        "ts": 1798255641.0
       }
     ],
     "entertainment": [
       {
-        "title": "KING Shooting Location: मुंबई से पोलैंड और साउथ अफ्रीका तक… कहां-कहां शूट हुई शाहरुख खान की ‘किंग’",
-        "summary": "शाहरुख खान की एक्शन एंटरटेनर किंग की शूटिंग नेशनल ही नहीं बल्कि इंटरनेशनल लोकेशंस पर भी हुई है. जानिए डैडी कूल गाने से आर्यन खान के इंट्रो सीन तक, सबकुछ कहां फिल्माया गया.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-king-movie-shooting-location-mumbai-poland-to-south-africa-4006216.html",
+        "title": "Shah Rukh Khan की King पर भारी पड़ा बवाल! रेड चिलीज ने डिलीट किया ट्रेलर, फिल्म से भी हटाया गया विवादित सीन",
+        "summary": "King Trailer: दुर्गा पूजा फाइट सीक्वेंस पर उठे भारी विरोध के बाद शाहरुख खान और रेड चिलीज एंटरटेनमेंट ने फिल्म किंग का ट्रेलर आधिकारिक सोशल मीडिया हैंडल्स से हटा दिया है.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/shah-rukh-khan-king-makers-remove-film-trailer-after-controversy-over-the-durga-puja-fight-sequence-4006698.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798480824.0
+        "ts": 1798532606.0
       },
       {
-        "title": "Naginiya Bhojpuri Song: आम्रपाली दुबे का नागिनिया भोजपुरी गाना, प्रिया मलिक की आवाज में पूरबी अंदाज, ननद-भाभी की जोड़ी की यूट्यूब पर धूम",
-        "summary": "Naginiya Bhojpuri Song: नागिनिया भोजपुरी गाना, भाभी आम्रपाली दुबे ने ननद से की पति की शिकायत , प्रिया मलिक की आवाज",
-        "link": "https://ndtv.in/bhojpuri-cinema/naginiya-bhojpuri-song-2024-feat-amrapali-dubey-priya-mallick-nanad-bhabhi-jodi-wins-heart-on-youtube-12519504#publisher=newsstand",
+        "title": "King का ट्रेलर सोशल मीडिया से किया गया डिलीट, विवादों के बीच मेकर्स को लेना पड़ा ये फैसला!",
+        "summary": "क्यों हटाया गया शाहरुख खान की किंग का ट्रेलर?",
+        "link": "https://ndtv.in/bollywood/shah-rukh-khan-king-makers-deleted-trailer-from-youtube-and-social-media-platforms-12525073#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798470935.0
+        "ts": 1798528585.0
+      },
+      {
+        "title": "Khushi Kakkar Bhojpuri Song: खेसारी लाल यादव के साथ 'नागिन' गाकर छाईं खुशी कक्कड़, अब गुजराती रंग में रंगा नया भोजपुरी सॉन्ग ‘ए पिया’ ने जीता दिल",
+        "summary": "Khushi Kakkar Bhojpuri Song: खुशी कक्कड़ का नया भोजपुरी सॉन्ग 'ए पिया' रिलीज, गुजराती रंग में रंगा गाना",
+        "link": "https://ndtv.in/bhojpuri-cinema/khushi-kakkar-bhojpuri-song-ae-piya-brings-fresh-gujarati-twist-after-her-blockbuster-hit-nagin-with-khesari-lal-yadav-12524440#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798524894.0
+      },
+      {
+        "title": "पटना में आज: आचार्य किशोर कुणाल के नाम होगा जंक्शन का सब-वे, थिएटर फेस्टिवल का समापन; जानें अन्य आयोजन",
+        "summary": "पटना में मंगलवार को कई ऐसे आयोजन होने जा रहे हैं, जिनकी चर्चा शहर में रहेगी। कहीं एक ऐतिहासिक नामकरण समारोह होगा तो कहीं सुरों की महफिल सजेगी।",
+        "link": "https://www.amarujala.com/bihar/patna/patna-news-naming-ceremony-theatre-show-and-musical-night-among-today-s-events-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798515092.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798489874.0
       },
       {
         "title": "Bigg Boss Kannada 13 Winner: धनुष मंजुनाथ ने जीती ट्रॉफी, कितनी मिली प्राइज मनी और क्या है खास गिफ्ट?",
@@ -140,99 +147,78 @@
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-28",
         "source": "अमर उजाला",
         "ts": 1798437628.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 27 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798351227.0
-      },
-      {
-        "title": "बिहार: शादी समारोह से लौट रही तीन महिलाओं के साथ हादसा, एक की मौत; 15 साल की किशोरी समेत दो गंभीर",
-        "summary": "गोपालगंज के बैकुंठपुर थाना क्षेत्र में स्टेट हाईवे-90 पर भीषण सड़क हादसे में एक महिला की मौत हो गई, जबकि 15 वर्षीय किशोरी समेत दो महिलाएं गंभीर रूप से घायल हो गईं। तीनों महिलाएं शादी समारोह से लौट रही थीं। हादसा उत्तर…",
-        "link": "https://www.amarujala.com/bihar/saran/woman-killed-two-others-critically-injured-in-a-road-accident-on-state-highway-90-in-gopalganj-bihar-news-saran-news-c-1-1-noi1232-5077156-2026-12-27",
-        "source": "अमर उजाला",
-        "ts": 1798332998.0
-      },
-      {
-        "title": "बिहार न्यूज: गेस्ट हाउस का कमरा खुलते ही उड़े होश, किशोरी का शव फंदे से लटका मिला; युवक की भी मौत",
-        "summary": "सीतामढ़ी के एक गेस्ट हाउस में नाबालिग किशोरी और युवक के शव मिलने से सनसनी फैल गई। महिला पुलिसकर्मी के फर्जी आधार कार्ड से बुकिंग की बात सामने आई है। पुलिस प्रबंधन से पूछताछ और पोस्टमॉर्टम रिपोर्ट का इंतजार कर रही है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/sitamarhi-guest-house-couple-bodies-found-fake-aadhaar-probe-muzaffarpur-news-c-1-1-noi1241-5070398-2026-12-25",
-        "source": "अमर उजाला",
-        "ts": 1798150200.0
       }
     ],
     "politics": [
       {
-        "title": "पीएम मोदी की महिला सांसदों के साथ डिनर बैठक; कनिमोरी और सुप्रिया सुले समेत कई महिला सांसद रहीं मौजूद",
-        "summary": "प्रधानमंत्री नरेंद्र मोदी ने केंद्रीय वित्त मंत्री निर्मला सीतारमण के आवास पर महिला सांसदों के साथ एक अनौपचारिक रात्रिभोज में हिस्सा लिया। यह मुलाकात नारी शक्ति वंदन अधिनियम पारित होने के कुछ हफ्तों बाद हुई, जिसमें…",
-        "link": "https://www.jagran.com/news/national-pm-modi-dines-with-women-mps-after-reservation-bill-passage-40484558.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798485325.0
-      },
-      {
-        "title": "कश्मीर से पत्थरबाजी खत्म, अब पूरे देश से इसे खत्म करने की जरूरत; रेल मंत्री का सख्त संदेश",
-        "summary": "राज्यसभा में 'रेलवे (संशोधन) विधेयक 2026' ध्वनिमत से पारित हो गया, जिसका उद्देश्य यात्री सुरक्षा को मजबूत करना और हाई-स्पीड ट्रेनों के लिए ढांचा तैयार करना है।",
-        "link": "https://www.jagran.com/news/national-stone-pelting-has-ended-in-kashmir-needs-to-be-eradicated-from-the-entire-country-as-well-stern-message-from-railway-minister-40484533.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798482710.0
-      },
-      {
-        "title": "Pranav Venkatesh कौन हैं? वर्ल्ड रैपिड चैंपियन बन रचा इतिहास, भारत का 9 साल का इंतजार खत्म-कार्लसन क्यों चूके?",
-        "summary": "Pranav Venkatesh Creates History: भारतीय शतरंज को एक नया सितारा मिल गया है। 20 साल के ग्रैंडमास्टर वी. प्रणव वेंकटेश ने FIDE वर्ल्ड रैपिड चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। उन्होंने टूर्नामेंट के आखिरी दिन लगातार…",
-        "link": "https://hindi.oneindia.com/news/sports/who-is-pranav-venkatesh-indian-grandmaster-who-beat-carlsen-in-chess-to-world-rapid-glory-news-1713815.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798481384.0
-      },
-      {
-        "title": "यूपी में बीजेपी ने चुनाव प्रबंधन समिति का किया ऐलान, अरुण सिंह को कमान",
-        "summary": "समिति की कमान भाजपा के पूर्व राष्ट्रीय महामंत्री और पूर्व राज्यसभा सांसद अरुण सिंह को सौंपी गई है. उन्हें प्रदेश चुनाव प्रबंधन समिति का संयोजक बनाया गया है.",
-        "link": "https://www.tv9hindi.com/india/bjp-announces-election-management-committee-in-up-arun-singh-lead-and-up-polls-2027-4006265.html",
+        "title": "बेगूसराय सदर अस्पताल में शव को कुत्तों ने नोचा, वीडियो पर क्या बोले जिम्मेदार?",
+        "summary": "बिहार के बेगूसराय सदर अस्पताल में पोस्टमार्टम रूम के बाहर स्ट्रेचर पर रखे शव को आवारा कुत्तों ने नोच डाला. घटना का वीडियो सामने आने पर अस्पताल प्रशासन और पुलिस की कार्यशैली पर सवाल उठ रहे हैं.",
+        "link": "https://www.tv9hindi.com/state/bihar/begusarai-hospital-stray-dogs-attack-dead-body-outside-postmortem-room-4006727.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798479690.0
+        "ts": 1798533409.0
       },
       {
-        "title": "'जब तक अफसरों की जवाबदेही तय नहीं होगी, अवैध खनन नहीं रुकेगा', मेघालय खदान धमाके पर NDTV से बोले जस्टिस कटाकी",
-        "summary": "मेघालय में 26 दिसंबर को कोयला खदान में ब्लास्ट हो गया था.",
-        "link": "https://ndtv.in/india/meghalaya-illegal-coal-mine-blast-katakey-10-workers-feared-dead-east-jaintia-hills-12523543#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798479569.0
-      },
-      {
-        "title": "बिहार में बटाईदार किसानों की बनेगी फार्मर आईडी, सरकारी योजनाओं का मिलेगा सीधा लाभ",
-        "summary": "Bihar Tenant farmers Digital ID",
-        "link": "https://ndtv.in/utility-news/bihar-tenant-farmers-will-be-issued-farmer-id-enabling-them-to-receive-direct-benefits-from-government-schemes-12523530#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798479345.0
-      },
-      {
-        "title": "Bangladesh में Sheikh Hasina की एंट्री नाकाम, पार्टी कार्यालय पर चला बुलडोजर-लगाई आग, 5 Point में पूरा हाल",
-        "summary": "Bangladesh Violence News: बांग्लादेश की राजधानी ढाका में पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग के केंद्रीय कार्यालय को बुलडोजर से गिरा दिया गया। सोमवार (28 दिसंबर) को नेशनल सिटिजन पार्टी (NCP) के नेताओं और…",
-        "link": "https://hindi.oneindia.com/news/international/bangladesh-sheikh-hasina-return-blocked-dhaka-awami-league-hq-bulldozed-set-fire-5-key-points-1713767.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798477814.0
-      },
-      {
-        "title": "‘ये भी एक जीव, इसे क्यों मारें?’ बेटे को डसने वाले सांप पर पिता को आया तरस, लेकर पहुंचा अस्पताल",
-        "summary": "बेगूसराय में खेत में काम करते समय एक युवक को सांप ने डस लिया. बेटे की जान बचाने के लिए पिता सांप को मारने के बजाय जिंदा पकड़कर अस्पताल पहुंचा. पिता का कहना था कि यह भी एक जीव है, मारना सही नहीं है.",
-        "link": "https://www.tv9hindi.com/state/bihar/begusarai-father-takes-live-snake-to-hospital-after-son-snake-bite-bihar-news-4006220.html",
+        "title": "सरकार ने कंपनियों को दी टैक्स में छूट, मुनाफा 2.5 लाख करोड़ से बढ़कर 7.1 लाख करोड़ हुआ; कर्मचारियों को क्या मिला?",
+        "summary": "कॉर्पोरेट टैक्स में कटौती के बाद कंपनियों का मुनाफा 2020-21 के 2.5 लाख करोड़ रुपये से बढ़कर 2024-25 में 7.1 लाख करोड़ रुपये हो गया. इस दौरान सरकार को मिलने वाला कॉर्पोरेट टैक्स भी बढ़ा.",
+        "link": "https://www.tv9hindi.com/business/corporate-tax-cut-company-profits-jobs-salary-growth-employee-benefit-4006681.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798476325.0
+        "ts": 1798532909.0
       },
       {
-        "title": "नए साल पर पटना से गुजरने वाली 10 ट्रेनों में जुड़ेंगे अतिरिक्त स्लीपर कोच, दिल्ली, लखनऊ और कोलकाता यात्रियों को राहत",
-        "summary": "Extra Coach in Patna Through 10 Trains",
-        "link": "https://ndtv.in/utility-news/extra-sleeper-coaches-in-10-trains-passing-through-patna-for-the-new-year-relief-for-passengers-traveling-delhi-lucknow-and-kolkata-12523016#publisher=newsstand",
+        "title": "73 सीटों की फरमाइश, अमेठी-रायबरेली पर जोर आजमाइश... आखिर कांग्रेस-सपा गठबंधन में कहां फंसा है पेच, इनसाइड स्टोरी",
+        "summary": "समाजवादी पार्टी और कांग्रेस के बीच फंस गया है सीट बंटवारा",
+        "link": "https://ndtv.in/uttar-pradesh-news/why-congress-and-samajwadi-party-seat-sharing-in-up-stuck-know-inside-story-12525359#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798471603.0
+        "ts": 1798532874.0
       },
       {
-        "title": "सरकारी सेवाएं मोबाइल पर, लेकिन कितने लोगों तक पहुंच रहा फायदा? जवाब तलाशती एक किताब",
-        "summary": "मोबाइल आज हमारी दिनचर्या का हिस्सा बन गया है, इससे शासन-प्रशासन भी अछूते नहीं हैं.मध्य प्रदेश सरकार की कई योजनाएं अब मोबाइल पर भी उपलब्ध हैं.ऐसे में शासन में मोबाइल के प्रयोगी की पड़ताल करती हैं किताब 'इतिहास, आंकड़े और…",
-        "link": "https://ndtv.in/blogs/from-cm-helpline-to-digital-services-how-madhya-pradesh-is-embracing-mobile-governance-12522160#publisher=newsstand",
+        "title": "प्रयागराज में अचानक ढही दीवार, CCTV में कैद हुई घटना",
+        "summary": "प्रयागराज में बस स्टैंड निर्माण के दौरान दीवार का एक हिस्सा अचानक गिर गया. इसकी चपेट में पास खड़ी कई गाड़ियां आ गईं. घटना का CCTV फुटेज सामने आया है.",
+        "link": "https://www.tv9hindi.com/videos/prayagraj-wall-collapse-construction-accident-damages-vehicles-cctv-4006706.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798532746.0
+      },
+      {
+        "title": "सर्दी-खांसी में भाप लेने के लिए पानी में मिलाएं नीलगिरी का तेल, मिलेगा आराम",
+        "summary": "Oil for Cold and Cough | नीलगिरी तेल से भाप लेने के फायदे",
+        "link": "https://ndtv.in/lifeline/nilgiri-oil-steam-benefits-for-cold-and-cough-sardi-jukam-ko-kaise-thik-kare-gharelu-upay-12525322#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798461073.0
+        "ts": 1798532126.0
+      },
+      {
+        "title": "2026 में बदल गया दिल्ली-एनसीआर का नक्शा, जेवर एयरपोर्ट से लेकर नमो भारत और बिना रुकावट वाले टोल ने आसान किया सफर",
+        "summary": "Delhi NCR Intrastructure development: दिल्ली-एनसीआर 2026: वो बड़े बदलाव जिन्होंने रफ्तार और सुकून दोनों दिए.",
+        "link": "https://ndtv.in/utility-news/delhi-ncr-infrastructure-developed-in-2026-noida-international-airport-jewar-namo-bharat-rapid-rail-delhi-meerut-nhai-barrier-free-toll-system-mak-tra-12525296#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798531932.0
+      },
+      {
+        "title": "बिहार के 5.80 लाख शिक्षकों के सर्टिफिकेट की होगी जांच, 1.50 लाख ने अब तक नहीं जमा किए डॉक्यूमेंट्स",
+        "summary": "दस्तावेजों को इकट्ठा करने और उनकी जांच करने की जिम्मेदारी जिला और प्रखंड शिक्षा कार्यालयों (District and Block Education Offices) को सौंपी गई है.",
+        "link": "https://ndtv.in/jobs/bihar-teacher-document-verification-5-80-lakh-teachers-1-50-lakh-yet-to-submit-certificates-12515505#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798531589.0
+      },
+      {
+        "title": "कंबल, बिस्तर और भोजन… बर्फ ने रोका रास्ता तो बारात घर बना 500 लोगों का ठिकाना",
+        "summary": "जम्मू-कश्मीर के गांदरबल में खराब मौसम के बीच रातभर चले बचाव अभियान में करीब 500 फंसे पर्यटकों को सुरक्षित निकाल लिया गया है. जिला प्रशासन ने सभी पर्यटकों को मैरिज हॉल में सुरक्षित ठहराया.",
+        "link": "https://www.tv9hindi.com/state/jammu-and-kashmir/jammu-kashmir-ganderbal-500-tourists-rescued-marriage-hall-4006594.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798531115.0
+      },
+      {
+        "title": "बिहार: पलंग पर कंबल से ढंका पिता, मां के शरीर पर भी निशान नहीं, दो बेटों के शव जले हुए; फिर मौत का कारण क्या?",
+        "summary": "दरभंगा : मौत का पहला कारण सिलेंडर ब्लास्ट बताया गया। वह साबूत मिला। दूसरा कारण टीवी ब्लास्ट बताया गया। परिवार के लोगों का शव अलग कमरे तक में मिला। सोये हुए भी। कमरा भी बंद। सीसीटीवी जला मिला। अब यह मौत की गुत्थी सुलझे…",
+        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-police-investigation-cylinder-blast-or-tv-short-circuit-or-murder-case-conspiracy-darbhanga-bihar-news-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798525674.0
+      },
+      {
+        "title": "बिहार: हादसे में बेटे की गई जान, अब बाइक की तलाश में भटक रहा पिता; चौकीदार पर बाइक हटवाने का आरोप",
+        "summary": "Vaishali News: महुआ के रानीपोखर में 22 दिसंबर को सड़क हादसे में दीपक कुमार की मौत के बाद उसकी KTM बाइक गायब हो गई। पिता देवेंद्र भगत ने चौकीदार रौशन कुमार पर बाइक हटवाने का आरोप लगाया है। चाबी मिलने के बावजूद थाने में…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-mahua-ktm-bike-missing-after-son-death-in-road-accident-vaishali-news-muzaffarpur-news-c-1-1-noi1236-5083232-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798522238.0
       }
     ]
   }
