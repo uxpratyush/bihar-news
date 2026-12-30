@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:58:18+05:30",
+  "updated_at": "2026-12-30T21:56:32+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
@@ -24,6 +24,13 @@
         "link": "https://www.amarujala.com/bihar/patna/massive-fire-in-a-slum-area-in-patna-s-lohanipur-six-fire-tenders-brought-2026-12-30",
         "source": "अमर उजाला",
         "ts": 1798607197.0
+      },
+      {
+        "title": "बिहार: लक्ष्मी कुमारी मौत केस में सीबीआई का एक्शन, सरकारी आवास के कोने-कोने की जांच; पुलिस पर उठे सवाल",
+        "summary": "दरभंगा में प्रशिक्षु महिला दारोगा लक्ष्मी कुमारी की मौत के पांच साल बाद सीबीआई ने मामले की जांच तेज कर दी है।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/sub-inspector-lakshmi-father-claims-daughter-murdered-justice-denied-accused-sub-inspector-shielded-darbhanga-news-c-1-1-noi1239-5087876-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798602020.0
       },
       {
         "title": "बिहार: फुलवारी शरीफ के नर्सिंग होम से नवजात गायब, आशा कार्यकर्ता बनकर आई महिला पर बच्चे को ले जाने का आरोप",
@@ -66,22 +73,43 @@
         "link": "https://www.abplive.com/states/bihar/bpsc-teacher-shot-dead-in-saharsa-bihar-married-5-months-ago-ann-3233248",
         "source": "ABP लाइव",
         "ts": 1798543814.0
-      },
-      {
-        "title": "Pakistan Attack: खैबर पख्तूनख्वा में सुरक्षा चौकी पर बड़ा हमला, 5 सैनिकों की मौत, हथियार लेकर भागे हमलावर",
-        "summary": "Pakistan Khyber Pakhtunkhwa Attack: पाकिस्तान के खैबर पख्तूनख्वा प्रांत में सुरक्षा बलों पर एक और बड़ा हमला हुआ है। टैंक जिले में स्थित एक सुरक्षा चौकी को निशाना बनाया गया। इस हमले में फ्रंटियर कॉर्प्स (FC) के पांच…",
-        "link": "https://hindi.oneindia.com/news/international/pakistan-khyber-pakhtunkhwa-attack-five-soldiers-killed-weapons-looted-district-security-checkpost-1714003.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798536320.0
       }
     ],
     "market": [
       {
-        "title": "शरद पवार की बायोपिक का फर्स्ट लुक जारी, सुप्रिया सुले हुईं भावुक; कहा- मेरे लिए वो हमेशा ‘बाबा’ रहेंगे",
-        "summary": "एनसीपी-एसपी (NCP-SP) के अध्यक्ष शरद पवार के जीवन पर एक फिल्म बन रही है, जिसका नाम 'मी शरद पवार' रखा गया है. सुप्रिया सुले ने इस फिल्म का फर्स्ट लुक जारी कर दिया है.",
-        "link": "https://www.tv9hindi.com/india/sharad-pawar-biopic-first-look-supriya-sule-emotional-post-4007591.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798616028.0
+        "title": "हरिद्वार और चंडीगढ़ जाने वाली रोडवेज बसें बंद, कोहरे के कारण लिया गया फैसला, ट्रेन पर भी हो रही प्रभावित",
+        "summary": "Hisar Roadways Bus",
+        "link": "https://ndtv.in/utility-news/hisar-roadways-bus-services-to-haridwar-and-chandigarh-have-been-suspended-due-to-fog-also-affecting-train-services-12530696#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798630161.0
+      },
+      {
+        "title": "बिहार के वैशाली में नए औद्योगिक शहर को कैबिनेट की मंजूरी, 2600 करोड़ खर्च होंगे, 2050 एकड़ जमीन पर लगेंगे उद्योग, मिलेंगे रोजगार",
+        "summary": "वैशाली में 3,293 एकड़ में फैलेगा जंदाहा-महुआ-राजापाकर औद्योगिक क्षेत्र",
+        "link": "https://ndtv.in/business-news/bihar-vaishali-industrial-area-expansion-2050-acre-land-acquisition-rs-2606-crore-samrat-choudhary-cabinet-jandaha-mahua-rajapakar-biada-3293-acre-12530459#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798629403.0
+      },
+      {
+        "title": "भारत टेक्स-2027 में बिहार के वस्त्र और हस्तशिल्प उद्योग को मिलेगा वैश्विक बाजार, भागलपुर सिल्क-मधुबनी पेंटिंग की बढ़ेगी मांग",
+        "summary": "नई दिल्ली में भारत टेक्स 2027 (17-20 फरवरी) बिहार के निर्माताओं को वैश्विक खरीदारों से जोड़ता है, जिसमें भागलपुर रेशम, मधुबनी पेंटिंग और निर्यात को बढ़ावा दिया जाता है।",
+        "link": "https://hindi.oneindia.com/news/india/bharat-tex-2027-bihar-textiles-handicrafts-export-opportunities-012-1714747.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798623031.0
+      },
+      {
+        "title": "बिहार: नववर्ष पर लखीसराय के चार प्रमुख स्थलों पर उमड़ेगा जनसैलाब, आस्था से पर्यटन तक दिखेगा उत्सवी नजारा",
+        "summary": "नववर्ष 2027 के स्वागत को लेकर लखीसराय के चार प्रमुख धार्मिक एवं पर्यटन स्थलों पर श्रद्धालुओं और पर्यटकों की भारी भीड़ उमड़ने की संभावना है। अशोकधाम, मां बाला त्रिपुरसुंदरी मंदिर, श्रृंगीऋषि धाम और लाली पहाड़ी पर विशेष…",
+        "link": "https://www.amarujala.com/bihar/munger/lakhisarai-new-year-tourist-places-crowd-munger-news-c-1-1-noi1517-5087180-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798588402.0
+      },
+      {
+        "title": "बिहार: गोपालगंज में नए साल का प्लान तैयार, थावे मंदिर में सुरक्षा के पुख्ता इंतजाम; सबेया मैदान में असमंजस",
+        "summary": "नववर्ष के स्वागत को लेकर गोपालगंज जिले में उत्साह और तैयारियां चरम पर हैं। एक जनवरी को नए साल की शुरुआत मां के आशीर्वाद से करने के लिए जिले के प्रसिद्ध शक्तिपीठ थावे दुर्गा मंदिर में लाखों श्रद्धालुओं की भीड़ उमड़ने की…",
+        "link": "https://www.amarujala.com/bihar/saran/thawe-temple-on-new-years-day-with-security-tightened-at-27-locations-and-the-siege-at-sabeya-airport-gopalganj-bihar-news-saran-news-c-1-1-noi1232-5086753-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798576894.0
       },
       {
         "title": "बिहार: भारत-अमेरिका व्यापार समझौते से चमकेगी कला, भागलपुर सिल्क मधुबनी पेंटिंग को मिलेगा ग्लोबल बाजार",
@@ -107,39 +135,39 @@
     ],
     "entertainment": [
       {
-        "title": "भोजपुरी सॉन्ग 'दिलवा ले गईले राजा' ने यूट्यूब पर उड़ाया गर्दा, शिल्पी राज और नीलम गिरी का गाना 500 मिलियन पार",
-        "summary": "Dilwa Le Gaile Raja Bhojpuri Song: भोजपुरी सॉन्ग 'दिलवा ले गईले राजा' यूट्यूब पर 500 मिलियन पार, शिल्पी की आवाज, नीलम का डांस",
-        "link": "https://ndtv.in/bhojpuri-cinema/dilwa-le-gaile-raja-bhojpuri-song-crosses-500-million-views-on-youtube-shilpi-raj-voice-neelam-giri-dance-superhit-12529567#publisher=newsstand",
+        "title": "56 साल पुराना वो गाना, बिहार के खंडहरों में दिखी देव आनंद और हेमा मालिनी की रोमांटिक केमिस्ट्री, किशोर-आशा की आवाज ने बना डाला सदाबहार",
+        "summary": "56 साल पुराना रोमांटिक गाना, देव आनंद ने हेमा मालिनी संग किया प्यार भरा रोमांस",
+        "link": "https://ndtv.in/bollywood/56-year-old-kishore-kumar-asha-bhosle-superhit-song-hema-malini-dev-anand-romance-at-nalanda-ruins-bihar-made-it-evergreen-classic-12530147#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798616221.0
+        "ts": 1798644399.0
       },
       {
-        "title": "11 साल बाद फिल्म ‘सर्कल’ में नजर आएंगे आर माधवन और कंगना, पहला पोस्टर आउट, रिलीज डेट भी जान लें",
-        "summary": "Circle Release Date: आर माधवन और कंगना रनौत फिल्म 'सर्कल' का पहला पोस्टर आ गया है. फिल्म हिंदी, तमिल और तेलुगु भाषा में एक साथ रिलीज की जाएगी.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/kangana-ranaut-r-madhavan-circle-first-poster-release-date-4007562.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798615217.0
+        "title": "खेसारी लाल यादव की फिल्म में बनी थीं चाइल्ड आर्टिस्ट, अब भोजपुरी की हीरोइन बनेंगी निशा झा, एक साथ साइन कीं 10 फिल्में",
+        "summary": "चाइल्ड आर्टिस्ट निशा झा बतौर एक्ट्रेस भोजपुरी फिल्म से करने जा रही डेब्यू",
+        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-actress-nisha-jha-khesari-lal-yadav-sangharsh-child-artist-now-lead-heroine-signs-10-films-12531612#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798641271.0
       },
       {
-        "title": "Shilpi Raj Bhojpuri Song: शिल्पी राज की आवाज और प्रिया सोहानी के डांस का जबरदस्त तड़का, रिलीज होते ही छाया भोजपुरी सॉन्ग 'बिहार के रानी यूपी के राजा'",
-        "summary": "Shilpi Raj Bhojpuri Song: शिल्पी राज का भोजपुरी सॉन्ग 'बिहार के रानी यूपी के राजा' यूट्यूब पर मचा रहा धमाल",
-        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-new-bhojpuri-song-bihar-ke-rani-up-ke-raja-wins-hearts-on-youtube-with-priya-sohani-dance-12528995#publisher=newsstand",
+        "title": "Bhojpuri New Year Song 2027: नए साल पर गुंजन सिंह का धमाकेदार भोजपुरी सॉन्ग, कनिष्का चौधरी के डांस ने बढ़ाया पार्टी का मजा",
+        "summary": "Bhojpuri New Year Song: गुंजन सिंह और कनिष्का चौधरी की जोड़ी का धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/bhojpuri-new-year-song-2027-gunjan-singh-happy-new-year-party-song-kanishka-chaudhry-energetic-dance-performance-won-hearts-12530353#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798612046.0
+        "ts": 1798626275.0
       },
       {
-        "title": "Dal Chawal के आगे फीके हैं बिरयानी-पुलाव, भोजपुरी सॉन्ग 'दाल बनवनी भात बनवनी' में शालिनी-सोनल की की जुगलबंदी",
-        "summary": "Dal Chawal Bhojpuri Song: दाल बनवनी, भात बनवनी गाने में क्वीन शालिनी और कुमारी सोनल की आवाज का चला जादू",
-        "link": "https://ndtv.in/bollywood/dal-chawal-bhojpuri-song-daal-banawani-bhaat-banawani-by-queen-shalini-and-kumari-sonal-12528719#publisher=newsstand",
+        "title": "Dulha 420 Trailer: दूल्हा 420 बने अरविंद अकेला कल्लू, ब्याह लाए तीन दुल्हनिया, भोजपुरी फिल्म के ट्रेलर की धूम",
+        "summary": "Dulha 420 Trailer: दूल्हा 420 बने अरविंद अकेला कल्लू, ब्याह लाए तीन दुल्हनिया",
+        "link": "https://ndtv.in/bhojpuri-cinema/dulha-420-trailer-arvind-akela-kallu-dulha-420-trailer-released-actor-married-3-girls-in-bhojpuri-movie-trailer-12530253#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798611016.0
+        "ts": 1798625088.0
       },
       {
-        "title": "हनुमान जयंती शोभायात्रा में 'जय हनुमान' का नारा लगाने वाला पुलिस कांस्टेबल सस्पेंड, वर्दी में भक्ति गाना गाते VIDEO बनाया",
-        "summary": "पुलिस कांस्टेबल शिवकुमार को सस्पेंड कर दिया गया है (फोटो- स्क्रीनग्रैब)",
-        "link": "https://ndtv.in/india/karnataka-mysuru-police-constable-suspended-for-jai-hanuman-slogan-singing-song-in-hanuman-jayanti-procession-make-video-12528863#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798604660.0
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798603228.0
       },
       {
         "title": "Kusha Kapila और स्वाति सचदेवा ने पुरुषों पर किया ऐसा कमेंट, मच गया बवाल! सोशल मीडिया पर लोगों ने लगाई क्लास",
@@ -147,20 +175,6 @@
         "link": "https://hindi.oneindia.com/news/entertainment/kusha-kapila-and-swati-sachdeva-comments-about-men-caused-stir-people-criticize-them-1714507.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1798598108.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798574695.0
-      },
-      {
-        "title": "King का ट्रेलर अचानक गायब, YouTube से हटाया गया वीडियो, शाहरुख खान के पोस्‍ट हुए डिलीट, मची हलचल",
-        "summary": "King: बॉलीवुड के सुपरस्टार शाहरुख खान की फिल्म 'किंग' इन दिनों लगातार चर्चा में बनी हुई है। 24 दिसंबर 2026 को सिनेमाघरों में रिलीज हुई इस फिल्म ने बॉक्स ऑफिस पर शानदार शुरुआत की थी लेकिन इसके कुछ सीन्स को लेकर",
-        "link": "https://hindi.oneindia.com/news/entertainment/king-trailer-disappears-video-removed-from-youtube-shah-rukh-khan-posts-deleted-1713985.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798534450.0
       },
       {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 29 दिसंबर के मुख्य और ताजा समाचार",
@@ -175,78 +189,85 @@
         "link": "https://www.amarujala.com/bihar/patna/patna-news-naming-ceremony-theatre-show-and-musical-night-among-today-s-events-2026-12-29",
         "source": "अमर उजाला",
         "ts": 1798515092.0
+      },
+      {
+        "title": "बिहार न्यूज: आचार्य किशोर कुणाल के नाम पर हुआ पटना जंक्शन के सब-वे का नामकरण, सीएम ने दी श्रद्धांजलि",
+        "summary": "आचार्य किशोर कुणाल की दूसरी पुण्यतिथि पर पटना जंक्शन के पेडेस्ट्रियन सब-वे का नाम बदलकर 'पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ' कर दिया गया।",
+        "link": "https://www.amarujala.com/bihar/acharya-kishor-kunal-second-death-anniversary-patna-junction-pedestrian-subway-renamed-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798514136.0
       }
     ],
     "politics": [
       {
-        "title": "Agni Dev Seven Tongues: काली, कराली और मनोजवा… जानें अग्नि देव की सात जिह्वाओं के नाम और उनका पौराणिक महत्व",
-        "summary": "हिंदू धर्म में किसी भी शुभ काम की शुरुआत अग्नि को साक्षी मानकर की जाती है. लेकिन क्या आप जानते हैं, मुण्डकोपनिषद् में अग्नि की इन सात लपलपाती हुई लपटों को अग्नि देव की सात जिह्वाएं कहा गया है.",
-        "link": "https://www.tv9hindi.com/religion/agni-dev-seven-tongues-names-kali-karali-upanishad-mythological-significance-4007458.html",
+        "title": "हिमाचल में ट्रैफिक जाम के बीच महिला का अनोखा कारनामा, बर्फ से बना डाली मैगी, अब उठ रहे हाइजीन पर सवाल",
+        "summary": "हिमाचल की अटल टनल के पास ट्रैफिक जाम में फंसी महिला ने सड़क किनारे जमी बर्फ से मैगी बना डाली. जिसका वीडियो लोगों के बीच आते ही वायरल हो गया. लोगों ने बर्फ की सफाई और खाने की हाइजीन पर सवाल उठा दिए.",
+        "link": "https://www.tv9hindi.com/trending/woman-cooks-maggi-using-roadside-snow-during-traffic-jam-near-atal-tunnel-4008201.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798617645.0
+        "ts": 1798647775.0
       },
       {
-        "title": "विजेंद्र हुड्डा की BJP में एंट्री पर विवाद, आपराधिक रिकॉर्ड सामने आने से मचा हड़कंप",
-        "summary": "विजेंद्र हुड्डा की बीजेपी में एंट्री पर गंभीर आपराधिक आरोपों के चलते विवाद खड़ा हो गया है.",
-        "link": "https://www.tv9hindi.com/videos/bjp-faces-backlash-over-bijender-hooda-entry-bike-bot-scam-allegations-4007609.html",
+        "title": "‘Fantasy World’ के नाम पर सजाई महफिल, फिर पत्नियों की अदला-बदली; गैर मर्दों के हाथ बेचने का ये कैसा खेल?",
+        "summary": "केरलम में पत्नियों की अदला-बदली का गंभीर मामला सामने आया है. न्यू ईयर पार्टी में ये पूरा खेल खेला जा रहा था. इसके लिए 'Fantasy World' ग्रुप बनाकर 50 लोगों को कपल्स गेट-टुगेदर के लिए बुलाया गया था.",
+        "link": "https://www.tv9hindi.com/state/keralam-kochi-new-year-party-couple-swapping-case-fantasy-world-whatsapp-group-police-raid-4008193.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798616532.0
+        "ts": 1798647301.0
       },
       {
-        "title": "अयोध्या की महिमा तिवारी को सरकार से नहीं मिली स्कूटी, कांग्रेस नेता ने दिलाई..सपा नेता बोले-हम भी देंगे",
-        "summary": "महिमा तिवारी का कहना है कि वह महाविद्यालय में पहले स्थान पर रहीं. CM के कार्यक्रम में पहुंचने पर उन्हें सिर्फ टैबलेट देकर वापस कर दिया गया, जबकि उन्हें स्कूटी मिलने की उम्मीद थी.",
-        "link": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/ayodhya-topper-student-mahima-tiwari-why-not-received-scooty-education-dept-clears-sp-santosh-pandey-up-polls-2027-4007574.html",
+        "title": "गजब! लोधी समाज के सम्मेलन में पहुंचा फर्जी NSG कमांडो, कैमरे देखते ही हुआ गायब",
+        "summary": "बुलंदशहर में लोधी राजपूत युवा सम्मेलन के दौरान एक फर्जी NSG कमांडो पहुंच गया. हिंदू रक्षा दल के पदाधिकारी राजकुमार ने दावा किया कि जान को खतरा होने के कारण उसने निजी खर्च पर NSG सुरक्षा ली है.",
+        "link": "https://www.tv9hindi.com/state/uttar-pradesh/bulandshahr-lodi-rajput-conference-man-in-fake-nsg-commando-uniform-viral-video-4008181.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798614698.0
+        "ts": 1798645109.0
       },
       {
-        "title": "बेगूसराय: पेड़ से फंदे के सहारे लटका मिला 26 वर्षीय युवक का शव, पास में खड़ी थी बाइक और बिजली के औजार",
-        "summary": "Four young children lose their father's shelter as electrician's body is found hanging from a tree begusarai bihar news",
-        "link": "https://www.amarujala.com/bihar/munger/four-young-children-lose-their-fathers-shelter-as-electricians-body-is-found-hanging-from-a-tree-begusarai-bihar-news-munger-news-c-1-1-noi1563-5086750-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798614642.0
-      },
-      {
-        "title": "बिहार: पांच महीने पहले हुई थी शादी, बगीचे में मिला BPSC शिक्षक का शव; सुसाइड नोट में लिखी पूरी कहानी",
-        "summary": "बिहार: जिस प्रेम में सुकून की उम्मीद थी, उसने आत्मा तक बिखेर दी... सुसाइड नोट में दर्द बयां कर BPSC शिक्षक ने दी थी जान",
-        "link": "https://www.amarujala.com/bihar/kosi/bihar-saharsa-news-bpsc-teacher-alok-kumar-ends-life-emotional-note-fsl-report-kosi-news-c-1-1-noi1476-5086734-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798613852.0
-      },
-      {
-        "title": "न्यू ईयर 2027: एक जनवरी को कहां मनाएं नया साल? बिहार के इन मंदिरों और पार्कों को कर लें लिस्ट में शामिल",
-        "summary": "नए साल 2027 पर समस्तीपुर में धार्मिक स्थलों और पिकनिक स्पॉट पर रौनक रहेगी। विद्यापतिधाम के उगना महादेव, बाबा थानेश्वर मंदिर, पूसा का जैव विविधता पार्क और प्रेम विहार पार्क लोगों के आकर्षण का प्रमुख केंद्र बनेंगे।",
-        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-new-year-special-temples-green-parks-and-family-picnics-samastipur-gets-ready-for-2027-celebrations-darbhanga-news-c-1-1-noi1561-5086730-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798611563.0
-      },
-      {
-        "title": "पालतू बंदर बजरंगी की याद में गाजियाबाद में बनेगा मंदिर, मौत से टूट गया परिवार, कहा- यादों में जिंदा रहेगा",
-        "summary": "इंसान और बेजुबान के अनूठे प्यार की मिसाल, गाजियाबाद में पालतू बंदर की मौत के बाद बन रहा है मंदिर.",
-        "link": "https://ndtv.in/zara-hatke/ghaziabad-man-mohit-chaudhary-builds-temple-pet-monkey-bajrangi-12529190#publisher=newsstand",
+        "title": "बिहार में महिलाओं की आरक्षित सीटों पर पुरुषों की भर्ती का रास्ता साफ, तेजस्वी बोले- आरक्षण खत्म करने की साजिश",
+        "summary": "सम्राट सरकार के फैसले पर तेजस्वी का हमला",
+        "link": "https://ndtv.in/bihar-news/bihar-government-jobs-35-percent-women-reservation-rule-changed-male-candidates-can-fill-vacant-posts-tejashwi-yadav-slams-samrat-choudhary-cabinet-de-12531703#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798610313.0
+        "ts": 1798642398.0
       },
       {
-        "title": "IPS स्वीटी सहरावत मुजफ्फरपुर SSP, द‍िल्‍ली पुल‍िस अफसर प‍िता की मौत, नए साल पर बड़ी ज‍िम्‍मेदारी",
-        "summary": "IPS स्वीटी सहरावत SSP मुजफ्फरपुर ब‍िहार की सक्‍सेस स्‍टोरी",
-        "link": "https://ndtv.in/career/ips-sweety-sahrawat-success-story-muzaffarpur-ssp-bihar-police-transfer-12529180#publisher=newsstand",
+        "title": "Jammu Kashmir Weather: जम्मू-कश्मीर में शीतलहर और घने कोहरे का कहर, जनवरी से फिर बर्फबारी!",
+        "summary": "जम्मू-कश्मीर इस समय भीषण शीतलहर और घने कोहरे की चपेट में है, जिससे जनजीवन अस्त-व्यस्त हो गया है. जम्मू में न्यूनतम तापमान 4 डिग्री सेल्सियस तक पहुंच गया है,",
+        "link": "https://www.tv9hindi.com/videos/jammu-kashmir-weather-cold-wave-dense-fog-snowfall-alert-january-forecast-4008156.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798642039.0
+      },
+      {
+        "title": "असम की 'चुटिया' कम्युनिटी को लेकर क्यों हो रहा विवाद? क्या है इतिहास? यूथ कांग्रेस की पोस्ट पर भड़के लोग",
+        "summary": "असम में कांग्रेस की एक सोशल मीडिया पोस्ट को लेकर बड़ा विवाद खड़ा हो गया है। मामला राज्य की चुटिया (जिसे सुतिया भी कहा जाता है) कम्युनिटी से जुड़ा है। इंडियन यूथ कांग्रेस (IYC) की एक पोस्ट पर समुदाय के लोगों ने",
+        "link": "https://hindi.oneindia.com/news/india/what-is-assam-sutiya-community-controversy-youth-congress-iyc-post-triggered-office-vandalism-1714995.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798639786.0
+      },
+      {
+        "title": "वैशाली में बनेगा लिच्छवी विश्वविद्यालय, राजगीर को मिलेंगे दो 5-स्टार होटल; बिहार कैबिनेट ने दी मंजूरी",
+        "summary": "Bihar Cabinet Meeting छ बिहार में 3 फाइव स्टार होटल बनेंगे.",
+        "link": "https://ndtv.in/bihar-news/one-five-star-hotel-in-vaishali-two-in-rajgir-new-university-bihar-cabinet-meeting-64-decisions-samrat-chaudhary-12530435#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798610150.0
+        "ts": 1798636685.0
       },
       {
-        "title": "न्यू ईयर 2027: नए साल पर घूमने का है प्लान? गोवा-अंडमान छोड़िए, बिहार की इन पांच जगहों पर मिलेगा फुल एडवेंचर",
-        "summary": "नए साल पर गोवा-अंडमान जाने के बजाय पश्चिम चंपारण के पर्यटन स्थलों की सैर कर सकते हैं। यहां वाल्मीकि टाइगर रिजर्व में जंगल सफारी, अमवामन में वाटर स्पोर्ट्स, भिखना ठोड़ी में प्राकृतिक खूबसूरती और नंदनगढ़ में इतिहास देखने…",
-        "link": "https://www.amarujala.com/bihar/experience-full-on-adventure-at-these-five-places-in-bihar-this-new-year-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798610052.0
-      },
-      {
-        "title": "बच्चा गाली देना सीख गया है तो क्या करें? Parenting Expert ने बताया कैसे छुड़ाएं गलत आदत",
-        "summary": "बच्चे की गाली देने की आदत कैसे छुड़ाएं?",
-        "link": "https://ndtv.in/lifestyle/bacche-ki-gaali-dene-ki-aadat-kaise-chhode-what-to-do-if-child-use-bad-words-know-from-parenting-expert-12514654#publisher=newsstand",
+        "title": "न्यू ईयर के जश्न में हुड़दंग किया तो भेज देंगे हवालात...', मनाली में SDM की पर्यटकों को सख्त चेतावनी; Video",
+        "summary": "मनाली में पर्यटकों को आराम से जश्न मनाने के लिए प्रशासन ने कहा है.",
+        "link": "https://ndtv.in/india/himachal-pradesh-manali-sdm-warned-tourists-anyone-causing-ruckus-during-new-year-celebrations-12531153#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798609330.0
+        "ts": 1798635578.0
+      },
+      {
+        "title": "कौन हैं और कहां रहते हैं चुटिया समुदाय के लोग, जिन पर यूथ कांग्रेस की पोस्ट से मचा बवाल; CM हिमंता का चैलेंज",
+        "summary": "चुटिया समुदाय पर पोस्ट को लेकर असम में बवाल हो गया है.",
+        "link": "https://ndtv.in/india/who-are-sutiya-tribals-youth-congress-x-post-controversy-himanta-biswa-sarma-congress-office-attack-12530366#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798634635.0
+      },
+      {
+        "title": "संसद का शीतकालीन सत्र खत्म, सदनों ने 128.5% प्रोडक्टिविटी के साथ बनाया रिकॉर्ड, किन-किन मुद्दों पर हुई बहस?",
+        "summary": "Parliament Winter Session 2026: संसद का शीतकालीन सत्र बुधवार को खत्म हो गया। लोकसभा और राज्यसभा की कार्यवाही अनिश्चितकाल के लिए स्थगित कर दी गई। इस सत्र में दोनों सदनों ने मिलकर 128.5% प्रोडक्टिविटी दर्ज की। यानी संसद…",
+        "link": "https://hindi.oneindia.com/news/india/parliament-winter-session-2026-ends-lok-sabha-rajya-sabha-productivity-bills-debate-1714697.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798619628.0
       }
     ]
   }
