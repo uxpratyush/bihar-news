@@ -1,22 +1,71 @@
 {
-  "updated_at": "2026-12-29T22:14:03+05:30",
+  "updated_at": "2026-12-30T13:58:18+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "मशरफे मुर्तजा ही नहीं ये खिलाड़ी भी गए हैं आतंकी मामलों में जेल, जानिए नाम",
-        "summary": "मशरफे मुर्तजा की बांग्लादेश में गिरफ्तारी हुई और अब उन्हें पुलिस रिमांड में भेज दिया गया है. जानिए और किन खिलाड़ियों के साथ ऐसा हो चुका है.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/not-only-mashrafe-mortaza-these-players-also-jailed-in-terror-cases-know-their-names-4007172.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798561156.0
+        "title": "बिहार: मधेपुरा में इंजीनियर तेजप्रताप के ठिकानों पर SVU की रेड, आय से अधिक संपत्ति मामले में पांच जगह छापेमारी",
+        "summary": "मधेपुरा में आय से अधिक संपत्ति अर्जित करने के आरोप में ग्रामीण कार्य विभाग के कार्यपालक अभियंता तेजप्रताप के ठिकानों पर एसवीयू ने छापेमारी की। आवास और कार्यालय की तलाशी में कोई आपत्तिजनक सामान नहीं मिला। पांच स्थानों पर…",
+        "link": "https://www.amarujala.com/bihar/kosi/vigilance-raid-on-rwd-engineer-tejpratap-in-assets-case-madhepura-bihar-news-kosi-news-c-1-1-noi1373-5086756-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798615793.0
       },
       {
-        "title": "यूपी TGT-PGT परीक्षा विवाद गहराया, तड़के 4 बजे पुलिस का एक्शन; कई छात्र नेता गिरफ्तार",
-        "summary": "यूपी में प्रदर्शन कर रहे टीजीटी पीजीटी अभ्यर्थियों को जबरन हटाया गया",
-        "link": "https://ndtv.in/education/upessc-prayagraj-protest-police-action-lathi-charge-students-arrested-conspiracy-charges-12525774#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798538685.0
+        "title": "बिहार: नालंदा में जमीन विवाद में पूर्व फौजी की हत्या, खेत देखने निकले 60 साल के विनोद प्रसाद को मारी गोली",
+        "summary": "नालंदा के नूरसराय थाना क्षेत्र के धर्मपुर गांव में एक एकड़ जमीन के विवाद में पूर्व फौजी विनोद प्रसाद की गोली मारकर हत्या कर दी गई। पुलिस और एफएसएल टीम ने मौके से साक्ष्य जुटाए हैं, वहीं आरोपियों की गिरफ्तारी के लिए…",
+        "link": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-former-soldier-shot-dead-over-land-dispute-dharmpur-patna-news-c-1-1-noi1243-5086731-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798609785.0
+      },
+      {
+        "title": "बिहार: पटना के लोहानीपुर की स्लम बस्ती में भीषण आग, छह दमकल गाड़ियों ने आधे घंटे में पाया काबू",
+        "summary": "पटना के कदमकुआं थाना क्षेत्र के लोहानीपुर स्थित स्लम बस्ती में मंगलवार शाम एक मकान में भीषण आग लग गई। छह दमकल गाड़ियों ने करीब 30 मिनट की मशक्कत के बाद आग पर काबू पाया। शॉर्ट सर्किट से आग लगने की आशंका है।",
+        "link": "https://www.amarujala.com/bihar/patna/massive-fire-in-a-slum-area-in-patna-s-lohanipur-six-fire-tenders-brought-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798607197.0
+      },
+      {
+        "title": "बिहार: फुलवारी शरीफ के नर्सिंग होम से नवजात गायब, आशा कार्यकर्ता बनकर आई महिला पर बच्चे को ले जाने का आरोप",
+        "summary": "पटना के फुलवारी शरीफ स्थित खुशी नर्सिंग होम से नवजात बच्चे के गायब होने का मामला सामने आया है। आरोप है कि आशा कार्यकर्ता बनकर पहुंची एक महिला टीका लगाने के बहाने नवजात को लेकर फरार हो गई। घटना के बाद इलाके में हड़कंप मच…",
+        "link": "https://www.amarujala.com/bihar/patna/newborn-baby-missing-from-a-nursing-home-in-fulwari-sharif-patna-news-c-1-1-noi1566-5086714-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798601034.0
+      },
+      {
+        "title": "बिहार पुलिस: मुजफ्फरपुर को मिली नई महिला एसएसपी, तेजतर्रार IPS स्वीटी सहरावत संभालेंगी जिले की कमान",
+        "summary": "Bihar news मुजफ्फरपुर को 7 वर्ष बाद मिली महिला एसएसपी अधिकारी,2019 बैच की तेज तर्रार आईपीएस अधिकारी स्वीटी सहरावत को मिली जिले की कमान",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-women-ips-officer-appointed-sweety-sehrawat-sharp-dynamic-ips-officer-from-the-2019-batch-muzaffarpur-news-c-1-1-noi1376-5086612-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798595482.0
+      },
+      {
+        "title": "बिहार: इसरो में वैज्ञानिक रहे संकेत कुमार बने वैशाली के नए पुलिस कप्तान, छात्र आंदोलन के दौरान आए थे चर्चा में",
+        "summary": "Vaishali News: बिहार पुलिस फेरबदल में 2022 बैच के आईपीएस संकेत कुमार वैशाली के नए एसएसपी बने हैं। दरभंगा निवासी, एनआईटी पटना से इंजीनियर और पूर्व इसरो वैज्ञानिक संकेत कुमार पटना वेस्ट एसपी रहते छात्र आंदोलन में कड़क…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-new-ssp-sanket-kumar-2022-batch-ips-officer-posted-hajipur-news-vaishali-news-muzaffarpur-news-c-1-1-noi1236-5086566-2026-12-29",
+        "source": "अमर उजाला",
+        "ts": 1798595169.0
+      },
+      {
+        "title": "BPSC शिक्षक के मर्डर का मामला पलटा, सुसाइड नोट मिला, हैरान करने वाला खुलासा",
+        "summary": "सहरसा के बनमा ईटहरी थाना क्षेत्र के रसलपुर बहियार गांव में मंगलवार (29 दिसंबर, 2026) की सुबह एक बीपीएससी शिक्षक का शव मिला था. शुरू में पता चला कि गोली मारकर उसकी हत्या हुई है. पुलिस ने जांच शुरू की तो मामला पलट गया…",
+        "link": "https://www.abplive.com/states/bihar/saharsa-bpsc-teacher-murder-case-takes-turn-suicide-note-found-ann-3233346",
+        "source": "ABP लाइव",
+        "ts": 1798560158.0
+      },
+      {
+        "title": "कोई छाती पर चढ़ा… कोई पिस्टल लिए खड़ा, बिहार में ऐसे पकड़ाया घूसखोर दारोगा",
+        "summary": "\"प्लीज हमको उठने दीजिए, नहीं भागेंगे… हाथ छोड़िए\", सुपौल में जब एक दारोगा निगरानी के हाथों घूस लेते पकड़ाया तो कुछ इसी अंदाज में वह गिड़गिड़ाने लगा. मंगलवार (29 दिसंबर, 2026) को 10 हजार रुपये घूस लेते दारोगा योगेंद्र…",
+        "link": "https://www.abplive.com/states/bihar/supaul-news-vigilance-arrested-si-yogendra-paswan-for-taking-10-thousand-bribe-ann-3233310",
+        "source": "ABP लाइव",
+        "ts": 1798551691.0
+      },
+      {
+        "title": "सहरसा में BPSC शिक्षक की गोली मारकर हत्या, 5 महीने पहले हुई थी शादी",
+        "summary": "बिहार के सहरसा में मंगलवार (29 दिसंबर, 2026) की सुबह एक बीपीएससी शिक्षक की गोली मारकर हत्या कर दी गई. घटना बनमा ईटहरी थाना क्षेत्र के रसलपुर बहियार की है. मृतक शिक्षक की पहचान रसलपुर निवासी आलोक कुमार उर्फ आदित्य के रूप…",
+        "link": "https://www.abplive.com/states/bihar/bpsc-teacher-shot-dead-in-saharsa-bihar-married-5-months-ago-ann-3233248",
+        "source": "ABP लाइव",
+        "ts": 1798543814.0
       },
       {
         "title": "Pakistan Attack: खैबर पख्तूनख्वा में सुरक्षा चौकी पर बड़ा हमला, 5 सैनिकों की मौत, हथियार लेकर भागे हमलावर",
@@ -24,71 +73,22 @@
         "link": "https://hindi.oneindia.com/news/international/pakistan-khyber-pakhtunkhwa-attack-five-soldiers-killed-weapons-looted-district-security-checkpost-1714003.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1798536320.0
-      },
-      {
-        "title": "सीवान में 2 लोगों की संदिग्थ परिस्थिति में मौत, जहरीली शराब या ठंड लगी?",
-        "summary": "बिहार के सीवान में दो लोगों की संदिग्ध परिस्थिति में मौत हो गई है. मृतकों की पहचान 34 वर्षीय मकरध्वज सिंह और 40 वर्षीय महंत राजभर के रूप में हुई है. घटना असांव थाना क्षेत्र के सिवड़ी गांव की है. मौत कैसे हुई है यह पता…",
-        "link": "https://www.abplive.com/states/bihar/bihar-news-2-people-died-in-siwan-reason-may-be-poisonous-liquor-or-cold-wave-ann-3233182",
-        "source": "ABP लाइव",
-        "ts": 1798535465.0
-      },
-      {
-        "title": "मधेपुरा में गर्भवती पत्नी की हथौड़े से कूचकर हत्या, पति ने भी खाया जहर",
-        "summary": "बिहार के मधेपुरा जिले में घरेलू विवाद के बाद एक दिल दहला देने वाली घटना सामने आई है. उदाकिशुनगंज नगर परिषद के वार्ड नंबर-11 में एक व्यक्ति ने कथित तौर पर हथौड़े से हमला कर बीती रात अपनी गर्भवती पत्नी की हत्या कर दी…",
-        "link": "https://www.abplive.com/states/bihar/madhepura-news-husband-killed-his-wife-and-he-consumed-poison-ann-3233115",
-        "source": "ABP लाइव",
-        "ts": 1798528983.0
-      },
-      {
-        "title": "बिहार में STF की बड़ी कार्रवाई: 2026 में 2,791 अपराधी गिरफ्तार, 50 मिनीगन फैक्ट्रियों का भंडाफोड़",
-        "summary": "बिहार एसटीएफ ने 2026 अभियान में 2,791 गिरफ्तारियों, नक्सली गतिविधि, अवैध हथियार कारखानों, नशीले पदार्थों की बरामदगी और नकदी जब्त करने की सूचना दी है।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-stf-2026-crackdown-arrests-arms-drugs-seizures-012-1713931.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798527723.0
-      },
-      {
-        "title": "बिहार एनकाउंटर फाइल्स 2026: कहीं ऑपरेशन लंगड़ा तो कहीं पिंडदान, किन मुठभेड़ों पर सम्राट-तेजस्वी आए आमने-सामने?",
-        "summary": "बिहार में 2026 के दौरान हत्या, लूट, रंगदारी और संगठित अपराध के आरोपियों के खिलाफ पुलिस और एसटीएफ की कई मुठभेड़ हुईं। प्रिंस उर्फ अभिजीत से लेकर मनेर के तीन अपराधियों और गया के गजनी तक कई आरोपी पुलिस की गोली से मारे गए।",
-        "link": "https://www.amarujala.com/bihar/patna/happy-new-year-2027-bihar-encounter-files-2026-full-and-half-encounters-bihar-police-tejashwi-yadav-cm-samrat-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798524855.0
-      },
-      {
-        "title": "बिहार: होटल में बीटेक छात्रा से दुष्कर्म, अश्लील वीडियो बनाकर करने लगा ब्लैकमेल; 20 हजार रुपये की मांग",
-        "summary": "मुजफ्फरपुर में 19 वर्षीय बीटेक छात्रा से दुष्कर्म और अश्लील वीडियो बनाकर ब्लैकमेल करने के आरोप में पुलिस ने 23 वर्षीय युवक को गिरफ्तार किया है। आरोपी के मोबाइल में अन्य लड़कियों की आपत्तिजनक तस्वीरें और वीडियो भी मिले…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-btech-girl-student-abuse-in-hotel-management-student-arrested-police-investigate-muzaffarpur-news-c-1-1-noi1376-5083233-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798522043.0
-      },
-      {
-        "title": "बिहार: पति ने हथौड़े से कूचकर गर्भवती पत्नी की हत्या की, वारदात के बाद खुद भी जहर खाकर जान देने की कोशिश",
-        "summary": "मधेपुरा के उदाकिशुनगंज में पति ने हथौड़े से हमला कर गर्भवती पत्नी सोनम खातून (24) की हत्या कर दी। वारदात के बाद उसने जहर खाकर जान देने की कोशिश की। पुलिस ने घटनास्थल से साक्ष्य जुटाकर जांच शुरू कर दी है।",
-        "link": "https://www.amarujala.com/bihar/kosi/husband-killed-pregnant-wife-with-hammer-attempts-suicide-madhepura-bihar-news-kosi-news-c-1-1-noi1373-5083229-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798521788.0
-      },
-      {
-        "title": "बिहार: सड़क किनारे मिला 38 वर्षीय मजदूर का शव, साथ काम करने वाले चालक पर शक",
-        "summary": "मुजफ्फरपुर के पारू में सड़क किनारे 38 वर्षीय मजदूर का शव मिलने से सनसनी फैल गई। परिजनों ने पैसों के लेनदेन के विवाद में साथ काम करने वाले चालक पर हत्या का आरोप लगाया है। पुलिस मामले की जांच में जुटी है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-suspicious-death-of-labour-died-family-says-murder-police-investigate-muzaffarpur-news-c-1-1-noi1376-5084998-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798518389.0
       }
     ],
     "market": [
       {
-        "title": "पति को वर्दी में देख भावुक हुईं पत्नी काजल, देवर की कामयाबी पर झूम उठीं भाभी नीतू कुमारी",
-        "summary": "ब‍िहार पटना के बिहटा में 96 नए गृह रक्षकों ने ली कर्तव्य की शपथ",
-        "link": "https://ndtv.in/career/bihar-patna-bihta-new-home-guards-passing-out-parade-emotional-moents-12526294#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798545831.0
+        "title": "शरद पवार की बायोपिक का फर्स्ट लुक जारी, सुप्रिया सुले हुईं भावुक; कहा- मेरे लिए वो हमेशा ‘बाबा’ रहेंगे",
+        "summary": "एनसीपी-एसपी (NCP-SP) के अध्यक्ष शरद पवार के जीवन पर एक फिल्म बन रही है, जिसका नाम 'मी शरद पवार' रखा गया है. सुप्रिया सुले ने इस फिल्म का फर्स्ट लुक जारी कर दिया है.",
+        "link": "https://www.tv9hindi.com/india/sharad-pawar-biopic-first-look-supriya-sule-emotional-post-4007591.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798616028.0
       },
       {
-        "title": "बिहार: बेगूसराय में आसमानी आफत ने उजाड़े दो गरीब परिवार, ठनका गिरने से छह भैंसों की मौत, 10 लाख तक का नुकसान",
-        "summary": "बेगूसराय के तेघड़ा प्रखंड स्थित मधुरापुर दियारा में ठनका गिरने से दो किसानों की छह भैंसों की मौत हो गई। हादसे में आठ से दस लाख रुपये के नुकसान का अनुमान है। जनप्रतिनिधियों ने प्रशासन से जल्द मुआवजे की मांग की है।",
-        "link": "https://www.amarujala.com/bihar/munger/calamity-from-the-sky-snatches-the-livelihood-of-poor-farmers-six-buffaloes-die-due-to-lightning-strike-beusarai-bihar-news-munger-news-c-1-1-noi1563-5083221-2026-12-29",
+        "title": "बिहार: भारत-अमेरिका व्यापार समझौते से चमकेगी कला, भागलपुर सिल्क मधुबनी पेंटिंग को मिलेगा ग्लोबल बाजार",
+        "summary": "भारत-अमेरिका अंतरिम व्यापार समझौते और भारत टेक्स 2027 से बिहार के पारंपरिक वस्त्र एवं हस्तशिल्प उद्योग को वैश्विक बाजार में नई पहचान मिलने की उम्मीद है। भागलपुर सिल्क, मधुबनी पेंटिंग और सुजनी कढ़ाई के निर्यात को बढ़ावा…",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-india-us-trade-deal-to-boost-local-crafts-bhagalpur-silk-and-madhubani-paintings-to-gain-access-2026-12-30",
         "source": "अमर उजाला",
-        "ts": 1798517259.0
+        "ts": 1798575246.0
       },
       {
         "title": "बिहार: छात्रा के बेहोश होने पर झाड़-फूंक करना पड़ा भारी, प्रभारी प्रधानाध्यापक तत्काल प्रभाव से सस्पेंड",
@@ -107,25 +107,53 @@
     ],
     "entertainment": [
       {
-        "title": "Khesari Lal Yadav Bhojpuri Song: नए साल के जश्न में छाया खेसारी लाल यादव का भोजपुरी गाना, 'खा के मुर्गा पीके बियर' ने मचाया धमाल",
-        "summary": "Khesari Lal Yadav Bhojpuri Song: खेसारी लाल यादव का गाना यूट्यूब पर 9 साल से मचा रहा धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/khesari-lal-yadav-bhojpuri-new-year-song-khake-murga-pike-beer-bola-happy-new-year-superhit-song-youtube-viral-again-on-youtube-12525889#publisher=newsstand",
+        "title": "भोजपुरी सॉन्ग 'दिलवा ले गईले राजा' ने यूट्यूब पर उड़ाया गर्दा, शिल्पी राज और नीलम गिरी का गाना 500 मिलियन पार",
+        "summary": "Dilwa Le Gaile Raja Bhojpuri Song: भोजपुरी सॉन्ग 'दिलवा ले गईले राजा' यूट्यूब पर 500 मिलियन पार, शिल्पी की आवाज, नीलम का डांस",
+        "link": "https://ndtv.in/bhojpuri-cinema/dilwa-le-gaile-raja-bhojpuri-song-crosses-500-million-views-on-youtube-shilpi-raj-voice-neelam-giri-dance-superhit-12529567#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798556981.0
+        "ts": 1798616221.0
       },
       {
-        "title": "64 साल पुरानी भोजपुरी फिल्म, विधवा विवाह की कहानी ने जीता था दिल, लता-रफी-ऊषा-सुमन कल्याणपुर जैसे सिंगर्स ने गाए 8 गाने, सभी आठ हुए सुपरहिट",
-        "summary": "भोजपुरी फिल्म गंगा मइया तोहे पियरी चढ़इबो को 8 सिंगर्स ने दी थी आवाज",
-        "link": "https://ndtv.in/bhojpuri-cinema/64-year-old-bhojpuri-film-widow-remarriage-centered-story-won-hearts-lata-rafi-usha-suman-singers-8-songs-all-became-superhit-12527225#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798556436.0
+        "title": "11 साल बाद फिल्म ‘सर्कल’ में नजर आएंगे आर माधवन और कंगना, पहला पोस्टर आउट, रिलीज डेट भी जान लें",
+        "summary": "Circle Release Date: आर माधवन और कंगना रनौत फिल्म 'सर्कल' का पहला पोस्टर आ गया है. फिल्म हिंदी, तमिल और तेलुगु भाषा में एक साथ रिलीज की जाएगी.",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/kangana-ranaut-r-madhavan-circle-first-poster-release-date-4007562.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798615217.0
       },
       {
-        "title": "Gunjan Singh Bhojpuri Song: गुंजन सिंह-सृष्टि भारती के रंगबाज गाने ने उड़ाया गर्दा, काजल कश्यप के डांस ने जीता दिल",
-        "summary": "Gunjan Singh Bhojpuri Song: गुंजन सिंह के नए भोजपुरी गाने ने उड़ाया गर्दा",
-        "link": "https://ndtv.in/bhojpuri-cinema/gunjan-singh-bhojpuri-song-rangbaaz-srishti-bharti-sang-kajal-kashyap-dance-won-hearts-on-youtube-12527079#publisher=newsstand",
+        "title": "Shilpi Raj Bhojpuri Song: शिल्पी राज की आवाज और प्रिया सोहानी के डांस का जबरदस्त तड़का, रिलीज होते ही छाया भोजपुरी सॉन्ग 'बिहार के रानी यूपी के राजा'",
+        "summary": "Shilpi Raj Bhojpuri Song: शिल्पी राज का भोजपुरी सॉन्ग 'बिहार के रानी यूपी के राजा' यूट्यूब पर मचा रहा धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-new-bhojpuri-song-bihar-ke-rani-up-ke-raja-wins-hearts-on-youtube-with-priya-sohani-dance-12528995#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798554543.0
+        "ts": 1798612046.0
+      },
+      {
+        "title": "Dal Chawal के आगे फीके हैं बिरयानी-पुलाव, भोजपुरी सॉन्ग 'दाल बनवनी भात बनवनी' में शालिनी-सोनल की की जुगलबंदी",
+        "summary": "Dal Chawal Bhojpuri Song: दाल बनवनी, भात बनवनी गाने में क्वीन शालिनी और कुमारी सोनल की आवाज का चला जादू",
+        "link": "https://ndtv.in/bollywood/dal-chawal-bhojpuri-song-daal-banawani-bhaat-banawani-by-queen-shalini-and-kumari-sonal-12528719#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798611016.0
+      },
+      {
+        "title": "हनुमान जयंती शोभायात्रा में 'जय हनुमान' का नारा लगाने वाला पुलिस कांस्टेबल सस्पेंड, वर्दी में भक्ति गाना गाते VIDEO बनाया",
+        "summary": "पुलिस कांस्टेबल शिवकुमार को सस्पेंड कर दिया गया है (फोटो- स्क्रीनग्रैब)",
+        "link": "https://ndtv.in/india/karnataka-mysuru-police-constable-suspended-for-jai-hanuman-slogan-singing-song-in-hanuman-jayanti-procession-make-video-12528863#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798604660.0
+      },
+      {
+        "title": "Kusha Kapila और स्वाति सचदेवा ने पुरुषों पर किया ऐसा कमेंट, मच गया बवाल! सोशल मीडिया पर लोगों ने लगाई क्लास",
+        "summary": "Kusha Kapila: मनोरंजन की दुनिया में अपने बेबाक अंदाज और मजाकिया टिप्पणियों के लिए पहचानी जाने वाली कुशा कपिला और स्टैंडअप कॉमेडियन स्वाति सचदेवा (Swati Sachdeva) इन दिनों एक नए विवाद को लेकर चर्चा में हैं। दरअसल सोशल…",
+        "link": "https://hindi.oneindia.com/news/entertainment/kusha-kapila-and-swati-sachdeva-comments-about-men-caused-stir-people-criticize-them-1714507.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798598108.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798574695.0
       },
       {
         "title": "King का ट्रेलर अचानक गायब, YouTube से हटाया गया वीडियो, शाहरुख खान के पोस्‍ट हुए डिलीट, मची हलचल",
@@ -139,7 +167,7 @@
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-29",
         "source": "अमर उजाला",
-        "ts": 1798518630.0
+        "ts": 1798524033.0
       },
       {
         "title": "पटना में आज: आचार्य किशोर कुणाल के नाम होगा जंक्शन का सब-वे, थिएटर फेस्टिवल का समापन; जानें अन्य आयोजन",
@@ -147,92 +175,78 @@
         "link": "https://www.amarujala.com/bihar/patna/patna-news-naming-ceremony-theatre-show-and-musical-night-among-today-s-events-2026-12-29",
         "source": "अमर उजाला",
         "ts": 1798515092.0
-      },
-      {
-        "title": "बिहार न्यूज: आचार्य किशोर कुणाल के नाम पर हुआ पटना जंक्शन के सब-वे का नामकरण, सीएम ने दी श्रद्धांजलि",
-        "summary": "आचार्य किशोर कुणाल की दूसरी पुण्यतिथि पर पटना जंक्शन के पेडेस्ट्रियन सब-वे का नाम बदलकर 'पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ' कर दिया गया।",
-        "link": "https://www.amarujala.com/bihar/acharya-kishor-kunal-second-death-anniversary-patna-junction-pedestrian-subway-renamed-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798514136.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 28 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-28",
-        "source": "अमर उजाला",
-        "ts": 1798437628.0
       }
     ],
     "politics": [
       {
-        "title": "सरकार का फोकस गरीब-मध्यम वर्ग पर, किफायती और सुविधाजनक हुई रेल यात्रा",
-        "summary": "रेल मंत्री अश्विनी वैष्णव ने संसद में बताया कि मोदी सरकार की प्राथमिकता गरीब और मध्यम वर्ग है, जिसके लिए भारतीय रेल आधुनिक, आरामदायक और किफायती यात्रा सुनिश्चित कर रही है। जनरल और स्लीपर कोच की क्षमता बढ़ाने, अमृत भारत…",
-        "link": "https://www.jagran.com/news/national-indian-railways-focuses-on-affordable-travel-for-middle-class-40485565.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798561661.0
-      },
-      {
-        "title": "राजकोट में खोया पर्स, पुणे में मिला…भारतीय फैन की ईमानदारी ने जीता किस खिलाड़ी का दिल",
-        "summary": "श्रीलंका के ऑलराउंडर जनित लियानागे के लिए भारत दौरा कभी ना भूल पाने वाला रहेगा क्योंकि राजकोट में उनका खोया पर्स पुणे में मिल गया. जानिए क्या है कहानी",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/sri-lankan-cricketer-janith-liyanage-thanks-indian-fan-after-founding-his-purse-in-rajkot-4007162.html",
+        "title": "Agni Dev Seven Tongues: काली, कराली और मनोजवा… जानें अग्नि देव की सात जिह्वाओं के नाम और उनका पौराणिक महत्व",
+        "summary": "हिंदू धर्म में किसी भी शुभ काम की शुरुआत अग्नि को साक्षी मानकर की जाती है. लेकिन क्या आप जानते हैं, मुण्डकोपनिषद् में अग्नि की इन सात लपलपाती हुई लपटों को अग्नि देव की सात जिह्वाएं कहा गया है.",
+        "link": "https://www.tv9hindi.com/religion/agni-dev-seven-tongues-names-kali-karali-upanishad-mythological-significance-4007458.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798560128.0
+        "ts": 1798617645.0
       },
       {
-        "title": "दो दिग्गज IT कंपनियों में नौकरियों को लेकर बड़े फैसले, IBM का अल्टीमेटम तो Microsoft का Paid Exit",
-        "summary": "ब्लाइंड के सीईओ सुंगुक मून (Sunguk Moon) ने बताया कि कर्मचारियों को यह फैसला लेने के लिए सिर्फ तीन हफ्ते का समय दिया गया था.",
-        "link": "https://ndtv.in/jobs/ibm-relocate-or-leave-ultimatum-microsoft-voluntary-exit-offer-60000-employees-2026-12527242#publisher=newsstand",
+        "title": "विजेंद्र हुड्डा की BJP में एंट्री पर विवाद, आपराधिक रिकॉर्ड सामने आने से मचा हड़कंप",
+        "summary": "विजेंद्र हुड्डा की बीजेपी में एंट्री पर गंभीर आपराधिक आरोपों के चलते विवाद खड़ा हो गया है.",
+        "link": "https://www.tv9hindi.com/videos/bjp-faces-backlash-over-bijender-hooda-entry-bike-bot-scam-allegations-4007609.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798616532.0
+      },
+      {
+        "title": "अयोध्या की महिमा तिवारी को सरकार से नहीं मिली स्कूटी, कांग्रेस नेता ने दिलाई..सपा नेता बोले-हम भी देंगे",
+        "summary": "महिमा तिवारी का कहना है कि वह महाविद्यालय में पहले स्थान पर रहीं. CM के कार्यक्रम में पहुंचने पर उन्हें सिर्फ टैबलेट देकर वापस कर दिया गया, जबकि उन्हें स्कूटी मिलने की उम्मीद थी.",
+        "link": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/ayodhya-topper-student-mahima-tiwari-why-not-received-scooty-education-dept-clears-sp-santosh-pandey-up-polls-2027-4007574.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798614698.0
+      },
+      {
+        "title": "बेगूसराय: पेड़ से फंदे के सहारे लटका मिला 26 वर्षीय युवक का शव, पास में खड़ी थी बाइक और बिजली के औजार",
+        "summary": "Four young children lose their father's shelter as electrician's body is found hanging from a tree begusarai bihar news",
+        "link": "https://www.amarujala.com/bihar/munger/four-young-children-lose-their-fathers-shelter-as-electricians-body-is-found-hanging-from-a-tree-begusarai-bihar-news-munger-news-c-1-1-noi1563-5086750-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798614642.0
+      },
+      {
+        "title": "बिहार: पांच महीने पहले हुई थी शादी, बगीचे में मिला BPSC शिक्षक का शव; सुसाइड नोट में लिखी पूरी कहानी",
+        "summary": "बिहार: जिस प्रेम में सुकून की उम्मीद थी, उसने आत्मा तक बिखेर दी... सुसाइड नोट में दर्द बयां कर BPSC शिक्षक ने दी थी जान",
+        "link": "https://www.amarujala.com/bihar/kosi/bihar-saharsa-news-bpsc-teacher-alok-kumar-ends-life-emotional-note-fsl-report-kosi-news-c-1-1-noi1476-5086734-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798613852.0
+      },
+      {
+        "title": "न्यू ईयर 2027: एक जनवरी को कहां मनाएं नया साल? बिहार के इन मंदिरों और पार्कों को कर लें लिस्ट में शामिल",
+        "summary": "नए साल 2027 पर समस्तीपुर में धार्मिक स्थलों और पिकनिक स्पॉट पर रौनक रहेगी। विद्यापतिधाम के उगना महादेव, बाबा थानेश्वर मंदिर, पूसा का जैव विविधता पार्क और प्रेम विहार पार्क लोगों के आकर्षण का प्रमुख केंद्र बनेंगे।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-new-year-special-temples-green-parks-and-family-picnics-samastipur-gets-ready-for-2027-celebrations-darbhanga-news-c-1-1-noi1561-5086730-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798611563.0
+      },
+      {
+        "title": "पालतू बंदर बजरंगी की याद में गाजियाबाद में बनेगा मंदिर, मौत से टूट गया परिवार, कहा- यादों में जिंदा रहेगा",
+        "summary": "इंसान और बेजुबान के अनूठे प्यार की मिसाल, गाजियाबाद में पालतू बंदर की मौत के बाद बन रहा है मंदिर.",
+        "link": "https://ndtv.in/zara-hatke/ghaziabad-man-mohit-chaudhary-builds-temple-pet-monkey-bajrangi-12529190#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798558100.0
+        "ts": 1798610313.0
       },
       {
-        "title": "सपम रंजन सिंह मणिपुर भाजपा के नए प्रदेश अध्यक्ष बने, बीरेन सिंह को चुनाव अभियान समिति की कमान",
-        "summary": "भाजपा ने अगले साल होने वाले विधानसभा चुनाव से पहले मणिपुर में सपम रंजन सिंह को नया प्रदेश अध्यक्ष नियुक्त किया है। वहीं, पूर्व मुख्यमंत्री एन. बीरेन सिंह को चुनाव अभियान समिति का अध्यक्ष बनाया गया है।",
-        "link": "https://www.jagran.com/news/national-s-ranjan-singh-appointed-manipur-bjp-president-biren-singh-to-lead-campaign-40485511.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798558087.0
-      },
-      {
-        "title": "पूर्णिया में 26000 एकड़ में बसेगी नई टाउनशिप, एक्सप्रेसवे और एयरपोर्ट से होगी पास",
-        "summary": "Purnia Satellite Township",
-        "link": "https://ndtv.in/utility-news/purnia-satellite-township-spanning-26000-acres-will-be-established-located-near-an-patna-expressway-and-an-airport-12527361#publisher=newsstand",
+        "title": "IPS स्वीटी सहरावत मुजफ्फरपुर SSP, द‍िल्‍ली पुल‍िस अफसर प‍िता की मौत, नए साल पर बड़ी ज‍िम्‍मेदारी",
+        "summary": "IPS स्वीटी सहरावत SSP मुजफ्फरपुर ब‍िहार की सक्‍सेस स्‍टोरी",
+        "link": "https://ndtv.in/career/ips-sweety-sahrawat-success-story-muzaffarpur-ssp-bihar-police-transfer-12529180#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798557730.0
+        "ts": 1798610150.0
       },
       {
-        "title": "मणिपुर को छोड़कर देशभर में जनगणना का पहला चरण पूरा, 10 जनवरी से खुलेगी स्व-गणना विंडो",
-        "summary": "देशभर में जनगणना-2027 का पहला चरण मणिपुर को छोड़कर सभी राज्यों में पूरा हो गया है, जिसमें नागरिकों की आवासीय जानकारी दर्ज की गई है।",
-        "link": "https://www.jagran.com/news/national-india-census-2027-first-phase-complete-selfenumeration-option-40485463.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798556246.0
+        "title": "न्यू ईयर 2027: नए साल पर घूमने का है प्लान? गोवा-अंडमान छोड़िए, बिहार की इन पांच जगहों पर मिलेगा फुल एडवेंचर",
+        "summary": "नए साल पर गोवा-अंडमान जाने के बजाय पश्चिम चंपारण के पर्यटन स्थलों की सैर कर सकते हैं। यहां वाल्मीकि टाइगर रिजर्व में जंगल सफारी, अमवामन में वाटर स्पोर्ट्स, भिखना ठोड़ी में प्राकृतिक खूबसूरती और नंदनगढ़ में इतिहास देखने…",
+        "link": "https://www.amarujala.com/bihar/experience-full-on-adventure-at-these-five-places-in-bihar-this-new-year-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798610052.0
       },
       {
-        "title": "देश में 2022 से अब तक 33 चीतों की हुई मौत, जांच के लिए नहीं हुई ऑडिट",
-        "summary": "भारत में 'प्रोजेक्ट चीता' के तहत सितंबर 2022 से अब तक 33 चीतों की मौत हो चुकी है, जिसमें 12 मौतों का कारण अज्ञात है। सरकार ने स्वीकार किया कि इन मौतों की जांच के लिए कोई स्वतंत्र पशु चिकित्सा ऑडिट नहीं कराया गया।",
-        "link": "https://www.jagran.com/news/national-project-cheetah-33-deaths-since-2022-no-independent-audit-done-40485455.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798556015.0
-      },
-      {
-        "title": "Bihar News: जल संरक्षण में बिहार के चार जिलों को राष्ट्रीय सम्मान, राष्ट्रपति द्रौपदी मुर्मु ने किया सम्मानित",
-        "summary": "पूर्वी चंपारण, सारण, भोजपुर और मुजफ्फरपुर ने राष्ट्रीय जल पुरस्कारों में JSJB 2.0 सम्मान अर्जित किया, जो समुदाय-आधारित जल संरक्षण को मान्यता देता है।",
-        "link": "https://hindi.oneindia.com/news/india/bihar-districts-win-national-water-award-jsjb-2-0-recognition-012-1714219.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798549278.0
-      },
-      {
-        "title": "Year Ender 2026: कहीं सत्ता बदली, कहीं गठबंधन टूटा; बंगाल से बिहार तक इन 10 घटनाओं ने बदल दी भारतीय राजनीति",
-        "summary": "साल 2026 भारतीय राजनीति के लिए कई बड़े बदलाव लेकर आया। कहीं सालों से सत्ता में बैठी सरकार को चुनाव में हार का सामना करना पड़ा, तो कहीं पहली बार किसी नई पार्टी ने सरकार बनाने का रास्ता साफ किया। पश्चिम",
-        "link": "https://hindi.oneindia.com/news/india/year-ender-2026-india-top-10-political-events-bjp-bengal-vijay-nitish-kumar-women-reservation-sir-1714203.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798548999.0
-      },
-      {
-        "title": "कल का मौसम: दिल्ली-NCR में बर्फीली हवाएं, यूपी-बिहार में घना कोहरा, हिमाचल-उत्तराखंड में बारिश-बर्फबारी का अलर्ट",
-        "summary": "कल का मौसम: जानिए कहां होगी बारिश, कहां ठंड Weather Update",
-        "link": "https://ndtv.in/india/weather-update-kal-ka-mausam-30-december-2026-delhi-ncr-cold-wave-dense-fog-alert-in-up-bihar-rain-snowfall-uttarakhand-12526496#publisher=newsstand",
+        "title": "बच्चा गाली देना सीख गया है तो क्या करें? Parenting Expert ने बताया कैसे छुड़ाएं गलत आदत",
+        "summary": "बच्चे की गाली देने की आदत कैसे छुड़ाएं?",
+        "link": "https://ndtv.in/lifestyle/bacche-ki-gaali-dene-ki-aadat-kaise-chhode-what-to-do-if-child-use-bad-words-know-from-parenting-expert-12514654#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798547288.0
+        "ts": 1798609330.0
       }
     ]
   }
