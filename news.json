@@ -1,22 +1,29 @@
 {
-  "updated_at": "2026-12-31T14:00:09+05:30",
+  "updated_at": "2026-12-31T22:11:09+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "US: जेल से निकलते ही भारतीय शख्स अरेस्ट, अब देश से निकालने की तैयारी; जानें पूरा मामला",
-        "summary": "अमेरिका में एक भारतीय शख्स जेल से निकलते ही फिर अरेस्ट हो गया. उसे अमेरिकी आव्रजन और सीमा शुल्क प्रवर्तन (ICE) ने गिरफ्तार किया है और अब उसे देश से निकालने की तैयारी चल रही है.",
-        "link": "https://www.tv9hindi.com/world/us-authorities-arrest-28-year-old-indian-convicted-of-child-cruelty-4008652.html",
+        "title": "पुरुष स्टाफ पर कमेंट कर बुरी फंसी कुशा कपिला, अब मांगी माफी, कहा- ‘मुझे रेप की धमकियां मिल रहीं…’",
+        "summary": "कुशा कपिला ने पुरुष स्टाफ पर मजाक में कमेंट कर दिया था, जिसके बाद उन्हें काफी ट्रोल किया गया. अब कुशा ने अपनी गलती मान ली है और सभी से इसके लिए माफी मांगी है.",
+        "link": "https://www.tv9hindi.com/entertainment/ott/kusha-kapila-apologises-for-comment-on-male-staff-receives-rape-and-death-threats-4009117.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798704895.0
+        "ts": 1798731721.0
       },
       {
-        "title": "बेटे को मिल रही थी जानलेवा धमकी, उसकी जगह सो गए पिता; बदमाशों ने गोली मारकर की हत्या, समस्तीपुर की घटना",
-        "summary": "बेटे को बचाने के लिए उसकी जगह सोए पिता, रात में गोली मारकर हत्या",
-        "link": "https://ndtv.in/bihar-news/samastipur-murder-father-shot-dead-sleeping-in-son-place-loan-dispute-death-threat-bihar-crime-12534039#publisher=newsstand",
+        "title": "2026 में FSSAI का एक्शन: 8.25 लाख प्रतिष्ठानों पर छापामारी, 4497 लाइसेंस किए निलंबित",
+        "summary": "खाद्य सुरक्षा नियामक FSSAI ने 2026 में खाद्य सुरक्षा को मजबूत करने के लिए 8.25 लाख प्रतिष्ठानों पर छापेमारी की, जिसमें 647 करोड़ रुपये का स्टॉक जब्त किया गया और 4,497 लाइसेंस निलंबित किए गए।",
+        "link": "https://www.jagran.com/news/national-fssais-2026-crackdown-825-lakh-raids-4497-licenses-suspended-40487557.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798730169.0
+      },
+      {
+        "title": "कैंसर नहीं था फिर भी दी 5 कीमोथेरेपी! 54 से 25 किलो रह गया बच्चे का वजन, अब जांच के आदेश",
+        "summary": "गुजरात में एक बच्चे और उसकी मां के साथ कैंसर के नाम पर बहुत बड़ा फ्रॉड हुआ है.",
+        "link": "https://ndtv.in/india/gujarat-chemotherapy-given-5-times-on-pretext-of-cancer-child-weight-reduced-from-54-to-25-kg-now-cancer-not-found-in-test-12535248#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798704430.0
+        "ts": 1798720728.0
       },
       {
         "title": "बिहार: रात में खाया कटहल-चावल, कुछ घंटे बाद मच गई चीख-पुकार; एक ही परिवार के तीन लोगों की मौत; चौथा गंभीर",
@@ -26,25 +33,11 @@
         "ts": 1798700135.0
       },
       {
-        "title": "'व्हाट्सएप पर 50 लोगों का फैंटेसी वर्ल्ड', केरलम में कपल-स्वैपिंग रैकेट का पर्दाफाश; 4 गिरफ्तार",
-        "summary": "केरलम के कोच्चि में एक 'कपल-स्वैपिंग' रैकेट का भंडाफोड़ हुआ है, जिसमें जबरन वेश्यावृत्ति के आरोप में चार लोगों को गिरफ्तार किया गया है।",
-        "link": "https://www.jagran.com/news/national-fantasy-world-of-50-people-on-whatsapp-couple-swapping-racket-busted-in-keralam-4-arrested-in-kochi-40486996.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798698764.0
-      },
-      {
         "title": "न्यू ईयर 2027: नए साल पर गुलजार होगा किशनगंज का नेहरू शांति पार्क, नेपाल-बंगाल से भी पहुंचेंगे सैलानी",
         "summary": "नववर्ष 2027 पर किशनगंज के नेहरू शांति पार्क में सैलानियों की भारी भीड़ उमड़ने की उम्मीद है। नेपाल और पश्चिम बंगाल से भी लोग पहुंचेंगे। सुरक्षा के लिए पुलिस दीदी और पुलिस भैया की टीम गश्त कर रही है।",
         "link": "https://www.amarujala.com/bihar/kishanganj-s-nehru-shanti-park-to-buzz-with-activity-visitors-expected-from-nepal-and-bengal-as-well-2026-12-31",
         "source": "अमर उजाला",
         "ts": 1798694896.0
-      },
-      {
-        "title": "बेंगलुरु: वकीलों के साथ मारपीट के आरोप में इंस्पेक्टर समेत 4 पुलिसकर्मी सस्पेंड, FIR में देरी पर हुआ था विवाद",
-        "summary": "बेंगलुरु में वकीलों से मारपीट के आरोप में केआर पुरम थाने के इंस्पेक्टर समेत चार पुलिसकर्मियों को निलंबित किया गया है। यह कार्रवाई संपत्ति विवाद में एफआईआर दर्ज करने में देरी को लेकर हुए विवाद और वकीलों के विरोध प्रदर्शन…",
-        "link": "https://www.jagran.com/news/national-bengaluru-4-cops-suspended-after-clash-with-lawyers-40486945.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798694320.0
       },
       {
         "title": "मुंगेर में नए साल का जश्न: ऋषिकुंड से भीमबांध तक उमड़ेगी भीड़, सुरक्षा में तैनात रहेंगे 750 पुलिसकर्मी",
@@ -61,27 +54,34 @@
         "ts": 1798688768.0
       },
       {
+        "title": "बिहार न्यूज: बुजुर्ग की मौत के बाद भड़का आक्रोश, दो जगह सड़क जाम कर टायर जलाए; पुलिस के खिलाफ नारेबाजी",
+        "summary": "जमीन विवाद में हुई हिंसक झड़प के बाद घायल बुजुर्ग की मौत से गांव में तनाव और नाराजगी का माहौल है। परिजनों और ग्रामीणों ने पुलिस पर कार्रवाई में देरी का आरोप लगाते हुए विरोध प्रदर्शन किया।",
+        "link": "https://www.amarujala.com/bihar/darbhanga/bihar-crime-news-samastipur-elderly-man-death-land-dispute-protest-darbhanga-news-c-1-1-noi1561-5091694-2026-12-31",
+        "source": "अमर उजाला",
+        "ts": 1798687164.0
+      },
+      {
+        "title": "बिहार न्यूज: दियारा की झाड़ियों में मिला विवाहिता का शव, पति समेत ससुराल के आठ लोगों पर हत्या का आरोप",
+        "summary": "दियारा क्षेत्र में झाड़ियों के बीच शव मिलने के बाद इलाके में चर्चा फैल गई। मृतका के मायके वालों ने ससुराल पक्ष पर गंभीर आरोप लगाए हैं।",
+        "link": "https://www.amarujala.com/bihar/gopalganj-married-woman-body-recovered-husband-eight-accused-2026-12-31",
+        "source": "अमर उजाला",
+        "ts": 1798680436.0
+      },
+      {
         "title": "बिहार में इंजीनियर के 5 ठिकानों पर SVU का छापा, घर-दफ्तर में क्या मिला?",
         "summary": "बिहार के मधेपुरा में आय से अधिक संपत्ति के मामले में विशेष निगरानी इकाई (SVU) ने ग्रामीण कार्य विभाग के कार्यपालक अभियंता तेजप्रताप के खिलाफ कार्रवाई की है. बुधवार को SVU की टीम ने उनके पांच ठिकानों पर एक साथ छापेमारी…",
         "link": "https://www.abplive.com/states/bihar/bihar-svu-raid-executive-engineer-disproportionate-assets-madhepura-3233719",
         "source": "ABP लाइव",
         "ts": 1798632762.0
-      },
-      {
-        "title": "बिहार: मधेपुरा में इंजीनियर तेजप्रताप के ठिकानों पर SVU की रेड, आय से अधिक संपत्ति मामले में पांच जगह छापेमारी",
-        "summary": "मधेपुरा में आय से अधिक संपत्ति अर्जित करने के आरोप में ग्रामीण कार्य विभाग के कार्यपालक अभियंता तेजप्रताप के ठिकानों पर एसवीयू ने छापेमारी की। आवास और कार्यालय की तलाशी में कोई आपत्तिजनक सामान नहीं मिला। पांच स्थानों पर…",
-        "link": "https://www.amarujala.com/bihar/kosi/vigilance-raid-on-rwd-engineer-tejpratap-in-assets-case-madhepura-bihar-news-kosi-news-c-1-1-noi1373-5086756-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798615793.0
       }
     ],
     "market": [
       {
-        "title": "बिहार: बाहर ‘टू-लेट’ का बोर्ड, अंदर देह व्यापार का धंधा; रेलवे कर्मचारी की पत्नी निकली मास्टरमाइंड; नालंदा से अरेस्ट",
-        "summary": "पुलिस की जांच में सामने आया है कि इस धंधे में महिलाओं को काम दिलाने का झांसा देकर फंसाया जाता था. आरोप है कि नेटवर्क से जुड़ा अजीत कुमार ब्यूटी पार्लर की दुकानों के आसपास लड़कियों की तलाश करता था.",
-        "link": "https://www.tv9hindi.com/state/bihar/nalanda-hilsa-girls-racket-railway-employee-wife-mastermind-to-let-board-4008609.html",
+        "title": "साल के आखिरी दिन सोने-चांदी की कीमतों में मामूली उछाल, सर्राफा बाजार में इतने रहे दाम",
+        "summary": "साल 2026 के आखिरी कारोबारी दिन यानी 31 दिसंबर को सोने और चांदी की कीमतों में तेजी दर्ज की गई. दिल्ली के सर्राफा बाजार में सोना ₹700 बढ़कर ₹1,27,600 प्रति 10 ग्राम हो गया.",
+        "link": "https://www.tv9hindi.com/business/gold-silver-price-31-december-2026-gold-silver-rates-rise-4009095.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798702905.0
+        "ts": 1798729155.0
       },
       {
         "title": "नववर्ष 2027: पटना में नए साल पर कहां घूमें, क्या-क्या है विकल्प? जानें टिकट की कीमत और प्रशासन की तैयारी",
@@ -91,18 +91,11 @@
         "ts": 1798701572.0
       },
       {
-        "title": "बिहार के वैशाली में औद्योगिक शहर के विस्‍तार को मंजूरी, महुआ-जंदाहा-राजापाकर में 2600 करोड़ की जमीन पर लगेंगे उद्योग, मिलेंगे रोजगार",
-        "summary": "वैशाली में 3,293 एकड़ में फैलेगा जंदाहा-महुआ-राजापाकर औद्योगिक क्षेत्र",
-        "link": "https://ndtv.in/business-news/bihar-vaishali-industrial-area-expansion-2050-acre-land-acquisition-rs-2606-crore-samrat-choudhary-cabinet-jandaha-mahua-rajapakar-biada-3293-acre-12530459#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798692441.0
-      },
-      {
-        "title": "ट्यूशन पढ़ाकर निकाला पढ़ाई का खर्च, अब मिला गोल्ड मेडल; मधुबनी की सोनाली ने कोलकाता में किया कमाल",
-        "summary": "मधुबनी की लड़की ने हिंदी में हासिल किया गोल्ड मेडल",
-        "link": "https://ndtv.in/education/madhubani-girl-sonali-jha-gold-medal-rabindra-bharati-university-ma-hindi-tuition-struggle-12533260#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798691843.0
+        "title": "नए साल पर कांपेंगे बिहार के लोग, 7 दिन तक बढ़ेगी ठंड और कनकनी",
+        "summary": "बिहार में साल 2026 की विदाई के साथ ठंड का असर बढ़ने लगा है. नए साल 2027 की शुरुआत कड़ाके की ठंड के साथ होने वाली है. साल के अंतिम दिन, 31 दिसंबर को राज्य में सर्द पछुआ हवा चल रही है. इसके कारण दिन और रात के तापमान में…",
+        "link": "https://www.abplive.com/states/bihar/bihar-weather-cold-wave-dense-fog-alert-14-districts-31-december-new-year-2027-ann-3233909",
+        "source": "ABP लाइव",
+        "ts": 1798690041.0
       },
       {
         "title": "Aaj Ka Mausam 31 December: दिल्ली-UP-बिहार में घने कोहरे का अलर्ट, पहाड़ों पर बर्फबारी-जानें 10 राज्यों का हाल",
@@ -140,62 +133,62 @@
         "ts": 1798623031.0
       },
       {
-        "title": "बिहार: नववर्ष पर लखीसराय के चार प्रमुख स्थलों पर उमड़ेगा जनसैलाब, आस्था से पर्यटन तक दिखेगा उत्सवी नजारा",
-        "summary": "नववर्ष 2027 के स्वागत को लेकर लखीसराय के चार प्रमुख धार्मिक एवं पर्यटन स्थलों पर श्रद्धालुओं और पर्यटकों की भारी भीड़ उमड़ने की संभावना है। अशोकधाम, मां बाला त्रिपुरसुंदरी मंदिर, श्रृंगीऋषि धाम और लाली पहाड़ी पर विशेष…",
-        "link": "https://www.amarujala.com/bihar/munger/lakhisarai-new-year-tourist-places-crowd-munger-news-c-1-1-noi1517-5087180-2026-12-30",
+        "title": "बिहार: भारत-अमेरिका व्यापार समझौते से चमकेगी कला, भागलपुर सिल्क मधुबनी पेंटिंग को मिलेगा ग्लोबल बाजार",
+        "summary": "भारत-अमेरिका अंतरिम व्यापार समझौते और भारत टेक्स 2027 से बिहार के पारंपरिक वस्त्र एवं हस्तशिल्प उद्योग को वैश्विक बाजार में नई पहचान मिलने की उम्मीद है। भागलपुर सिल्क, मधुबनी पेंटिंग और सुजनी कढ़ाई के निर्यात को बढ़ावा…",
+        "link": "https://www.amarujala.com/bihar/patna/bihar-india-us-trade-deal-to-boost-local-crafts-bhagalpur-silk-and-madhubani-paintings-to-gain-access-2026-12-30",
         "source": "अमर उजाला",
-        "ts": 1798588402.0
+        "ts": 1798575246.0
+      },
+      {
+        "title": "बिहार: छात्रा के बेहोश होने पर झाड़-फूंक करना पड़ा भारी, प्रभारी प्रधानाध्यापक तत्काल प्रभाव से सस्पेंड",
+        "summary": "बिहार न्यूज: बेहोश छात्रा के बीच झाड़-फूंक करना पड़ा भारी, प्रभारी प्रधानाध्यापक सुमरेंद्र कुमार सिंह निलंबित",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-headmaster-suspended-for-jhad-phoonk-on-unconscious-student-viral-video-muzaffarpur-news-c-1-1-noi1236-5079918-2026-12-28",
+        "source": "अमर उजाला",
+        "ts": 1798429568.0
       }
     ],
     "entertainment": [
       {
-        "title": "Varanasi: महेश बाबू और प्रियंका चोपड़ा की ‘वाराणसी’ का एक्शन सीक्वेंस लीक हो गया?",
-        "summary": "Varanasi: एस.एस राजामौली की 'वाराणसी' अगले साल रिलीज होगी, जिसकी शूटिंग पहले ही कंप्लीट हो चुकी है. अब बारी है नए अपडेट की, पर क्या सच में एक्शन सीक्वेंस लीक हो गया है.",
-        "link": "https://www.tv9hindi.com/entertainment/south-cinema/varanasi-mahesh-babu-and-priyanka-chopra-action-sequence-leak-online-heres-fact-check-4008657.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798705088.0
-      },
-      {
-        "title": "Patna Golghar: फिर गुलजार होगा पटना का गोलघर, 18 महीने में बदलेगी तस्वीर; लेजर शो भी होगा",
-        "summary": "करीब 250 साल पुराने गोलघर का इस्तेमाल कभी अनाज भंडारण के लिए किया जाता था. 1770 के भीषण अकाल के बाद ईस्ट इंडिया कंपनी ने इसका निर्माण कराया था.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-golghar-renovation-laser-light-show-open-air-theatre-4008661.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798704788.0
-      },
-      {
-        "title": "नीतू कपूर की दुबई पार्टी पर विवाद, पाकिस्तानी एक्टर के साथ शिरकत से उठे सवाल",
-        "summary": "अभिनेत्री नीतू कपूर की दुबई में पाकिस्तानी कलाकार हुमायूं सईद के साथ पार्टी करने पर विवाद छिड़ गया है.",
-        "link": "https://www.tv9hindi.com/videos/neetu-kapoor-dubai-party-controversy-pakistani-actor-humayun-saeed-bollywood-news-backlash-4008667.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798704597.0
-      },
-      {
-        "title": "Arvind Akela Kallu Dulha 420 Trailer: दूल्हा 420 बने अरविंद अकेला कल्लू, ब्याह लाए तीन दुल्हनिया, भोजपुरी फिल्म के ट्रेलर की धूम",
-        "summary": "Arvind Akela Kallu Dulha 420 Trailer: दूल्हा 420 बने अरविंद अकेला कल्लू, ब्याह लाए तीन दुल्हनिया",
-        "link": "https://ndtv.in/bhojpuri-cinema/dulha-420-trailer-arvind-akela-kallu-dulha-420-trailer-released-actor-married-3-girls-in-bhojpuri-movie-trailer-12530253#publisher=newsstand",
+        "title": "फिल्म के लिए घटाया वजन, बनाए शानदार एब्स, फिर बिगड़ गया शरीर का बैलेंस, अजय देवगन की साली ने सुनाई आपबीती",
+        "summary": "फिल्म के लिए घटाया वजन, बनाए शानदार एब्स, फिर बिगड़ गया शरीर का बैलेंस",
+        "link": "https://ndtv.in/bollywood/tanishaa-mukerji-lost-weight-and-built-abs-for-neil-n-nikki-but-what-happened-next-left-her-worried-12535761#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798703573.0
+        "ts": 1798728723.0
       },
       {
-        "title": "Srishti Bharti Bhojpuri Song: नीलम गिरी के भोजपुरी सॉन्ग 'सइयां जानी जा परदेश' में पति से बिछड़ने का छलका दर्द, सृष्टि भारती की सुरीली आवाज का चला जादू",
-        "summary": "Srishti Bharti Bhojpuri Song: नीलम गिरी का भोजपुरी सॉन्ग 'सइयां जानी जा परदेश' रिलीज, सृष्टि भारती की आवाज ने जीता फैंस का दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/neelam-giri-bhojpuri-song-saiyaan-jani-ja-pardes-srishti-bharti-melodious-voice-did-magic-on-youtube-12533339#publisher=newsstand",
+        "title": "भोजपुरी सिनेमा की वो 5 फिल्में, जिनका बजट है बॉलीवुड की फिल्मों से ज्यादा, सिनेमाघरों में की बंपर कमाई",
+        "summary": "भोजपुरी सिनेमा की वो 5 फिल्में, जिनका बजट है बॉलीवुड की फिल्मों से ज्यादा",
+        "link": "https://ndtv.in/bhojpuri-cinema/rang-de-basanti-to-sangharsh-2-five-bhojpuri-films-with-budgets-higher-than-those-of-bollywood-movies-12535391#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798703260.0
+        "ts": 1798722986.0
       },
       {
-        "title": "भोजपुरी इंडस्ट्री में 20-25 दिनों में होती पूरी शूटिंग, कम समय में अच्छे काम का दवाब, एक्ट्रेस ने खोला राज",
-        "summary": "भोजपुर की जानी-मानी एक्ट्रेस हैं रानी चटर्जी",
-        "link": "https://ndtv.in/bollywood/shooting-in-the-bhojpuri-industry-is-completed-in-20-25-days-an-actress-reveals-the-secret-behind-the-pressure-to-deliver-quality-work-within-a-short-12529761#publisher=newsstand",
+        "title": "भोजपुरी रंग में रंगा बॉलीवुड का गाना, अजय देवगन-रवि किशन समेत 6 सितारों ने मचाई धूम, नीलकमल सिंह-ममता शर्मा की आवाज में बना सुपरहिट",
+        "summary": "भोजपुरी गाने पर झूमे बॉलीवुड के 6 सितारे, चटनी गाने पर मचाई धूम",
+        "link": "https://ndtv.in/bollywood/bhojpuri-inspied-superhit-song-ajay-devgn-ravi-kishan-riteish-deshmukh-and-4-other-stars-neelkamal-singh-mamta-sharma-voice-evergreen-12535247#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798702942.0
+        "ts": 1798722332.0
       },
       {
-        "title": "खइके पान बनारस वाला का भोजपुरी गाना यूट्यूब पर छाया, रितेश पांडे की आवाज ने जीता दिल",
-        "summary": "खइके पान बनारस वाला का भोजपुरी गाना, रितेश पांडे और श्वेता म्हारा की आवाज में हिट",
-        "link": "https://ndtv.in/bhojpuri-cinema/khaike-pan-banaras-wala-bhojpuri-song-of-amitabh-bachchan-don-khaike-pan-banaras-wala-ritesh-pandey-shweta-ka-naya-bhojpuri-gana-12533606#publisher=newsstand",
+        "title": "New Year Party Songs: न्यू ईयर पार्टी में बजा दें ये गाने, पंजाबी से लेकर भोजपुरी और हरियाणवी गानों तक की बीट्स पर झूम उठेंगे मेहमान",
+        "summary": "न्यू ईयर पार्टी में चाहिए फुल धमाल? पंजाबी, हरियाणवी और भोजपुरी के ये गाने बना देंगे माहौल",
+        "link": "https://ndtv.in/bollywood/party-dance-songs-new-year-party-songs-bhojpuri-dance-songs-haryanvi-songs-party-songs-pawan-singh-sapna-chaudhary-12535198#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798702328.0
+        "ts": 1798720239.0
+      },
+      {
+        "title": "Cheer Deb Bhojpuri Song: भोजपुरी सॉन्ग 'चीर देब' की धूम, भोजपुरी मूवी 'भाग्य कलश' में देवरानी-जेठानी की जंग, अलका-अनामिका की छाई आवाज",
+        "summary": "Cheer Deb Bhojpuri Song: भोजपुरी सॉन्ग 'चीर देब' रिलीज, 'भाग्य कलश' फिल्म में देवरानी जेठानी की नोकझोंक",
+        "link": "https://ndtv.in/bhojpuri-cinema/cheer-deb-bhojpuri-song-released-bhagya-kalash-film-devrani-jethani-fight-dance-viral-on-bhagya-kalash-toshi-dwivedi-anuradha-yadav-12520535#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798708965.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-31",
+        "source": "अमर उजाला",
+        "ts": 1798691453.0
       },
       {
         "title": "बिहार: बेगूसराय में शाहरुख खान की फिल्म किंग के पोस्टर फाड़े, अम्बे टॉकीज में विहिप-बजरंग दल का हंगामा",
@@ -205,11 +198,11 @@
         "ts": 1798688486.0
       },
       {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-31",
+        "title": "बिहार: हिमालय पार कर नागी-नकटी पहुंचते हैं प्रवासी पक्षी, अब डॉक्यूमेंट्री में दिखेगी इनकी कहानी",
+        "summary": "Bihar News: हिमालय की दुर्गम चोटियों को पार कर जमुई पहुंचते हैं राजहंस, प्रवासी पक्षियों की अनूठी गाथा पर बनी डॉक्यूमेंट्री का ट्रेलर जारी",
+        "link": "https://www.amarujala.com/bihar/munger/bihar-news-rajhans-documentary-trailer-released-nagi-nakti-migratory-birds-in-jamui-news-munger-news-c-1-1-noi1245-5090725-2026-12-31",
         "source": "अमर उजाला",
-        "ts": 1798660835.0
+        "ts": 1798666528.0
       },
       {
         "title": "महाबोधि मंदिर में अनोखी साधना, जांघ की हड्डी से बना वाद्ययंत्र बजा रहीं महिलाएं",
@@ -217,78 +210,85 @@
         "link": "https://www.abplive.com/states/bihar/bodh-gaya-mahabodhi-temple-tibetan-tantric-practice-bihar-ann-3233692",
         "source": "ABP लाइव",
         "ts": 1798629537.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 30 दिसंबर के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-30",
+        "source": "अमर उजाला",
+        "ts": 1798610428.0
       }
     ],
     "politics": [
       {
-        "title": "सपा का कांग्रेस की IT सेल पर अखिलेश के खिलाफ दुष्प्रचार का आरोप, प्रियंका को सौंपे 90 पेज के सबूत",
-        "summary": "सपा ने कांग्रेस की IT सेल पर अखिलेश यादव के खिलाफ निगेटिव कैंपेन चलाने का आरोप लगाया. प्रियंका गांधी को 84 पोस्ट-अकाउंट के सबूत वाला 90 पेज का दस्तावेज भी सौंप गया है.",
-        "link": "https://www.tv9hindi.com/elections/assembly-election/uttar-pradesh-vidhan-sabha-chunav/samajwadi-party-akhilesh-yadav-congress-it-cell-negative-campaign-priyanka-gandhi-4008658.html",
+        "title": "दिल्ली से त्रिपुरा तक 5 हाई कोर्ट को मिले नए चीफ जस्टिस; चार जजों का दूसरे राज्यों में तबादला",
+        "summary": "देश के 5 हाई कोर्ट को नए चीफ जस्टिस मिले हैं. पटना हाई कोर्ट के जस्टिस सुधीर सिंह को उत्तराखंड उच्च न्यायालय का कमान मिला है. केंद्रीय कानून मंत्री अर्जुनराम मेघवाल ने इन नियुक्तियों की जानकारी दी.",
+        "link": "https://www.tv9hindi.com/india/new-chief-justices-appointed-to-5-high-courts-delhi-telangana-gujarat-tripura-uttarakhand-4009066.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798704510.0
+        "ts": 1798731927.0
       },
       {
-        "title": "IIT-ISM धनबाद को जियोलॉजी और स्ट्रेटिग्राफी श्रेणी में ग्लोबली 142वीं रैंक, देश में पहला स्थान",
-        "summary": "IIT-ISM धनबाद जियोलॉजी-स्ट्रेटिग्राफी श्रेणी में देश का शीर्ष स्थान बन गया है. तो वहीं संस्थान को इस श्रेणी में ग्लोबली 142वीं रैंक मिली है. स्कॉलरलीइंडेक्स ने ये रैंकिंग जारी की है.",
-        "link": "https://www.tv9hindi.com/education/iit-ism-dhanbad-ranked-142nd-globally-in-the-geology-and-stratigraphy-category-4008574.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798703634.0
-      },
-      {
-        "title": "बिजनेस क्लास का टिकट खरीदा, फ्लाइट में मिली इकोनॉमी की मिडिल सीट... पैसेंजर ने उठाए सवाल, IndiGo ने दी सफाई",
-        "summary": "इंडिगो के एक यात्री ने आरोप लगाया कि बिजनेस क्लास का टिकट खरीदने के बावजूद उन्हें मुंबई से फुकेत की फ्लाइट में इकोनॉमी की मिडिल सीट पर बैठाया गया. एयरलाइन ने सफाई दी कि बुकिंग में कोई बदलाव नहीं हुआ था.",
-        "link": "https://ndtv.in/india/indigo-passenger-claims-downgrade-from-business-to-economy-on-phuket-flight-12533796#publisher=newsstand",
+        "title": "बिहार के सरकारी अस्पताल में 'मुन्नाभाई' कांड! 10वीं का छात्र कर रहा था मरीजों का एक्स-रे, सिविल सर्जन भी हैरान",
+        "summary": "बिहार के मधेपुरा में सरकारी अस्पताल की बड़ी लापरवाही सामने आई है",
+        "link": "https://ndtv.in/bihar-news/bihar-munnabhai-episode-government-hospital-10th-grade-student-was-performing-x-rays-on-patients-even-civil-surgeon-left-stunned-12535928#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798700486.0
+        "ts": 1798731595.0
       },
       {
-        "title": "New Year 2027 Health Goals: सालों से बैठे-बैठे कमजोर हो गया है शरीर? रोज 10 मिनट की ये 5 एक्सरसाइज करेंगी मदद",
-        "summary": "New Year 2027 Health Goals",
-        "link": "https://ndtv.in/lifeline/new-year-2027-health-goals-5-easy-10-minute-exercises-for-sedentary-lifestyle-12532989#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798694642.0
-      },
-      {
-        "title": "बिहार: नए साल पर गया जी के मंदिरों में उमड़ेगी भीड़, मां मंगलागौरी और विष्णुपद में दर्शन को उमड़ेंगे भक्त",
-        "summary": "Other: नववर्ष 2027 पर गया जी के मां मंगलागौरी और विष्णुपद मंदिर में हजारों श्रद्धालुओं के पहुंचने की उम्मीद है। भीड़ को देखते हुए प्रशासन ने सुरक्षा और सुगम दर्शन की तैयारी शुरू की है।",
-        "link": "https://www.amarujala.com/bihar/gaya/gaya-ji-new-year-2027-devotees-crowd-maa-mangla-gauri-vishnupad-temple-security-arrangements-bihar-news-today-gaya-news-c-1-1-noi1233-5086743-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798693971.0
-      },
-      {
-        "title": "'अब ये चुनावी नक्शा फिर से बनाएंगे', परिसीमन आयोग में जस्टिस शर्मा और CEC की नियुक्ति पर कांग्रेस ने उठाए सवाल",
-        "summary": "कांग्रेस ने जस्टिस शर्मा की नियुक्ति पर 'हितों के टकराव' का आरोप लगाते हुए सवाल उठाए हैं, जिसमें उनके बेटे के चुनाव आयोग से जुड़ाव का जिक्र किया गया है।",
-        "link": "https://www.jagran.com/news/national-congress-questions-on-justice-satish-chandra-sharma-and-cec-gyanesh-kumar-role-in-delimitation-commission-appoint-by-government-40486924.html",
+        "title": "कर्नाटक सरकार भाजपा का प्रहार, कहा- हनुमत भजन गाने पर निलंबन तो इफ्तार में भाग लेने पर कार्रवाई क्यों नहीं",
+        "summary": "मैसुरु में हनुमान जयंती जुलूस के दौरान भजन गाने पर एक सिपाही के निलंबन को लेकर कर्नाटक में सियासी विवाद गहरा गया है।",
+        "link": "https://www.jagran.com/news/national-karnataka-police-suspension-hanuman-bhajan-vs-iftar-row-40487564.html",
         "source": "दैनिक जागरण",
-        "ts": 1798693894.0
+        "ts": 1798730555.0
       },
       {
-        "title": "बिहार: नए साल पर मधुबनी के मंदिरों में उमड़ेगी भीड़, मिथिला हाट में 10 हजार पर्यटकों के पहुंचने की उम्मीद",
-        "summary": "Bihar news: मधुबनी में नए साल के दिन मन्दिरो में दर्शन के लिए तो मिथिला हाट एवं राज पैलेस में पिकनिक मनाने के लिए उमरती है भीड़ , 8 से 10000 की संख्या पहुंचने की है उम्मीद मिथिला हाट में सुरक्षा व्यवस्था काफी सख्त रहती…",
-        "link": "https://www.amarujala.com/bihar/darbhanga/huge-crowds-throng-temple-for-darshan-mithila-haat-for-celebrations-in-madhubani-bihar-news-darbhanga-news-c-1-1-noi1452-5086749-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798691582.0
+        "title": "नए साल पर जयपुर में सैलानियों का सैलाब, 6 दिन में 3.19 लाख पहुंचे; आमेर किला बना पहली पसंद",
+        "summary": "नए साल के जश्न को लेकर जयपुर में उत्साह चरम पर है. 25 से 30 दिसंबर के बीच महज 6 दिनों में 3.19 लाख से अधिक पर्यटक जयपुर के स्मारकों को देखने पहुंचे. आमेर किला सबसे ज्यादा पसंद किया गया.",
+        "link": "https://www.tv9hindi.com/state/rajasthan/jaipur-new-year-celebration-tourists-amer-fort-ekta-kapoor-nahargarh-4009112.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798730229.0
       },
       {
-        "title": "न्यू ईयर: नए साल पर बोधगया जा रहे हैं तो जान लें ट्रैफिक प्लान, 10 घंटे तक महाबोधि मंदिर क्षेत्र में नो एंट्री",
-        "summary": "Other: नए साल पर बोधगया में 31 दिसंबर और 1 जनवरी को विशेष ट्रैफिक प्लान लागू रहेगा। सुबह 10 से रात 8 बजे तक महाबोधि मंदिर क्षेत्र में वाहनों की नो एंट्री रहेगी।",
-        "link": "https://www.amarujala.com/bihar/gaya/bodh-gaya-new-year-2027-traffic-plan-mahabodhi-temple-vehicle-entry-ban-parking-routes-security-arrangements-today-bihar-news-gaya-news-c-1-1-noi1233-5086747-2026-12-30",
-        "source": "अमर उजाला",
-        "ts": 1798690951.0
+        "title": "नये साल का स्वागत अनोखे तरीके से करते हैं ये 13 देश, कुछ में भारत के अलग-अलग पर्वों की झलक",
+        "summary": "ऑस्ट्रेलिया में नये साल का कुछ इस तरह स्वागत किया गया. (फोटो-AFP)",
+        "link": "https://ndtv.in/world-news/these-13-countries-welcome-new-year-in-unique-ways-some-of-them-like-indian-traditions-12535726#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798727953.0
       },
       {
-        "title": "बिहार: नए साल की शुरुआत बाबा हरिहरनाथ के दर्शन से करेंगे श्रद्धालु, मंदिर में सुरक्षा के कड़े इंतजाम",
-        "summary": "बिहार न्यूज: नव वर्ष पर बाबा हरिहरनाथ धाम में उमड़ेगा आस्था का सैलाब, दर्शन के लिए उमड़ेंगे हजारों श्रद्धालु",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-baba-hariharnath-mandir-new-year-2027-shraddhalu-bheed-vyavastha-sonpur-muzaffarpur-news-c-1-1-noi1236-5090624-2026-12-31",
-        "source": "अमर उजाला",
-        "ts": 1798689656.0
+        "title": "कौन थे ली कुआन यू? जिनसे रक्षा मंत्री राजनाथ सिंह ने की सीएम योगी की तुलना",
+        "summary": "राजनाथ सिंह ने सीतापुर की रैली में सीएम योगी आदित्यनाथ की तुलना सिंगापुर के संस्थापक प्रधानमंत्री ली कुआन यू से की. जानिए कौन थे ली कुआन यू और कैसे उनके नेतृत्व में सिंगापुर पूरी तरह से बदल गया था.",
+        "link": "https://www.tv9hindi.com/elections/assembly-election/who-was-lee-kuan-yew-why-rajnath-singh-compared-yogi-adityanath-with-singapore-founder-4009077.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798725901.0
       },
       {
-        "title": "असम की 'चुटिया' कम्युनिटी को लेकर क्यों हो रहा विवाद? क्या है इतिहास? यूथ कांग्रेस की पोस्ट पर भड़के लोग",
-        "summary": "असम में कांग्रेस की एक सोशल मीडिया पोस्ट को लेकर बड़ा विवाद खड़ा हो गया है। मामला राज्य की चुटिया (जिसे सुतिया भी कहा जाता है) कम्युनिटी से जुड़ा है। इंडियन यूथ कांग्रेस (IYC) की एक पोस्ट पर समुदाय के लोगों ने",
-        "link": "https://hindi.oneindia.com/news/india/what-is-assam-sutiya-community-controversy-youth-congress-iyc-post-triggered-office-vandalism-1714995.html",
+        "title": "Gurez Avalanche Live: गुरेज में हिमस्खलन के बाद PM मोदी ने उमर अब्दुल्ला को किया फोन, बचाव कार्यों की ली जानकारी",
+        "summary": "जम्मू-कश्मीर के गुरेज इलाके में हिमस्खलन से भीषण हादसा हो गया.",
+        "link": "https://ndtv.in/india/jammu-kashmir-gurez-avalanche-live-updates-rescue-operation-snowfall-12535056#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798722313.0
+      },
+      {
+        "title": "कश्मीर की मौत वाली बर्फीली आपदा में जिंदगी का चमत्कार, जिंदा निकाला गया नन्हा बच्चा सुहैल",
+        "summary": "जम्मू-कश्मीर के गुरेज में हिमस्खलन के बाद भारी तबाही मच गई है.",
+        "link": "https://ndtv.in/india/kashmir-snow-filled-disaster-miracle-survival-amidst-deadly-little-child-named-suhail-pulled-out-alive-12535321#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798721935.0
+      },
+      {
+        "title": "Adani Group Rejects Congress Allegation: राहुल गांधी के आदिवासी जमीन वाले आरोपों पर अदाणी ग्रुप का पलटवार",
+        "summary": "संसद के शीतकालीन सत्र में आदिवासी अधिकारों और जमीन को लेकर छिड़ा सियासी संग्राम अब आंकड़ों की सीधी लड़ाई में बदल गया है। अदाणी ग्रुप (Adani Group) ने कांग्रेस पार्टी और लोकसभा में नेता प्रतिपक्ष राहुल गांधी के उन आरोपों…",
+        "link": "https://hindi.oneindia.com/news/india/adani-group-investments-projects-india-future-growth-plans-infrastructure-development-1715473.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1798639786.0
+        "ts": 1798717407.0
+      },
+      {
+        "title": "वैशाली में बनेगा लिच्छवी विश्वविद्यालय, उच्च शिक्षा और शोध को मिलेगी नई दिशा; जानिए शोधार्थी और लेखक की राय",
+        "summary": "बिहार सरकार ने बिहार विशिष्ट विश्वविद्यालय अधिनियम 2026 के तहत वैशाली में लिच्छवी विश्वविद्यालय को मंजूरी दी, जिसमें इतिहास, संस्कृति और पुरातत्व में शोध के लिए 15 करोड़ रुपये दिए जाएंगे।",
+        "link": "https://hindi.oneindia.com/news/india/lichchhavi-university-vaishali-approved-inr-15-crore-bihar-2026-012-1715345.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798707669.0
       }
     ]
   }
