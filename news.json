@@ -1,15 +1,57 @@
 {
-  "updated_at": "2027-01-01T22:23:34+05:30",
+  "updated_at": "2027-01-02T13:49:04+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
       {
-        "title": "कहीं AK-47 तो कहीं मिनी गन फैक्ट्रियां… 2026 में बिहार STF ने कैसे तोड़ी अपराधियों की कमर?",
-        "summary": "बिहार STF ने 2026 में अपराधियों और चरमपंथियों के खिलाफ कड़ी कार्रवाई की. इस दौरान अवैध हथियार और कारतूस, मिनी गन फैक्ट्रियों का भंडाफोड़ और नशीले पदार्थों पर शिकंजा कसा गया.",
-        "link": "https://www.tv9hindi.com/state/bihar-stf-illegal-weapons-drugs-criminals-arrests-mini-gun-factories-2026-crackdown-4009982.html",
+        "title": "बिहार: नए साल पर औरंगाबाद की नई एसपी का एक्शन, आधी रात चार थानों में पहुंचीं शैलजा दास; थानेदारों में मची हलचल",
+        "summary": "नये साल का जश्न अभी थमा भी नहीं था कि औरंगाबाद की नई एसपी का एक्शन शुरू हो गया। रात होते ही थानों की हकीकत जानने निकली। एक के बाद एक चार थानों में अचानक दस्तक हलचल मच गई, जिससे सर्दी की सर्द रात में थानेदारों के पसीने…",
+        "link": "https://www.amarujala.com/bihar/gaya/new-sp-unique-style-took-charge-in-day-swung-action-at-late-night-aurangabad-bihar-police-gaya-news-c-1-1-noi1244-5097005-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798874974.0
+      },
+      {
+        "title": "पटना: ठंड से बचने के लिए जला रहे थे कबाड़, तभी हुआ तेज धमाका… 2 गार्ड घायल; घरों के टूटे शीशे",
+        "summary": "पटना में हुए धमाके के बाद पुलिस ने मामले की जांच तेज कर दी है. डीएसपी एफएसएल टीम के साथ मौके पर पहुंचे और वहां तैनात दूसरे गार्डों से पूछताछ की.",
+        "link": "https://www.tv9hindi.com/state/bihar/patna-nritya-kala-mandir-blast-security-guards-injured-4010362.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798820192.0
+        "ts": 1798872652.0
+      },
+      {
+        "title": "क्राइम न्यूज: बिहार में दिनदहाड़े गोलीबारी से दहशत, पिकनिक के दौरान विवाद के बाद युवक पर चलाई गोली",
+        "summary": "पश्चिम चंपारण के नौतन थाना क्षेत्र के भड़िहरवा गांव में पिकनिक के दौरान हुए विवाद में गोलीबारी हो गई। गोली जबड़े को छूकर निकलने से अनिल साह (25) घायल हो गया। पुलिस आरोपी टून्ना मियां की तलाश में छापेमारी कर रही है।",
+        "link": "https://www.amarujala.com/bihar/patna/crime-news-panic-in-bihar-following-a-daylight-shooting-a-young-man-was-fired-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798871006.0
+      },
+      {
+        "title": "बिहार: मुजफ्फरपुर की नई एसएसपी स्वीटी सहरावत एक्शन मोड में, भू-माफिया और शराब माफिया को दी सख्त चेतावनी",
+        "summary": "मुजफ्फरपुर की नई एसएसपी स्वीटी सहरावत ने अपराध नियंत्रण को प्राथमिकता बताते हुए भू-माफिया, शराब माफिया, संगठित अपराधियों और साइबर अपराधियों के खिलाफ सख्त कार्रवाई की चेतावनी दी है। उन्होंने महिला सुरक्षा और पुलिस दीदी…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-organized-crime-gangs-will-reined-in-mafias-under-scrutiny-says-ssp-sweety-sehrawat-muzaffarpur-news-c-1-1-noi1376-5096995-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798870417.0
+      },
+      {
+        "title": "बिहार: मुजफ्फरपुर में फर्जी पोर्टल से बन रहे थे आधार-पैन और जन्म प्रमाणपत्र, साइबर पुलिस ने दो को दबोचा",
+        "summary": "बिहार में फर्जी वेबसाइट से आधार कार्ड और सरकारी दस्तावेज बनाने वाले गिरोह का भंडाफोड़, बुजुर्ग ग्राहक होते थे सॉफ्ट टारगेट,दो गिरफ्तार अन्य फरार। पुलिस ने इनके पास से बड़ी संख्या में अन्य गैजेट्स को बरामद किया है अन्य…",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-gang-busted-who-creating-fake-aadhaar-and-documents-via-fraudulent-website-busted-muzaffarpur-news-c-1-1-noi1376-5096982-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798862824.0
+      },
+      {
+        "title": "बिहार: भोजपुर में पुलिस की पिस्टल छीनकर भागने लगा कुख्यात राजा यादव, गोली लगने से घायल",
+        "summary": "भोजपुर में कुख्यात अपराधी राजा यादव पुलिस हिरासत से भागने और एडिशनल एसएचओ की सरकारी पिस्टल छीनने के प्रयास में गोली लगने से घायल हो गया।उसका इलाज आरा सदर अस्पताल में जारी है।",
+        "link": "https://www.amarujala.com/bihar/patna/criminal-raja-yadav-was-shot-while-attempting-to-flee-after-snatching-a-police-pistol-patna-news-c-1-1-noi1565-5096980-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798862499.0
+      },
+      {
+        "title": "बिहार: बेखौफ बदमाशों ने युवक को मारी गोली, दुकान बंद कर घर लौट रहा था रईस खान; इलाके में मची सनसनी",
+        "summary": "मुजफ्फरपुर के सुमेरा गांव में शुक्रवार देर रात दुकान बंद कर घर लौट रहे 28 वर्षीय रईस खान को बदमाशों ने गोली मार दी। घायल युवक का निजी अस्पताल में इलाज जारी है। पुलिस आपसी रंजिश समेत विभिन्न पहलुओं की जांच कर रही है।",
+        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-uknown-miscreants-shot-chicken-shop-owner-incident-place-300-meters-from-his-home-muzaffarpur-news-c-1-1-noi1376-5097002-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798832796.0
       },
       {
         "title": "बिहार: सराय-रेपुरा मार्ग पर कार दुर्घटना में एक ही गांव के दो युवकों की मौत, एक गंभीर रूप से घायल",
@@ -31,51 +73,37 @@
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-new-ssp-sweety-sehrawat-inspect-night-patrolling-and-security-arrangement-muzaffarpur-news-c-1-1-noi1376-5093799-2027-01-01",
         "source": "अमर उजाला",
         "ts": 1798778383.0
-      },
-      {
-        "title": "बिहार: ट्रांसफार्मर चोरी का पुलिस ने किया खुलासा, चार आरोपी गिरफ्तार; कनीय अभियंता शैलेश निलंबित",
-        "summary": "बिहार न्यूज़:जहानाबाद में ट्रांसफार्मर चोरी के मामले में बिजली विभाग का कनीय अभियंता निकला सूत्रधार हुआ निलंबित",
-        "link": "https://www.amarujala.com/bihar/gaya/junior-engineer-of-the-electricity-department-suspended-after-being-identified-as-the-mastermind-behind-a-transformer-theft-case-in-jehanabad-bihar-news-gaya-news-c-1-1-noi1378-5093553-2026-12-31",
-        "source": "अमर उजाला",
-        "ts": 1798777981.0
-      },
-      {
-        "title": "बिहार न्यूज: बक्सर में खाद की कालाबाजारी पर कार्रवाई, जांच में 230 बोरा यूरिया कम मिला, दुकान पर एफआईआर दर्ज",
-        "summary": "बक्सर के ब्रह्मपुर प्रखंड स्थित पटेल खाद भंडार की जांच में रिकॉर्ड से 230 बोरा यूरिया कम मिला। प्रशासन ने प्राथमिकी दर्ज कराई है। दुकान का लाइसेंस निलंबित या रद्द करने की प्रक्रिया भी शुरू कर दी गई है।",
-        "link": "https://www.amarujala.com/bihar/patna/buxar-fertilizer-shop-inspection-230-bags-urea-missing-fir-registered-patna-news-c-1-1-noi1581-5094347-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798772997.0
-      },
-      {
-        "title": "बिहार क्राइम: गोपालगंज में महिला की हत्या का मामला, शव जलाने के केस में नामजद आरोपी गिरफ्तार, भेजा गया जेल",
-        "summary": "बरौली थाना क्षेत्र में महिला की हत्या कर शव जलाने के मामले में पुलिस ने आलापुर गांव निवासी छबिला चौधरी को गिरफ्तार किया है। अन्य आरोपियों की तलाश में छापेमारी जारी है।",
-        "link": "https://www.amarujala.com/bihar/saran/accused-arrested-in-connection-with-the-murder-and-subsequent-burning-of-a-womans-body-in-gopalganj-bihar-news-saran-news-c-1-1-noi1232-5093941-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798769957.0
-      },
-      {
-        "title": "बक्सर में सड़क जाम और उपद्रव पर पुलिस की कार्रवाई: 165 लोगों पर एफआईआर, 15 नामजद और 150 अज्ञात आरोपी",
-        "summary": "बिहार के बक्सर में जमीन विवाद को लेकर लगातार दूसरे दिन दो पक्षों के बीच मारपीट और पथराव हुआ।",
-        "link": "https://www.amarujala.com/bihar/patna/nonia-dera-land-dispute-165-people-fir-buxar-patna-news-c-1-1-noi1581-5093973-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798769318.0
-      },
-      {
-        "title": "रात में खाया कटहल-चावल, सुबह घर में मातम! रोहतास में 3 की मौत",
-        "summary": "बिहार के रोहतास जिले में एक ही परिवार के तीन लोगों की मौत से हड़कंप मच गया है. डेहरी नगर थाना क्षेत्र के न्यू एरिया मोहल्ले में कथित तौर पर खाना खाने के बाद चार लोगों की तबीयत अचानक बिगड़ गई. सभी को उल्टी और दस्त की…",
-        "link": "https://www.abplive.com/states/bihar/rohtas-three-family-members-die-suspected-food-poisoning-dehri-ann-3234105",
-        "source": "ABP लाइव",
-        "ts": 1798711011.0
-      },
-      {
-        "title": "समस्तीपुरः बेटे को मिल रही थी हत्या की धमकी, उसकी जगह सो रहे पिता को मार डाला",
-        "summary": "बिहार के समस्तीपुर में बेटे की जान बचाने की कोशिश में एक पिता को अपनी जान गंवानी पड़ी. मामला कल्याणपुर थाना क्षेत्र के मुक्तापुर गांव का है. यहां बुधवार, 30 दिसंबर देर रात बदमाशों ने सो रहे एक अधेड़ व्यक्ति की गोली…",
-        "link": "https://www.abplive.com/states/bihar/samastipur-crime-father-shot-dead-instead-of-son-four-lakh-rupees-dispute-ann-3234057",
-        "source": "ABP लाइव",
-        "ts": 1798708462.0
       }
     ],
     "market": [
+      {
+        "title": "‘अचानक सामने आया कंटेनर, ब्रेक लगाने के बावजूद नहीं रुकी कार…’ 7 की जिंदा जलकर मौत; आंध्र प्रदेश हादसे की कहानी",
+        "summary": "हादसे के बाद कंटेनर चालक ने बताया कि डीजल टैंक के पास आग लगने के बाद इंजन से धुआं निकलने लगा था. उसने हैंड ब्रेक लगाने की कोशिश की, लेकिन वाहन बेकाबू हो गया.",
+        "link": "https://www.tv9hindi.com/state/south-india/andhra-pradesh-anantapur-road-accident-people-dead-container-driver-4010423.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798875974.0
+      },
+      {
+        "title": "महाराष्ट्र के कोल्हापुर में भीषण हादसा, डीजल टैंकर होटल में घुसा; 4 की मौत",
+        "summary": "हादसे के बाद पश्चिम गार्डन होटल आग की चपेट में आ गया और कुछ ही देर में पूरी इमारत जलकर खाक हो गई. आग की लपटें इतनी ऊंची थीं कि दूर-दूर तक दिखाई दे रही थीं.",
+        "link": "https://www.tv9hindi.com/state/maharashtra/kolhapur-diesel-tanker-hotel-accident-four-dead-maharashtra-4010383.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798873984.0
+      },
+      {
+        "title": "मिडिल-ईस्ट में तनाव बढ़ने से हवाई यातायात प्रभावित; ईरान, इराक और सीरिया के आसमान में नहीं दिखा प्लेन",
+        "summary": "अमेरिका-इजरायल के ईरान पर हमले और ईरान की जवाबी कार्रवाई से मध्य-पूर्व में तनाव बढ़ गया है, जिससे हवाई यातायात बुरी तरह प्रभावित हुआ है।",
+        "link": "https://www.jagran.com/news/national-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-40488907.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798867170.0
+      },
+      {
+        "title": "बिहार: सारण में नववर्ष का जश्न, मंदिरों में उमड़ी भीड़, महिलाओं ने पारंपरिक गीत गाकर किया स्वागत",
+        "summary": "नववर्ष 2027 पर छपरा के भगवान बाजार काली मंदिर, मानस मंदिर, आमी के अंबिका भवानी मंदिर और सोनपुर के हरिहरनाथ मंदिर में श्रद्धालुओं की भीड़ उमड़ी। लोगों ने पूजा-अर्चना और पिकनिक के साथ मनाया नया साल।",
+        "link": "https://www.amarujala.com/bihar/saran/saran-new-year-celebration-2027-saran-news-c-1-1-noi1590-5094283-2027-01-01",
+        "source": "अमर उजाला",
+        "ts": 1798855033.0
+      },
       {
         "title": "बिहार सरस मेला 2026 में 18 लाख से अधिक लोग पहुंचे, 31 करोड़ रुपये का कारोबार; जीविका दीदियों के हुनर को मिला बाजार",
         "summary": "बिहार सरस मेला 2026 में 18 लाख से ज़्यादा लोग आए और 310 मिलियन रुपये से ज़्यादा का कारोबार हुआ, जिसमें जीविका दीदी की रसोई की बिक्री और ग्रामीण महिला उद्यमी मुख्य रहे।",
@@ -84,18 +112,11 @@
         "ts": 1798812141.0
       },
       {
-        "title": "61 साल के सलमान खान को मिल गया प्यार? नए साल पर मिस्ट्री गर्ल को लगाया गले, इंटरनेट पर वायरल हुई फोटो",
-        "summary": "2027 की शुरुआत में सलमान खान ने फैंस को चौंकाया, मिस्ट्री वुमन के साथ शेयर की फोटो",
-        "link": "https://ndtv.in/bollywood/salman-khan-hugs-mystery-woman-on-new-year-2027-viral-photo-sparks-relationship-rumours-fans-react-12538943#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798809194.0
-      },
-      {
-        "title": "सैलरी आई और खाते में बैलेंस जीरो हो गया, बैंक ऑफ महाराष्ट्र में ये कैसे हुआ; डर गए लोग",
-        "summary": "बैंक ऑफ महाराष्ट्र के कई सैलरी अकाउंट में शुक्रवार को बैलेंस जीरो दिखने लगा.",
-        "link": "https://ndtv.in/india/bank-of-maharashtra-zero-balances-mantralaya-employees-see-zero-in-salary-accounts-12538247#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798798880.0
+        "title": "मां राबड़ी को तेज प्रताप ने दी जन्मदिन की बधाई, 'एक बड़े बेटे के रूप में…'",
+        "summary": "तेज प्रताप यादव ने गुरुवार (31 दिसंबर, 2026) की देर रात अपने एक्स हैंडल से दो तस्वीरें शेयर करते हुए मां राबड़ी देवी को जन्मदिन की बधाई दी. मां राबड़ी के लिए तेज प्रताप ने भावुक कर देने वाली बातें भी लिखीं. तेज प्रताप…",
+        "link": "https://www.abplive.com/states/bihar/tej-pratap-yadav-wishes-his-mother-rabri-devi-on-her-birthday-3234413",
+        "source": "ABP लाइव",
+        "ts": 1798786120.0
       },
       {
         "title": "बिहार: नए साल के स्वागत को पटना जू तैयार, छह अतिरिक्त टिकट काउंटर व पांच हेल्प डेस्क बने; कई आकर्षण रहेंगे बंद",
@@ -112,13 +133,6 @@
         "ts": 1798747595.0
       },
       {
-        "title": "CM सम्राट ने जारी किया संपत्ति का ब्योरा, करोड़ों की जमीन, खाते में लाखों रुपये",
-        "summary": "बिहार के मुख्यमंत्री सम्राट चौधरी और मंत्रिमंडल के सभी अन्य सदस्यों ने गुरुवार (31 दिसंबर, 2026) को अपनी चल-अचल संपत्ति का ब्योरा जारी किया. मुख्यमंत्री सम्राट चौधरी की ओर दी गई जानकारी के अनुसार उनके पास एक लाख 90 हजार…",
-        "link": "https://www.abplive.com/states/bihar/bihar-cm-samrat-choudhary-assets-gold-land-of-crores-rupees-cash-in-bank-3234270",
-        "source": "ABP लाइव",
-        "ts": 1798734983.0
-      },
-      {
         "title": "नववर्ष 2027: पटना में नए साल पर कहां घूमें, क्या-क्या है विकल्प? जानें टिकट की कीमत और प्रशासन की तैयारी",
         "summary": "नए साल का जश्न मनाने के लिए पटना में निकलने से पहले जान लें ये जरूरी बातें! कहीं टिकट के दाम तीन गुना तक बढ़ गए हैं तो कहीं आपकी पसंदीदा गतिविधियों पर रोक रहेगी।",
         "link": "https://www.amarujala.com/bihar/patna/patna-new-year-travel-guide-ticket-prices-tourist-attractions-and-security-arrangements-2026-12-31",
@@ -126,34 +140,69 @@
         "ts": 1798701572.0
       },
       {
-        "title": "Aaj Ka Mausam 31 December: दिल्ली-UP-बिहार में घने कोहरे का अलर्ट, पहाड़ों पर बर्फबारी-जानें 10 राज्यों का हाल",
-        "summary": "Aaj Ka Mausam 31 December: साल 2026 का आखिरी दिन देश के कई हिस्सों में कड़ाके की ठंड, घने कोहरे और बदलते मौसम के बीच गुजरने की संभावना है। भारत मौसम विज्ञान विभाग (IMD) के पूर्वानुमान के मुताबिक, दिल्ली-एनसीआर, उत्तर…",
-        "link": "https://hindi.oneindia.com/news/india/aaj-ka-mausam-31-december-2026-weather-today-dense-fog-alert-delhi-up-bihar-snowfall-hills-1715221.html",
-        "source": "वनइंडिया हिंदी",
-        "ts": 1798684774.0
-      },
-      {
         "title": "बिहार: नए साल पर बाबा गरीबनाथ मंदिर में लाखों भक्तों के पहुंचने का अनुमान, स्वयंसेवक संभालेंगे व्यवस्था",
         "summary": "नए साल पर मुजफ्फरपुर के बाबा गरीबनाथ मंदिर में भक्ति का उमड़ेगा महाकुंभ,मंदिर ने किए इंतजाम किए गए हैं। बड़ी संख्या में भक्त के आने की संभावना को देखते हुए विशेष रूप से तैयारी किया गया है ताकि कोई भी भक्त को दिक्कत नहीं…",
         "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-new-year-special-preparation-for-devotees-in-baba-garib-nath-temple-muzaffarpur-muzaffarpur-news-c-1-1-noi1376-5090657-2026-12-31",
         "source": "अमर उजाला",
         "ts": 1798659643.0
-      },
-      {
-        "title": "बिहार सरकार का फैसला: दो नए जिला सहकारी बैंक खुलेंगे, धान-गेहूं खरीद के लिए 5000 करोड़ की सरकारी गारंटी",
-        "summary": "बिहार में सहकारिता और कृषि क्षेत्र को मजबूत करने के लिए सरकार ने कई बड़े फैसले लिए हैं। दो नए जिला सहकारी बैंक खुलने का रास्ता साफ हुआ है तो धान-गेहूं खरीद के लिए 5000 करोड़ रुपये की गारंटी मिलेगी।",
-        "link": "https://www.amarujala.com/bihar/patna/bihar-to-get-two-new-cooperative-banks-state-guarantees-rs-5-000-crore-for-paddy-and-wheat-procurement-2026-12-31",
-        "source": "अमर उजाला",
-        "ts": 1798659332.0
       }
     ],
     "entertainment": [
       {
-        "title": "नहीं रहे नेशनल अवॉर्ड विनर फिल्ममेकर चित्ररथ सिंह, 95 साल की उम्र में दिल्ली में ली आखिरी सांस",
-        "summary": "टीवी से लेकर फिल्मों में पहचान बनाने वाले फिल्ममेकर चित्ररथ सिंह का 95 साल की उम्र में निधन हो गया है. खबरों के मुताबिक, वो लंबे समय से बीमार चल रहे थे.",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/national-award-winning-filmmaker-chitrarath-singh-dies-at-95-4009973.html",
+        "title": "अमेरिका के हमले से खौला ईरान का खून! 9 देशों पर बरसाए बम, कहा- ये निर्णायक जीत",
+        "summary": "अमेरिका-इजराइल के हमलों के जवाब में ईरान ने 'ऑपरेशन फतह अल-मुबीन' के तहत इजराइल सहित 9 देशों पर ताबड़तोड़ मिसाइलें दागीं. इन जवाबी हमलों से खाड़ी क्षेत्र में तनाव बढ़ गया है.",
+        "link": "https://www.tv9hindi.com/world/mid-east-crisis-iran-strikes-back-after-us-israel-attacks-9-nations-hit-4010354.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798818755.0
+        "ts": 1798875207.0
+      },
+      {
+        "title": "Sharab Banawe Wala Bhojpuri Song: शराब बनावे वाला भोजपुरी गाना रिलीज, नीलकमल सिंह ने बयां किया प्यार में धोखे का दर्द",
+        "summary": "नीलकमल सिंह का शराब बनावे वाला भोजपुरी गाना रिलीज, आशिकों को मिले धोखे का दर्द करता है बयां",
+        "link": "https://ndtv.in/bhojpuri-cinema/sharab-banawe-wala-bhojpuri-song-neelkamal-singh-shows-love-and-betrayal-pain-12540841#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798874777.0
+      },
+      {
+        "title": "चीख भोजपुरी फिल्म का ट्रेलर रिलीज, बच्चे के साथ दरिंदगी का सच दिखाएंगे इंस्पेक्टर निरहुआ, आम्रपाली दुबे भी आएंगी नजर",
+        "summary": "आम्रपाली दुबे और निरहुआ की चीख भोजपुरी फिल्म का ट्रेलर रिलीज, फैंस के हुए रोंगटे खड़े",
+        "link": "https://ndtv.in/bhojpuri-cinema/cheekh-bhojpuri-film-trailer-released-dinesh-lal-yadav-nirahua-aamrapali-dubey-fights-for-12-year-old-child-abuse-12540674#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798874741.0
+      },
+      {
+        "title": "Dhurandhar 2: वो इतने अच्छे कलाकार नहीं… ‘धुरंधर 2’ में रणवीर सिंह की एक्टिंग पर ये क्या बोल गया ‘पठान’ का एक्टर",
+        "summary": "Dhurandhar 2: रणवीर सिंह की 'धुरंधर 2' के नाम 2026 रहा. हर किसी ने एक्टर के परफॉर्मेंस की तारीफ की. पर सालभर बाद 'पठान' के इस एक्टर ने बड़ा बयान दे दिया है. जानिए क्या कुछ कहा?",
+        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/prakash-belawadi-shared-his-take-on-ranveer-singh-performance-in-dhurandhar-2-says-acting-fell-short-4010399.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798874616.0
+      },
+      {
+        "title": "बिहार: रील देखने से मना किया तो चलती ट्रेन से कूदा 12 साल का बेटा, मौत से परिवार में मचा कोहराम",
+        "summary": "महाराष्ट्र में ट्रेन से सफर के दौरान मोबाइल पर रील देखने को लेकर माता-पिता की टोका-टोकी से नाराज 12 वर्षीय अनमोल ने कथित तौर पर छलांग लगा दी। हादसे में उसकी मौत हो गई। घटना से शेखपुरा के न्यायालय परिवार में शोक है।",
+        "link": "https://www.amarujala.com/bihar/munger/bihar-news-maharashtra-news-12-year-old-boy-dies-after-mobile-phone-argument-on-train-munger-news-c-1-1-noi1473-5096996-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798871509.0
+      },
+      {
+        "title": "बिहार के 836 PM SHRI School में निकली योग, डांस और म्यूजिक टीचर्स की बंपर भर्ती, इतनी मिलेगी सैलरी",
+        "summary": "मान्यता प्राप्त संस्थान से संगीत में ग्रेजुएशन की डिग्री या 12वीं के साथ संगीत में डिप्लोमा होना जरूरी है.",
+        "link": "https://ndtv.in/education/bihar-pm-shri-school-yoga-music-art-teacher-recruitment-2027-12540887#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798868404.0
+      },
+      {
+        "title": "दुबई में भारतीय नागरिक की मौत, ईरानी मिसाइल का गिरा था मलबा; एडवाइजरी जारी",
+        "summary": "अमेरिका और इजरायल के हमलों के जवाब में ईरान की ओर से पड़ोसी देशों पर किए जा रहे हमलों में एक भारतीय नागरिक की मौत हो गई है. दुबई के नाद अल शेबा इलाके में ईरानी मिसाइल को इंटरसेप्ट किए जाने के बाद उसका मलबा एक इमारत पर…",
+        "link": "https://ndtv.in/world-news/indian-national-dies-in-dubai-during-iran-missile-attack-12540790#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798868155.0
+      },
+      {
+        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 2 जनवरी के मुख्य और ताजा समाचार",
+        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
+        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798833645.0
       },
       {
         "title": "Chitrarth Singh Death: 95 साल की उम्र में फिल्ममेकर चित्ररथ की कैसे हुई मौत? 2 फिल्मों ने दिलाया नेशनल अवॉर्ड",
@@ -163,132 +212,83 @@
         "ts": 1798816660.0
       },
       {
-        "title": "Neelam Giri Shilpi Raj Bhojpuri Song: भोजपुरी गाने 'पातर पातर पियवा' की यूट्यूब पर धूम, नीलम गिरी का डांस, शिल्पी राज की आवाज ने उड़ाया गर्दा",
-        "summary": "Patar Patar Piywa Bhojpuri Song: नीलम गिरी और शिल्पी राज के भोजपुरी सॉन्ग की धूम",
-        "link": "https://ndtv.in/bhojpuri-cinema/patar-patar-piywa-bhojpuri-song-neelam-giri-shilpi-raj-pravesh-lal-yadav-hit-chemistry-youtube-video-winning-fans-hearts-12538029#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798816115.0
-      },
-      {
-        "title": "'3 इडियट्स' में जिंदगी से हार गया था ये एक्टर, फिर 'मिर्जापुर' में बंदूक उठाकर ऐसा मचाया गर्दा बदली किस्मत, हॉलीवुड में जमाई धाक...बच्चे को पहचाना?",
-        "summary": "अली फजल फोटो में अपनी मां के साथ",
-        "link": "https://ndtv.in/bollywood/this-kid-seen-in-3-idiots-as-a-student-became-mirzapur-goon-hollywood-gave-work-ruling-industry-now-who-is-he-12539200#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798815429.0
-      },
-      {
-        "title": "Srishti Bharti Bhojpuri Song: भोजपुरी सॉन्ग 'सइयां जानी जा परदेश' ने जीता दिल, सृष्टि भारती की सुरीली आवाज और नीलम गिरी के ताबड़तोड़ डांस का जादू",
-        "summary": "Srishti Bharti Bhojpuri Song: नीलम गिरी का भोजपुरी सॉन्ग 'सइयां जानी जा परदेश' रिलीज, सृष्टि भारती की आवाज ने जीता फैंस का दिल",
-        "link": "https://ndtv.in/bhojpuri-cinema/neelam-giri-bhojpuri-song-saiyaan-jani-ja-pardes-srishti-bharti-melodious-voice-did-magic-on-youtube-12533339#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798812327.0
-      },
-      {
-        "title": "Khaike Pan Banaras Wala Bhojpuri Song: खइके पान बनारस वाला का भोजपुरी गाना यूट्यूब पर छाया, रितेश पांडे की आवाज ने जीता दिल",
-        "summary": "Khaike Pan Banaras Wala Bhojpuri Song: खइके पान बनारस वाला का भोजपुरी गाना, रितेश पांडे-श्वेता म्हारा की सुपरहिट केमेस्ट्री",
-        "link": "https://ndtv.in/bhojpuri-cinema/khaike-pan-banaras-wala-bhojpuri-song-of-amitabh-bachchan-don-khaike-pan-banaras-wala-ritesh-pandey-shweta-ka-naya-bhojpuri-gana-12533606#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798811395.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 1 जनवरी के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2027-01-01",
         "source": "अमर उजाला",
-        "ts": 1798777850.0
-      },
-      {
-        "title": "बिहार: ओवरटेक के दौरान बस की चपेट में आया बाइक सवार, मौके पर गई जान; टोटो सवार दो लोग भी हुए घायल",
-        "summary": "सारण के मढ़ौरा में एसएच-73 पर नौतन मठिया के पास बस की टक्कर से 32 वर्षीय बाइक सवार राजू राम की मौत हो गई। हादसे में टोटो सवार दो किशोर गंभीर रूप से घायल हुए।",
-        "link": "https://www.amarujala.com/bihar/saran/marhaura-bus-bike-accident-raju-ram-death-saran-news-c-1-1-noi1590-5093777-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798774784.0
-      },
-      {
-        "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार",
-        "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
-        "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-31",
-        "source": "अमर उजाला",
-        "ts": 1798696828.0
-      },
-      {
-        "title": "बिहार न्यूज: आचार्य किशोर कुणाल के नाम पर हुआ पटना जंक्शन के सब-वे का नामकरण, सीएम ने दी श्रद्धांजलि",
-        "summary": "आचार्य किशोर कुणाल की दूसरी पुण्यतिथि पर पटना जंक्शन के पेडेस्ट्रियन सब-वे का नाम बदलकर 'पद्मश्री आचार्य किशोर कुणाल भूमिगत पथ' कर दिया गया।",
-        "link": "https://www.amarujala.com/bihar/acharya-kishor-kunal-second-death-anniversary-patna-junction-pedestrian-subway-renamed-2026-12-29",
-        "source": "अमर उजाला",
-        "ts": 1798514136.0
+        "ts": 1798783232.0
       }
     ],
     "politics": [
       {
-        "title": "पहाड़ों पर बर्फबारी, मैदानी इलाकों में कोहरे का सितम; उत्तर भारत में कड़ाके की ठंड",
-        "summary": "नए साल की शुरुआत में उत्तर भारत में बारिश, बर्फबारी और घने कोहरे का अलर्ट जारी किया गया है। दो पश्चिमी विक्षोभों के कारण पहाड़ी राज्यों में हिमपात और मैदानी इलाकों में बारिश व कोहरा छाएगा, जिससे ठंड बढ़ेगी।",
-        "link": "https://www.jagran.com/news/national-weather-update-new-year-rain-snow-fog-alert-by-imd-40488552.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798821559.0
-      },
-      {
-        "title": "अचानक बदलने लगे मालदीव के राष्ट्रपति मुइज्जू के सुर, भारत पर कर रहे परोक्ष हमले; जानें वजह",
-        "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज्जू का भारत के प्रति रुख फिर सख्त हो गया है, जो उनकी पाकिस्तान और बांग्लादेश यात्राओं व भारत पर परोक्ष हमलों से स्पष्ट है। भारत इस स्थिति पर नजर रखे हुए है।",
-        "link": "https://www.jagran.com/news/national-maldives-president-muizzus-stance-on-india-hardens-again-40488490.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798821000.0
-      },
-      {
-        "title": "न्यू ईयर पर ₹750 की टिकट, पिज्जा-बर्गर का वादा… प्लेट में दाल देखते ही भड़के युवक, होटल में जमकर तोड़फोड़",
-        "summary": "नागौर में न्यू ईयर पार्टी के दौरान खाने को लेकर जमकर बवाल हो गया. 750 रुपए की टिकट पर अनलिमिटेड पिज्जा-बर्गर और खाने का ऑफर दिया गया था, लेकिन प्लेट में दाल मिलने से कुछ युवक भड़क गए.",
-        "link": "https://www.tv9hindi.com/state/rajasthan/nagaur-new-year-party-food-dispute-hotel-vandalism-pizza-burger-750-ticket-4009998.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798820819.0
-      },
-      {
-        "title": "टीम इंडिया ड्रेसिंग रूम से साल के पहले ही दिन आई विराट-रोहित और गंभीर को लेकर बुरी खबर",
-        "summary": "विराट-रोहित और गौतम गंभीर के रिश्ते लगातार तल्ख होते जा रहे हैं. एक ताजा रिपोर्ट में चौंकाने वाला दावा किया गया है.",
-        "link": "https://www.tv9hindi.com/sports/cricket-news/virat-kohli-rohit-sharma-gautam-gambhir-relations-indian-cricket-team-4009992.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798818814.0
-      },
-      {
-        "title": "बर्फबारी और एवलांच में फंसे पर्यटकों का सफल रेस्क्यू, दारमा और नीति घाटी से सभी सुरक्षित निकाले गए",
-        "summary": "पिथौरागढ़ जिले में पंचाचूली बेस कैंप के पास स्थित ग्राम दुग्तू में भारी बर्फबारी के कारण सड़क मार्ग बाधित हो गया था. इसके चलते 16 पर्यटक फंस गए थे, जिन्हें एसडीआरएफ ने सुरक्षित बाहर निकाल लिया है. इनमें से कुछ पर्यटकों…",
-        "link": "https://ndtv.in/india/uttarakhand-snowfall-avalanche-33-tourists-rescued-darma-niti-valley-12539325#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798815797.0
-      },
-      {
-        "title": "अब 10 मिनट में पहुंचेंगे जेवर एयरपोर्ट! ईस्टर्न पेरिफेरल-यमुना एक्सप्रेसवे को जोड़ने वाला इंटरचेंज बनकर तैयार",
-        "summary": "ईस्टर्न पेरिफेरल एक्सप्रेसवे (EPE) और यमुना एक्सप्रेसवे को जोड़ने वाला नया इंटरचेंज पूरी तरह बनकर तैयार हो गया है. इसके चालू होने पर हरियाणा और यूपी के बीच यात्रा करने वाले लोगों को राहत मिलेगी.",
-        "link": "https://www.tv9hindi.com/state/uttar-pradesh/noida-epe-yamuna-expressway-interchange-open-faster-travel-to-jewar-airport-haryana-up-connectivity-boost-4009948.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798813329.0
-      },
-      {
-        "title": "नौकरी के लिए रूस गया नासिक का युवक युद्ध में फंसा, जबरन सेना में भर्ती करने का आरोप",
-        "summary": "रूस-यूक्रेन युद्ध के बीच फंसा युवक",
-        "link": "https://ndtv.in/india/nashik-youth-rohit-somvanshi-trapped-in-russian-army-ukraine-war-video-plea-12538861#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798808062.0
-      },
-      {
-        "title": "बिहार में महसूस किए गए भूकंप के झटके, रिक्टर स्केल पर 3.7 आंकी गई तीव्रता",
-        "summary": "देश के चार राज्यों में भूकंप के झटके महसूस किए गए.",
-        "link": "https://ndtv.in/india/earthquake-tremors-felt-in-bihar-intensity-measured-at-3-7-on-the-richter-scale-12538314#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798799522.0
-      },
-      {
-        "title": "360वें प्रकाश पर्व पर एमी विर्क ने संगत को दिया पटना साहिब आने का न्योता, 8 से 16 जनवरी तक होंगे आयोजन",
-        "summary": "पटना साहिब, 8-16 जनवरी 2027 को 360वें प्रकाश पर्व के लिए तैयार है, जिसमें बिहार सरकार का समर्थन, सुरक्षा और एमी विर्क का निमंत्रण शामिल है।",
-        "link": "https://hindi.oneindia.com/news/india/patna-sahib-360th-prakash-parv-2027-preparations-amy-virk-invite-012-1715939.html",
+        "title": "'शांति बहाली में योगदान देने को तैयार भारत',ईरान और अमेरिकी-इजराइली जंग के बीच PM मोदी ने क्यों की ये अपील?",
+        "summary": "अमेरिका और इजराइल के ईरान पर ताजा हमलों के बाद पश्चिम एशिया (West Asia) में तनाव एक बार फिर बढ़ गया है। इस सैन्य कार्रवाई के जवाब में ईरान ने भी मिसाइल और ड्रोन हमले शुरू कर दिए हैं। सऊदी अरब",
+        "link": "https://hindi.oneindia.com/news/india/pm-modi-reaction-us-israel-fresh-strikes-on-iran-west-asia-tensions-india-peace-appeal-1716361.html",
         "source": "वनइंडिया हिंदी",
-        "ts": 1798794140.0
+        "ts": 1798877743.0
       },
       {
-        "title": "दिल्ली-हावड़ा रूट पर 2 नई अमृत भारत ट्रेनें चलेंगी, आनंद विहार से यूपी-बिहार और झारखंड तक कनेक्टिविटी, जानें रूट-स्टॉपेज",
-        "summary": "Delhi Anand Vihar Terminal Howrah Amrit Bharat Express Train",
-        "link": "https://ndtv.in/utility-news/delhi-anand-vihar-howrah-amrit-bharat-express-trains-in-new-year-2027-check-route-stoppage-and-timing-12537293#publisher=newsstand",
+        "title": "'भारत शांति बहाली के हर प्रयास में योगदान देने को तैयार है', मिडिल ईस्ट में युद्ध के बीच बोले पीएम मोदी",
+        "summary": "अमेरिका-इजरायल के ईरान पर ताजा हमलों के बाद मिडिल-ईस्ट में तनाव बढ़ गया है। इस पर पीएम मोदी ने नागरिकों और नाविकों की सुरक्षा को प्राथमिकता बताते हुए शांति बहाली के लिए भारत के योगदान की बात कही है।",
+        "link": "https://www.jagran.com/news/national-amidst-war-in-middle-east-pm-narendra-modi-says-india-is-ready-to-contribute-to-every-effort-towards-restoring-peace-40489013.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798877462.0
+      },
+      {
+        "title": "ईरान का फतह अल-मोबिन ऑपरेशन तेज, खाड़ी और इजरायल पर हमलों से बढ़ा तनाव",
+        "summary": "तेहरान के मेहराबाद एयरपोर्ट के पास हुए भीषण हमले से ईरान-अमेरिका संघर्ष तेज हो गया है.",
+        "link": "https://www.tv9hindi.com/videos/tehran-mehrabad-airport-blast-iran-retaliates-against-us-israel-escalating-conflict-4010409.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798876852.0
+      },
+      {
+        "title": "पटना के भारतीय नृत्य कला मंदिर पारिसर में धमाका, तीन लोग घायल",
+        "summary": "पटना में ब्लास्ट के बाद तीन लोग घायल हो गए",
+        "link": "https://ndtv.in/bihar-news/patna-blast-patna-explosion-at-the-bharatiya-nritya-kala-mandir-patna-three-people-injured-12541157#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798793108.0
+        "ts": 1798874324.0
+      },
+      {
+        "title": "फूलों की खूबसूरती के हैं दीवाने तो चले जाएं इंटरनेशनल फ्लावर फेस्टिवल, जानें डेट्स, जगह और एंट्री डिटेल",
+        "summary": "इंटरनेशनल फ्लावर फेस्टिवल 2027 का आगाज हो गया है. यहां 110 फीट की फूलों से बनी व्हेल से लेकर फूलों की 50 से ज्यादा प्रतिमाएं. कई देसी-विदेशी वैरायटी के फूलों की प्रदर्शनी है. जानें फेस्ट की हर डिटेल.",
+        "link": "https://www.tv9hindi.com/lifestyle/international-flower-festival-2027-dates-venue-entry-fee-all-details-you-need-to-know-4010365.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798873095.0
+      },
+      {
+        "title": "UP: मझवार-तुरैहा आरक्षण पर सरकार ने बनाई 5 सदस्यीय कमेटी; निषाद पार्टी के सदस्य को मिली जगह",
+        "summary": "मछुआ समुदाय की मझवार और तुरैहा आरक्षण पर यूपी सरकार ने एक कमेटी का गठन कर दिया है, जिसमें निषाद पार्टी के सदस्य को भी शामिल किया गया है. उदय प्रताप सिंह को कमेटी का अध्यक्ष बनाया गया है.",
+        "link": "https://www.tv9hindi.com/india/up-govt-forms-committee-on-majhwar-turaiha-reservation-representative-from-nishad-party-4010346.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798872126.0
+      },
+      {
+        "title": "दिल्ली में हवा साल के आखिर में कैसे सुधरी, मुंबई में क्यों बढ़ता गया प्रदूषण?",
+        "summary": "दिल्ली में साल 2026 के शुरुआती महीनों में वायु प्रदूषण का स्तर बढ़ा रहा, लेकिन अक्टूबर से दिसंबर के बीच PM2.5 में गिरावट दर्ज की गई. वहीं मुंबई में साल के आखिरी तीन महीनों में प्रदूषण लगातार बढ़ा.",
+        "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-air-pollution-improves-in-last-3-months-of-2026-mumbai-pollution-rises-4010313.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798871798.0
+      },
+      {
+        "title": "अच्छी खबर: बिहार, यूपी, झारखंड समेत पांच राज्यों को फायदा, हावड़ा-दिल्ली के बीच शुरू होंगी दो अमृत भारत ट्रेन",
+        "summary": "नये साल पर भारतीय रेल ने दो जोड़ी अमृत भारत ट्रेनों की सौगात दी है। इससे हावड़ा और नई दिल्ली के बीच विभिन्न स्टेशनों से सफर करनेवाले गरीब एवं मध्यम वर्गीय परिवारों को दिल्ली की सुविधाजनक यात्रा की सुविधा उपलब्ध हो सकेगी।",
+        "link": "https://www.amarujala.com/bihar/gaya/indian-railway-new-year-gift-2-pairs-amrit-bharat-train-passengers-travel-become-easy-aurangabad-bihar-gaya-news-c-1-1-noi1244-5096997-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798869340.0
+      },
+      {
+        "title": "बिहार: सरकारी स्कूल में शिक्षकों की चिकन पार्टी! क्लासरूम में दावत के फोटो-वीडियो वायरल, ग्रामीणों का विरोध",
+        "summary": "बिहार: सरकारी स्कूल के कमरे में मुर्गा पार्टी! शराब की चर्चा से गरमाया मामला, ग्रामीणों ने घेरा स्कूल",
+        "link": "https://www.amarujala.com/video/bihar/muzaffarpur/bihar-chicken-party-at-govt-school-sparks-liquor-rumor-villagers-surround-campus-muzaffarpur-news-c-1-1-noi1589-5096992-2027-01-02",
+        "source": "अमर उजाला",
+        "ts": 1798868908.0
+      },
+      {
+        "title": "बिहार: मधुबनी सदर अस्पताल में कैदी को भर्ती कराने पर बवाल, डॉक्टर का कॉलर पकड़ने का आरोप",
+        "summary": "मधुबनी सदर अस्पताल में पुलिस और डॉक्टर के बीच हंगामा , हंगामा करने बाद डॉक्टर ने ठप किया इमरजेंसी सेवा सुरक्षा डॉक्टर ने लगाया कॉलर पकड़कर बदसलूकी करने का आरोप;",
+        "link": "https://www.amarujala.com/bihar/darbhanga/clash-between-doctors-and-police-at-sadar-hospital-halts-emergency-servicein-madhubani-bihar-news-darbhanga-news-c-1-1-noi1452-5096390-2027-01-01",
+        "source": "अमर उजाला",
+        "ts": 1798862146.0
       }
     ]
   }
