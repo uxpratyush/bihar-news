@@ -1,22 +1,50 @@
 {
-  "updated_at": "2027-01-02T13:49:04+05:30",
+  "updated_at": "2027-01-02T21:12:22+05:30",
   "sources_ok": 8,
   "sources_total": 10,
   "categories": {
     "crime": [
+      {
+        "title": "CM कमल योजना के नाम पर डीपफेक का खेल, 10 आरोपी गिरफ्तार",
+        "summary": "सीएम कमल योजना के नाम पर AI डीपफेक वीडियो बनाकर महिलाओं को पैसे लौटाने का डर दिखाया गया. यूपी पुलिस ने 10 आरोपियों को गिरफ्तार किया है. 86 सोशल मीडिया अकाउंट जांच के दायरे में हैं.",
+        "link": "https://www.tv9hindi.com/videos/ai-deepfake-scam-targets-cm-kamal-yojana-beneficiaries-10-arrested-in-uttar-pradesh-4010803.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798902469.0
+      },
+      {
+        "title": "मेघालय अवैध खदान विस्फोट का मुख्य आरोपित गिरफ्तार, 13 लोगों की गई थी जान",
+        "summary": "मेघालय के ईस्ट जयंतिया हिल्स में पिछले साल हुए अवैध रैट-होल कोयला खदान विस्फोट के मुख्य आरोपी टर्बेट पाकेम को गिरफ्तार कर लिया गया है। इस घटना में 13 लोगों की जान चली गई थी और अब तक कुल छह गिरफ्तारियां हुई हैं।",
+        "link": "https://www.jagran.com/news/national-meghalaya-mine-explosion-main-accused-arrested-13-dead-40489502.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798900592.0
+      },
+      {
+        "title": "केरलम: स्टील बम बनाने का वीडियो शेयर करने के आरोप में भाजपा नेता गिरफ्तार, जमानत पर रिहा",
+        "summary": "केरलम में भाजपा नेता अभिलाष एम को सोशल मीडिया पर स्टील बम बनाने और विस्फोट करने का वीडियो साझा करने के आरोप में गिरफ्तार किया गया।",
+        "link": "https://www.jagran.com/news/national-keralam-bjp-leader-arrested-for-steel-bomb-video-bailed-40489498.html",
+        "source": "दैनिक जागरण",
+        "ts": 1798900417.0
+      },
+      {
+        "title": "Bihar: मां को बहाने से ले गया खेत, फिर गड़ासे से काटा गला… कटिहार में आरोपी बेटा गिरफ्तार",
+        "summary": "बिहार के कटिहार में एक बेटे ने अपनी मां को बैंक खाता चेक करने के बहाने मकई के खेत में ले जाकर बेरहमी से हत्या कर दी. उसने मां के कान से बालियां छीन लीं.",
+        "link": "https://www.tv9hindi.com/state/bihar/katihar-son-murders-mother-for-earrings-police-arrest-accused-4010766.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798898455.0
+      },
+      {
+        "title": "बिहार में पिकनिक के दौरान बवाल, दो गांव के लोगों के बीच हिंसक झड़प, मौके पर पहुंची कई थानों की पुलिस",
+        "summary": "वैशाली में दो गांव के लोगों के बीच झड़प",
+        "link": "https://ndtv.in/bihar-news/bihar-police-clash-between-two-villages-during-picnic-in-bihar-12541569#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798881082.0
+      },
       {
         "title": "बिहार: नए साल पर औरंगाबाद की नई एसपी का एक्शन, आधी रात चार थानों में पहुंचीं शैलजा दास; थानेदारों में मची हलचल",
         "summary": "नये साल का जश्न अभी थमा भी नहीं था कि औरंगाबाद की नई एसपी का एक्शन शुरू हो गया। रात होते ही थानों की हकीकत जानने निकली। एक के बाद एक चार थानों में अचानक दस्तक हलचल मच गई, जिससे सर्दी की सर्द रात में थानेदारों के पसीने…",
         "link": "https://www.amarujala.com/bihar/gaya/new-sp-unique-style-took-charge-in-day-swung-action-at-late-night-aurangabad-bihar-police-gaya-news-c-1-1-noi1244-5097005-2027-01-02",
         "source": "अमर उजाला",
         "ts": 1798874974.0
-      },
-      {
-        "title": "पटना: ठंड से बचने के लिए जला रहे थे कबाड़, तभी हुआ तेज धमाका… 2 गार्ड घायल; घरों के टूटे शीशे",
-        "summary": "पटना में हुए धमाके के बाद पुलिस ने मामले की जांच तेज कर दी है. डीएसपी एफएसएल टीम के साथ मौके पर पहुंचे और वहां तैनात दूसरे गार्डों से पूछताछ की.",
-        "link": "https://www.tv9hindi.com/state/bihar/patna-nritya-kala-mandir-blast-security-guards-injured-4010362.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798872652.0
       },
       {
         "title": "क्राइम न्यूज: बिहार में दिनदहाड़े गोलीबारी से दहशत, पिकनिक के दौरान विवाद के बाद युवक पर चलाई गोली",
@@ -45,57 +73,29 @@
         "link": "https://www.amarujala.com/bihar/patna/criminal-raja-yadav-was-shot-while-attempting-to-flee-after-snatching-a-police-pistol-patna-news-c-1-1-noi1565-5096980-2027-01-02",
         "source": "अमर उजाला",
         "ts": 1798862499.0
-      },
-      {
-        "title": "बिहार: बेखौफ बदमाशों ने युवक को मारी गोली, दुकान बंद कर घर लौट रहा था रईस खान; इलाके में मची सनसनी",
-        "summary": "मुजफ्फरपुर के सुमेरा गांव में शुक्रवार देर रात दुकान बंद कर घर लौट रहे 28 वर्षीय रईस खान को बदमाशों ने गोली मार दी। घायल युवक का निजी अस्पताल में इलाज जारी है। पुलिस आपसी रंजिश समेत विभिन्न पहलुओं की जांच कर रही है।",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-uknown-miscreants-shot-chicken-shop-owner-incident-place-300-meters-from-his-home-muzaffarpur-news-c-1-1-noi1376-5097002-2027-01-02",
-        "source": "अमर उजाला",
-        "ts": 1798832796.0
-      },
-      {
-        "title": "बिहार: सराय-रेपुरा मार्ग पर कार दुर्घटना में एक ही गांव के दो युवकों की मौत, एक गंभीर रूप से घायल",
-        "summary": "Vaishali News: सराय थाना क्षेत्र के सराय-रेपुरा मार्ग पर मलंग स्थान के समीप कार दुर्घटना में प्रबोधी नरेंद्र गांव के सोनू कुमार और अंकित कुमार की मौत हो गई, जबकि आकाश कुमार घायल हो गया। पुलिस ने घायल को अस्पताल भेजकर…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/bihar-news-vaishali-sarai-car-accident-two-youth-died-one-injured-sonu-kumar-ankit-kumar-muzaffarpur-news-c-1-1-noi1236-5093833-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798785191.0
-      },
-      {
-        "title": "बिहार: दाहा नदी किनारे आपसी विवाद में हिंसक झड़प व चाकूबाजी, तीन युवक गंभीर रूप से घायल; जांच में जुटी पुलिस",
-        "summary": "सीवान जिले के हुसैनगंज थाना क्षेत्र में दाहा नदी किनारे गुरुवार देर रात आपसी विवाद को लेकर दो पक्षों के बीच हिंसक झड़प हो गई।",
-        "link": "https://www.amarujala.com/bihar/saran/bihar-violent-clash-and-stabbing-incident-occur-a-personal-dispute-three-youths-left-injured-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798779632.0
-      },
-      {
-        "title": "बिहार: चार्ज लेते ही एक्शन मोड में नई एसएसपी स्वीटी सहरावत, आधी रात को सड़कों पर उतरकर जांची सुरक्षा व्यवस्था",
-        "summary": "मुजफ्फरपुर में आधी रात को सड़कों पर निकली जिले की नई एसएसपी स्वीटी सहरावत,नाइट पेट्रोलिंग और नए साल पर सुरक्षा व्यवस्था का लिया जायजा।आपको बता दे कि आज शाम को चार्ज लेने के साथ ही एक्शन मोड में एसएसपी स्वीटी सहरावत आ गई…",
-        "link": "https://www.amarujala.com/bihar/muzaffarpur/muzaffarpur-bihar-news-new-ssp-sweety-sehrawat-inspect-night-patrolling-and-security-arrangement-muzaffarpur-news-c-1-1-noi1376-5093799-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798778383.0
       }
     ],
     "market": [
       {
-        "title": "‘अचानक सामने आया कंटेनर, ब्रेक लगाने के बावजूद नहीं रुकी कार…’ 7 की जिंदा जलकर मौत; आंध्र प्रदेश हादसे की कहानी",
-        "summary": "हादसे के बाद कंटेनर चालक ने बताया कि डीजल टैंक के पास आग लगने के बाद इंजन से धुआं निकलने लगा था. उसने हैंड ब्रेक लगाने की कोशिश की, लेकिन वाहन बेकाबू हो गया.",
-        "link": "https://www.tv9hindi.com/state/south-india/andhra-pradesh-anantapur-road-accident-people-dead-container-driver-4010423.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798875974.0
+        "title": "दिल्ली से पटना नई अमृत भारत ट्रेन चलेगी, 344 रुपये में 1000 KM का सफर, कोटा-उदयपुर मेमू ट्रेन के उद्घाटन पर रेल मंत्री का ऐलान",
+        "summary": "दिल्ली से पटना का सफर होगा सस्ता!",
+        "link": "https://ndtv.in/utility-news/railway-minister-ashwini-vaishnaw-announced-delhi-patna-and-delhi-howrah-amrit-bharat-train-during-new-kota-railway-station-inauguration-12542970#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798903153.0
       },
       {
-        "title": "महाराष्ट्र के कोल्हापुर में भीषण हादसा, डीजल टैंकर होटल में घुसा; 4 की मौत",
-        "summary": "हादसे के बाद पश्चिम गार्डन होटल आग की चपेट में आ गया और कुछ ही देर में पूरी इमारत जलकर खाक हो गई. आग की लपटें इतनी ऊंची थीं कि दूर-दूर तक दिखाई दे रही थीं.",
-        "link": "https://www.tv9hindi.com/state/maharashtra/kolhapur-diesel-tanker-hotel-accident-four-dead-maharashtra-4010383.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798873984.0
+        "title": "Strait of Hormuz Closed: ईरान ने बंद किया दुनिया का सबसे बड़ा तेल का रास्ता! अब कितना महंगा होगा तेल?",
+        "summary": "Strait of Hormuz Closed: ईरान के विदेश मंत्री अब्बास अराघची (Abbas Araghchi) ने CNN से बातचीत में ऐलान किया है कि स्ट्रेट ऑफ होर्मुज अब बंद कर दिया गया है। अब्बास अराघची ने सीधा आरोप लगाया कि इजराइल ने अमेरिका को",
+        "link": "https://hindi.oneindia.com/news/international/strait-of-hormuz-closed-iran-abbs-araghchi-us-israel-war-oil-prices-100-dollars-1716651.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798902400.0
       },
       {
-        "title": "मिडिल-ईस्ट में तनाव बढ़ने से हवाई यातायात प्रभावित; ईरान, इराक और सीरिया के आसमान में नहीं दिखा प्लेन",
-        "summary": "अमेरिका-इजरायल के ईरान पर हमले और ईरान की जवाबी कार्रवाई से मध्य-पूर्व में तनाव बढ़ गया है, जिससे हवाई यातायात बुरी तरह प्रभावित हुआ है।",
-        "link": "https://www.jagran.com/news/national-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-40488907.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798867170.0
+        "title": "ईरान जंग का डर, दिल्‍ली के खारी बावली से मुंबई, सूरत, इंदौर और बेंगलुरु तक असर, CTI बोला- 50 हजार के कारोबार पर संकट",
+        "summary": "ईरान पर अमेरिका-इजरायल के हमलों के बाद पश्चिम एशिया में तनाव बढ़ गया है.",
+        "link": "https://ndtv.in/business-news/us-iran-war-impact-on-india-trade-cti-brijesh-goyal-rs-50000-crore-business-hit-dry-fruits-price-hike-30-to-40-percent-pharma-garment-export-lpg-short-12541614#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798884304.0
       },
       {
         "title": "बिहार: सारण में नववर्ष का जश्न, मंदिरों में उमड़ी भीड़, महिलाओं ने पारंपरिक गीत गाकर किया स्वागत",
@@ -149,32 +149,39 @@
     ],
     "entertainment": [
       {
-        "title": "अमेरिका के हमले से खौला ईरान का खून! 9 देशों पर बरसाए बम, कहा- ये निर्णायक जीत",
-        "summary": "अमेरिका-इजराइल के हमलों के जवाब में ईरान ने 'ऑपरेशन फतह अल-मुबीन' के तहत इजराइल सहित 9 देशों पर ताबड़तोड़ मिसाइलें दागीं. इन जवाबी हमलों से खाड़ी क्षेत्र में तनाव बढ़ गया है.",
-        "link": "https://www.tv9hindi.com/world/mid-east-crisis-iran-strikes-back-after-us-israel-attacks-9-nations-hit-4010354.html",
+        "title": "Bayaan Trailer Out: एक पेचीदा केस और कई राज… हुमा कुरैशी की ‘बयान’ का ट्रेलर रिलीज",
+        "summary": "Bayaan Trailer Out: हुमा कुरैशी की फिल्म 'बयान' का ट्रेलर रिलीज हो गया है, जो काफी सस्पेंस से भरा हुआ है. इस फिल्म में एक्ट्रेस पुलिस अधिकारी की भूमिका निभा रही हैं.",
+        "link": "https://www.tv9hindi.com/entertainment/ott/bayaan-trailer-out-huma-qureshi-investigative-thriller-4010732.html",
         "source": "TV9 भारतवर्ष",
-        "ts": 1798875207.0
+        "ts": 1798896565.0
       },
       {
-        "title": "Sharab Banawe Wala Bhojpuri Song: शराब बनावे वाला भोजपुरी गाना रिलीज, नीलकमल सिंह ने बयां किया प्यार में धोखे का दर्द",
-        "summary": "नीलकमल सिंह का शराब बनावे वाला भोजपुरी गाना रिलीज, आशिकों को मिले धोखे का दर्द करता है बयां",
-        "link": "https://ndtv.in/bhojpuri-cinema/sharab-banawe-wala-bhojpuri-song-neelkamal-singh-shows-love-and-betrayal-pain-12540841#publisher=newsstand",
+        "title": "65 फीसदी जल गया था शरीर, हुईं 73 सर्जरी, मौत को मात देकर लौटे बॉलीवुड के 'गोल्डन बॉय'",
+        "summary": "73 सर्जरी, 13 महीने अस्पताल में रहे, फिर भी नहीं मानी हार",
+        "link": "https://ndtv.in/bollywood/sanjay-khan-87th-birthday-73-surgeries-tipu-sultan-fire-accident-life-story-12542612#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798874777.0
+        "ts": 1798896186.0
       },
       {
-        "title": "चीख भोजपुरी फिल्म का ट्रेलर रिलीज, बच्चे के साथ दरिंदगी का सच दिखाएंगे इंस्पेक्टर निरहुआ, आम्रपाली दुबे भी आएंगी नजर",
+        "title": "Shilpi Raj Khesari Lal yadav Bhojpuri Song: शिल्पी राज के 'कलम चबा गईनी' गाने ने मचाया धमाल, खेसारी लाल-डिंपल सिंह के डांस ने उड़ाया गर्दा",
+        "summary": "Shilpi Raj Khesari Lal yadav Bhojpuri Song: शिल्पी राज और खेसारी लाल यादव के इस भोजपुरी गाने ने मचाया धमाल",
+        "link": "https://ndtv.in/bhojpuri-cinema/shilpi-raj-khesari-lal-yadav-bhojpuri-song-kalam-chaba-gaini-khesari-dimple-hit-dance-chemistry-hit-in-youtube-12542325#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798892634.0
+      },
+      {
+        "title": "36 साल पुराना चंद्रकांता का गाना, लता मंगेशकर- अमित कुमार की आवाज में आज भी सुपरहिट",
+        "summary": "36 साल पुराना वो गाना जिसे चंद्रकांता पर फिल्माया गया और इसे लता मंगेशकर और अमित कुमार ने गाया",
+        "link": "https://ndtv.in/bollywood/36-year-old-song-chandrakanta-main-jis-din-bhulaa-donn-lata-mangeshkar-amit-kumar-voice-made-cult-superhit-12534324#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798884390.0
+      },
+      {
+        "title": "Nirahua Aamrapali Dubey Cheekh Trailer: चीख भोजपुरी फिल्म का ट्रेलर रिलीज, बच्चे के साथ दरिंदगी का सच दिखाएंगे इंस्पेक्टर निरहुआ, आम्रपाली दुबे भी आएंगी नजर",
         "summary": "आम्रपाली दुबे और निरहुआ की चीख भोजपुरी फिल्म का ट्रेलर रिलीज, फैंस के हुए रोंगटे खड़े",
         "link": "https://ndtv.in/bhojpuri-cinema/cheekh-bhojpuri-film-trailer-released-dinesh-lal-yadav-nirahua-aamrapali-dubey-fights-for-12-year-old-child-abuse-12540674#publisher=newsstand",
         "source": "NDTV इंडिया",
-        "ts": 1798874741.0
-      },
-      {
-        "title": "Dhurandhar 2: वो इतने अच्छे कलाकार नहीं… ‘धुरंधर 2’ में रणवीर सिंह की एक्टिंग पर ये क्या बोल गया ‘पठान’ का एक्टर",
-        "summary": "Dhurandhar 2: रणवीर सिंह की 'धुरंधर 2' के नाम 2026 रहा. हर किसी ने एक्टर के परफॉर्मेंस की तारीफ की. पर सालभर बाद 'पठान' के इस एक्टर ने बड़ा बयान दे दिया है. जानिए क्या कुछ कहा?",
-        "link": "https://www.tv9hindi.com/entertainment/bollywood-news/prakash-belawadi-shared-his-take-on-ranveer-singh-performance-in-dhurandhar-2-says-acting-fell-short-4010399.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798874616.0
+        "ts": 1798880098.0
       },
       {
         "title": "बिहार: रील देखने से मना किया तो चलती ट्रेन से कूदा 12 साल का बेटा, मौत से परिवार में मचा कोहराम",
@@ -184,25 +191,11 @@
         "ts": 1798871509.0
       },
       {
-        "title": "बिहार के 836 PM SHRI School में निकली योग, डांस और म्यूजिक टीचर्स की बंपर भर्ती, इतनी मिलेगी सैलरी",
-        "summary": "मान्यता प्राप्त संस्थान से संगीत में ग्रेजुएशन की डिग्री या 12वीं के साथ संगीत में डिप्लोमा होना जरूरी है.",
-        "link": "https://ndtv.in/education/bihar-pm-shri-school-yoga-music-art-teacher-recruitment-2027-12540887#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798868404.0
-      },
-      {
-        "title": "दुबई में भारतीय नागरिक की मौत, ईरानी मिसाइल का गिरा था मलबा; एडवाइजरी जारी",
-        "summary": "अमेरिका और इजरायल के हमलों के जवाब में ईरान की ओर से पड़ोसी देशों पर किए जा रहे हमलों में एक भारतीय नागरिक की मौत हो गई है. दुबई के नाद अल शेबा इलाके में ईरानी मिसाइल को इंटरसेप्ट किए जाने के बाद उसका मलबा एक इमारत पर…",
-        "link": "https://ndtv.in/world-news/indian-national-dies-in-dubai-during-iran-missile-attack-12540790#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798868155.0
-      },
-      {
         "title": "Bihar News Today Live: बिहार ब्रेकिंग न्यूज़, पढ़ें 2 जनवरी के मुख्य और ताजा समाचार",
         "summary": "Bihar Breaking News Today Live - Read latest and breaking news today in hindi at Amarujala. यहां पढ़ें, बिहार की ताजा खबरें, राजनीति, खेल, मनोरंजन, धर्म, क्राइम और शिक्षा की खबरों का लाइव अपडेशन",
         "link": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2027-01-02",
         "source": "अमर उजाला",
-        "ts": 1798833645.0
+        "ts": 1798860662.0
       },
       {
         "title": "Chitrarth Singh Death: 95 साल की उम्र में फिल्ममेकर चित्ररथ की कैसे हुई मौत? 2 फिल्मों ने दिलाया नेशनल अवॉर्ड",
@@ -221,74 +214,74 @@
     ],
     "politics": [
       {
+        "title": "3 जनवरी को मौसम के 3 रंग, कहीं घना कोहरा तो कहीं बर्फबारी",
+        "summary": "3 जनवरी को उत्तर भारत में घना कोहरा और ठंड परेशान कर सकती है. जम्मू-कश्मीर, हिमाचल और उत्तराखंड में बारिश-बर्फबारी के आसार हैं. कश्मीर में हिमस्खलन का खतरा भी जताया गया है.",
+        "link": "https://www.tv9hindi.com/videos/dense-fog-in-north-india-snowfall-likely-in-himalayan-states-on-january-3-4010835.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798904406.0
+      },
+      {
+        "title": "Pune Car Accident: पानी में समा गई तेज रफ्तार कार, अंदर फंसे रहे महिला-पुरुष; रेस्क्यू के बाद दोनों की मौत",
+        "summary": "पुणे के केशवनगर-मुंढवा पुराने बंधारे पर एक बड़ा हादसा हुआ, जहां एक चारपहिया वाहन पानी में गिर गया. इस दुर्घटना में कार में सवार एक महिला और एक पुरुष की दुखद मौत हो गई.",
+        "link": "https://www.tv9hindi.com/state/maharashtra/pune-car-plunges-into-dam-two-dead-in-keshavnagar-mundhwa-accident-4010825.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798903695.0
+      },
+      {
+        "title": "बिहार में महिलाओं के अधिकारों से कोई समझौता नहीं, 35% आरक्षण खत्म नहीं होगा, सम्राट सरकार का बड़ा फैसला",
+        "summary": "बिहार में सरकारी नौकरियों में महिलाओं के लिए 35% क्षैतिज आरक्षण की व्यवस्था यथावत रहेगी. सम्राट चौधरी सरकार ने साफ कर दिया है कि महिलाओं को मिले आरक्षण के अधिकारों से कोई समझौता नहीं किया जाएगा.",
+        "link": "https://www.tv9hindi.com/india/bihar-govt-jobs-35-percent-women-reservation-no-change-cm-samrat-choudhary-4010793.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798900958.0
+      },
+      {
+        "title": "ऑफिस के टॉक्सिक माहौल से तंग आकर छोड़ी जॉब, लेकिन दोस्त-मैनेजर के इस रिएक्शन ने उड़ाए होश",
+        "summary": "दो साल बाद नौकरी छोड़ने पर दोस्त-मैनेजर भड़क गया और शुक्रिया कहने पर भी खरी-खोटी सुनाई. टॉक्सिक कल्चर से तंग कर्मचारी के वायरल पोस्ट पर लोगों ने नोटिस पीरियड संभालने की बेबाक सलाह दी.",
+        "link": "https://www.tv9hindi.com/trending/friend-turned-manager-explodes-after-employee-quits-over-toxic-culture-sparks-4010760.html",
+        "source": "TV9 भारतवर्ष",
+        "ts": 1798898208.0
+      },
+      {
+        "title": "UP के निजी स्कूलों में 1 से 8 तक मुफ्त पढ़ाई के लिए फॉर्म भरना शुरू, आवेदन से पहले तैयार रखें ये जरूरी कागज",
+        "summary": "इस पूरी प्रवेश प्रक्रिया को ऑनलाइन रखा गया है, इसलिए माता-पिता को फॉर्म भरने के लिए किसी भी स्कूल में जाने की जरूरत नहीं है.",
+        "link": "https://ndtv.in/education/up-rte-admission-2027-28-online-application-process-dates-required-documents-12542678#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798897612.0
+      },
+      {
+        "title": "'महिलाओं के 35% कोटे में पुरुषों को नौकरी', बिहार सरकार ने फैसला लिया वापस; CM बोले- महिलाओं को ट्रेनिंग दें",
+        "summary": "बिहार के सीएम सम्राट चौधरी. (फाइल फोटो)",
+        "link": "https://ndtv.in/bihar-news/bihar-women-35-percent-reservation-decision-withdrawn-samrat-chaudhary-12541863#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798893766.0
+      },
+      {
+        "title": "मुरादाबाद से दिल्ली, आगरा और हल्द्वानी का सफर होगा आरामदायक, रोडवेज के बेड़े में शामिल होंगी नई AC बसें",
+        "summary": "मुरादाबाद के यात्रियों को मिलेगी लग्जरी बसों की सौगात",
+        "link": "https://ndtv.in/utility-news/moradabad-roadways-new-ac-buses-will-be-added-delhi-agra-haldwani-12542237#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798892972.0
+      },
+      {
+        "title": "कौन हैं विक्रम मिस्री? बनाए गए देश के नए एडिशनल NSA, 3 PM के निजी सचिव और 'ऑपरेशन सिंदूर' के हीरो की कहानी!",
+        "summary": "देश की राष्ट्रीय सुरक्षा से जुड़े ढांचे में एक बड़ा बदलाव हुआ है। भारत के पूर्व विदेश सचिव विक्रम मिस्री को नया एडिशनल नेशनल सिक्योरिटी एडवाइजर (Additional NSA) नियुक्त किया गया है। कैबिनेट की नियुक्ति समिति (ACC) ने…",
+        "link": "https://hindi.oneindia.com/news/india/who-is-vikram-misri-biography-appointed-new-nsa-additional-report-ajit-doval-operation-sindoor-1716485.html",
+        "source": "वनइंडिया हिंदी",
+        "ts": 1798889092.0
+      },
+      {
+        "title": "बिहार में गांधी सेतु के समानांतर नया फोरलेन पुल अप्रैल तक होगा चालू, 15 जिलों को फायदा; गंगा पथ से जुड़ेगा",
+        "summary": "महात्मा गांधी सेतु के समानांतर बन रहा नया फोरलेन पुल का 80% से अधिक निर्माण कार्य पूरा",
+        "link": "https://ndtv.in/india/bihar-gandhi-setu-parallel-four-lane-bridge-opening-date-15-districts-jp-ganga-path-12541720#publisher=newsstand",
+        "source": "NDTV इंडिया",
+        "ts": 1798884230.0
+      },
+      {
         "title": "'शांति बहाली में योगदान देने को तैयार भारत',ईरान और अमेरिकी-इजराइली जंग के बीच PM मोदी ने क्यों की ये अपील?",
         "summary": "अमेरिका और इजराइल के ईरान पर ताजा हमलों के बाद पश्चिम एशिया (West Asia) में तनाव एक बार फिर बढ़ गया है। इस सैन्य कार्रवाई के जवाब में ईरान ने भी मिसाइल और ड्रोन हमले शुरू कर दिए हैं। सऊदी अरब",
         "link": "https://hindi.oneindia.com/news/india/pm-modi-reaction-us-israel-fresh-strikes-on-iran-west-asia-tensions-india-peace-appeal-1716361.html",
         "source": "वनइंडिया हिंदी",
         "ts": 1798877743.0
-      },
-      {
-        "title": "'भारत शांति बहाली के हर प्रयास में योगदान देने को तैयार है', मिडिल ईस्ट में युद्ध के बीच बोले पीएम मोदी",
-        "summary": "अमेरिका-इजरायल के ईरान पर ताजा हमलों के बाद मिडिल-ईस्ट में तनाव बढ़ गया है। इस पर पीएम मोदी ने नागरिकों और नाविकों की सुरक्षा को प्राथमिकता बताते हुए शांति बहाली के लिए भारत के योगदान की बात कही है।",
-        "link": "https://www.jagran.com/news/national-amidst-war-in-middle-east-pm-narendra-modi-says-india-is-ready-to-contribute-to-every-effort-towards-restoring-peace-40489013.html",
-        "source": "दैनिक जागरण",
-        "ts": 1798877462.0
-      },
-      {
-        "title": "ईरान का फतह अल-मोबिन ऑपरेशन तेज, खाड़ी और इजरायल पर हमलों से बढ़ा तनाव",
-        "summary": "तेहरान के मेहराबाद एयरपोर्ट के पास हुए भीषण हमले से ईरान-अमेरिका संघर्ष तेज हो गया है.",
-        "link": "https://www.tv9hindi.com/videos/tehran-mehrabad-airport-blast-iran-retaliates-against-us-israel-escalating-conflict-4010409.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798876852.0
-      },
-      {
-        "title": "पटना के भारतीय नृत्य कला मंदिर पारिसर में धमाका, तीन लोग घायल",
-        "summary": "पटना में ब्लास्ट के बाद तीन लोग घायल हो गए",
-        "link": "https://ndtv.in/bihar-news/patna-blast-patna-explosion-at-the-bharatiya-nritya-kala-mandir-patna-three-people-injured-12541157#publisher=newsstand",
-        "source": "NDTV इंडिया",
-        "ts": 1798874324.0
-      },
-      {
-        "title": "फूलों की खूबसूरती के हैं दीवाने तो चले जाएं इंटरनेशनल फ्लावर फेस्टिवल, जानें डेट्स, जगह और एंट्री डिटेल",
-        "summary": "इंटरनेशनल फ्लावर फेस्टिवल 2027 का आगाज हो गया है. यहां 110 फीट की फूलों से बनी व्हेल से लेकर फूलों की 50 से ज्यादा प्रतिमाएं. कई देसी-विदेशी वैरायटी के फूलों की प्रदर्शनी है. जानें फेस्ट की हर डिटेल.",
-        "link": "https://www.tv9hindi.com/lifestyle/international-flower-festival-2027-dates-venue-entry-fee-all-details-you-need-to-know-4010365.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798873095.0
-      },
-      {
-        "title": "UP: मझवार-तुरैहा आरक्षण पर सरकार ने बनाई 5 सदस्यीय कमेटी; निषाद पार्टी के सदस्य को मिली जगह",
-        "summary": "मछुआ समुदाय की मझवार और तुरैहा आरक्षण पर यूपी सरकार ने एक कमेटी का गठन कर दिया है, जिसमें निषाद पार्टी के सदस्य को भी शामिल किया गया है. उदय प्रताप सिंह को कमेटी का अध्यक्ष बनाया गया है.",
-        "link": "https://www.tv9hindi.com/india/up-govt-forms-committee-on-majhwar-turaiha-reservation-representative-from-nishad-party-4010346.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798872126.0
-      },
-      {
-        "title": "दिल्ली में हवा साल के आखिर में कैसे सुधरी, मुंबई में क्यों बढ़ता गया प्रदूषण?",
-        "summary": "दिल्ली में साल 2026 के शुरुआती महीनों में वायु प्रदूषण का स्तर बढ़ा रहा, लेकिन अक्टूबर से दिसंबर के बीच PM2.5 में गिरावट दर्ज की गई. वहीं मुंबई में साल के आखिरी तीन महीनों में प्रदूषण लगातार बढ़ा.",
-        "link": "https://www.tv9hindi.com/state/delhi-ncr/delhi-air-pollution-improves-in-last-3-months-of-2026-mumbai-pollution-rises-4010313.html",
-        "source": "TV9 भारतवर्ष",
-        "ts": 1798871798.0
-      },
-      {
-        "title": "अच्छी खबर: बिहार, यूपी, झारखंड समेत पांच राज्यों को फायदा, हावड़ा-दिल्ली के बीच शुरू होंगी दो अमृत भारत ट्रेन",
-        "summary": "नये साल पर भारतीय रेल ने दो जोड़ी अमृत भारत ट्रेनों की सौगात दी है। इससे हावड़ा और नई दिल्ली के बीच विभिन्न स्टेशनों से सफर करनेवाले गरीब एवं मध्यम वर्गीय परिवारों को दिल्ली की सुविधाजनक यात्रा की सुविधा उपलब्ध हो सकेगी।",
-        "link": "https://www.amarujala.com/bihar/gaya/indian-railway-new-year-gift-2-pairs-amrit-bharat-train-passengers-travel-become-easy-aurangabad-bihar-gaya-news-c-1-1-noi1244-5096997-2027-01-02",
-        "source": "अमर उजाला",
-        "ts": 1798869340.0
-      },
-      {
-        "title": "बिहार: सरकारी स्कूल में शिक्षकों की चिकन पार्टी! क्लासरूम में दावत के फोटो-वीडियो वायरल, ग्रामीणों का विरोध",
-        "summary": "बिहार: सरकारी स्कूल के कमरे में मुर्गा पार्टी! शराब की चर्चा से गरमाया मामला, ग्रामीणों ने घेरा स्कूल",
-        "link": "https://www.amarujala.com/video/bihar/muzaffarpur/bihar-chicken-party-at-govt-school-sparks-liquor-rumor-villagers-surround-campus-muzaffarpur-news-c-1-1-noi1589-5096992-2027-01-02",
-        "source": "अमर उजाला",
-        "ts": 1798868908.0
-      },
-      {
-        "title": "बिहार: मधुबनी सदर अस्पताल में कैदी को भर्ती कराने पर बवाल, डॉक्टर का कॉलर पकड़ने का आरोप",
-        "summary": "मधुबनी सदर अस्पताल में पुलिस और डॉक्टर के बीच हंगामा , हंगामा करने बाद डॉक्टर ने ठप किया इमरजेंसी सेवा सुरक्षा डॉक्टर ने लगाया कॉलर पकड़कर बदसलूकी करने का आरोप;",
-        "link": "https://www.amarujala.com/bihar/darbhanga/clash-between-doctors-and-police-at-sadar-hospital-halts-emergency-servicein-madhubani-bihar-news-darbhanga-news-c-1-1-noi1452-5096390-2027-01-01",
-        "source": "अमर उजाला",
-        "ts": 1798862146.0
       }
     ]
   }
